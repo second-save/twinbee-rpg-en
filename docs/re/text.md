@@ -70,8 +70,20 @@ FUN_8011629c to draw two 8-px sprites per cell (shadow CLUT = face CLUT + 0x100,
   base ptr *(0x801C247C)); lead byte = table 0x801C1FEC[page] = fe (hiragana), ff (katakana), fc (英数), fa;
   second byte from a per-position table read at 0x801C1F3C/0x801C1F3D (lbu, index ~ cursor*2). The final name
   ends up at 0x801BEFF8 (insert {1400}; FUN_80115FF0 returns FUN_80119B44(0)+1), copied later.
-  Next: find the overlay on disc (search DATA for the bytes at 0x801C0700..), check what draws the grid and the
-  name line (dialogue writer or own sprites), then retarget one page to single-letter codes.
+  Overlay on disc: DATA sector 9483 (file 0x1285800 = RAM 0x801C0000). Per-position yy table ~0x801C1F52
+  (00..07,10..17,… ; ff = empty cell). It does NOT use the dialogue writer: EXE calls go through stubs
+  (0x801C1C48.. → jump table 0x800E02BC.., e.g. 0x8010F56C alloc, 0x80114F24 CLUT) and the screen is drawn by
+  its own routines 0x801C1568, 0x801C11D4, 0x801C145C, 0x801C1338 (called from 0x801C1764/0x801C17FC).
+  One of them turns codes into glyph UVs: patch it to understand single-letter codes (or English page codes).
+  0x801C11D4 draws the name line: per 2-byte code calls 0x801C02C4(lead, yy, x = i*26 - 64, y = -72);
+  0x801C1568 draws the grid (lead table 0x801C1FEC, yy table 0x801C1F3C). 0x801C02C4 = the original font
+  formula (u = (x>>3)*128 + (yy&15)*16, v = 8 + (x&4)*32 + (yy>>4)*12, 16x12, plane x&3, + shadow sprite).
+- **Code cave**: EXE 0x80193F74..0x80194176 (514 zero bytes, unreferenced, still zero in RAM in two runs) —
+  room for ~127 words (single-letter writer logic, overlay glyph hook).
+- Plan: (1) writer: codes 8100+c = single letter (half-cell fill); (2) overlay 0x801C02C4: lead 0xEF →
+  u = (c&15)*8, v = 56 + (c>>4)*12, w 8, plane 3; (3) overlay page 0: lead 0xEF, yy 0xA4+i for the 90
+  positions (English grid = the alphabet), tighter x step for the name line; (4) encoder: odd runs end with a
+  single letter.
 
 ## Font
 4bpp texture page at VRAM (960, 256); each of the 4 bit planes holds a 1-bpp font, the CLUT picks the plane.
