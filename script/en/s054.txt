@@ -53,7 +53,7 @@ Whoa!!{10}{01}{12}Kid{13}But I'm glad.”{10}{6f}{18}
 “{143c=?}...”{10}{18}
 
 ### s054 m014 @03df060+0d8c
-{19}{12}Buy a ticket to where?{13}{3000}“Smiley Mountain Gate Station”
+{19}{12}Buy a ticket to where?{13}{3000}“Mt. Niko Niko Gate Station”
 “Cancel”
 {506f}{6f}{18}
 
@@ -154,7 +154,7 @@ where I was headed.”{10}{6f}{18}
 
 ### s054 m036 @03df060+1348
 {19}{12}Old Man{13}“Let's see...
-Was Dessert Middle School that way...?
+Was Dessert Junior High that way...?
 Was Fantasian over there...?”{10}{6f}{18}
 
 ### s054 m037 @03df060+13b0
@@ -162,7 +162,7 @@ Was Fantasian over there...?”{10}{6f}{18}
 
 ### s054 m038 @03df060+13c4
 {19}
-“Dessert Middle School”{10}{18}
+“Dessert Junior High”{10}{18}
 
 ### s054 m039 @03df060+13dc
 {19}{6008}{6140}{6201}{6e}{1108=TwinBee}{7011a2}“Let's buzz off, {1400=主人公}!”{10}{6f}{18}

@@ -4,7 +4,7 @@
 
 ### s055 m001 @03e062c+0148
 {19}{12}Woman{13}“I hope nothing terrible has happened
-at Dessert Middle School too...
+at Dessert Junior High too...
 You know, the school just over there...”{10}{6f}{18}
 
 ### s055 m002 @03e062c+01ac

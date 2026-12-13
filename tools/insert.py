@@ -138,7 +138,7 @@ def insert(dat, exe, marker=False, log=print):
         stats['moved'] += 1; stats['grown_sectors'] += n2 - n
         assert gis, f'piece {P:#x} must grow {n}->{n2} sectors but no group loads it'
         log(f'  piece {P:#x}: {n} -> {n2} sectors, groups {[hex(gs[g]["lba"]) for g in gis]}')
-        for gi in gis:                                 # copy the chain, raw piece grown, to the end of DATA.DAT
+        for gi in {gs[gi]['lba']: gi for gi in gis}.values():   # one copy per chain (EXE entries share LBAs)
             g = gs[gi]; new_lba = 502 + appended
             for k, (o, pn, r) in enumerate(g['pieces']):
                 if r: chunk = bytes(buf[:n2 * 2048])

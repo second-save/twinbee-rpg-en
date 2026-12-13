@@ -15,7 +15,7 @@ I'll put you up for 336 yen.”{10}{6f}{18}
 ### s125 m003 @0cdd758+0600
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
 “Don't stay”
-“Exchange”
+“Cash in”
 {50ef}{6f}{18}
 
 ### s125 m004 @0cdd758+0638
@@ -30,7 +30,7 @@ I'll make it 196 yen. Staying?”{10}{6f}{18}
 ### s125 m006 @0cdd758+06ec
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
 “Don't stay”
-“Exchange”
+“Cash in”
 {50ef}{6f}{18}
 
 ### s125 m007 @0cdd758+0724
@@ -45,7 +45,7 @@ I'll put you up for 336 yen.”{10}{6f}{18}
 ### s125 m009 @0cdd758+07e0
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
 “Don't stay”
-“Exchange”
+“Cash in”
 {50ef}{6f}{18}
 
 ### s125 m010 @0cdd758+0818
@@ -60,7 +60,7 @@ I'll put you up for 280 yen.”{10}{6f}{18}
 ### s125 m012 @0cdd758+08cc
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
 “Don't stay”
-“Exchange”
+“Cash in”
 {50ef}{6f}{18}
 
 ### s125 m013 @0cdd758+0904
@@ -75,7 +75,7 @@ I'll put you up for 392 yen.”{10}{6f}{18}
 ### s125 m015 @0cdd758+09b8
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
 “Don't stay”
-“Exchange”
+“Cash in”
 {50ef}{6f}{18}
 
 ### s125 m016 @0cdd758+09f0

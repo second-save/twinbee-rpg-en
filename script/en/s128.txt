@@ -1,6 +1,6 @@
 ### s128 m000 @0d00fb0+04c4
 {19}
-“?......”{10}{18}
+“{143c}”{10}{18}
 
 ### s128 m001 @0d00fb0+04d4
 {19}{12}Young Man{13}“I hear a middle school teacher collapsed
@@ -26,7 +26,7 @@ as she was about to draw.”{10}{6f}{18}
 
 ### s128 m006 @0d00fb0+061c
 {19}
-“?......”{10}{18}
+“{143c}”{10}{18}
 
 ### s128 m007 @0d00fb0+062c
 {19}{12}Young Man{13}“Yeah, cross that bridge and you're in

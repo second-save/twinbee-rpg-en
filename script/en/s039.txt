@@ -15,7 +15,7 @@ What do you wanna do? Stay the night?”{10}{6f}{18}
 ### s039 m003 @02e59dc+0760
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
 “Don't stay”
-“Sell Fruit”
+“Cash in”
 {50ef}{6f}{18}
 
 ### s039 m004 @02e59dc+0798
@@ -28,7 +28,7 @@ I'll give you a deal. How about 100 yen?”{10}{6f}{18}
 ### s039 m006 @02e59dc+0818
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
 “Don't stay”
-“Sell Fruit”
+“Cash in”
 {50ef}{6f}{18}
 
 ### s039 m007 @02e59dc+0850
@@ -41,7 +41,7 @@ I'll give you a deal. How about 100 yen?”{10}{6f}{18}
 ### s039 m009 @02e59dc+08d8
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
 “Don't stay”
-“Sell Fruit”
+“Cash in”
 {50ef}{6f}{18}
 
 ### s039 m010 @02e59dc+0910
@@ -54,7 +54,7 @@ I'll give you a deal. How about 100 yen?”{10}{6f}{18}
 ### s039 m012 @02e59dc+0988
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
 “Don't stay”
-“Sell Fruit”
+“Cash in”
 {50ef}{6f}{18}
 
 ### s039 m013 @02e59dc+09c0
@@ -68,7 +68,7 @@ I just love naughty-looking customers.”{10}{6f}{18}
 ### s039 m015 @02e59dc+0a50
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
 “Don't stay”
-“Sell Fruit”
+“Cash in”
 {50ef}{6f}{18}
 
 ### s039 m016 @02e59dc+0a88

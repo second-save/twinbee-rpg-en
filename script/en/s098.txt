@@ -24,7 +24,7 @@ I wanna ride the Ferris wheel!”{10}{6f}{18}
 
 ### s098 m006 @0a25ee0+0e28
 {19}
-“?...”{10}{18}
+“{143c}”{10}{18}
 
 ### s098 m007 @0a25ee0+0e38
 {19}{12}Woman{13}“I'm a bit worn out from walking.”{10}{6f}{18}
@@ -155,7 +155,7 @@ Siiiis!! Waaaaaah!!”{10}{6f}{18}
 
 ### s098 m040 @0a25ee0+14b8
 {19}
-“?...”{10}{18}
+“{143c}”{10}{18}
 
 ### s098 m041 @0a25ee0+14c8
 {19}{12}Man{13}“Oh, hey, hey, have you seen my kid?”{10}{6f}{18}
@@ -179,7 +179,7 @@ Thanks a lot for this time.”{10}{6f}{18}
 
 ### s098 m046 @0a25ee0+15ec
 {19}
-“?...”{10}{18}
+“{143c}”{10}{18}
 
 ### s098 m047 @0a25ee0+15fc
 {19}{12}Young Woman{13}“Oh, hey, have you seen a little boy?”{10}{6f}{18}

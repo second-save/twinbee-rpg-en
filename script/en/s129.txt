@@ -14,7 +14,7 @@ Oh? Well now...... hmm......{10}{01}{12}Man{13}Aren't you a precocious little th
 ### s129 m003 @0d01bbc+0484
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
 “Don't stay”
-“Exchange”
+“Cash in”
 {50ef}{6f}{18}
 
 ### s129 m004 @0d01bbc+04bc
@@ -30,7 +30,7 @@ with you around.”{10}{6f}{18}
 ### s129 m006 @0d01bbc+05b4
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
 “Don't stay”
-“Exchange”
+“Cash in”
 {50ef}{6f}{18}
 
 ### s129 m007 @0d01bbc+05ec
@@ -46,7 +46,7 @@ So? Let's have a nice long talk, you and me......”{10}{6f}{18}
 ### s129 m009 @0d01bbc+073c
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
 “Don't stay”
-“Exchange”
+“Cash in”
 {50ef}{6f}{18}
 
 ### s129 m010 @0d01bbc+0774
@@ -60,7 +60,7 @@ It's 300 yen a night. Staying?”{10}{6f}{18}
 ### s129 m012 @0d01bbc+0814
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
 “Don't stay”
-“Exchange”
+“Cash in”
 {50ef}{6f}{18}
 
 ### s129 m013 @0d01bbc+084c

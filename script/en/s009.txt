@@ -84,7 +84,7 @@ were here for us...
 And you too, of course, {1400=主人公}.”{10}{6f}{18}
 
 ### s009 m020 @00a4544+08f0
-{19}{12}Radio{13}“?...”{10}{6f}{18}
+{19}{12}Radio{13}“{143c}”{10}{6f}{18}
 
 ### s009 m021 @00a4544+0908
 {19}{12}Radio{13}“Have YOU called in yet?

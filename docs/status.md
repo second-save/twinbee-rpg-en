@@ -22,8 +22,13 @@
   translator agents launched on all remaining scene files.
 - `tools/textscan.py`: Japanese runs outside scene messages (work/leftover.tsv, ~3600 incl. noise).
 
+- **Scene script fully translated** (19 agent batches + pilot): 2491/2491 messages, lint 0 errors;
+  consistency pass done (place names, yen, Cash in, Mint = he, {143c} = "........." silence insert restored).
+  Full build: 10 raw pieces grew (+734 DATA sectors of 2271), smoke boot ok, intro + Melora verified (work/run/en2).
+
 ## Next
-1. Collect translator reports (glossary additions), lint all, build, boot; reviewer pass per batch.
+1. Reviewer pass (fresh agents, read-only, per ~5 files: meaning vs Japanese, tone, glossary) — optional
+   before release; QA moved groups in-game once the debug tool exists.
 2. Non-scene text (textscan clusters): EXE battle messages 0x8017F200, items/skills 0x8017FA00–0x80182200,
    stations 0x80186200, fortune teller 0x80187A00–0x80188200; DATA sectors 3475–3525 (dialogue not reached by
    message tables: find the pointer form), 6375/6500 shops/places, 9000–9050 skills, 9250 dance contest,

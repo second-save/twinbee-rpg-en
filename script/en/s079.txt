@@ -15,11 +15,11 @@ Don't... get cocky... just because...
 ...you beat me once...”{10}{6f}{18}
 
 ### s079 m004 @081db70+10d4
-{19}{12}Terrobelt{13}{70100a}“{03}...I messed up last time...
-...but this time...{10}{01}{12}Terrobelt{13}{70103c}{03}......time to eat!”{10}{6f}{18}
+{19}{12}Terobelt{13}{70100a}“{03}...I messed up last time...
+...but this time...{10}{01}{12}Terobelt{13}{70103c}{03}......time to eat!”{10}{6f}{18}
 
 ### s079 m005 @081db70+1144
-{19}{12}Terrobelt{13}“...You guys...
+{19}{12}Terobelt{13}“...You guys...
 ...are... are you strong or something...??”{10}{6f}{18}
 
 ### s079 m006 @081db70+117c
@@ -38,10 +38,10 @@ I've grown even stronger...”{10}{6f}{18}
 Don't you forget it...”{10}{6f}{18}
 
 ### s079 m010 @081db70+1278
-{19}{12}Filar Claw{13}{70103c}“{03}This is as far as you go.”{10}{6f}{18}
+{19}{12}Filarclaw{13}{70103c}“{03}This is as far as you go.”{10}{6f}{18}
 
 ### s079 m011 @081db70+12b0
-{19}{12}Filar Claw{13}“H-How... vexing...”{10}{6f}{18}
+{19}{12}Filarclaw{13}“H-How... vexing...”{10}{6f}{18}
 
 ### s079 m012 @081db70+12d4
 {19}{12}Dragon Heads{13}{70101a}“{03}You lot...

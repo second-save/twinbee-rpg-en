@@ -9,13 +9,13 @@
 {19}{12}Debug Guy{13}“You can pass once you have Light”{10}{6f}{18}
 
 ### s056 m003 @0406490+0528
-{19}{12}About Smiley Mountain{13}“Smiley Mountain, which looks like it
+{19}{12}About Mt. Niko Niko{13}“Mt. Niko Niko, which looks like it
 has a smiling face, is also famous
 for its ruins.”{10}{6f}{18}
 
 ### s056 m004 @0406490+0594
 {19}
-“Shortcut to Smiley Mountain Gate Station.
+“Shortcut to Mt. Niko Niko Gate Station.
 Please watch your step.”{10}{18}
 
 ### s056 m005 @0406490+05d8

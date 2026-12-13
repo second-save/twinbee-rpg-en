@@ -43,7 +43,7 @@ Right, {1400=主人公}?”{10}{01}{6010}{6140}{6200}{6e}{1110=Apple}{701482}“
 Sorry for mixing you up, dear.”{10}{6f}{18}
 
 ### s134 m011 @0d5f890+12ec
-{19}{6010}{6140}{6200}{6e}{1110=Apple}{701467}“?...??
+{19}{6010}{6140}{6200}{6e}{1110=Apple}{701467}“{143c}??
 Are you some relative of Light's?”{10}{6f}{18}
 
 ### s134 m012 @0d5f890+1328
@@ -63,7 +63,7 @@ try my luck at the raffle here.
 
 ### s134 m016 @0d5f890+1444
 {19}{6010}{6140}{6203}{6e}{1110=Apple}{701463}“After all, first prize is
-1,000,000 Yen in cash...♥{10}{01}{1110=Apple}{6200}{701441}I shopped and shopped to collect
+1,000,000 yen in cash...♥{10}{01}{1110=Apple}{6200}{701441}I shopped and shopped to collect
 all these raffle tickets...
 Oh!!!!?”{10}{6f}{18}
 
@@ -94,7 +94,7 @@ Just here on City Island is fine...”{10}{6f}{18}
 ### s134 m023 @0d5f890+1684
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Oh well, let's look.”
 “We don't have time for this.”
-“1,000,000 Yen... That's mine!”
+“1,000,000 yen... That's mine!”
 {50ef}{6f}{18}
 
 ### s134 m024 @0d5f890+16f8
@@ -121,7 +121,7 @@ The prize is “{2302}Hammer Chip C{2300}”!”{10}{6f}{18}
 ### s134 m029 @0d5f890+1878
 {19}{6010}{6140}{6200}{6e}{1110=Apple}{701450}“You can have this, TwinBee♥
 All your teacher wanted was
-the 1,000,000 Yen...{10}{01}{1110=Apple}{701448}Maybe I'll go shopping and collect
+the 1,000,000 yen...{10}{01}{1110=Apple}{701448}Maybe I'll go shopping and collect
 raffle tickets again. Bye now. Thanks♥”{10}{6f}{18}
 
 ### s134 m030 @0d5f890+1928
@@ -147,7 +147,7 @@ The prize is “{2302}Hammer Chip C{2300}”!”{10}{6f}{18}
 ### s134 m035 @0d5f890+1a68
 {19}{6010}{6140}{6200}{6e}{1110=Apple}{701450}“You can have this, TwinBee♥
 All your teacher wanted was
-the 1,000,000 Yen...{10}{01}{1110=Apple}{701448}Maybe I'll go shopping and collect
+the 1,000,000 yen...{10}{01}{1110=Apple}{701448}Maybe I'll go shopping and collect
 raffle tickets again. Bye now. Thanks♥”{10}{6f}{18}
 
 ### s134 m036 @0d5f890+1b18
@@ -188,7 +188,7 @@ teacher's side...? Sigh... I'll go home.”{10}{6f}{18}
 
 ### s134 m046 @0d5f890+1d4c
 {19}
-“?...”{10}{18}
+“{143c}”{10}{18}
 
 ### s134 m047 @0d5f890+1d5c
 {19}{12}Raffle Man{13}“Step right up, step right up! Raffle?”{10}{6f}{18}
@@ -244,7 +244,7 @@ The hero of Donburi Island!”{10}{6f}{18}
 
 ### s134 m059 @0d5f890+20b4
 {19}
-“?...”{10}{18}
+“{143c}”{10}{18}
 
 ### s134 m060 @0d5f890+20c4
 {19}{12}Man{13}“Everyone's awake now, but some
@@ -283,18 +283,18 @@ anytime.”{10}{6f}{18}
 
 ### s134 m068 @0d5f890+226c
 {19}{12}Raffle Man{13}“OK, OK, OK, give it a spin...
-?...”{10}{6f}{18}
+.........”{10}{6f}{18}
 
 ### s134 m069 @0d5f890+22a4
 {19}{12}Raffle Man{13}“And your ball comes out... white!”{10}{6f}{18}
 
 ### s134 m070 @0d5f890+22e0
 {19}{12}Raffle Man{13}“Whoa, it finally came out! Winner! First
-prize, 1,000,000 Yen cash, goes home!!”{10}{6f}{18}
+prize, 1,000,000 yen cash, goes home!!”{10}{6f}{18}
 
 ### s134 m071 @0d5f890+233c
 {19}{12}Raffle Man{13}“OK, OK, OK, give it a spin...
-?...”{10}{6f}{18}
+.........”{10}{6f}{18}
 
 ### s134 m072 @0d5f890+2374
 {19}{12}Raffle Man{13}“And your ball comes out... black!”{10}{6f}{18}
@@ -306,7 +306,7 @@ Second prize! That's pretty amazing.”{10}{6f}{18}
 
 ### s134 m074 @0d5f890+2418
 {19}{12}Raffle Man{13}“OK, OK, OK, give it a spin...
-?...”{10}{6f}{18}
+.........”{10}{6f}{18}
 
 ### s134 m075 @0d5f890+2450
 {19}{12}Raffle Man{13}“And your ball comes out... red!”{10}{6f}{18}
@@ -317,7 +317,7 @@ third prize, “Fruit Set”, goes home.”{10}{6f}{18}
 
 ### s134 m077 @0d5f890+24d0
 {19}{12}Raffle Man{13}“OK, OK, OK, give it a spin...
-?...”{10}{6f}{18}
+.........”{10}{6f}{18}
 
 ### s134 m078 @0d5f890+2508
 {19}{12}Raffle Man{13}“And your ball comes out... blue!”{10}{6f}{18}
@@ -328,7 +328,7 @@ fourth prize, “Refresh Drink”, goes home.”{10}{6f}{18}
 
 ### s134 m080 @0d5f890+2590
 {19}{12}Raffle Man{13}“OK, OK, OK, give it a spin...
-?...”{10}{6f}{18}
+.........”{10}{6f}{18}
 
 ### s134 m081 @0d5f890+25c8
 {19}{12}Raffle Man{13}“And your ball comes out... yellow!”{10}{6f}{18}

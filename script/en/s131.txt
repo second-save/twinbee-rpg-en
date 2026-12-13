@@ -1,6 +1,6 @@
 ### s131 m000 @0d337a0+0780
 {19}
-“?...”{10}{18}
+“{143c}”{10}{18}
 
 ### s131 m001 @0d337a0+0790
 {19}{12}Man{13}“Ugh... Black Fog...
@@ -29,7 +29,7 @@ Donburi Island.”{10}{6f}{18}
 
 ### s131 m006 @0d337a0+0940
 {19}
-“?...”{10}{18}
+“{143c}”{10}{18}
 
 ### s131 m007 @0d337a0+0950
 {19}{12}Old Man{13}“W-where's that sh-shady shop?
@@ -44,7 +44,7 @@ Show... I m-must see it...”{10}{6f}{18}
 
 ### s131 m009 @0d337a0+0a38
 {19}{12}Old Man{13}“I-I heard it was on City Island, so I
-came all the way from Ryusei Village, but
+came all the way from Meteor Village, but
 I got dizzy before I saw the show... Koff.”{10}{6f}{18}
 
 ### s131 m010 @0d337a0+0abc
@@ -59,7 +59,7 @@ thank you so very much...”{10}{6f}{18}
 
 ### s131 m012 @0d337a0+0b88
 {19}
-“?...”{10}{18}
+“{143c}”{10}{18}
 
 ### s131 m013 @0d337a0+0b98
 {19}{12}Woman{13}“...Phew.”{10}{6f}{18}

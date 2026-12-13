@@ -293,7 +293,7 @@ Cut it ouuut!!”{10}{6f}{18}
 {50ef}{6f}{18}
 
 ### s058 m058 @042dfa0+2914
-{19}{600f}{6140}{6202}{6e}{110f=Warumon}{701202}“?...
+{19}{600f}{6140}{6202}{6e}{110f=Warumon}{701202}“{143c}
 ......Nnngrrraaah...
 You've got some nerve, you little...!{10}{01}{110f=Warumon}{701250}Right, Zakobee! All-out attack, again!!”{10}{01}{600e}{6140}{6203}{6e}{110e=Zakobee}{70128c}“W...Waruuu!”{10}{01}{6f}{18}
 
@@ -307,7 +307,7 @@ You've got some nerve, you little...!{10}{01}{110f=Warumon}{701250}Right, Zakobe
 {50ef}{6f}{18}
 
 ### s058 m061 @042dfa0+2a30
-{19}{600f}{6140}{6202}{6e}{110f=Warumon}{701202}“?...
+{19}{600f}{6140}{6202}{6e}{110f=Warumon}{701202}“{143c}
 ......Nnngrrraaah...
 You've got some nerve, you little...!{10}{01}{110f=Warumon}{701250}Right, Zakobee! All-out attack, again!!”{10}{01}{600e}{6140}{6203}{6e}{110e=Zakobee}{70128c}“W...Waruuu!”{10}{01}{6f}{18}
 
@@ -321,7 +321,7 @@ You've got some nerve, you little...!{10}{01}{110f=Warumon}{701250}Right, Zakobe
 {50ef}{6f}{18}
 
 ### s058 m064 @042dfa0+2b4c
-{19}{600f}{6140}{6202}{6e}{110f=Warumon}{701202}“?...
+{19}{600f}{6140}{6202}{6e}{110f=Warumon}{701202}“{143c}
 ......Nnngrrraaah...
 You've got some nerve, you little...!{10}{01}{110f=Warumon}{701250}Right, Zakobee! All-out attack, again!!”{10}{01}{600e}{6140}{6203}{6e}{110e=Zakobee}{70128c}“W...Waruuu!”{10}{01}{6f}{18}
 
@@ -335,7 +335,7 @@ You've got some nerve, you little...!{10}{01}{110f=Warumon}{701250}Right, Zakobe
 {50ef}{6f}{18}
 
 ### s058 m067 @042dfa0+2c70
-{19}{600f}{6140}{6202}{6e}{110f=Warumon}{701202}“?...
+{19}{600f}{6140}{6202}{6e}{110f=Warumon}{701202}“{143c}
 ......Nnngrrraaah...
 You've got some nerve, you little...!{10}{01}{110f=Warumon}{701250}Right, Zakobee! All-out attack, again!!”{10}{01}{600e}{6140}{6203}{6e}{110e=Zakobee}{70128c}“W...Waruuu!”{10}{01}{6f}{18}
 
@@ -358,7 +358,7 @@ about time I moved house... and I was
 looking for a nice spot somewhere...”{10}{01}{6001}{6140}{6206}{6e}{1101=Pastel}{70125b}“Um, we don't really need to hear
 your life story....”{10}{01}{600f}{6140}{6202}{6e}{110f=Warumon}{701201}“I'm not done yet! So...
 as I was looking around from the sky,
-I spotted a suspicious pair.{10}{01}{110f=Warumon}{6203}{7011fe}Near the “{2302}Nikoniko Mountain Ruins{2300}”!
+I spotted a suspicious pair.{10}{01}{110f=Warumon}{6203}{7011fe}Near the “{2302}Mt. Niko Niko Ruins{2300}”!
 Even on Donburi Island, that area
 is still shrouded in mystery.{10}{01}{110f=Warumon}{6207}{70120a}And two kids were wandering around
 there. How suspicious is that?!

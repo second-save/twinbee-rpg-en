@@ -399,7 +399,7 @@ I have to go...”{10}{6f}{18}
 ### s122 m093 @0cad410+4d88
 {19}{6009}{6140}{6205}{6e}{1109=WinBee}{701228}“Pastel,
 when you say go... do you mean the
-‘{2302}Niko Niko Mountain Ruins{2300}’ from before, bee?”{10}{6f}{18}
+‘{2302}Mt. Niko Niko Ruins{2300}’ from before, bee?”{10}{6f}{18}
 
 ### s122 m094 @0cad410+4de4
 {19}{6001}{6140}{6202}{6e}{1101=Pastel}{70122e}“Yeah. I know what I told
@@ -414,7 +414,7 @@ they're connected after all...{10}{01}{1101=Pastel}{7012b2}So I'm going to go ch
 Will you come with me?”{10}{6f}{18}
 
 ### s122 m097 @0cad410+4edc
-{19}{6000}{6140}{6e}{1100=主人公}{3000}“OK, to Niko Niko Mountain!”
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“OK, to Mt. Niko Niko!”
 “Hmm, what should I do?”
 “Of course! I'm always with Pastel!”
 {50ef}{6f}{18}
@@ -596,7 +596,7 @@ where did you meet her?”{10}{6f}{18}
 ### s122 m141 @0cad410+5a8c
 {19}{6001}{6140}{6202}{6e}{1101=Pastel}{701321}“Really? I thought you saw it
 with me, {1400=主人公}.
-The mural on Niko Niko Mountain...”{10}{6f}{18}
+The mural on Mt. Niko Niko...”{10}{6f}{18}
 
 ### s122 m142 @0cad410+5af0
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“I think I met her at a temple...”
@@ -619,7 +619,7 @@ Oh, now that you mention it.”{10}{6f}{18}
 
 ### s122 m146 @0cad410+5c54
 {19}{600d}{6140}{6202}{6e}{110d=Cinnamon}{7012f4}“Well, I can't say for sure, but you know,
-near Eternal Cape Station on the Crab Train,
+near Cape Eternity Station on the Crab Train,
 there are ruins being excavated right now.”{10}{6f}{18}
 
 ### s122 m147 @0cad410+5cd0
@@ -671,3 +671,437 @@ you're pretty smooth, bee!”{10}{6f}{18}
 
 ### s122 m160 @0cad410+6000
 {19}{6002}{6140}{6208}{6e}{1102=Mint}{70147d}“Baaabuu...”{10}{6f}{18}
+
+### s122 m161 @0cad410+6024
+{19}{600d}{6140}{6200}{6e}{110d=Cinnamon}{70144a}“Mint, thank you for your hard work.
+Listen up, everyone. Mint and I have
+built a decoding machine.”{10}{6f}{18}
+
+### s122 m162 @0cad410+6080
+{19}{600d}{6140}{6200}{6e}{110d=Cinnamon}{701479}“Now, let us begin decoding that inscription.”{10}{6f}{18}
+
+### s122 m163 @0cad410+60b8
+{19}{12}Decoder{13}{701469}“...Year 7, Third Moon... Here Is It Set Down.{10}{01}{12}Decoder{13}{701438}...Two Great ‘Powers’ There Be.
+Each ‘Power’ By Its Very Nature
+Doth Repel The Other.{10}{01}{12}Decoder{13}{701436}These Two ‘Powers’: ‘Dark’ And ‘Light’.
+‘Dark’, When The Wicked Desires Of Men
+Grow Great...{10}{01}{12}Decoder{13}{70144f}The Other, ‘Light’, By The ‘Bell’
+Shall The Foe's Power...{10}{01}{12}Decoder{13}{70143e}Once The ‘Bell’ Is Rung,
+Until The Guided Envoy... Is Done,
+It Shall Ring Never Again.{10}{01}{12}Decoder{13}{701447}‘Shine Bell’ And ‘Dark Bell’:
+The Two ‘Bells’ Are Enshrined Here.{10}{01}{12}Decoder{13}{70145e}The ‘Shine Bell’ Is ‘Melora's’...
+The ‘Dark...?{10}{01}{12}Decoder{13}{701435}The ‘Bells’ Must Not Be Touched By Man.
+The ‘Bells’ Exert A Mighty Influence
+Upon The Heart Of One Who Holds Them...{10}{01}{12}Decoder{13}{70144c}......
+That Is All.
+Further Decoding Is Not Possible At Present.”{10}{01}{6f}{18}
+
+### s122 m164 @0cad410+638c
+{19}{6001}{6140}{6203}{6e}{1101=Pastel}{701465}“Whaaat?! Then that Bell...
+isn't it something really dangerous?”{10}{6f}{18}
+
+### s122 m165 @0cad410+63ec
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{70146d}“{1400=主人公}, you've been carrying it all along...
+Are you OK?
+Do you feel weird anywhere?”{10}{6f}{18}
+
+### s122 m166 @0cad410+6440
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Now that you mention it...”
+“I'm fine. Nothing's wrong.”
+{506f}{6f}{18}
+
+### s122 m167 @0cad410+647c
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{701462}“Huh?!
+Wh-what, are you feeling sick?
+What do I do...{10}{01}{1101=Pastel}{701454}It's because I asked you
+to hold on to it...
+Ohh... I'm so sorry...”{10}{6f}{18}
+
+### s122 m168 @0cad410+650c
+{19}{600d}{6140}{6200}{6e}{110d=Cinnamon}{70145b}“But Pastel, as far as I can tell,
+there's nothing at all wrong
+with {1400=主人公}...{10}{01}{110d=Cinnamon}{701474}Perhaps people from {1400=主人公}'s
+world aren't affected by
+the power of the ‘Bell’.”{10}{6f}{18}
+
+### s122 m169 @0cad410+65c0
+{19}{6001}{6140}{6203}{6e}{1101=Pastel}{701464}“...Huh?
+Now that you mention it, you're right.
+Seems fine...{10}{01}{1101=Pastel}{6206}{701442}{6304}Of course, you've had it all this time.
+If something were wrong, we'd have
+noticed ages ago. Phew... thank goodness.”{10}{6f}{18}
+
+### s122 m170 @0cad410+6678
+{19}{600d}{6140}{6e}{110d=Cinnamon}{701459}“Indeed. As far as I can tell,
+there's nothing at all wrong
+with {1400=主人公}...{10}{01}{110d=Cinnamon}{701473}Perhaps people from {1400=主人公}'s
+world aren't affected by
+the power of the ‘Bell’...”{10}{6f}{18}
+
+### s122 m171 @0cad410+6728
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{701458}“But {1400=主人公} has been running around
+with that Bell this whole time, and it
+hasn't made a single ding or jingle.{10}{01}{1101=Pastel}{701487}Even though it said something
+would happen if it rang...”{10}{6f}{18}
+
+### s122 m172 @0cad410+67d4
+{19}{600d}{6140}{6200}{6e}{110d=Cinnamon}{701446}“So it would seem. Well, it's an old record.
+Not everything will be just as written.{10}{01}{110d=Cinnamon}{70145a}‘{2302}It shall ring never again{2300}’ might mean
+it has already rung once.{10}{01}{110d=Cinnamon}{6201}{70144e}{6304}Still, that business about men's desires
+growing great... it's awfully ominous...”{10}{6f}{18}
+
+### s122 m173 @0cad410+68ec
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{70149b}“Yeah...”{10}{6f}{18}
+
+### s122 m174 @0cad410+6908
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{70145f}“Oh, right, listen... Doctor,
+I want to go to the island that
+Princess Melora told {1400=主人公} about.”{10}{6f}{18}
+
+### s122 m175 @0cad410+6960
+{19}{600d}{6140}{6201}{6e}{110d=Cinnamon}{701439}“Hmmm... but southwest of Donburi Island,
+even if you went 10,000 kilometers,
+there's no island at all.{10}{01}{110d=Cinnamon}{70147b}Surely you know that
+as well as anyone, Pastel...”{10}{6f}{18}
+
+### s122 m176 @0cad410+6a10
+{19}{600d}{6140}{6202}{6e}{110d=Cinnamon}{701453}“Mm?! There's a spot where something
+like clouds is packed together.
+What on earth is that?{10}{01}{110d=Cinnamon}{701452}But... hmm, from here I can't
+see what's inside at all...”{10}{6f}{18}
+
+### s122 m177 @0cad410+6abc
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{701468}“I'll... I'll go!
+I'll go and check it out!
+Right, {1400=主人公}?”{10}{6f}{18}
+
+### s122 m178 @0cad410+6b08
+{19}{6003}{6140}{6200}{6e}{1103=Shiizu}{701493}“Aren't you two close...”{10}{6f}{18}
+
+### s122 m179 @0cad410+6b30
+{19}{6001}{6140}{6203}{6e}{1101=Pastel}{701485}“I-it's not like that!”{10}{6f}{18}
+
+### s122 m180 @0cad410+6b60
+{19}{6003}{6140}{6201}{6e}{1103=Shiizu}{701461}“Oh my, getting all worked up like that
+just makes it more suspicious.
+Haha!”{10}{6f}{18}
+
+### s122 m181 @0cad410+6bb8
+{19}{6001}{6140}{6204}{6e}{1101=Pastel}{70148d}“Ugh! I don't care!!”{10}{6f}{18}
+
+### s122 m182 @0cad410+6be4
+{19}{6001}{6140}{6200}{6e}{1101=Pastel}{701483}“Let's go, WinBee. How are you feeling?”{10}{6f}{18}
+
+### s122 m183 @0cad410+6c14
+{19}{6009}{6140}{6200}{6e}{1109=WinBee}{70147e}“I'm all better.
+Ready whenever you are, bee!”{10}{6f}{18}
+
+### s122 m184 @0cad410+6c4c
+{19}{6004}{6140}{6200}{6e}{1104=Salute}{70148f}“Well, Shiizu, we should...”{10}{6f}{18}
+
+### s122 m185 @0cad410+6c74
+{19}{6003}{6140}{6200}{6e}{1103=Shiizu}{70145d}“Yeah. Black TwinBee got trashed,
+so we gotta head back to Renge
+Island and fix it up.”{10}{6f}{18}
+
+### s122 m186 @0cad410+6cd0
+{19}{600d}{6140}{6200}{6e}{110d=Cinnamon}{70143d}“I see... I'm sorry.
+Black TwinBee is built so unusually
+that I can't fully repair it here.”{10}{6f}{18}
+
+### s122 m187 @0cad410+6d38
+{19}{600d}{6140}{6e}{110d=Cinnamon}{701478}“I believe Salute, at least, is fixed up...”{10}{6f}{18}
+
+### s122 m188 @0cad410+6d68
+{19}{600d}{6140}{6e}{110d=Cinnamon}{70144d}“That's a machine built by Dr. Warumon
+for you. I'm sorry I couldn't
+be of more help.”{10}{6f}{18}
+
+### s122 m189 @0cad410+6dc4
+{19}{6004}{6140}{6201}{6e}{1104=Salute}{701457}“No, please...
+Thank you so much.
+We'll be taking our leave now.”{10}{6f}{18}
+
+### s122 m190 @0cad410+6e1c
+{19}{6003}{6140}{6201}{6e}{1103=Shiizu}{701456}“Sorry for the trouble. Oh... right,
+{1400=主人公}...
+you're pretty damn amazing.{10}{01}{1103=Shiizu}{70146b}Getting that much out of TwinBee...
+I hate to admit it, but that's
+not something just anyone can do.”{10}{6f}{18}
+
+### s122 m191 @0cad410+6ecc
+{19}{6003}{6140}{6e}{1103=Shiizu}{701477}“Except Headband Boy, of course...”{10}{6f}{18}
+
+### s122 m192 @0cad410+6f04
+{19}{6003}{6140}{6202}{6e}{1103=Shiizu}{701455}“Tch. Honestly, how long does he
+plan on napping, that headband
+Prince Charming...”{10}{6f}{18}
+
+### s122 m193 @0cad410+6f64
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{70149e}“Shiizu...”{10}{6f}{18}
+
+### s122 m194 @0cad410+6f80
+{19}{6004}{6140}{6200}{6e}{1104=Salute}{701495}“Well then... bye.”{10}{6f}{18}
+
+### s122 m195 @0cad410+6fa0
+{19}{600d}{6140}{6200}{6e}{110d=Cinnamon}{701471}“Come again anytime.
+I'll help however I can.”{10}{6f}{18}
+
+### s122 m196 @0cad410+6fe4
+{19}{6004}{6140}{6201}{6e}{1104=Salute}{70149c}“Thank you very much.”{10}{6f}{18}
+
+### s122 m197 @0cad410+7010
+{19}{600d}{6140}{6201}{6e}{110d=Cinnamon}{701567}“Oh, everyone, you're safe...”{10}{6f}{18}
+
+### s122 m198 @0cad410+7038
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{701540}“I-I heard something
+happened to Light...
+Doctor...?”{10}{6f}{18}
+
+### s122 m199 @0cad410+7084
+{19}{600d}{6140}{6201}{6e}{110d=Cinnamon}{70153f}“Yes... well, a little while ago
+he suddenly started writhing in pain...”{10}{6f}{18}
+
+### s122 m200 @0cad410+70c4
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{70155b}“Light! Light!!”{10}{6f}{18}
+
+### s122 m201 @0cad410+70e4
+{19}{6008}{6140}{6200}{6e}{1108=TwinBee}{701548}“A little while ago, you say...
+Could it be...”{10}{6f}{18}
+
+### s122 m202 @0cad410+7120
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{70154e}“Is that ‘{2302}Dark Bell{2300}’ from before the cause?!”{10}{6f}{18}
+
+### s122 m203 @0cad410+715c
+{19}{600c}{6140}{6202}{6401}{6e}{110c=Light}{701554}“Waaaaaagh!!”{10}{6f}{18}
+
+### s122 m204 @0cad410+7184
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{701553}“Light! What's wrong?!
+Light!!”{10}{6f}{18}
+
+### s122 m205 @0cad410+71b4
+{19}{600c}{6140}{6202}{6e}{110c=Light}{70152e}“Hah... hah...... Heh... heh-hahahaha!!”{10}{6f}{18}
+
+### s122 m206 @0cad410+71e8
+{19}{600c}{6140}{6202}{6401}{6e}{110c=Light}{70150e}“Everyone always makes a fool of me...
+Anyone who... anyone who gets in my way
+can just DIE!”{10}{6f}{18}
+
+### s122 m207 @0cad410+725c
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{70156e}“L-Light?!”{10}{6f}{18}
+
+### s122 m208 @0cad410+727c
+{19}{6001}{6140}{620f}{6e}{1101=Pastel}{701552}“Kyaaah!! Light, stop it!!”{10}{6f}{18}
+
+### s122 m209 @0cad410+72b0
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{701566}“Light! Stop it, bee!!”{10}{6f}{18}
+
+### s122 m210 @0cad410+72d8
+{19}{600d}{6140}{6203}{6e}{110d=Cinnamon}{70157d}“Ugh...”{10}{6f}{18}
+
+### s122 m211 @0cad410+72f4
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{701571}“Doctor!!”{10}{6f}{18}
+
+### s122 m212 @0cad410+7310
+{19}{6001}{6140}{620c}{6e}{1101=Pastel}{701545}“Light!
+Why... why are you doing this?!”{10}{6f}{18}
+
+### s122 m213 @0cad410+7348
+{19}{6008}{6140}{6200}{6e}{1108=TwinBee}{701532}“Is this the ‘{2302}Dark Bell{2300}’'s doing too, bee?!
+It's like he's possessed by something, bee!”{10}{6f}{18}
+
+### s122 m214 @0cad410+73b0
+{19}{600c}{6140}{6200}{6401}{6e}{110c=Light}{70150d}“...Hah... But it doesn't matter anymore...
+Here, I am the ruler. I am god...
+Heh heh heh... Ha-hahaha!!”{10}{6f}{18}
+
+### s122 m215 @0cad410+741c
+{19}{6003}{6140}{6204}{6e}{1103=Shiizu}{70157e}“Tch.”{10}{6f}{18}
+
+### s122 m216 @0cad410+7434
+{19}{6003}{6140}{6202}{6e}{1103=Shiizu}{70155f}“Listen, {1400=主人公}!
+...Shoot Light with this!”{10}{6f}{18}
+
+### s122 m217 @0cad410+7468
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Shoot”
+“Don't shoot”
+{506f}{6f}{18}
+
+### s122 m218 @0cad410+7490
+{19}{6001}{6140}{620a}{6e}{1101=Pastel}{701558}“N-... NOOOOO!!!”{10}{6f}{18}
+
+### s122 m219 @0cad410+74b8
+{19}{600c}{6140}{6203}{6e}{110c=Light}{701576}“Urgh...”{10}{6f}{18}
+
+### s122 m220 @0cad410+74d4
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{701570}“Light?!”{10}{6f}{18}
+
+### s122 m221 @0cad410+74f0
+{19}{6003}{6140}{6200}{6e}{1103=Shiizu}{701536}“Don't make that noise.
+It wasn't loaded. He's not dead.”{10}{6f}{18}
+
+### s122 m222 @0cad410+753c
+{19}{6003}{6140}{6201}{6e}{1103=Shiizu}{70151f}“Still, fainting from something like that...
+Not like Headband Boy at all.
+Haha...”{10}{6f}{18}
+
+### s122 m223 @0cad410+759c
+{19}{6001}{6140}{620a}{6e}{1101=Pastel}{701561}“Sh-Shiizu...”{10}{6f}{18}
+
+### s122 m224 @0cad410+75bc
+{19}{6003}{6140}{6200}{6e}{1103=Shiizu}{70157b}“What...?”{10}{6f}{18}
+
+### s122 m225 @0cad410+75dc
+{19}{6001}{6140}{620a}{6e}{1101=Pastel}{701531}“Making {1400=主人公} point a gun at him...
+Even if it wasn't loaded...
+...don't scare me like that...”{10}{6f}{18}
+
+### s122 m226 @0cad410+764c
+{19}{6001}{6140}{6209}{6e}{1101=Pastel}{70155a}“N-... NOOOOO!!!”{10}{6f}{18}
+
+### s122 m227 @0cad410+7674
+{19}{600c}{6140}{6202}{6e}{110c=Light}{70155e}“Waaaaagh!!!”{10}{6f}{18}
+
+### s122 m228 @0cad410+7698
+{19}{600c}{6140}{6203}{6e}{110c=Light}{70157a}“Ugh...”{10}{6f}{18}
+
+### s122 m229 @0cad410+76b4
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{70156d}“Light?!”{10}{6f}{18}
+
+### s122 m230 @0cad410+76d0
+{19}{6003}{6140}{6200}{6e}{1103=Shiizu}{701547}“Don't make that noise. He's not dead.”{10}{6f}{18}
+
+### s122 m231 @0cad410+770c
+{19}{6001}{6140}{620c}{6e}{1101=Pastel}{701559}“Sh-Shiizu...”{10}{6f}{18}
+
+### s122 m232 @0cad410+772c
+{19}{6003}{6140}{6200}{6e}{1103=Shiizu}{701562}“There was no other way...”{10}{6f}{18}
+
+### s122 m233 @0cad410+7760
+{19}{6001}{6140}{620c}{6e}{1101=Pastel}{701573}{6300}“......”{10}{6f}{18}
+
+### s122 m234 @0cad410+7778
+{19}{6003}{6140}{6202}{6e}{1103=Shiizu}{701575}“What...?{10}{01}{1103=Shiizu}{701535}If you want to look at me like that, go ahead...
+We're just things that
+were built anyway.”{10}{6f}{18}
+
+### s122 m235 @0cad410+77ec
+{19}{6003}{6140}{6202}{6e}{1103=Shiizu}{70151c}“Stuff like ‘feelings’...
+we only understand as ‘data’.
+Stare all you want. I won't feel a thing.”{10}{6f}{18}
+
+### s122 m236 @0cad410+7868
+{19}{6001}{6140}{620c}{6e}{1101=Pastel}{701542}“You don't have to put it like that...
+I...”{10}{6f}{18}
+
+### s122 m237 @0cad410+78a0
+{19}{6004}{6140}{6203}{6e}{1104=Salute}{70156c}{6300}“......”{10}{6f}{18}
+
+### s122 m238 @0cad410+78bc
+{19}{600d}{6140}{6203}{6e}{110d=Cinnamon}{701569}“Mmh...”{10}{6f}{18}
+
+### s122 m239 @0cad410+78d8
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{70156b}“Doctor, are you OK?”{10}{6f}{18}
+
+### s122 m240 @0cad410+78fc
+{19}{600d}{6140}{6201}{6e}{110d=Cinnamon}{70151e}“I'm fine... no need to worry.
+By the way, {1400=主人公},
+I've made a device for you.”{10}{6f}{18}
+
+### s122 m241 @0cad410+795c
+{19}{600d}{6140}{6200}{6e}{110d=Cinnamon}{701533}“It's a gun that can focus the ‘{2302}Shine Bell{2300}’'s
+energy onto a single point...{10}{01}{110d=Cinnamon}{701544}It may come in handy.
+You'd best take it with you.”{10}{6f}{18}
+
+### s122 m242 @0cad410+79f8
+{19}
+“You can now use the ‘Shine Bell Shot’.”{10}{18}
+
+### s122 m243 @0cad410+7a30
+{19}{600d}{6140}{6201}{6e}{110d=Cinnamon}{701520}“Since Shiizu and Salute have come too,
+we'll take care of Light here.
+The rest of you, off you go.”{10}{6f}{18}
+
+### s122 m244 @0cad410+7aa4
+{19}{6003}{6140}{6200}{6e}{1103=Shiizu}{701539}“...I'll tie Headband Boy down
+so he doesn't go on another rampage.”{10}{6f}{18}
+
+### s122 m245 @0cad410+7afc
+{19}{600d}{6140}{6201}{6e}{110d=Cinnamon}{7014c2}“...Now listen, everyone.
+Whatever you do, don't push yourselves.
+If it looks dangerous, come straight back.”{10}{6f}{18}
+
+### s122 m246 @0cad410+7b6c
+{19}{600d}{6140}{6e}{110d=Cinnamon}“{70118d}Would you like to save your record?”{10}{6f}{18}
+
+### s122 m247 @0cad410+7b98
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s122 m248 @0cad410+7bc4
+{19}{600f}{6140}{6e}{110f=Warumon}{701220}“Hey! Cinnamon! You still alive?!
+{810ca8734e17ed}{8200c000000000}Oh, you're alive. Good, good.{10}{01}{110f=Warumon}{6201}{70125e}I can't have you kicking the bucket
+before we settle our score.{10}{01}{110f=Warumon}{6200}{701259}Hmm?
+I don't see that brat Light anywhere...”{10}{01}{6f}{18}
+
+### s122 m249 @0cad410+7ca0
+{19}{600e}{6140}{6e}{110e=Zakobee}{701219}“Master. Th-this could mean...
+Light can't sortie right now, waru...”{10}{6f}{18}
+
+### s122 m250 @0cad410+7cec
+{19}{600f}{6140}{6e}{110f=Warumon}{7011f7}“Hmph. Very well, TwinBee and company!
+You think you got away in that weird fog,
+but THIS time we settle it!! The place is...{10}{01}{110f=Warumon}{6202}{701273}‘{2302}Sunset Park{2300}’!! I shall be waiting!!”{10}{01}{6f}{18}
+
+### s122 m251 @0cad410+7db0
+{19}{600d}{6140}{6e}{110d=Cinnamon}{701266}“Well, I'm glad Dr. Warumon is safe too...”{10}{6f}{18}
+
+### s122 m252 @0cad410+7de4
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{701270}“Hey... Doctor! This is no time
+to be impressed...”{10}{6f}{18}
+
+### s122 m253 @0cad410+7e2c
+{19}{6008}{6140}{6e}{1108=TwinBee}{701287}“How come Dr. Warumon
+was safe, bee?”{10}{6f}{18}
+
+### s122 m254 @0cad410+7e68
+{19}{6009}{6140}{6205}{6e}{1109=WinBee}{701216}“Yeah, bee. He should've taken that fog
+head-on, bee...
+So how come, bee?{10}{01}{1109=WinBee}{701241}Maybe it was
+Dr. Warumon, bee?
+Who made that Black Fog...”{10}{6f}{18}
+
+### s122 m255 @0cad410+7f1c
+{19}{600d}{6140}{6e}{110d=Cinnamon}{701235}“Hmm... But judging by how he acted,
+that doesn't seem likely.{10}{01}{110d=Cinnamon}{701279}By the way, was anyone else
+left unharmed by that fog?”{10}{6f}{18}
+
+### s122 m256 @0cad410+7f9c
+{19}{6008}{6140}{6e}{1108=TwinBee}{70127c}“Come to think of it... the kids were all
+fine, bee.”{10}{6f}{18}
+
+### s122 m257 @0cad410+7fd4
+{19}{6009}{6140}{6206}{6e}{1109=WinBee}{70121d}“Pfft!
+So that means Dr. Warumon
+is a little kid, bee? Tee-hee...”{10}{6f}{18}
+
+### s122 m258 @0cad410+8024
+{19}{6007}{6140}{6e}{1107=Madoka}{7011fa}“Oh, um... hellooo?
+Is this working? It's working... phew!
+{810ca8734e17ed}{8200c000000000}Um, um, listen, {1400=主人公}.{10}{01}{1107=Madoka}{6203}{70121f}Could you come over to ‘{2302}Fantasian{2300}’
+for a bit?
+It doesn't have to be right now... please? OK?”{10}{6f}{18}
+
+### s122 m259 @0cad410+8110
+{19}{600d}{6140}{6e}{110d=Cinnamon}{701240}“No sooner are communications back
+than things get hectic all at once.”{10}{6f}{18}
+
+### s122 m260 @0cad410+8160
+{19}{6001}{6140}{6e}{1101=Pastel}{701264}“Well, Doctor,
+we're heading out for now.
+Come on, {1400=主人公}, Mint!”{10}{6f}{18}
+
+### s122 m261 @0cad410+81ac
+{19}{6008}{6140}{6e}{1108=TwinBee}{701289}“...Come to think of it, {2301}Madoka{2300}
+was one of the ones who were safe, bee.”{10}{6f}{18}

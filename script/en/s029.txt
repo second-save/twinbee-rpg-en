@@ -67,7 +67,7 @@ at special prices.”{10}{6f}{18}
 
 ### s029 m016 @02ac380+0964
 {19}
-“?...”{10}{18}
+“{143c}”{10}{18}
 
 ### s029 m017 @02ac380+0974
 {19}{12}Man{13}“Phew... The weird creatures around here
@@ -99,7 +99,7 @@ pretty much back to normal now.”{10}{6f}{18}
 
 ### s029 m023 @02ac380+0b90
 {19}
-“?...”{10}{18}
+“{143c}”{10}{18}
 
 ### s029 m024 @02ac380+0ba0
 {19}{12}Woman{13}“Once you have more allies, try
@@ -127,7 +127,7 @@ The hero of Donburi Island, no less.”{10}{6f}{18}
 
 ### s029 m029 @02ac380+0d38
 {19}
-“?...”{10}{18}
+“{143c}”{10}{18}
 
 ### s029 m030 @02ac380+0d48
 {19}{12}Young Woman{13}“Got any Fruit?

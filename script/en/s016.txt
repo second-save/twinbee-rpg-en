@@ -57,7 +57,7 @@ Sorry.”{10}{01}{6008}{6140}{6201}{6e}{1108=TwinBee}{70138f}“I know, bee. Pas
 
 ### s016 m012 @01384c0+0a1c
 {19}{12}Conductor{13}{70136e}“We sincerely apologize to all passengers
-for the delay.{10}{01}{12}Conductor{13}{70135f}The train bound for the Eternal Cape
+for the delay.{10}{01}{12}Conductor{13}{70135f}The train bound for Cape Eternity
 will be departing shortly.”{10}{6f}{18}
 
 ### s016 m013 @01384c0+0aa4

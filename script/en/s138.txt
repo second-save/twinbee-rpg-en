@@ -10,10 +10,10 @@ Get in touch with Dr. Cinnamon!{10}{01}{110c=Light}{7010e2}Let's ask the Doctor 
 ### s138 m002 @0d89ce0+07f8
 {19}{6008}{6140}{6203}{6e}{1108=TwinBee}{7010e6}“Bee...! Bee-bee?!{10}{01}{1108=TwinBee}{6202}{7010c5}Light! My instruments are
 going haywire, bee!”{10}{01}{600c}{6140}{6202}{6e}{110c=Light}{7010cd}“What?
-Hey, everyone! Can you hear me?”{10}{01}{6001}{6140}{620b}{6e}{1101=Pastel}{7010c4}{70054e}“Mm... I can just about hear you, Light!”{10}{01}{6002}{6140}{6202}{6e}{1102=Mint}{7010b3}{70054e}“Babuu! Baabu!! Babu!”{10}{01}{600a}{6140}{6202}{6e}{110a=GwinBee}{7010bf}{70054e}“She says she's worried about
+Hey, everyone! Can you hear me?”{10}{01}{6001}{6140}{620b}{6e}{1101=Pastel}{7010c4}{70054e}“Mm... I can just about hear you, Light!”{10}{01}{6002}{6140}{6202}{6e}{1102=Mint}{7010b3}{70054e}“Babuu! Baabu!! Babu!”{10}{01}{600a}{6140}{6202}{6e}{110a=GwinBee}{7010bf}{70054e}“He says he's worried about
 everyone on the island, bee!”{10}{01}{600c}{6140}{6205}{6e}{110c=Light}{7010ba}“Right!
 Let's split up and head back
-to check on the islanders!”{10}{01}{6001}{6140}{6e}{1101=Pastel}{7010f2}{70054e}“Got it!”{10}{01}{6009}{6140}{6e}{1109=WinBee}{7010e5}{70054e}“Roger, bee!”{10}{01}{6002}{6140}{6e}{1102=Mint}{7010cc}{70054e}“Baabuu! Babuu!”{10}{01}{600a}{6140}{6e}{110a=GwinBee}{7010bd}{70054e}“She says she'll tell us right away
+to check on the islanders!”{10}{01}{6001}{6140}{6e}{1101=Pastel}{7010f2}{70054e}“Got it!”{10}{01}{6009}{6140}{6e}{1109=WinBee}{7010e5}{70054e}“Roger, bee!”{10}{01}{6002}{6140}{6e}{1102=Mint}{7010cc}{70054e}“Baabuu! Babuu!”{10}{01}{600a}{6140}{6e}{110a=GwinBee}{7010bd}{70054e}“He says he'll tell us right away
 if anything happens, bee!”{10}{01}{600c}{6140}{6205}{6e}{110c=Light}{7010e3}“OK! Let's go!”{10}{01}{6f}{18}
 
 ### s138 m003 @0d89ce0+0a48

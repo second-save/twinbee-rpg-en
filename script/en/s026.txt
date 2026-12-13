@@ -78,7 +78,7 @@ up to the height of the receiver, bee.”{10}{6f}{18}
 
 ### s026 m015 @01ee630+0a80
 {19}{600a}{6140}{6202}{6e}{110a=GwinBee}{7011c0}“I bet it was Mint, bee!
-Mint is still little, so she can't
+Mint is still little, so he can't
 reach the receiver without it, bee.”{10}{6f}{18}
 
 ### s026 m016 @01ee630+0ae8

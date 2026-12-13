@@ -48,7 +48,7 @@ Can I brag to everybody?”{10}{6f}{18}
 
 ### s099 m012 @0a4cd80+090c
 {19}
-“?...”{10}{18}
+“{143c}”{10}{18}
 
 ### s099 m013 @0a4cd80+091c
 {19}{12}Woman{13}“The kids have been bouncing

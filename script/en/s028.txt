@@ -159,5 +159,5 @@ Right, Fieren...?”{10}{6f}{18}
 
 ### s028 m041 @0263e10+1ac8
 {19}{6005}{6140}{6202}{6e}{1105=Morte}{7014bd}“We took this “Dark Bell” to the
-“Niko Niko Mountain Ruins” to keep it
+“Mt. Niko Niko Ruins” to keep it
 as far from Greed's hands as we could.”{10}{6f}{18}

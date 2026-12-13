@@ -1,6 +1,6 @@
 ### s011 m000 @00d0da0+0398
 {19}
-“?”{10}{18}
+“{143c}”{10}{18}
 
 ### s011 m001 @00d0da0+03a4
 {19}{12}Young Woman{13}“I wonder if Wreath Castle Studio still
@@ -31,7 +31,7 @@ is over now?”{10}{6f}{18}
 
 ### s011 m008 @00d0da0+0550
 {19}
-“?...”{10}{18}
+“{143c}”{10}{18}
 
 ### s011 m009 @00d0da0+0560
 {19}{12}Young Man{13}“Was it you kids who saved me?

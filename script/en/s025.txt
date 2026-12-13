@@ -1,6 +1,6 @@
 ### s025 m000 @01cbcf0+0600
 {19}
-“?......”{10}{18}
+“{143c}”{10}{18}
 
 ### s025 m001 @01cbcf0+0610
 {19}{12}Man{13}“Oh! If it isn't TwinBee.
@@ -26,7 +26,7 @@ Thanks for everything this time.”{10}{6f}{18}
 
 ### s025 m006 @01cbcf0+0774
 {19}
-“?......”{10}{18}
+“{143c}”{10}{18}
 
 ### s025 m007 @01cbcf0+0784
 {19}{12}Young Woman{13}“Ugh... what happened to me...?”{10}{6f}{18}
@@ -134,7 +134,7 @@ get you anywhere, you know.”{10}{6f}{18}
 
 ### s025 m030 @01cbcf0+0ed8
 {19}
-“?......”{10}{18}
+“{143c}”{10}{18}
 
 ### s025 m031 @01cbcf0+0ee8
 {19}{12}Old Man{13}“Wh-what in the world...
@@ -166,7 +166,7 @@ Yes indeed.”{10}{6f}{18}
 
 ### s025 m037 @01cbcf0+10e4
 {19}
-“?......”{10}{18}
+“{143c}”{10}{18}
 
 ### s025 m038 @01cbcf0+10f4
 {19}{12}Young Man{13}“Do you know White from that house?
