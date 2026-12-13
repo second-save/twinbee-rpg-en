@@ -46,6 +46,12 @@ releases and Konami's English material); plain romanization for TwinBee RPG-only
 | — | 〜ビ (TwinBee's verbal tic) | keep a light "-bee"/"bee!" flavour only where it reads naturally | |
 | — | オイラ (TwinBee's "I") | I | |
 
+| — | ピコハンマー | Piko Hammer | TwinBee's squeaky toy hammer |
+| — | ワル (Zakobee tic) | "waru!" kept as a cry; make the meaning ("bad") clear from context once | |
+
+Pastel calling Light お兄ちゃん is affection, not family: write "Light". Kids calling the hero お兄ちゃん /
+お姉ちゃん: "mister" / "miss" or the player's name `{1400}`, whichever reads naturally.
+
 ## Generic speaker labels / forms of address (inline `{14xx}`)
 19 お兄ちゃん "big brother" (a kid to the hero) · 1a お姉ちゃん "big sis" · 1b あたし "me" · 1c おじさん "Man"
 (as a speaker label) / "mister" · 1d おばさん "Woman" / "ma'am" · 1e おじいさん "Old Man" · 1f おばあさん

@@ -5,25 +5,33 @@
 - Disc reader/patcher with EDC/ECC (`tools/psxdisc.py`), Ghidra via pyghidra (`tools/gh.py`), headless boot,
   script bytecode/font/window decoded (`docs/re/text.md`).
 
-## 2026-12-14 – character table, English engine spike works, scene format
+## 2026-12-14 – engine, extractor, inserter, marker build, scene translation running
 - User decisions in docs/decisions.md (pre-approved pipeline, headless QA only, official names, no honorifics).
-- `tools/twinbee.tbl`: 2030 codes from OCR (tools/ocr/, 42 uncertain in tools/ocr/uncertain.tsv).
-- **Engine spike works** (commit 0c44751): `tools/engine.py` (pair-cell writer/renderer, Ex/Fx 13-bit codes),
-  `tools/eng.py` (90-symbol alphabet, encoder, font packer), `tools/mips.py` (mini assembler, selftest),
-  `tools/build.py --spike` → build/twinbee.bin shows “Do nothing” / “Help her” in the Melora choice.
-  Cold boot only (savestates keep old code/VRAM): title state work/run/spike1/title.sstate, choice at +6300.
-- Scene/group/message format mapped (docs/re/text.md §Scenes): message tables are per scene file, B-relative.
-- Lua probes: tools/lua/{wbreak,cdlog,cdread,loadlog}.lua.
+- `tools/twinbee.tbl` (OCR; look-alike kanji errors possible), `tools/engine.py` (pair cells; button icons
+  via opcode 02 → icon cell), `tools/eng.py` (90-symbol alphabet). Cold boot after engine/font changes.
+- Scene messages: `tools/scenes.py` (follows the game's relocation), `tools/groups.py` (EXE group entries,
+  piece chains; load buffers 0x80042000/0x8005C000, 0x1A000 each = 52-sector cap), `tools/extract.py`
+  → `script/ja/sNNN.txt` (2491 messages, roundtrip exact) + `script/ja/names.tsv` (EXE insert strings).
+- `tools/insert.py`: per raw piece re-places messages (old spans, then tail) and repoints slots; grows a piece
+  by copying its group chain to the end of DATA.DAT (psxdisc grows the file into 2271 blank sectors) and
+  updating EXE entries. 3 orphan raw pieces (no EXE entry found) can't grow: insert stops if they overflow.
+- `tools/build.py [--marker]`: marker build verified in the intro (work/run/mk2); English pilot s136–s138
+  verified in-game (work/run/en1: Warumon/Pastel boxes render cleanly).
+- `tools/lint.py [sNNN..]`: 25 cells/row, 4 rows/page incl. header, alphabet, command order (JP passes).
+- `glossary.md`, `docs/translation-brief.md`, `script/en/names.tsv`. Batches in work/batches.txt; 19
+  translator agents launched on all remaining scene files.
+- `tools/textscan.py`: Japanese runs outside scene messages (work/leftover.tsv, ~3600 incl. noise).
 
 ## Next
-1. Extractor `tools/extract.py`: enumerate EXE group entries (12-byte [ids][size][LBA]), walk piece chains, find
-   scene files (u32 4 + header signature) in raw pieces, read event tables → message tables → messages; walk the
-   VM bytecode (operand lengths in docs/re/text.md) splitting text runs from commands. Roundtrip test. Compare
-   coverage against the ≈5,481 `D8` quoted lines; find text outside scene files (menus, items, battle, names
-   table 0x8017E280).
-2. Insert `tools/insert.py`: re-encode messages, rebuild message area + table; grow the raw piece and move the
-   group to free disc space (append after the last file, update EXE entry LBA, prev piece s16[4]); buffer check.
-3. Debug tool (warp to any scene), marker build, then translation batches.
+1. Collect translator reports (glossary additions), lint all, build, boot; reviewer pass per batch.
+2. Non-scene text (textscan clusters): EXE battle messages 0x8017F200, items/skills 0x8017FA00–0x80182200,
+   stations 0x80186200, fortune teller 0x80187A00–0x80188200; DATA sectors 3475–3525 (dialogue not reached by
+   message tables: find the pointer form), 6375/6500 shops/places, 9000–9050 skills, 9250 dance contest,
+   9400 intro + profiles (sector 9417: "たすけて・・・"), 9425 fishing, 9475 name entry, 9900–10000
+   items/endings, 12200 save messages. Check each renderer draws pair codes (menus may have their own code).
+3. Debug tool (warp to scene / menus) for QA; graphics text (status, "Miss", titles); name entry screen.
+4. Polish: `{12}` header colour (green in JP) lost — writer always takes plane-3 face CLUT; odd-length runs
+   padded with a space (gap before a command mid-line).
 
 ## Open questions for the user
 None (docs/decisions.md).

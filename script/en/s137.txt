@@ -1,0 +1,108 @@
+### s137 m000 @0d6e970+02f4
+{19}{600b}{6140}{6202}{6e}{110b=Melora}{701076}“TwinBee.. TwinBee, can you hear me?
+I am Melora.. TwinBee... Donburi Island
+is in grave danger.{10}{01}{110b=Melora}{701098}If this goes on, something terrible..
+Can my voice reach you...?”{10}{6f}{18}
+
+### s137 m001 @0d6e970+0394
+{19}{12}{13}{3000}“Do nothing”
+“Lend a hand”
+{506f}{6f}{18}
+
+### s137 m002 @0d6e970+03bc
+{19}{600b}{6140}{6204}{6e}{110b=Melora}{7010dc}“Ah!”{10}{6f}{18}
+
+### s137 m003 @0d6e970+03d8
+{19}{12}{13}{3000}“Do nothing”
+“Lend a hand again”
+{506f}{6f}{18}
+
+### s137 m004 @0d6e970+0408
+{19}{600b}{6140}{6204}{6e}{110b=Melora}{7010dc}“Ah!”{10}{6f}{18}
+
+### s137 m005 @0d6e970+0424
+{19}{12}{13}{3000}“Do nothing”
+“Lend a hand once more”
+{506f}{6f}{18}
+
+### s137 m006 @0d6e970+045c
+{19}{600b}{6140}{6204}{6e}{110b=Melora}{7010dc}“Ah!”{10}{6f}{18}
+
+### s137 m007 @0d6e970+0478
+{19}{600b}{6140}{6e}{110b=Melora}{701078}“That power just now...?
+..... A power unlike this evil force
+that is holding me down...{10}{01}{110b=Melora}{701086}Who are you...?
+Your power seems to be keeping
+this evil thing's power in check.{10}{01}{110b=Melora}{7010ab}Who in the world are you...?”{10}{6f}{18}
+
+### s137 m008 @0d6e970+0560
+{19}{600b}{6140}{6201}{6e}{110b=Melora}{701079}“Thank goodness... {1400=主人公}.
+My voice reached you, didn't it?
+Your power saved me...{10}{01}{110b=Melora}{6200}{701084}My name is Melora. I have no body;
+I am a gathering of many minds...{10}{01}{110b=Melora}{701095}The truth is, disaster is about to strike
+the island known as “{2302}Donburi Island{2300}”.{10}{01}{110b=Melora}{70107c}I tried to warn Donburi Island's warriors,
+{2301}TwinBee{2300}, {2301}WinBee{2300} and {2301}GwinBee{2300},
+but...{10}{01}{110b=Melora}{70108b}It seems even the thoughts I send
+are already blocked by an evil force.{10}{01}{110b=Melora}{6202}{70109f}By now, it seems the disaster
+can no longer be avoided...{10}{01}{110b=Melora}{701083}But at the very least... even now,
+TwinBee and the others must be told
+that danger is coming...{10}{01}{110b=Melora}{6200}{70109a}...Would you do this for me?
+With the power you hold...{10}{01}{110b=Melora}{701077}That power, unknown in our world,
+seems able to hold back even the evil force.
+Please, won't you lend me your strength...?{10}{01}{110b=Melora}{6202}{7010b8}TwinBee... must be told...”{10}{6f}{18}
+
+### s137 m009 @0d6e970+0884
+{19}{6f}{1100=主人公}{3000}“All right”
+“I refuse”
+{506f}{6f}{18}
+
+### s137 m010 @0d6e970+08b8
+{19}{600b}{6140}{6201}{6e}{110b=Melora}{701090}“Thank you so much. Then let me guide you
+to Donburi Island at once.”{10}{6f}{18}
+
+### s137 m011 @0d6e970+090c
+{19}{600b}{6140}{6202}{6e}{110b=Melora}{70107f}“But... you are the only one I can turn to.
+Please, won't you lend me your strength?”{10}{6f}{18}
+
+### s137 m012 @0d6e970+096c
+{19}{6f}{1100=主人公}{3000}“All right”
+“I refuse”
+{506f}{6f}{18}
+
+### s137 m013 @0d6e970+09a0
+{19}{600b}{6140}{6201}{6e}{110b=Melora}{701090}“Thank you so much. Then let me guide you
+to Donburi Island at once.”{10}{6f}{18}
+
+### s137 m014 @0d6e970+09f4
+{19}{600b}{6140}{6202}{6401}{6e}{110b=Melora}{7010a1}“Please...
+I need your power...”{10}{6f}{18}
+
+### s137 m015 @0d6e970+0a38
+{19}{6f}{1100=主人公}{3000}“All right”
+“I refuse”
+{506f}{6f}{18}
+
+### s137 m016 @0d6e970+0a6c
+{19}{600b}{6140}{6201}{6e}{110b=Melora}{701090}“Thank you so much. Then let me guide you
+to Donburi Island at once.”{10}{6f}{18}
+
+### s137 m017 @0d6e970+0ac0
+{19}{600b}{6140}{6203}{6e}{110b=Melora}{7010b5}“I see... That is a shame...”{10}{6f}{18}
+
+### s137 m018 @0d6e970+0aec
+{19}{600b}{6140}{6e}{110b=Melora}{7015bd}“...If you told the people of your world
+about everything that has happened,
+no one would likely believe you.{10}{01}{110b=Melora}{7015db}{6304}Not everyone can reach this world,
+after all...{10}{01}{110b=Melora}{7015b8}{6304}But you truly did spend time here.
+You touched the hearts of many people,
+and together, you saved this world.{10}{01}{110b=Melora}{7015f0}{6304}I am truly grateful... Thank you.{10}{01}{110b=Melora}{7015bc}{6304}Whatever hardships may lie ahead,
+I know that someone like you
+will surely overcome them.”{10}{6f}{18}
+
+### s137 m019 @0d6e970+0cd4
+{19}{600b}{6140}{6e}{110b=Melora}{7015dc}“You must have realized it by now..
+that you had a strong heart all along...{10}{01}{110b=Melora}{7015f3}{6304}Never forget that...”{10}{6f}{18}
+
+### s137 m020 @0d6e970+0d4c
+{19}{600b}{6140}{6e}{110b=Melora}{7015da}“Farewell...
+brave hero who saved Donburi Island...”{10}{6f}{18}
