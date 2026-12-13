@@ -54,6 +54,25 @@ and 0x8015EE7C.
 FUN_8011629c to draw two 8-px sprites per cell (shadow CLUT = face CLUT + 0x100, to verify). Same cell count
 (25 per row → 50 letters), no new opcodes; English bytes ≈ letters. Font: 8×12 glyphs replacing a Japanese plane.
 
+## Planned: single-letter codes (name entry, odd runs)
+- Codes 8100..8189 (13-bit, lead byte 0xEF) = one letter of the 90-symbol alphabet. Writer: if the cell just
+  before the cell pointer was opened by a single letter and its second half is still blank, put the letter in
+  its uv2; else open a new cell (uv1 = letter, uv2 = blank) and remember it. Pair codes clear the memory.
+- Uses: the name entry grid stores single-letter codes (6 slots), so `{1400}` prints a tight name; the encoder
+  can end an odd run with a single letter instead of a padding space, and start the next run (after a
+  colour/insert command, same row) with a single letter to fill the half cell.
+- Needs ~15 more words of MIPS than the 78-word writer area: find a code cave (dead debug code) or move H.
+- Name entry screen: 6 slots, kana grid 15x6 + buttons 英数/カタ/もどる/OK; find the grid code tables in
+  its overlay (search the あいうえおかきくけこ code run), replace one page by A-Z a-z 0-9 . - ' ! ? & and make
+  it the default page. Input via emu.py routes needs longer holds than "4 down;8 -" (did not move the cursor).
+- Found (2026-12-14): name entry overlay runs at 0x801C0000 (state work/run/nm2/s001100.sstate = name screen,
+  English build). Entry buffer 0x801C246B (2-byte codes, written at 0x801C0858/0x801C087C, index 0x801C2453,
+  base ptr *(0x801C247C)); lead byte = table 0x801C1FEC[page] = fe (hiragana), ff (katakana), fc (英数), fa;
+  second byte from a per-position table read at 0x801C1F3C/0x801C1F3D (lbu, index ~ cursor*2). The final name
+  ends up at 0x801BEFF8 (insert {1400}; FUN_80115FF0 returns FUN_80119B44(0)+1), copied later.
+  Next: find the overlay on disc (search DATA for the bytes at 0x801C0700..), check what draws the grid and the
+  name line (dialogue writer or own sprites), then retarget one page to single-letter codes.
+
 ## Font
 4bpp texture page at VRAM (960, 256); each of the 4 bit planes holds a 1-bpp font, the CLUT picks the plane.
 Glyph `Fx yy`: plane = x&3, u = (yy&15)*16 + (x&8)*16, v = 8 + (yy>>4)*12 + (x&4)*32. Cell 16×12, glyph 15×11.
