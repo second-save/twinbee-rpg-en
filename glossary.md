@@ -70,3 +70,14 @@ Pastel calling Light お兄ちゃん is affection, not family: write "Light". Ki
 (as a speaker label) / "mister" · 1d おばさん "Woman" / "ma'am" · 1e おじいさん "Old Man" · 1f おばあさん
 "Old Woman" · 20 おにいさん "Young Man" · 21 おねえさん "Young Woman" · 22 オヤジ "Old Guy" · 25 ご主人様
 "Master" · 30 こども "Kid" · 18 / 3b ・・・ "..." / "......"
+
+## Menus, items, skills (fixed strings, 2026-12-14; full list in script/en/fixed_unique.tsv)
+Stats: 攻撃力 Attack · 経験値 EXP · ベルパワー Bell Power · パワー/ガード/ミラクル/スピード/ラック Power/Guard/
+Miracle/Speed/Luck · きぜつ KO · 協力攻撃 Team Atk · 所持金 Money · 装備中 Worn · やめる Cancel · 主人公 Hero.
+Targets in descriptions: "One enemy / All enemies / One ally / All allies" (some rows "Hits one foe / all foes").
+Items: fruit juices "<Fruit> Juice" · めざまし Wake-Up · きゅうきゅうしゃ Ambulance · ふしぎのしずく/みず Mystic
+Drop/Water · フルーツドロップ/パック/セット Fruit Drop/Pack/Set · こやし "<Colour> Poo" · 福引券 Raffle (Ticket).
+Skills: リボンアタック Ribbon Attack · キュアタッチ Cure Touch · ビッグショット Big Shot · デルタショット Delta
+Shot · 合体ビーム Combo Beam · バリア Shield · ファイナルストライク Final Strike · ギャラクティカボム Galactica Bomb.
+Short place labels (save screen, 7–11 bytes): Niko Niko · City · Spirit (魂の村) · Renge Isle · Donburi Is ·
+Greed Temple · DessertJrHigh; stations "<Place> Stn".

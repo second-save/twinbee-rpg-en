@@ -8,7 +8,7 @@ import os, sys, csv, re, hashlib
 sys.path.insert(0, os.path.dirname(__file__))
 import script, textscan, insert, cache, blobs, lz
 from extract import msg_text, text_bytes, ja_enc
-from textscan import JP
+from textscan import JP, TBL
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FILES = {'DATA.DAT': 'work/orig/DATA.DAT', 'SLPM_860.77': 'work/orig/SLPM_860.77'}
@@ -22,7 +22,8 @@ def a4(x): return (x + 3) & ~3
 
 def start_of(d, o):
     s = o
-    while s >= 2 and d[s - 1] != 0 and (d[s - 2] >= 0xE0 or d[s - 2] == 0x02 and d[s - 1] < 0x20):
+    while s >= 3 and (d[s - 2] >= 0xE0 and d[s - 1] != 0 or
+                      d[s - 2] == 0x02 and d[s - 1] < 0x20 and d[s - 3] < 0xE0):   # not the 2nd byte of 'ff 02'
         s -= 2                                                        # earlier characters, icons (02 xx)
     return s
 
@@ -53,7 +54,10 @@ def strings(name, d, skip=lambda o: False):
         kind, toks, end = p
         txt = msg_text(toks)
         odd = len(re.findall(r'\{[ef][0-9a-f]{3}\}', txt)); plain = len(JP.findall(txt))
-        if plain < 2 or plain < 0.7 * (plain + odd): continue          # graphics/code bytes that parse
+        icon = any(k == 'cmd' and v[0] == 0x02 for k, v in toks)      # button icon: real UI text
+        chars = [TBL.get(v[0] << 8 | v[1]) for k, v in toks if k == 'ch']
+        kana = all(chars) and any(re.match(r'[ぁ-ゖァ-ヺ]', c) for c in chars)   # noise rarely has kana
+        if not icon and not kana and (plain < 2 or plain < 0.7 * (plain + odd)): continue   # code/graphics bytes
         rows.append((name, s, kind, a4(end) - s, txt.replace('\n', '\\n')))
     return rows
 
@@ -193,6 +197,38 @@ def check():
     return bad
 
 
+def hazards():
+    """Untranslated text in the original files that uses a font cell the glyph cache now overwrites
+    (would show letter pairs instead of kanji). A run = >= 1 F char, after a 00 / 02xx / count byte, ending in 00."""
+    c = cache.Cache()
+    dat, exe = (bytearray(open(os.path.join(ROOT, p), 'rb').read()) for p in FILES.values())
+    bufs = _Bufs(dat, exe)
+    written = {}
+    for name, s, new in edits(bufs, c): written.setdefault(name, []).append((s, s + len(new)))
+    used = {cache.cell_uv(code) for code in c.cells.values()}
+    out = 0
+    for name, d in (('DATA.DAT', bytes(dat)), ('SLPM_860.77', bytes(exe))):
+        cov = textscan.covered_ranges(d) if name == 'DATA.DAT' else []
+        spans = sorted(written.get(name, []) + cov)
+        i, n = 0, len(d)
+        while i < n - 1:
+            if d[i] < 0xF0: i += 1; continue
+            j, hit = i, False
+            while j < n - 1 and d[j] >= 0xF0:
+                if (d[j + 1] < 0xA0 and cache.cell_uv(d[j] << 8 | d[j + 1]) in used): hit = True
+                j += 2
+            ok_end = j < n and d[j] == 0 and j - i >= 4                  # >= 2 characters
+            aligned = i % 4 == 0 and d[i - 1] == 0 or i % 4 == 2 and d[i - 2] == 0x02 and d[i - 3] == 0
+            chars = [TBL.get(d[k] << 8 | d[k + 1]) for k in range(i, j, 2)]
+            texty = all(chars) and any(re.match(r'[ぁ-ゖァ-ヺ]', ch) for ch in chars)   # noise rarely has kana
+            if hit and ok_end and aligned and texty and not any(a <= i < b for a, b in spans):
+                out += 1
+                if out <= 40: print(name, hex(i), d[i:j].hex())
+            i = j + 1
+    print('hazards:', out)
+    return out
+
+
 def fxcheck(path):
     """Check a translator batch (id, copies, max, ja, en): English fits max bytes and uses the alphabet."""
     bad = 0
@@ -211,7 +247,8 @@ def fxcheck(path):
 if __name__ == '__main__':
     cmd = sys.argv[1:2]
     if cmd == ['fxcheck']: sys.exit(1 if fxcheck(sys.argv[2]) else 0)
-    if cmd == ['extract']: extract()
+    elif cmd == ['hazards']: sys.exit(1 if hazards() else 0)
+    elif cmd == ['extract']: extract()
     elif cmd == ['swapfile']: swapfile(sys.argv[2])
     elif cmd == ['unique']: unique()
     elif cmd == ['merge']: merge()
