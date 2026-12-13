@@ -1,0 +1,76 @@
+"""English text <-> game bytes, and the 8x12 font packed into DATA.DAT.
+Alphabet: the glyphs of tools/font/latin12.txt in file order (<sp> = index 0), minus <pad> and the straight '"'
+(use “ ”): exactly 90 symbols. Two letters per code: code = c1*90 + c2, bytes (0xE0 + ((code>>8) ^ 0x10), code & 0xFF)
+(the engine sends Fx yy as code x<<8|yy and Ex yy as (x+16)<<8|yy).
+encode(text) pads odd-length runs with a space. Font: plane 3, u = (c&15)*8, v = 56 + (c>>4)*12 in the VRAM
+font page; on disc that is the left strip at DATA.DAT 0x11BA868 (32 words x 256 rows, 64 bytes per row)."""
+import os, re
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FONT_TXT = os.path.join(ROOT, 'tools/font/latin12.txt')
+STRIP_LEFT = 0x11BA868
+V0, PLANE = 56, 3
+
+
+def load_font():
+    glyphs, cur = [], None
+    for line in open(FONT_TXT, encoding='utf-8'):
+        line = line.rstrip('\n')
+        if not line or (line.startswith('# ') and not re.fullmatch(r'# \d+', line)): continue  # '# 6' is the '#' glyph
+        if ':' in line and line.split(':')[0].replace('-', '').isdigit():
+            rng, pat = line.split(':', 1)
+            a, b = (rng.split('-') + [rng])[:2]
+            for r in range(int(a), int(b) + 1): cur[2][r] = pat
+            continue
+        name, adv = line.rsplit(' ', 1)
+        name = {'<sp>': ' ', '<pad>': None}.get(name, name)
+        cur = [name, int(adv), {}]; glyphs.append(cur)
+    return [g for g in glyphs if g[0] is not None and g[0] != '"']
+
+
+GLYPHS = load_font()
+ALPHA = [g[0] for g in GLYPHS]
+assert len(ALPHA) == 90, len(ALPHA)
+INDEX = {c: i for i, c in enumerate(ALPHA)}
+SUBST = {'"': '”', '’': "'", '—': '-', '–': '-'}
+
+
+def encode(text):
+    text = ''.join(SUBST.get(c, c) for c in text)
+    bad = [c for c in text if c not in INDEX]
+    if bad: raise ValueError(f'not in alphabet: {bad!r} in {text!r}')
+    if len(text) % 2: text += ' '
+    out = bytearray()
+    for i in range(0, len(text), 2):
+        code = INDEX[text[i]] * 90 + INDEX[text[i + 1]]
+        out += bytes((0xE0 + ((code >> 8) ^ 0x10), code & 0xFF))   # engine: Fx -> x, Ex -> x + 16
+    return bytes(out)
+
+
+def decode_pair(b0, b1):
+    code = (((b0 - 0xE0) ^ 0x10) << 8) | b1
+    return ALPHA[code // 90] + ALPHA[code % 90]
+
+
+def pack_font(dat):
+    """Write the 90 glyphs into plane 3 of the left font strip (bytearray DATA.DAT, in place)."""
+    for c, (name, adv, rows) in enumerate(GLYPHS):
+        u0, v0 = (c & 15) * 8, V0 + (c >> 4) * 12
+        x0 = max(0, (8 - adv) // 2)              # centre the advance in the 8-px cell
+        for r in range(12):
+            pat = rows.get(r, '')
+            for dx in range(8):
+                ink = dx - x0 < len(pat) and dx >= x0 and pat[dx - x0] == '#'
+                u, v = u0 + dx, v0 + r
+                o = STRIP_LEFT + v * 64 + (u // 4) * 2
+                w = dat[o] | (dat[o + 1] << 8)
+                bit = 1 << ((u % 4) * 4 + PLANE)
+                w = (w | bit) if ink else (w & ~bit)
+                dat[o], dat[o + 1] = w & 0xFF, w >> 8
+
+
+if __name__ == '__main__':
+    s = 'Lend a hand!'
+    e = encode(s)
+    assert ''.join(decode_pair(e[i], e[i + 1]) for i in range(0, len(e), 2)) == s
+    assert all(0xE0 <= e[i] <= 0xFF for i in range(0, len(e), 2))
+    print('eng ok:', ''.join(ALPHA))
