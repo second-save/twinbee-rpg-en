@@ -92,6 +92,29 @@ def apply(dat):
         assert len(p) <= room[o], (hex(o), len(p), room[o])
         dat[o:o + room[o]] = p + b'\0' * (room[o] - len(p))
     print(f'title buttons: {len(BLOBS)} blobs redrawn')
+    name_buttons(dat)
+
+
+# Name-entry buttons: raw 4bpp image, 128 px wide (64 bytes a row), at DATA 0x1295800 (VRAM (768,0)).
+# Row 0-11: ひら カタ 英数 もどる (32 px each), rows 12-23: OK (kept). Index 1 = fill, f = ink, a = anti-alias.
+# Every page of the patched grid is the same English page, so the three page buttons all say ABC.
+NAME_IMG, NAME_LABELS = 0x1295800, ['ABC', 'ABC', 'ABC', 'Del']
+
+
+def name_buttons(dat):
+    b = np.frombuffer(bytes(dat[NAME_IMG:NAME_IMG + 64 * 12]), np.uint8)
+    p = np.zeros((12, 128), np.uint8); p[:, 0::2] = (b & 15).reshape(12, 64); p[:, 1::2] = (b >> 4).reshape(12, 64)
+    for k, label in enumerate(NAME_LABELS):
+        cell = p[:, k * 32:k * 32 + 32]
+        cell[1:11][np.isin(cell[1:11], (0xA, 0xF))] = 1
+        cell[1:10, 2:25][cell[1:10, 2:25] == 9] = 1             # 9 = kana shading here, pill shadow further right
+        g = {name: (adv, rows) for name, adv, rows in eng.GLYPHS}
+        m = np.hstack([np.array([[c == '#' for c in (rows.get(r, '') + '.' * adv)[:adv]] for r in range(1, 10)])
+                       for adv, rows in (g[ch] for ch in label)])
+        h, w = m.shape
+        x = 15 - w // 2
+        cell[1:1 + h, x:x + w][m] = 0xF
+    dat[NAME_IMG:NAME_IMG + 64 * 12] = (p[:, 0::2] | p[:, 1::2] << 4).tobytes()
 
 
 if __name__ == '__main__' and sys.argv[1:2] == ['sheet']:
