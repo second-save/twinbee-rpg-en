@@ -35,7 +35,7 @@ def buttons(a):
     return out
 
 
-def text_mask(label):
+def text_mask(label, span=(1, 10)):
     """bold label (np bool, 12 rows)."""
     g = {name: (adv, rows) for name, adv, rows in eng.GLYPHS}
     cols = []
@@ -45,7 +45,7 @@ def text_mask(label):
         for r, pat in rows.items(): bm[r, :len(pat[:adv])] = [c == '#' for c in pat[:adv]]
         cols.append(bm)
     m = np.hstack(cols)
-    m = m[1:10]                                                   # caps/x-height rows 1-9 (no descenders here)
+    m = m[span[0]:span[1]]                                        # default: caps rows 1-9, no descenders
     m = np.pad(m, ((0, 0), (0, 1)))
     m[:, 1:] |= m[:, :-1]                                       # bold: smear one column right
     return m
@@ -92,7 +92,30 @@ def apply(dat):
         assert len(p) <= room[o], (hex(o), len(p), room[o])
         dat[o:o + room[o]] = p + b'\0' * (room[o] - len(p))
     print(f'title buttons: {len(BLOBS)} blobs redrawn')
+    for pair in LOGO:
+        a = np.hstack([unpack(dat, o, room[o]) for o in pair])
+        a = subtitle(a)
+        for k, o in enumerate(pair):
+            p = lz.compress(np.ascontiguousarray(a[:, k * 128:k * 128 + 128]).tobytes())
+            assert len(p) <= room[o], (hex(o), len(p), room[o])
+            dat[o:o + room[o]] = p + b'\0' * (room[o] - len(p))
     name_buttons(dat)
+
+
+# Logo subtitle ロールプレイングゲーム: white (255) on the black band (184) of the logo, 8bpp, split over two
+# side-by-side blobs (VRAM (896,0) and (960,0)); rows 53-61, columns 34-164 of the joined 256-px image.
+LOGO = [(0x11E7B28, 0x11E9014), (0x12A5010, 0x12A64FC)]
+
+
+def subtitle(a, label='Role-Playing Game'):
+    a = a.copy()
+    a[53:62, 30:165] = 184
+    m = text_mask(label, (1, 12))                                # bold, with descenders (rows 62-63 are band)
+    h, w = m.shape
+    x = 99 - w // 2
+    assert x >= 34 and x + w <= 165, w
+    a[53:53 + h, x:x + w][m] = 255
+    return a
 
 
 # Name-entry buttons: raw 4bpp image, 128 px wide (64 bytes a row), at DATA 0x1295800 (VRAM (768,0)).
