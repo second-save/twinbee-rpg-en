@@ -44,9 +44,15 @@
   `work/field.mcd` (emu.py otherwise writes the shared PCSX-Redux card). `tools/lua/swap.lua` patches RAM
   strings for quick tests (not for glyph-cache text: the font is in VRAM; cold boot).
 
+- Fixed strings merged (732 unique translated, glossary §Menus); memory card screens verified English
+  (work/run/f2: “○ OK  × Cancel”). `fixed.py hazards` lists untranslated text using reused cache cells
+  (71 left, all noise). Kind `v` rows = VM messages embedded in overlays (`{19}`…, 243 rows, 167 unique,
+  dialogue encoding + box rules): 3 translator agents on work/fx/v0..v2.tsv (2026-12-14) → copy their
+  English into script/en/fixed_unique.tsv by id, `fixed.py merge`, `check`, build.
+
 ## Next
-1. Merge the 4 fixed batches (see above); decide renderer per row: column 7 `d` = shown by the dialogue
-   writer (pair codes) — battle messages (EXE 0x8017F5CC..) are suspects; check in-game.
+1. Decide renderer per non-v row: column 7 `d` = shown by the dialogue writer (pair codes) — battle
+   messages (EXE 0x8017F5CC..) are suspects; check in-game.
 2. Small-font (`E` lead, 12×8, VRAM (0x1C0,0x180) 2bpp) strings are NOT extracted (textscan sees only `F`):
    item list names (EXE item records: ptr0 = E name, ptr1 = F name, ptr2 = description), sprite renderers
    FUN_80114FA0/801150E8. Needs an E code table (OCR the small font) and a small-font glyph cache (6×8 letters).
