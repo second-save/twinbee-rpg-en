@@ -47,32 +47,63 @@ class _Out:
         self.nbits += 1
 
 
+def _matches(data, i, chain, maxc=48):
+    """-> [(dist, length)] of earlier matches at i (length >= 2), nearest first."""
+    n, out = len(data), []
+    for j in reversed(chain[-maxc:]):
+        d = i - j
+        if d > 4095: break
+        lo, hi = 2, min(256, n - i)                      # binary search the match length with slice compares
+        if hi < 2 or data[j:j + 2] != data[i:i + 2]: continue
+        while lo < hi:
+            mid = (lo + hi + 1) // 2
+            if data[j:j + mid] == data[i:i + mid]: lo = mid
+            else: hi = mid - 1
+        out.append((d, lo))
+    return out
+
+
 def compress(data):
-    """Greedy LZ (hash chains); returns a whole blob with header."""
-    o, i, n = _Out(), 0, len(data)
-    heads = {}
+    """Optimal parse (bit costs: literal 9, short 12, long 18, long+count byte 26); returns a whole blob."""
+    n = len(data)
+    chains, cand = {}, [None] * n
+    for i in range(n - 1):
+        key = data[i:i + 2]
+        cand[i] = _matches(data, i, chains.get(key, []))
+        chains.setdefault(key, []).append(i)
+    INF = 1 << 60
+    cost, step = [INF] * (n + 1), [None] * (n + 1)
+    cost[n] = 0
+    for i in range(n - 1, -1, -1):
+        best, how = 9 + cost[i + 1], (0, 1)
+        longest = 0
+        for d, L in cand[i] or ():
+            if d <= 256:
+                for l in range(2, min(5, L) + 1):
+                    c = 12 + cost[i + l]
+                    if c < best: best, how = c, (d, l)
+            for l in range(3, min(17, L) + 1):
+                c = 18 + cost[i + l]
+                if c < best: best, how = c, (d, l)
+            if L > longest: longest, ld = L, d
+        for l in range(18, longest + 1):
+            c = 26 + cost[i + l]
+            if c < best: best, how = c, (ld, l)
+        cost[i], step[i] = best, how
+    o, i = _Out(), 0
     while i < n:
-        best_len, best_d = 0, 0
-        if i + 2 < n:
-            for j in reversed(heads.get(data[i:i + 3], [])[-64:]):
-                d = i - j
-                if d > 4095: break
-                L = 0
-                while i + L < n and L < 256 and data[j + L] == data[i + L]: L += 1
-                if L > best_len: best_len, best_d = L, d
-        if best_len >= 2 and best_d <= 256 and best_len <= 5 and not (best_len >= 3 and best_d > 256):
-            o.bit(1); o.bit(1); m = best_len - 2; o.bit(m >> 1); o.bit(m & 1); o.buf.append(best_d & 0xFF)
-        elif best_len >= 3:
-            o.bit(1); o.bit(0)
-            if best_len <= 17: o.buf += bytes(((best_d << 4) >> 8, ((best_d << 4) & 0xF0) | (best_len - 2)))
-            else: o.buf += bytes(((best_d << 4) >> 8, (best_d << 4) & 0xF0, best_len - 1))
+        d, l = step[i]
+        if d == 0: o.bit(0); o.buf.append(data[i])
+        elif l <= 5 and d <= 256 and (l == 2 or 12 + cost[i + l] == cost[i]):
+            o.bit(1); o.bit(1); m = l - 2; o.bit(m >> 1); o.bit(m & 1); o.buf.append(d & 0xFF)
         else:
-            best_len = 1; o.bit(0); o.buf.append(data[i])
-        for k in range(i, i + best_len):
-            if k + 2 < n: heads.setdefault(data[k:k + 3], []).append(k)
-        i += best_len
+            o.bit(1); o.bit(0)
+            if l <= 17: o.buf += bytes(((d << 4) >> 8, ((d << 4) & 0xF0) | (l - 2)))
+            else: o.buf += bytes(((d << 4) >> 8, (d << 4) & 0xF0, l - 1))
+        i += l
     o.bit(1); o.bit(0); o.buf += b'\0\0'
-    return b'\0' * 8 + struct.pack('<II', len(data), len(o.buf)) + bytes(o.buf)
+    while len(o.buf) % 4: o.buf.append(0)                # packed sizes are word multiples
+    return b'\0' * 8 + struct.pack('<II', n, len(o.buf)) + bytes(o.buf)
 
 
 if __name__ == '__main__':

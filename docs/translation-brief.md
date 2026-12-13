@@ -40,6 +40,21 @@ Do not edit anything under `tools/`, `script/ja/` or other translators' files.
   line. Warumon is a pompous mad scientist ("I, the great Dr. Warumon!"). Zakobee are dim minions.
 - The player is a kid from our world piloting a Bee; `{1400}` is their name.
 
+## Fixed strings (menus, items, skills, battle, overlays): work/fx/bN.tsv
+Columns: id, copies, **max** (byte room), Japanese, English (fill this column only; edit with the file-edit
+tool). English costs 1 byte per letter, rounded up to even per text run, plus every `{xxxx}` command kept
+as-is (`{0201}` = 2 bytes, a button icon); `\n` = new line (1 byte), keep the Japanese line count.
+So a line of up to `max` letters (or `max - 1` when `max` is odd) fits. Item/skill names: up to `max`.
+Descriptions are 3 lines of ~16 letters: keep each line ≤ 16 letters. Leave English **empty** for garbage
+rows (random kanji like 労カ, アア, 認タ) and for debug-only text you can't make sense of.
+Tokens: `{02xx}` (button icon) and `{fa93}` / `{fa94}` (message brackets) stay exactly where they are; any
+other `{fxxx}` / `{exxx}` is just a kanji the table didn't name: translate it with the rest. A leading `　`
+(indent) can become one space. Runs of `　` in the middle of a sentence are gaps where the game draws a
+picture (a gauge or button): keep the same number of spaces there.
+Same Japanese string = one row: consistent with glossary.md (items/skills/places use official names).
+Alphabet (nothing else renders): ` A–Z a–z 0–9 .,!?'-:;()…&/%+“”‘é~♥★♪*=#>`.
+Check: `.venv/bin/python -X utf8 tools/fixed.py fxcheck work/fx/bN.tsv` must report 0 problems.
+
 ## Check before you finish
 `.venv/bin/python -X utf8 tools/lint.py sNNN sNNN ...` (your files) must end with `0 errors`. Fix and re-run.
 Report: files done, any line you were unsure of (with its `mMMM` id) and any new name you had to invent.

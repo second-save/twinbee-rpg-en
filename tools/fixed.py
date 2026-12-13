@@ -4,9 +4,9 @@
 A string starts after a 00 terminator and is parsed with the text VM tokenizer; its capacity runs to the next
 4-byte boundary after its terminator (the pools are word-aligned), so English must fit in place.
 Newline A0 is written '\\n' in the TSV."""
-import os, sys, csv, re
+import os, sys, csv, re, hashlib
 sys.path.insert(0, os.path.dirname(__file__))
-import script, textscan, insert, cache
+import script, textscan, insert, cache, blobs, lz
 from extract import msg_text, text_bytes, ja_enc
 from textscan import JP
 
@@ -40,24 +40,42 @@ def parse(d, s):
     return None
 
 
-def extract():
+def strings(name, d, skip=lambda o: False):
+    """-> [(name, start, kind, capacity, text)] for the menu-style strings in d."""
     rows, seen = [], set()
+    for o, _ in textscan.runs(d, 2):
+        if skip(o): continue
+        s = start_of(d, o)
+        if s in seen: continue
+        p = parse(d, s)
+        if not p: continue
+        seen.add(s)
+        kind, toks, end = p
+        txt = msg_text(toks)
+        odd = len(re.findall(r'\{[ef][0-9a-f]{3}\}', txt)); plain = len(JP.findall(txt))
+        if plain < 2 or plain < 0.7 * (plain + odd): continue          # graphics/code bytes that parse
+        rows.append((name, s, kind, a4(end) - s, txt.replace('\n', '\\n')))
+    return rows
+
+
+def blob_contents(d):
+    """-> {'LZ:hash': (unpacked bytes, [(offset, packed size, room)])} for the LZ blobs of DATA.DAT."""
+    out = {}
+    for o, us, cs, room in blobs.find(d):
+        u, _ = lz.decompress(d[o:o + 16 + cs + 4])
+        out.setdefault('LZ:' + hashlib.sha1(u).hexdigest()[:10], (u, []))[1].append((o, cs, room))
+    return out
+
+
+def extract():
+    rows = []
     for name, path in FILES.items():
         d = open(os.path.join(ROOT, path), 'rb').read()
-        cov = textscan.covered_ranges(d) if name == 'DATA.DAT' else []
-        for o, _ in textscan.runs(d, 2):
-            if name != 'DATA.DAT' and NAMES[0] <= o < NAMES[1]: continue
-            if any(a <= o < b for a, b in cov): continue
-            s = start_of(d, o)
-            if (name, s) in seen: continue
-            p = parse(d, s)
-            if not p: continue
-            seen.add((name, s))
-            kind, toks, end = p
-            txt = msg_text(toks)
-            odd = len(re.findall(r'\{[ef][0-9a-f]{3}\}', txt)); plain = len(JP.findall(txt))
-            if plain < 2 or plain < 0.7 * (plain + odd): continue      # graphics/code bytes that parse
-            rows.append((name, s, kind, a4(end) - s, txt.replace('\n', '\\n')))
+        if name == 'DATA.DAT':
+            cov = textscan.covered_ranges(d)
+            rows += strings(name, d, lambda o: any(a <= o < b for a, b in cov))
+            for key, (u, where) in blob_contents(d).items(): rows += strings(key, u)
+        else: rows += strings(name, d, lambda o: NAMES[0] <= o < NAMES[1])
     out = os.path.join(ROOT, 'script/ja/fixed.tsv')
     with open(out, 'w', encoding='utf-8', newline='') as f:
         w = csv.writer(f, delimiter='\t', lineterminator='\n')
@@ -93,25 +111,109 @@ def edits(bufs, cache):
     return out
 
 
+class _Bufs(dict):
+    """File buffers; 'LZ:hash' keys unpack that blob content on first use."""
+    def __init__(self, dat, exe):
+        super().__init__({'DATA.DAT': dat, 'SLPM_860.77': exe})
+        self.dat, self.lz = dat, None
+
+    def __missing__(self, key):
+        if self.lz is None: self.lz = blob_contents(bytes(self.dat))
+        self[key] = bytearray(self.lz[key][0])
+        return self[key]
+
+
 def apply(dat, exe, log=print):
-    bufs = {'DATA.DAT': dat, 'SLPM_860.77': exe}
+    bufs = _Bufs(dat, exe)
     c = cache.Cache()
     es = edits(bufs, c)
     for name, s, new in es: bufs[name][s:s + len(new)] = new
+    nblob = 0
+    for key in [k for k in bufs if k.startswith('LZ:')]:
+        packed = lz.compress(bytes(bufs[key]))
+        for o, cs, room in bufs.lz[key][1]:
+            assert len(packed) <= room, f'{key} at {o:#x}: packed {len(packed)} > room {room}'
+            dat[o:o + room] = packed + b'\0' * (room - len(packed))
+            nblob += 1
     c.pack(dat)
-    log(f'fixed strings: {len(es)} in place; glyph cache {len(c.cells)} of {len(c.free)} cells')
+    log(f'fixed strings: {len(es)} in place, {nblob} LZ blobs re-packed; glyph cache {len(c.cells)} of {len(c.free)} cells')
 
 
 def swapfile(path):
     """Pairs for tools/lua/swap.lua: original slot bytes -> English slot bytes (test without a cold boot;
-    glyph-cache strings still need a cold boot for the font)."""
-    bufs = {k: bytearray(open(os.path.join(ROOT, p), 'rb').read()) for k, p in FILES.items()}
+    glyph-cache strings still need a cold boot for the font; blob rows are skipped)."""
+    bufs = _Bufs(*(bytearray(open(os.path.join(ROOT, p), 'rb').read()) for p in FILES.values()))
     with open(path, 'w') as f:
-        for name, s, new in edits(bufs, cache.Cache()): f.write(f'{bufs[name][s:s + len(new)].hex()} {new.hex()}\n')
+        for name, s, new in edits(bufs, cache.Cache()):
+            if not name.startswith('LZ:'): f.write(f'{bufs[name][s:s + len(new)].hex()} {new.hex()}\n')
     print('swap pairs ->', path)
 
 
+UNIQUE = os.path.join(ROOT, 'script/en/fixed_unique.tsv')
+
+
+def unique():
+    """script/en/fixed_unique.tsv: one row per distinct Japanese string: id, copies, max letters, ja, en
+    (en pre-filled from fixed.tsv). Max letters = smallest slot of its copies minus the terminator."""
+    by = {}
+    for r in load('en'):
+        e = by.setdefault(r[4], [0, 10 ** 6, ''])
+        e[0] += 1; e[1] = min(e[1], int(r[3]) - 1); e[2] = e[2] or (r[5] if len(r) > 5 else '')
+    with open(UNIQUE, 'w', encoding='utf-8', newline='') as f:
+        w = csv.writer(f, delimiter='\t', lineterminator='\n')
+        for i, (ja, (n, room, en)) in enumerate(by.items()): w.writerow((f'u{i:04d}', n, room, ja, en))
+    print(len(by), 'unique ->', UNIQUE)
+
+
+def merge():
+    """Copy English from fixed_unique.tsv into every row of fixed.tsv with the same Japanese."""
+    en = {r[3]: r[4] for r in csv.reader(open(UNIQUE, encoding='utf-8'), delimiter='\t') if len(r) > 4}
+    rows = load('en')
+    with open(os.path.join(ROOT, 'script/en/fixed.tsv'), 'w', encoding='utf-8', newline='') as f:
+        w = csv.writer(f, delimiter='\t', lineterminator='\n')
+        for r in rows:
+            r = (r + [''])[:6] + r[6:]
+            if en.get(r[4]): r[5] = en[r[4]]
+            w.writerow(r)
+    print('merged', sum(1 for v in en.values() if v), 'translations')
+
+
+def check():
+    """Encode every English row (as the build does) and report the ones that don't fit; exit 1 if any."""
+    bad = 0
+    for r in load('en'):
+        if len(r) < 6 or not r[5].strip(): continue
+        try:
+            t = r[5].replace('\\n', '\n')
+            n = len(insert.en_bytes(t) if r[6:7] == ['d'] else script.from_text(t, cache.Cache().encode))
+            if n > int(r[3]): bad += 1; print(f'{r[0]} {r[1]}: {n} bytes > {r[3]}: {r[5]}')
+        except (AssertionError, KeyError, ValueError) as e:
+            bad += 1; print(f'{r[0]} {r[1]}: {e}')
+    print('fixed check:', bad, 'problems')
+    return bad
+
+
+def fxcheck(path):
+    """Check a translator batch (id, copies, max, ja, en): English fits max bytes and uses the alphabet."""
+    bad = 0
+    for r in csv.reader(open(path, encoding='utf-8'), delimiter='\t'):
+        if len(r) < 5 or not r[4].strip(): continue
+        try:
+            n = len(script.from_text(r[4].replace('\\n', '\n'), cache.Cache().encode)) - 1
+            if n > int(r[2]): bad += 1; print(f'{r[0]}: {n} bytes > max {r[2]}: {r[4]}')
+            if r[3].count('\\n') != r[4].count('\\n'): bad += 1; print(f'{r[0]}: line count differs: {r[4]}')
+        except (AssertionError, KeyError, ValueError) as e:
+            bad += 1; print(f'{r[0]}: {e}')
+    print(path, bad, 'problems')
+    return bad
+
+
 if __name__ == '__main__':
-    if sys.argv[1:] == ['extract']: extract()
-    elif sys.argv[1:2] == ['swapfile']: swapfile(sys.argv[2])
+    cmd = sys.argv[1:2]
+    if cmd == ['fxcheck']: sys.exit(1 if fxcheck(sys.argv[2]) else 0)
+    if cmd == ['extract']: extract()
+    elif cmd == ['swapfile']: swapfile(sys.argv[2])
+    elif cmd == ['unique']: unique()
+    elif cmd == ['merge']: merge()
+    elif cmd == ['check']: sys.exit(1 if check() else 0)
     else: print(__doc__)
