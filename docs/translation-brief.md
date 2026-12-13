@@ -49,8 +49,8 @@ Descriptions are 3 lines of ~16 letters: keep each line ≤ 16 letters. Leave En
 rows (random kanji like 労カ, アア, 認タ) and for debug-only text you can't make sense of.
 Tokens: `{02xx}` (button icon) and `{fa93}` / `{fa94}` (message brackets) stay exactly where they are; any
 other `{fxxx}` / `{exxx}` is just a kanji the table didn't name: translate it with the rest. A leading `　`
-(indent) can become one space. Runs of `　` in the middle of a sentence are gaps where the game draws a
-picture (a gauge or button): keep the same number of spaces there.
+(indent) can become two spaces. Runs of `　` in the middle of a sentence are gaps where the game draws a
+picture (a gauge or button): a `　` is 16 px and an English letter 8 px, so put **two spaces per `　`** there.
 Same Japanese string = one row: consistent with glossary.md (items/skills/places use official names).
 Alphabet (nothing else renders): ` A–Z a–z 0–9 .,!?'-:;()…&/%+“”‘é~♥★♪*=#>`.
 Check: `.venv/bin/python -X utf8 tools/fixed.py fxcheck work/fx/bN.tsv` must report 0 problems.

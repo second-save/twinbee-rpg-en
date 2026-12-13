@@ -32,20 +32,31 @@
   Verified cold boot (work/run/cb1 → nm8 grid, nm9 name accepted, nm10 RAM: name = EF xx codes "Pap0").
   States made before this engine build hang in overlays (old EXE in RAM): re-make states after engine edits.
 
+- **Fixed strings** (menus, items, skills, battle, overlays; `tools/fixed.py`, docs/re/text.md §Other text
+  renderers / §Compressed overlays): 903 rows (raw EXE/DATA + 70 inside LZ blobs), 692 unique →
+  `script/en/fixed_unique.tsv` → `fixed.py merge` → `script/en/fixed.tsv` → build (in place; LZ blobs
+  re-packed with an optimal parse, smaller than Konami's). Font-cell renderers get a **glyph cache**
+  (`tools/cache.py`, 849 cells). Options menu verified in English via a cold boot (work/run/m12 f000460).
+  2026-12-14: 4 translator agents on work/fx/b0..b3.tsv (unique rows) — merge into fixed_unique.tsv
+  (`cat`-free: copy col 5 by id), `fixed.py merge`, `fixed.py check`, build, glossary additions from reports.
+- **QA route**: `work/field.mcd` (saved after the intro; copy, never the shared card) +
+  `tools/routes/load_field.txt` = cold boot → field in ~2800 frames. Always `--sav work/blank.mcd` or
+  `work/field.mcd` (emu.py otherwise writes the shared PCSX-Redux card). `tools/lua/swap.lua` patches RAM
+  strings for quick tests (not for glyph-cache text: the font is in VRAM; cold boot).
+
 ## Next
-1. Reviewer pass (fresh agents, read-only, per ~5 files: meaning vs Japanese, tone, glossary) — optional
-   before release; QA moved groups in-game once the debug tool exists.
-1b. Route: cold boot mashing circle 8000 frames (work/run/cb1/s8000.sstate, Melora choice) then alternate
-   "4 down;10 -;4 circle;30 -" → name entry (~+1100, nm8/s001300) → "start;circle" confirms (nm9) → story
-   → memory card select screen (Japanese UI). Name entry buttons 英数/カタ/もどる/OK are still JP graphics
-   (page buttons now all show the same English grid). {1400} lines not seen in-game yet (first: s004).
-2. Non-scene text (textscan clusters): EXE battle messages 0x8017F200, items/skills 0x8017FA00–0x80182200,
-   stations 0x80186200, fortune teller 0x80187A00–0x80188200; DATA sectors 3475–3525 (dialogue not reached by
-   message tables: find the pointer form), 6375/6500 shops/places, 9000–9050 skills, 9250 dance contest,
-   9400 intro + profiles (sector 9417: "たすけて・・・"), 9425 fishing, 9475 name entry, 9900–10000
-   items/endings, 12200 save messages. Check each renderer draws pair codes (menus may have their own code).
-3. Debug tool (warp to scene / menus) for QA; graphics text (status, "Miss", titles, name entry buttons).
-4. Polish: `{12}` header colour (green in JP) lost — writer always takes plane-3 face CLUT.
+1. Merge the 4 fixed batches (see above); decide renderer per row: column 7 `d` = shown by the dialogue
+   writer (pair codes) — battle messages (EXE 0x8017F5CC..) are suspects; check in-game.
+2. Small-font (`E` lead, 12×8, VRAM (0x1C0,0x180) 2bpp) strings are NOT extracted (textscan sees only `F`):
+   item list names (EXE item records: ptr0 = E name, ptr1 = F name, ptr2 = description), sprite renderers
+   FUN_80114FA0/801150E8. Needs an E code table (OCR the small font) and a small-font glyph cache (6×8 letters).
+3. Field main menu: not opened yet (start = options; triangle/square/select/L1/R1 did nothing at the start
+   of the game — maybe locked early). Debug leftovers: field debug menu overlay (sector 5011), AREA_ID list
+   (sector 9374) — look for how they are enabled (debug tool, phase 2).
+4. Still Japanese: title menu, memory card screens (some rows now in fixed.tsv), character profile attract
+   mode (title idle), name entry buttons (graphics), intro "たすけて・・・" (sector 9417), overlay-embedded
+   dialogue (DATA 3475–3525, VM scripts outside message tables).
+5. Reviewer pass of the scene script; `{12}` header colour (green in JP) lost — writer uses plane-3 CLUT.
 
 ## Open questions for the user
 None (docs/decisions.md).
