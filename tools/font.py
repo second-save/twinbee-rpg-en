@@ -13,7 +13,7 @@ def load(path):
 
 
 def glyph(vram, x, yy):
-    u = (yy & 15) * 16 + (x & 8) * 16
+    u = ((yy & 15) * 16 + (x & 8) * 16) & 0xFF   # byte arithmetic in the game: x bit 3 shifts by half a row, wrapping
     v = 8 + (yy >> 4) * 12 + (x & 4) * 32
     out = np.zeros((12, 16), bool)
     for dy in range(12):

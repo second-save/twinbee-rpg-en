@@ -23,6 +23,20 @@ Stored **uncompressed** in DATA.DAT (≈5,500 `D8 … D9` quoted lines, ≈110k 
 | `30 xx` | text speed; `31 xx` delay |
 | `18`,`19`,`1A xx`,`1B xx xx xx`,`2x`,`4x`,`5x`,`6x`,`7x`,`8x`,`Cx`,`D0 xx xx`,`Ex xx` | commands (choices, portraits, flags, sub-calls): to map |
 
+Operand lengths (handlers FUN_80116a24/bac/d14/fb4/80117184): `20`,`21`,`23` +1; `22` +2; `40`-`43` +1;
+`60`,`62`,`63`,`66`,`68`,`69`,`6A` +1, `61`/`67` +1, `6E`/`6F` +0 (may stall); `70` +2 (stall first), `71` +2, `72` +0;
+`80` +2, `81`/`82` +6, `83` +5, `84` +4; `50` +1; `51`-`5F` +0; `Bx`,`Cx`,`A0`,`D8`,`D9`,`6F` +0; `D0` +2; `Ex` +1.
+**No opcode holds a jump or an offset**: script streams are linear. A scene chunk (e.g. DATA sector 6877 → RAM
+0x8005C000) has a u32 chunk-relative entry table in its header (e.g. 0x2F4…0xD4C at +0x3A0); the text VM pointer
+0x801A52E8 runs inside the chunk. Sector tables in the EXE at 0x80183C70, 0x80184CC0 (208 entries), 0x80185D04.
+Disc reads: CdControl = FUN_80160724 (`tools/lua/cdlog.lua` logs every seek); loaders call it from 0x8010E4A8
+and 0x8015EE7C.
+
+## English plan (pair cells)
+`Fx yy` = 12 bits = two 6-bit letters (64-symbol set). Hook FUN_80116164 to store two u,v in the cell and
+FUN_8011629c to draw two 8-px sprites per cell (shadow CLUT = face CLUT + 0x100, to verify). Same cell count
+(25 per row → 50 letters), no new opcodes; English bytes ≈ letters. Font: 8×12 glyphs replacing a Japanese plane.
+
 ## Font
 4bpp texture page at VRAM (960, 256); each of the 4 bit planes holds a 1-bpp font, the CLUT picks the plane.
 Glyph `Fx yy`: plane = x&3, u = (yy&15)*16 + (x&8)*16, v = 8 + (yy>>4)*12 + (x&4)*32. Cell 16×12, glyph 15×11.

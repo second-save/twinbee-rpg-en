@@ -5,10 +5,8 @@
   patched in place on the disc (`tools/psxdisc.py`, EDC/ECC rebuilt). DATA.DAT has ~2,270 free sectors after it.
 - 2026-12-13: Reverse engineering with Ghidra through pyghidra (user request).
 
-## Pending (ask the user once)
-- Honorifics and name order; romanization source for names (official Konami English names where they exist:
-  TwinBee, WinBee, GwinBee, Light, Pastel, Mint, Dr. Cinnamon, Melora…).
-- Credits in Japanese or English.
-- Graphics text (title logo, menus drawn as images): which, if any, stay Japanese.
-- Approval: specs/plans need approval, or the pipeline is pre-approved.
-- A memory card save from a real playthrough would help early QA (not a substitute for the debug tool).
+- 2026-12-14 (user): no honorifics; Konami's official English names; credits in English.
+- 2026-12-14 (user): graphics text translated where it matters for story or understanding gameplay
+  (status names, "Miss", etc.); purely decorative logos may stay.
+- 2026-12-14 (user): whole pipeline pre-approved: keep going through checkpoints, report at the end.
+- 2026-12-14 (user): no memory card; all QA by headless runs (debug tool / savestates we make ourselves).
