@@ -12,6 +12,7 @@ from mips import asm
 BASE = 0x800E1200 - 0x800          # file offset = address - BASE
 FONT_V0 = 56                         # first glyph row (plane 3, upper-left quadrant: empty in the original font)
 PLANE = 3
+SINGLE0 = 8100                       # codes 8100 + c: one letter (c = alphabet index); 0..8099 = letter pairs
 
 WRITER = f"""
 W:    lui   a3, 0x801a
@@ -23,7 +24,12 @@ W:    lui   a3, 0x801a
       sll   a0, a0, 8
       andi  a1, a1, 0xff
       or    a0, a0, a1
+      sltiu t0, a0, {SINGLE0}
+      bnez  t0, P
       addiu t0, zero, 90
+      j     {{S}}
+      nop
+P:
       divu  a0, t0
       mflo  t1
       mfhi  t2
@@ -65,6 +71,69 @@ I:    lui   a3, 0x801a
       addiu t7, t3, 8
       j     T
       ori   t6, zero, 0x39ba
+"""
+
+CAVE_ORG, CAVE_END = 0x80193F78, 0x80194174     # unreferenced zero padding inside the EXE image
+# PEND: the cell a single letter opened (its 2nd half blank); the next single letter written right after it
+# fills that half. G: overlay glyph hook (name entry), lead 0xEF = single letter.
+CAVE = f"""
+PEND: .word 0
+S:    addiu t1, a0, -{SINGLE0}
+      andi  t3, t1, 15
+      sll   t3, t3, 3
+      srl   t4, t1, 4
+      sll   t5, t4, 3
+      sll   t4, t4, 2
+      addu  t4, t4, t5
+      addiu t4, t4, {FONT_V0}
+      sll   t4, t4, 8
+      or    t3, t3, t4
+      lui   t8, 0x8019
+      lw    t9, 0x3f78(t8)
+      addiu t2, v0, -6
+      bne   t9, t2, SN
+      nop
+      sh    t3, 4(t9)
+      jr    ra
+      sw    zero, 0x3f78(t8)
+SN:   ori   t7, zero, {FONT_V0 << 8}
+      lw    t6, 0x5344(a3)
+      sw    v0, 0x3f78(t8)
+      lhu   t6, {PLANE * 2}(t6)
+      j     {{T}}
+      nop
+G:    andi  t0, s2, 0xff
+      addiu t1, zero, 0xef
+      bne   t0, t1, GO
+      andi  t2, s1, 0xff
+      addiu t2, t2, -{SINGLE0 & 0xff}
+      andi  a1, t2, 15
+      sll   a1, a1, 3
+      srl   t3, t2, 4
+      sll   v1, t3, 3
+      sll   t3, t3, 2
+      addu  v1, v1, t3
+      addiu v1, v1, {FONT_V0}
+      lui   a3, 0xc
+      jr    ra
+      ori   a3, a3, 8
+GO:   andi  s2, s2, 0xf
+      andi  s2, s2, 0xff
+      srl   a1, s2, 3
+      sll   a1, a1, 7
+      andi  v0, s1, 0xf
+      sll   v0, v0, 4
+      addu  a1, a1, v0
+      sll   v1, s2, 5
+      andi  v1, v1, 0x80
+      addiu v1, v1, 8
+      andi  s1, s1, 0xff
+      srl   s1, s1, 4
+      sll   v0, s1, 1
+      addu  v0, v0, s1
+      sll   v0, v0, 2
+      jr    ra
+      addu  v1, v1, v0
 H:    andi  t1, s0, 1
       srl   t2, s0, 1
       sll   t3, t1, 8
@@ -150,12 +219,26 @@ def put(b, addr, data, orig_check=None):
     b[o:o + len(data)] = data
 
 
+def sources():
+    """Writer and cave sources with their cross-references filled in, plus both label maps."""
+    wl = labels_of(WRITER.replace('{S}', '0'), W_ORG)
+    cl = labels_of(CAVE.replace('{T}', '0'), CAVE_ORG)
+    w = WRITER.replace('{S}', f"{cl['S']:#x}")
+    c = CAVE.replace('{T}', f"{wl['T']:#x}")
+    return w, c, {**wl, **cl}
+
+
 def patch_exe(exe):
     b = bytearray(exe)
-    lab = labels_of(WRITER, W_ORG)
-    code = asm(WRITER, W_ORG)
+    wsrc, csrc, lab = sources()
+    code = asm(wsrc, W_ORG)
     assert len(code) <= W_END - W_ORG, (len(code), W_END - W_ORG)
     put(b, W_ORG, code + b'\0' * (W_END - W_ORG - len(code)))
+    cave = asm(csrc, CAVE_ORG)
+    assert len(cave) <= CAVE_END - CAVE_ORG, (len(cave), CAVE_END - CAVE_ORG)
+    o = CAVE_ORG - BASE
+    assert not any(exe[o:o + len(cave)]), 'code cave is not empty'
+    put(b, CAVE_ORG, cave)
     lc = asm(loop_src(lab['H']), L_ORG)
     assert len(lc) <= L_END - L_ORG
     put(b, L_ORG, lc + b'\0' * (L_END - L_ORG - len(lc)))
@@ -168,11 +251,41 @@ def patch_exe(exe):
     return bytes(b)
 
 
+# Name entry overlay (DATA sector 9483, runs at 0x801C0000): glyph hook + English grid on every page.
+NAME_OVL = 9483 * 2048
+NAME_GRID = ['ABCDEFGHIJKLMNO', 'PQRSTUVWXYZ.,!?', 'abcdefghijklmno', "pqrstuvwxyz'-&:", '0123456789 ()/;', '']
+
+
+def patch_name_overlay(dat, alpha):
+    """alpha: the 90-symbol alphabet string (tools/eng.py). Edits DATA.DAT bytearray in place."""
+    _, _, lab = sources()
+    def at(a): return NAME_OVL + a - 0x801C0000
+    o = at(0x801C02EC)
+    assert dat[o:o + 4] == asm('andi s2, s2, 0xf', 0x801C02EC), dat[o:o + 4].hex()
+    dat[o:o + 4] = asm('nop', 0x801C02EC)
+    o = at(0x801C0374)
+    assert dat[o:o + 4] == asm('andi s2, s2, 0xff', 0x801C0374), dat[o:o + 4].hex()
+    blk = asm(f"jal {lab['G']:#x}\nnop", 0x801C0374)
+    dat[o:o + 60] = blk + b'\0' * (60 - len(blk))          # 15 words: u/v computation, now in G
+    o = at(0x801C1FEC)
+    assert dat[o:o + 4] == bytes.fromhex('feff fcfa'.replace(' ', '')), dat[o:o + 4].hex()
+    dat[o:o + 4] = b'\xef' * 4                               # every page: single-letter codes
+    tab = 0x801C1F54
+    for k in range(4): struct.pack_into('<I', dat, at(0x801C1FF0) + 4 * k, tab)
+    cells = bytearray(b'\xff' * 92)
+    for r, row in enumerate(NAME_GRID):
+        for c, ch in enumerate(row):
+            y = (SINGLE0 + alpha.index(ch)) & 0xFF
+            assert y < 0xF0, ch                              # f0+ = special 2-byte entries
+            cells[r * 15 + c] = y
+    dat[at(tab):at(tab) + 92] = cells
+
+
 if __name__ == '__main__':
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     exe = open(os.path.join(root, 'work/orig/SLPM_860.77'), 'rb').read()
     out = patch_exe(exe)
-    lab = labels_of(WRITER, W_ORG)
-    print('writer', len(asm(WRITER, W_ORG)) // 4, 'words of', (W_END - W_ORG) // 4, '; H at', hex(lab['H']),
-          '; loop', len(asm(loop_src(lab['H']), L_ORG)) // 4, 'of', (L_END - L_ORG) // 4)
+    w, c, lab = sources()
+    print('writer', len(asm(w, W_ORG)) // 4, 'words of', (W_END - W_ORG) // 4, '; cave', len(asm(c, CAVE_ORG)) // 4,
+          'of', (CAVE_END - CAVE_ORG) // 4, '; S G H at', hex(lab['S']), hex(lab['G']), hex(lab['H']))
     print('bytes changed:', sum(x != y for x, y in zip(exe, out)))

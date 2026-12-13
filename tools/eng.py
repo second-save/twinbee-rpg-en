@@ -31,6 +31,7 @@ GLYPHS = load_font()
 ALPHA = [g[0] for g in GLYPHS]
 assert len(ALPHA) == 90, len(ALPHA)
 INDEX = {c: i for i, c in enumerate(ALPHA)}
+SINGLE0 = 8100                       # same as tools/engine.py: codes 8100 + c = one letter
 SUBST = {'"': '”', '’': "'", '—': '-', '–': '-'}
 
 
@@ -38,16 +39,17 @@ def encode(text):
     text = ''.join(SUBST.get(c, c) for c in text)
     bad = [c for c in text if c not in INDEX]
     if bad: raise ValueError(f'not in alphabet: {bad!r} in {text!r}')
-    if len(text) % 2: text += ' '
     out = bytearray()
     for i in range(0, len(text), 2):
-        code = INDEX[text[i]] * 90 + INDEX[text[i + 1]]
+        if i + 1 < len(text): code = INDEX[text[i]] * 90 + INDEX[text[i + 1]]
+        else: code = SINGLE0 + INDEX[text[i]]                    # odd run: last letter on its own (half cell)
         out += bytes((0xE0 + ((code >> 8) ^ 0x10), code & 0xFF))   # engine: Fx -> x, Ex -> x + 16
     return bytes(out)
 
 
 def decode_pair(b0, b1):
     code = (((b0 - 0xE0) ^ 0x10) << 8) | b1
+    if code >= SINGLE0: return ALPHA[code - SINGLE0]
     return ALPHA[code // 90] + ALPHA[code % 90]
 
 
@@ -69,8 +71,8 @@ def pack_font(dat):
 
 
 if __name__ == '__main__':
-    s = 'Lend a hand!'
-    e = encode(s)
-    assert ''.join(decode_pair(e[i], e[i + 1]) for i in range(0, len(e), 2)) == s
-    assert all(0xE0 <= e[i] <= 0xFF for i in range(0, len(e), 2))
+    for s in ('Lend a hand!', 'Hi.', 'é♥>'):
+        e = encode(s)
+        assert ''.join(decode_pair(e[i], e[i + 1]) for i in range(0, len(e), 2)) == s, s
+        assert all(0xE0 <= e[i] <= 0xFF for i in range(0, len(e), 2))
     print('eng ok:', ''.join(ALPHA))

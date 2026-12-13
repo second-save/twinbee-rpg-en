@@ -4,8 +4,8 @@ usage: build.py [--spike | --marker]   (--marker: every scene message shows its 
 import os, sys, hashlib, shutil
 sys.path.insert(0, os.path.dirname(__file__))
 from psxdisc import Disc
-from engine import patch_exe
-from eng import encode, pack_font
+from engine import patch_exe, patch_name_overlay
+from eng import encode, pack_font, ALPHA
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'rom/twinbee.bin')
@@ -36,6 +36,7 @@ def main():
     exe = bytearray(patch_exe(d.read('/SLPM_860.77')))
     dat = bytearray(d.read('/DATA.DAT'))
     pack_font(dat)
+    patch_name_overlay(dat, ''.join(ALPHA))
     if '--spike' in sys.argv: spike(dat)
     else:
         from insert import insert
