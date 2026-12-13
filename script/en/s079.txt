@@ -1,0 +1,61 @@
+### s079 m000 @081db70+0fe4
+{19}{12}Puppeton{13}{701036}“{03}You... lot...
+This time... for sure...”{10}{6f}{18}
+
+### s079 m001 @081db70+101c
+{19}{12}Puppeton{13}“{143c=?}.”{10}{6f}{18}
+
+### s079 m002 @081db70+1034
+{19}{12}Land Saber{13}{701036}“{03}Heh heh heh...
+Time to pay you back for last time...”{10}{6f}{18}
+
+### s079 m003 @081db70+107c
+{19}{12}Land Saber{13}“...Hmph...
+Don't... get cocky... just because...
+...you beat me once...”{10}{6f}{18}
+
+### s079 m004 @081db70+10d4
+{19}{12}Terrobelt{13}{70100a}“{03}...I messed up last time...
+...but this time...{10}{01}{12}Terrobelt{13}{70103c}{03}......time to eat!”{10}{6f}{18}
+
+### s079 m005 @081db70+1144
+{19}{12}Terrobelt{13}“...You guys...
+...are... are you strong or something...??”{10}{6f}{18}
+
+### s079 m006 @081db70+117c
+{19}{12}Gabriel{13}{701024}“{03}It's a rematch!
+This time I'm the one who takes you down!”{10}{6f}{18}
+
+### s079 m007 @081db70+11c8
+{19}{12}Gabriel{13}“Damn... this wasn't supposed to happen...”{10}{6f}{18}
+
+### s079 m008 @081db70+11f4
+{19}{12}Neptune{13}{701024}“{03}You'll fight me...?
+I've grown even stronger...”{10}{6f}{18}
+
+### s079 m009 @081db70+1238
+{19}{12}Neptune{13}“...We still have more allies...
+Don't you forget it...”{10}{6f}{18}
+
+### s079 m010 @081db70+1278
+{19}{12}Filar Claw{13}{70103c}“{03}This is as far as you go.”{10}{6f}{18}
+
+### s079 m011 @081db70+12b0
+{19}{12}Filar Claw{13}“H-How... vexing...”{10}{6f}{18}
+
+### s079 m012 @081db70+12d4
+{19}{12}Dragon Heads{13}{70101a}“{03}You lot...
+I-I won't... forgive you...
+...I'll KILL you!!”{10}{6f}{18}
+
+### s079 m013 @081db70+1324
+{19}{12}Dragon Heads{13}“Ugh... why...
+Why?! Why?! Whyyy?!!!”{10}{6f}{18}
+
+### s079 m014 @081db70+136c
+{19}{12}Demon's Tail{13}{701036}“{03}...So you made it this far...
+But this is where it ends.{10}{01}{12}Demon's Tail{13}{70103c}{03}There's no road ahead for you! Here I come!!”{10}{6f}{18}
+
+### s079 m015 @081db70+13f8
+{19}{12}Demon's Tail{13}“Ooooh... Lord Greed...
+......Gree...d... my lo...”{10}{6f}{18}

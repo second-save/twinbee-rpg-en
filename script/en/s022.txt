@@ -1,0 +1,164 @@
+### s022 m000 @0182ee4+04c0
+{19}{6001}{6140}{6e}{1101=Pastel}{701613}“Oh, there's a guest book here.
+What do you want to do? Stay the night?”{10}{6f}{18}
+
+### s022 m001 @0182ee4+0504
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Save”
+{50ef}{6f}{18}
+
+### s022 m002 @0182ee4+053c
+{19}{12}Chirco Innkeeper{13}“Welcome!
+Staying the night? I'll give you a deal.
+100 yen a night!”{10}{6f}{18}
+
+### s022 m003 @0182ee4+0598
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Cash in”
+{50ef}{6f}{18}
+
+### s022 m004 @0182ee4+05d0
+{19}{12}Chirco Innkeeper{13}“Gah! ‘Not enough money’, you say?
+Then I can't put you up, can I...”{10}{6f}{18}
+
+### s022 m005 @0182ee4+0628
+{19}{12}Chirco Innkeeper{13}“Welcome! Hm...?
+Oh, staying the night? Oh, right.
+Let's call it 150 yen a night.”{10}{6f}{18}
+
+### s022 m006 @0182ee4+0690
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Cash in”
+{50ef}{6f}{18}
+
+### s022 m007 @0182ee4+06c8
+{19}{12}Chirco Innkeeper{13}“Gah! ‘Not enough money’, you say?
+Then I can't put you up, can I...”{10}{6f}{18}
+
+### s022 m008 @0182ee4+0720
+{19}{12}Chirco Innkeeper{13}“Welcome! Yes! Staying the night?
+Yes, yes! For a fine person like you,
+I'll make it just 80 yen a night!”{10}{6f}{18}
+
+### s022 m009 @0182ee4+0798
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Cash in”
+{50ef}{6f}{18}
+
+### s022 m010 @0182ee4+07d0
+{19}{12}Chirco Innkeeper{13}“Gah! ‘Not enough money’, you say?
+Then I can't put you up, can I...”{10}{6f}{18}
+
+### s022 m011 @0182ee4+0828
+{19}{12}Chirco Innkeeper{13}“Welcome!
+Staying the night? Heyyy, I'll do a deal.
+120 yen a night!”{10}{6f}{18}
+
+### s022 m012 @0182ee4+0888
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Cash in”
+{50ef}{6f}{18}
+
+### s022 m013 @0182ee4+08c0
+{19}{12}Chirco Innkeeper{13}“Gah! ‘Not enough money’, you say?
+Then I can't put you up, can I...”{10}{6f}{18}
+
+### s022 m014 @0182ee4+0918
+{19}{12}Chirco Innkeeper{13}“Welcome! Ooh, a naughty one, I see.
+So, staying the night? I'll give you a deal.
+100 yen a night!”{10}{6f}{18}
+
+### s022 m015 @0182ee4+0994
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Cash in”
+{50ef}{6f}{18}
+
+### s022 m016 @0182ee4+09cc
+{19}{12}Chirco Innkeeper{13}“Gah! ‘Not enough money’, you say?
+Then I can't put you up, can I...”{10}{6f}{18}
+
+### s022 m017 @0182ee4+0a24
+{19}{6001}{6140}{6e}{1101=Pastel}{701615}“Looks like we can save here too.
+What do you want to do?”{10}{6f}{18}
+
+### s022 m018 @0182ee4+0a60
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s022 m019 @0182ee4+0a8c
+{19}{12}Chirco Innkeeper{13}“Saving is totally free! Want to?”{10}{6f}{18}
+
+### s022 m020 @0182ee4+0abc
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s022 m021 @0182ee4+0ae8
+{19}{12}Chirco Innkeeper{13}“Gotcha. No saving, then.”{10}{6f}{18}
+
+### s022 m022 @0182ee4+0b1c
+{19}{12}Chirco Innkeeper{13}“Thank you kindly!”{10}{6f}{18}
+
+### s022 m023 @0182ee4+0b4c
+{19}{12}Chirco Innkeeper{13}“Saving's free, though. Want to?”{10}{6f}{18}
+
+### s022 m024 @0182ee4+0b7c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s022 m025 @0182ee4+0ba8
+{19}{12}Chirco Innkeeper{13}“Gotcha. No saving, then.”{10}{6f}{18}
+
+### s022 m026 @0182ee4+0bdc
+{19}{12}Chirco Innkeeper{13}“Thank you.”{10}{6f}{18}
+
+### s022 m027 @0182ee4+0c0c
+{19}{12}Chirco Innkeeper{13}“Saving is totally free! Would you like to?”{10}{6f}{18}
+
+### s022 m028 @0182ee4+0c40
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s022 m029 @0182ee4+0c6c
+{19}{12}Chirco Innkeeper{13}“Very well. No saving, then.”{10}{6f}{18}
+
+### s022 m030 @0182ee4+0ca4
+{19}{12}Chirco Innkeeper{13}“Thank you kindly!
+Do drop by again, and often!”{10}{6f}{18}
+
+### s022 m031 @0182ee4+0cf0
+{19}{12}Chirco Innkeeper{13}“Saving is totally free! Shall I do it for you?”{10}{6f}{18}
+
+### s022 m032 @0182ee4+0d28
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s022 m033 @0182ee4+0d54
+{19}{12}Chirco Innkeeper{13}“Very good. No saving, then, sir.”{10}{6f}{18}
+
+### s022 m034 @0182ee4+0d90
+{19}{12}Chirco Innkeeper{13}“Most humbly thank you kindly!”{10}{6f}{18}
+
+### s022 m035 @0182ee4+0dc4
+{19}{12}Chirco Innkeeper{13}“Saving is totally free! Want to?”{10}{6f}{18}
+
+### s022 m036 @0182ee4+0df4
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s022 m037 @0182ee4+0e20
+{19}{12}Chirco Innkeeper{13}“Gotcha. No saving, then.”{10}{6f}{18}
+
+### s022 m038 @0182ee4+0e54
+{19}{12}Chirco Innkeeper{13}“Thank you kindly!”{10}{6f}{18}

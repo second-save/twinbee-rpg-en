@@ -1,0 +1,473 @@
+### s114 m000 @0bdd3e0+14c8
+{19}{6014}{6140}{6e}{1114=Lapis}{701400}“Take care of my sidekick for me.
+I think he went toward the north cove.”{10}{6f}{18}
+
+### s114 m001 @0bdd3e0+1514
+{19}
+“......”{10}{18}
+
+### s114 m002 @0bdd3e0+1524
+{19}{12}Man{13}“This is a tiny island, you know.
+Next to Donburi Island, there's
+really nothing much here at all.”{10}{6f}{18}
+
+### s114 m003 @0bdd3e0+157c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Tch, what a boring place.”
+“I guess so.”
+“The Black Fog reached all the way here? Rough.”
+{50ef}{6f}{18}
+
+### s114 m004 @0bdd3e0+15ec
+{19}{12}Man{13}“Oh, say, have you met Lapis?
+Why not have him teach you to fish?
+He's still little, but he's got skill.”{10}{6f}{18}
+
+### s114 m005 @0bdd3e0+1664
+{19}{12}Man{13}“Oh, say, have you met Lapis?
+Why not have him teach you to fish?
+He's still little, but he's got skill.”{10}{6f}{18}
+
+### s114 m006 @0bdd3e0+16dc
+{19}{12}Man{13}“Oh! That's the face of someone
+who's been through a lot. Good work!”{10}{6f}{18}
+
+### s114 m007 @0bdd3e0+1718
+{19}
+“......”{10}{18}
+
+### s114 m008 @0bdd3e0+1728
+{19}{12}Young Man{13}“So you met Lapis.
+His old man's a sailor too, see.{10}{01}{12}Young Man{13}Same as at my house. It's lonely
+when your old man hardly ever
+comes home.”{10}{6f}{18}
+
+### s114 m009 @0bdd3e0+17b0
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Home, huh... I kinda want to go home.”
+“You're too old to be getting lonely.”
+“Lapis has it rough too, huh.”
+{50ef}{6f}{18}
+
+### s114 m010 @0bdd3e0+181c
+{19}{12}Young Man{13}“Lapis is doing great.
+He catches fish to make a living,
+and he really looks after his mom. Impressive.”{10}{6f}{18}
+
+### s114 m011 @0bdd3e0+1884
+{19}{12}Young Man{13}“Lapis is doing great.
+He catches fish to make a living,
+and he really looks after his mom. Impressive.”{10}{6f}{18}
+
+### s114 m012 @0bdd3e0+18ec
+{19}{12}Young Man{13}“Thanks, {1400=主人公}.”{10}{6f}{18}
+
+### s114 m013 @0bdd3e0+1908
+{19}
+“......”{10}{18}
+
+### s114 m014 @0bdd3e0+1918
+{19}{12}Young Woman{13}“Hmm...
+There was this weird creature...
+and I feel like I was inside it.”{10}{6f}{18}
+
+### s114 m015 @0bdd3e0+1974
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Maybe you really were...”
+“Are you still half asleep?”
+“Is that so.”
+{50ef}{6f}{18}
+
+### s114 m016 @0bdd3e0+19c8
+{19}{12}Young Woman{13}“The weird creature fell...
+...and then, when I came to,
+I was back to my old self...”{10}{6f}{18}
+
+### s114 m017 @0bdd3e0+1a28
+{19}{12}Young Woman{13}“The weird creature fell...
+...and then, when I came to,
+I was back to my old self...”{10}{6f}{18}
+
+### s114 m018 @0bdd3e0+1a88
+{19}{12}Young Woman{13}“See you, {1400=主人公}.”{10}{6f}{18}
+
+### s114 m019 @0bdd3e0+1aa4
+{19}{6003}{6140}{6203}{6e}{1103=Shiizu}{7013f3}“Uh... hey, what happened to Headband Boy?”{10}{01}{6008}{6140}{6204}{6e}{1108=TwinBee}{7013b8}“Light... still hasn't woken up, bee.
+Ever since this mess started,
+I've been teaming up with {1400=主人公}.”{10}{01}{6f}{18}
+
+### s114 m020 @0bdd3e0+1b58
+{19}{6003}{6140}{6200}{6e}{1103=Shiizu}{7013db}“{1400=主人公}, huh. Thanks for the help back there.
+You probably know me already, but
+I'm Shiizu.”{10}{01}{6004}{6140}{6201}{6e}{1104=Salute}{70141f}“I'm Salute. Nice to meet you...”{10}{01}{6f}{18}
+
+### s114 m021 @0bdd3e0+1bd4
+{19}{6000}{6140}{6200}{6e}{1100=主人公}{3000}“Nice to meet you.”
+“Salute, you're truly enchanting...”
+{506f}{6f}{18}
+
+### s114 m022 @0bdd3e0+1c18
+{19}{6003}{6140}{6200}{6e}{1103=Shiizu}{70140b}“Yeah. {1400=主人公}, huh...
+Looks like you can fly TwinBee a little.”{10}{6f}{18}
+
+### s114 m023 @0bdd3e0+1c58
+{19}{6004}{6140}{6200}{6e}{1104=Salute}{70140e}“Huh? Oh... why, thank you.”{10}{6f}{18}
+
+### s114 m024 @0bdd3e0+1c88
+{19}{6003}{6140}{6203}{6e}{1103=Shiizu}{7013f3}“Uh... hey, what happened to Headband Boy?”{10}{01}{6008}{6140}{6204}{6e}{1108=TwinBee}{7013b8}“Light... still hasn't woken up, bee.
+Ever since this mess started,
+I've been teaming up with {1400=主人公}.”{10}{01}{6f}{18}
+
+### s114 m025 @0bdd3e0+1d3c
+{19}{6003}{6140}{6203}{6e}{1103=Shiizu}{7013f3}“Uh... hey, what happened to Headband Boy?”{10}{01}{6008}{6140}{6204}{6e}{1108=TwinBee}{7013b8}“Light... still hasn't woken up, bee.
+Ever since this mess started,
+I've been teaming up with {1400=主人公}.”{10}{01}{6f}{18}
+
+### s114 m026 @0bdd3e0+1df0
+{19}{6003}{6140}{6200}{6e}{1103=Shiizu}{7013db}“{1400=主人公}, huh. Thanks for the help back there.
+You probably know me already, but
+I'm Shiizu.”{10}{01}{6004}{6140}{6201}{6e}{1104=Salute}{70141f}“I'm Salute. Nice to meet you...”{10}{01}{6f}{18}
+
+### s114 m027 @0bdd3e0+1e6c
+{19}{6000}{6140}{6200}{6e}{1100=主人公}{3000}“Nice to meet you.”
+“Salute, you're truly enchanting...”
+{506f}{6f}{18}
+
+### s114 m028 @0bdd3e0+1eb0
+{19}{6003}{6140}{6200}{6e}{1103=Shiizu}{70140b}“Yeah. {1400=主人公}, huh...
+Looks like you can fly TwinBee a little.”{10}{6f}{18}
+
+### s114 m029 @0bdd3e0+1ef0
+{19}{6004}{6140}{6200}{6e}{1104=Salute}{70140e}“Huh? Oh... why, thank you.”{10}{6f}{18}
+
+### s114 m030 @0bdd3e0+1f20
+{19}{6003}{6140}{6203}{6e}{1103=Shiizu}{7013f3}“Uh... hey, what happened to Headband Boy?”{10}{01}{6008}{6140}{6204}{6e}{1108=TwinBee}{7013b8}“Light... still hasn't woken up, bee.
+Ever since this mess started,
+I've been teaming up with {1400=主人公}.”{10}{01}{6f}{18}
+
+### s114 m031 @0bdd3e0+1fd4
+{19}{6014}{6140}{6e}{1114=Lapis}{7013ed}“Oh! You came.
+All right, I'll teach you how to fish now.”{10}{6f}{18}
+
+### s114 m032 @0bdd3e0+2020
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Go fishing”
+“Hear the rules (a bit long)”
+“Don't fish”
+{50e3}{6f}{18}
+
+### s114 m033 @0bdd3e0+2068
+{19}{12}How to Play{13}“First, from the command menu, choose
+one item each from “{2302}Select Lure{2300}”
+and “{2302}Select Rod{2300}”.{10}{01}{12}How to Play{13}While the seabed map is shown,
+press the {0202} button to open the menu.{10}{01}{12}How to Play{13}After choosing, press “{2302}START{2300}” or the
+{0201} button to return to the seabed map.{10}{01}{12}How to Play{13}With the seabed map shown, hold {0200} to
+cast the lure. Watch the “{2302}POWER{2300}” gauge
+and release {0200} at the right moment.{10}{01}{12}How to Play{13}The more power you have,
+the farther the lure will fly.{10}{01}{12}How to Play{13}Once it lands, use {0200} to work the reel.
+Each lure moves and performs differently,
+so try out all kinds.{10}{01}{12}How to Play{13}When a fish bites, “{2302}HIT!{2300}” is shown.
+Once “{2302}HIT!{2300}” appears, reel in with {0200}
+and pull the lure all the way to shore.{10}{01}{12}How to Play{13}Reach the shore and the fish is caught!
+(“{2302}GET!{2300}” is shown, along with
+the fish you caught.){10}{01}{12}How to Play{13}After a HIT, mind the {2302}TENSION{2300} gauge.
+Too low, and your target gets away;
+too high, and it steals your lure.{10}{01}{12}How to Play{13}{2302}TENSION{2300} rises as you reel in with {0200}
+and drops when you press Left.{10}{01}{12}How to Play{13}The bigger the power gauge that rises
+as you reel, the more the target tires,
+and the faster your lure moves.{10}{01}{12}How to Play{13}Fishing ends when you run out of
+lures, or when you choose “{2302}EXIT{2300}”
+from the command menu.”{10}{6f}{18}
+
+### s114 m034 @0bdd3e0+25b4
+{19}
+“......”{10}{18}
+
+### s114 m035 @0bdd3e0+25c4
+{19}{12}Man{13}“Ever heard of Black TwinBee?
+They say it lives right here on Renge Island.
+Oh, but that's our little s-e-c-r-e-t.”{10}{6f}{18}
+
+### s114 m036 @0bdd3e0+262c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“I already know.”
+“Okay.”
+“If it's a secret, you shouldn't blab it!”
+{50ef}{6f}{18}
+
+### s114 m037 @0bdd3e0+2688
+{19}{12}Man{13}“Aw, I blabbed again.
+Boy, do I have a big mouth.
+Now, who haven't I told yet...?”{10}{6f}{18}
+
+### s114 m038 @0bdd3e0+26ec
+{19}{12}Man{13}“Got any secret info for me?”{10}{6f}{18}
+
+### s114 m039 @0bdd3e0+2710
+{19}{12}Man{13}“See ya.”{10}{6f}{18}
+
+### s114 m040 @0bdd3e0+2724
+{19}
+“......”{10}{18}
+
+### s114 m041 @0bdd3e0+2734
+{19}{12}Man{13}“Phew, what on earth happened...?”{10}{6f}{18}
+
+### s114 m042 @0bdd3e0+2760
+{19}{12}Man{13}“...Still, looks like everyone's safe.
+Good, good.”{10}{6f}{18}
+
+### s114 m043 @0bdd3e0+27a0
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Well, TwinBee did a great job.”
+“Mister, are you all right?”
+“You've still got mud on your face, boss.”
+{50ef}{6f}{18}
+
+### s114 m044 @0bdd3e0+2810
+{19}{12}Man{13}“Oh, huh, look at me.
+I'm a total mess.”{10}{6f}{18}
+
+### s114 m045 @0bdd3e0+284c
+{19}{12}Man{13}“I must've been lying on the ground.
+I'm covered in mud.”{10}{6f}{18}
+
+### s114 m046 @0bdd3e0+2888
+{19}{12}Man{13}“Hey, nice work out there.
+Thanks for everything this time.”{10}{6f}{18}
+
+### s114 m047 @0bdd3e0+28bc
+{19}{12}Renge Tackle & Goods{13}“Naughty types, serious types...
+no thank you!
+But contrary types are totally OK!!”{10}{6f}{18}
+
+### s114 m048 @0bdd3e0+2928
+{19}{12}Renren Accessories{13}“Be contrary, and good
+things might happen~”{10}{6f}{18}
+
+### s114 m049 @0bdd3e0+2964
+{19}{12}PIT INN Renge{13}“Contrary customers are lovely♥”{10}{6f}{18}
+
+### s114 m050 @0bdd3e0+29a0
+{19}{6014}{6140}{6200}{6e}{1114=Lapis}{7013c2}“Before I went out fishing,
+the village wasn't like this.
+Everyone was fine, same as always.{10}{01}{1114=Lapis}{6203}{701417}{6304}Even my mom was fine...”{10}{6f}{18}
+
+### s114 m051 @0bdd3e0+2a4c
+{19}{6014}{6140}{6203}{6e}{1114=Lapis}{7013c9}“......
+But when I got back with my fish,
+everyone in the village was collapsed...”{10}{6f}{18}
+
+### s114 m052 @0bdd3e0+2aa8
+{19}{6014}{6140}{6203}{6e}{1114=Lapis}{701419}“And then Shiizu and his sister
+came back...”{10}{6f}{18}
+
+### s114 m053 @0bdd3e0+2ae8
+{19}{6014}{6140}{6203}{6e}{1114=Lapis}{7013de}“They said, ‘Looks like some weirdo has
+snuck onto the island. We'll find him
+and smash him to bits'...”{10}{6f}{18}
+
+### s114 m054 @0bdd3e0+2b58
+{19}{6008}{6140}{6200}{6e}{1108=TwinBee}{7013cf}“So Shiizu and Salute... made it
+back to Renge Island after all, bee.{10}{01}{1108=TwinBee}{7013e7}But how did they get past
+Donburi Island's barrier...?”{10}{6f}{18}
+
+### s114 m055 @0bdd3e0+2bdc
+{19}{6014}{6140}{6203}{6e}{1114=Lapis}{7013b3}“...So I promised Shiizu...
+that I'd... protect the village...
+...I was... all alone, but...”{10}{6f}{18}
+
+### s114 m056 @0bdd3e0+2c44
+{19}{6014}{6140}{6203}{6e}{1114=Lapis}{7013d3}“......But I did it...
+...I kept it... safe... see...”{10}{6f}{18}
+
+### s114 m057 @0bdd3e0+2c88
+{19}{6014}{6140}{6203}{6401}{6e}{1114=Lapis}{7013b0}“Ugh... uwah......
+I was so scared... *sob*... *sob*...
+Waaaaaaah!”{10}{6f}{18}
+
+### s114 m058 @0bdd3e0+2ce0
+{19}{6008}{6140}{6201}{6e}{1108=TwinBee}{7013e1}“...It's okay, bee.
+We're here now, so you're not alone anymore.”{10}{6f}{18}
+
+### s114 m059 @0bdd3e0+2d2c
+{19}{6014}{6140}{6203}{6401}{6e}{1114=Lapis}{7013c6}“...*sob*... *sniff*... ugh...
+I'm so pathetic... me...{10}{01}{1114=Lapis}{6203}{7013b7}{6304}*sniff*......
+*sniff*......
+Okay... I'm... I'm fine now...”{10}{01}{6f}{18}
+
+### s114 m060 @0bdd3e0+2db0
+{19}{6014}{6140}{6200}{6e}{1114=Lapis}{7013b5}“...See, when it comes to fishing,
+I'm the best on this whole island...
+Even Shiizu is my sidekick, you know...{10}{01}{1114=Lapis}{7013dd}So... about what just happened...
+If you see Shiizu, don't you
+ever tell him, okay...?{10}{01}{1114=Lapis}{6202}{7013f0}And then... I know, next time
+I'll teach you how to go {2302}fishing{2300}.”{10}{01}{6f}{18}
+
+### s114 m061 @0bdd3e0+2ebc
+{19}{6008}{6140}{6203}{6e}{1108=TwinBee}{701426}“We won't tell, bee. Right, {1400=主人公}?”{10}{6f}{18}
+
+### s114 m062 @0bdd3e0+2ee8
+{19}{6000}{6140}{6202}{6e}{1100=主人公}{3000}“I'll never tell a soul.”
+“Hmm...”
+“Nah, I'm telling.”
+{50ef}{6f}{18}
+
+### s114 m063 @0bdd3e0+2f34
+{19}{6014}{6140}{6202}{6e}{1114=Lapis}{7013fc}“Phew... It's a promise, man to man.”{10}{6f}{18}
+
+### s114 m064 @0bdd3e0+2f6c
+{19}{6014}{6140}{6203}{6e}{1114=Lapis}{701425}“Please, I'm begging you...”{10}{6f}{18}
+
+### s114 m065 @0bdd3e0+2f90
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{7013c8}“Don't worry, Lapis, it's fine, bee.
+Honestly, {1400=主人公} can be
+such a meanie...”{10}{6f}{18}
+
+### s114 m066 @0bdd3e0+2fe8
+{19}{6008}{6140}{6205}{6e}{1108=TwinBee}{701421}“{1400=主人公}...”{10}{6f}{18}
+
+### s114 m067 @0bdd3e0+3004
+{19}{6014}{6140}{6201}{6e}{1114=Lapis}{7013e0}“Tch! What the heck!
+You're no kind of man at all...
+Forget it, I'm not asking you!”{10}{6f}{18}
+
+### s114 m068 @0bdd3e0+3064
+{19}{6008}{6140}{6200}{6e}{1108=TwinBee}{701432}“Lapis!”{10}{6f}{18}
+
+### s114 m069 @0bdd3e0+307c
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{701424}“{1400=主人公}!
+Let's go find Lapis, bee!”{10}{6f}{18}
+
+### s114 m070 @0bdd3e0+30a4
+{19}{6014}{6140}{6201}{6401}{6e}{1114=Lapis}{7013af}“*yawn*... I'm getting a little sleepy.
+Sorry... just for a bit... take...
+my place... for...”{10}{6f}{18}
+
+### s114 m071 @0bdd3e0+3100
+{19}{6008}{6140}{6200}{6e}{1108=TwinBee}{701403}“Lapis was fighting all alone this whole time.”{10}{6f}{18}
+
+### s114 m072 @0bdd3e0+3138
+{19}{6014}{6140}{6203}{6401}{6e}{1114=Lapis}{7013f8}“...Mmm...”{10}{6f}{18}
+
+### s114 m073 @0bdd3e0+315c
+{19}{6008}{6140}{6201}{6e}{1108=TwinBee}{701407}“It's nothing, bee. Sleep a little more.”{10}{01}{6014}{6140}{6200}{6401}{6e}{1114=Lapis}{701430}“Okay...”{10}{01}{6f}{18}
+
+### s114 m074 @0bdd3e0+31b0
+{19}{6014}{6140}{6200}{6e}{1114=Lapis}{701412}“Ah! Was I asleep for a long time?”{10}{6f}{18}
+
+### s114 m075 @0bdd3e0+31ec
+{19}{6008}{6140}{6200}{6e}{1108=TwinBee}{70142f}“Just a little while, bee.”{10}{6f}{18}
+
+### s114 m076 @0bdd3e0+320c
+{19}{6014}{6140}{6200}{6e}{1114=Lapis}{7013b2}“I see. Oh, right... I've got a favor to ask.
+I'll keep watch over the village, so
+could you go back up Shiizu and Salute?{10}{01}{1114=Lapis}{7013d9}If anything happened to my sidekick,
+that'd be bad news.
+Please. I think they're at the north cove.”{10}{6f}{18}
+
+### s114 m077 @0bdd3e0+32f8
+{19}{6014}{6140}{6202}{6e}{1114=Lapis}{7013c7}“Shiizu! I... I kept my promise!
+Everyone in the village is back to normal.”{10}{6f}{18}
+
+### s114 m078 @0bdd3e0+3358
+{19}{6003}{6140}{6205}{6e}{1103=Shiizu}{701414}“Yeah. Pretty amazing, kid.”{10}{6f}{18}
+
+### s114 m079 @0bdd3e0+338c
+{19}{6014}{6140}{6202}{6e}{1114=Lapis}{7013c1}“Oh yeah! {1400=主人公}!
+I promised, right? I'll teach you to fish!
+I'll be waiting at the fishing spot. Later!”{10}{6f}{18}
+
+### s114 m080 @0bdd3e0+3404
+{19}{6014}{6140}{6200}{6e}{1114=Lapis}{7013fa}“Shiizu! Everyone in the village
+is back to normal!”{10}{6f}{18}
+
+### s114 m081 @0bdd3e0+3440
+{19}{6003}{6140}{6205}{6e}{1103=Shiizu}{701410}“Glad to hear it...
+You're not hurt, are you, Lapis?”{10}{6f}{18}
+
+### s114 m082 @0bdd3e0+3478
+{19}{6014}{6140}{6202}{6e}{1114=Lapis}{70141d}“Yep! I'm totally fiiine!”{10}{6f}{18}
+
+### s114 m083 @0bdd3e0+34ac
+{19}{6014}{6140}{6200}{6e}{1114=Lapis}“......{10}{01}{1114=Lapis}{70141c}...Thanks for saving me!”{10}{6f}{18}
+
+### s114 m084 @0bdd3e0+34e8
+{19}{6004}{6140}{6200}{6e}{1104=Salute}{701401}“Sorry for dragging you out
+to a place like this so suddenly.{10}{01}{1104=Salute}{7013cb}Shiizu may not look it, but he's a worrier.
+So I snuck off without
+telling him... you see.{10}{01}{1104=Salute}{6201}{7013bd}I can't stand breaking a promise.
+So this is a date, sort of.
+Hee hee...”{10}{01}{6f}{18}
+
+### s114 m085 @0bdd3e0+35ec
+{19}{6000}{6140}{6200}{6e}{1100=主人公}{3000}“I see. Got it.”
+“Salute, I knew how you felt all along...”
+“...I'm sleepy... I want to go home.”
+{50ef}{6f}{18}
+
+### s114 m086 @0bdd3e0+3660
+{19}{6004}{6140}{6201}{6e}{1104=Salute}{701405}“Ah, {1400=主人公}!
+Look! They're about to come.”{10}{6f}{18}
+
+### s114 m087 @0bdd3e0+3698
+{19}{6004}{6140}{6201}{6e}{1104=Salute}{7013bb}“...This is what I wanted to show you.
+Aren't they pretty? Glowing dolphins...
+They only live in the waters around here.”{10}{6f}{18}
+
+### s114 m088 @0bdd3e0+3708
+{19}{6004}{6140}{6204}{6e}{1104=Salute}{7013df}“Oh my? How rare...
+{1400=主人公}, I think the glowing
+dolphins have taken a liking to you.”{10}{6f}{18}
+
+### s114 m089 @0bdd3e0+3760
+{19}
+“Got the ‘Fero Medicine’.”{10}{18}
+
+### s114 m090 @0bdd3e0+3788
+{19}{6004}{6140}{6200}{6e}{1104=Salute}{7013d2}“Well, shall we get going?
+If we're too late, Shiizu will worry.{10}{01}{1104=Salute}{6201}{70140f}Still, I'm glad we got to see them together.”{10}{6f}{18}
+
+### s114 m091 @0bdd3e0+3804
+{19}{6004}{6140}{6202}{6e}{1104=Salute}{7013d6}“Say, TwinBee, this ‘mess’...
+Has it gotten really bad over
+on Donburi Island?”{10}{6f}{18}
+
+### s114 m092 @0bdd3e0+3868
+{19}{6008}{6140}{6200}{6e}{1108=TwinBee}{7013d5}“When you two met us before, Salute,
+didn't you see some of it from the sky, bee?”{10}{6f}{18}
+
+### s114 m093 @0bdd3e0+38c4
+{19}{6003}{6140}{6200}{6e}{1103=Shiizu}{7013e6}“A weird fog rolled in, and next thing
+we knew, a barrier went up in the sky...”{10}{01}{6004}{6140}{6200}{6e}{1104=Salute}{7013f7}“I had a bad feeling, so I was in a
+hurry to get back to Renge Island.{10}{01}{1104=Salute}{7013cc}So... I'm sorry. We don't really
+know what's going on on Donburi Island.
+Could you tell us?”{10}{01}{6f}{18}
+
+### s114 m094 @0bdd3e0+39bc
+{19}{6008}{6140}{6200}{6e}{1108=TwinBee}{7013da}“Donburi Island... the whole island
+is like Renge Island here, bee.{10}{01}{1108=TwinBee}{7013be}Weird creeps are swarming all over.
+We've beaten a lot of them, so a few
+towns and villages have calmed down, but...”{10}{6f}{18}
+
+### s114 m095 @0bdd3e0+3a84
+{19}{6004}{6140}{6202}{6e}{1104=Salute}{701428}“...Shiizu.”{10}{6f}{18}
+
+### s114 m096 @0bdd3e0+3aa0
+{19}{6003}{6140}{6203}{6e}{1103=Shiizu}{7013b9}“I know what you're gonna say, Sis.
+It's fine by me.
+I owe them one after that last fight.”{10}{6f}{18}
+
+### s114 m097 @0bdd3e0+3b20
+{19}{6004}{6140}{6200}{6e}{1104=Salute}{7013ee}“TwinBee.
+We'll... fight by your side
+for a while.”{10}{6f}{18}
+
+### s114 m098 @0bdd3e0+3b64
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{70142a}“R-Really, bee?”{10}{6f}{18}
+
+### s114 m099 @0bdd3e0+3b88
+{19}{6004}{6140}{6201}{6e}{1104=Salute}{70140c}“Yes.
+Now, let's hurry to Donburi Island.”{10}{01}{6003}{6140}{6201}{6e}{1103=Shiizu}{7013e4}“We'll show you how we got
+out through Donburi Island's
+emergency barrier.”{10}{01}{6f}{18}
+
+### s114 m100 @0bdd3e0+3c1c
+{19}“You can't fish without a rod.”{10}{18}
+
+### s114 m101 @0bdd3e0+3c40
+{19}“You can't fish without a lure.”{10}{18}

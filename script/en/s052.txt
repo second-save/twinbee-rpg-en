@@ -1,0 +1,175 @@
+### s052 m000 @03afc40+088c
+{19}
+“{143c=?}...”{10}{18}
+
+### s052 m001 @03afc40+089c
+{19}{12}Man{13}“That Black Fog just went *poof* out of
+nowhere, and while I was going ‘Huh, what?’
+I blacked out and went down flat. Bam!”{10}{6f}{18}
+
+### s052 m002 @03afc40+091c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“That fog must be more than it seems.”
+“Bad karma, maybe... Never mind.”
+“Are you all right now?”
+{50ef}{6f}{18}
+
+### s052 m003 @03afc40+0990
+{19}{12}Man{13}“That fog was so creepy...
+Gave me the shivers.”{10}{6f}{18}
+
+### s052 m004 @03afc40+09d0
+{19}{12}Man{13}“That fog was so creepy...
+Gave me the shivers.”{10}{6f}{18}
+
+### s052 m005 @03afc40+0a10
+{19}{12}Man{13}“I hear some towns are still in trouble?
+I know it's tough, but keep at it.
+Everybody's counting on TwinBee and co.”{10}{6f}{18}
+
+### s052 m006 @03afc40+0a88
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Oh, st-stop it...”
+“Yes!”
+“Want to fight with us, mister?”
+{50ef}{6f}{18}
+
+### s052 m007 @03afc40+0ad4
+{19}{12}Man{13}“Well, keep at it!”{10}{6f}{18}
+
+### s052 m008 @03afc40+0af8
+{19}{12}Man{13}“Keep at it!”{10}{6f}{18}
+
+### s052 m009 @03afc40+0b18
+{19}{12}Man{13}“Oh! That's the face of someone who's
+been through a lot. Good work!”{10}{6f}{18}
+
+### s052 m010 @03afc40+0b54
+{19}
+“{143c=?}...”{10}{18}
+
+### s052 m011 @03afc40+0b64
+{19}{12}Man{13}“Hey there, youngster!
+As long as a person's alive,
+everything that happens means something.{10}{01}{12}Man{13}Beating up bad guys isn't the only experience.
+Talking with people, even just walking around,
+has real meaning in life.{10}{01}{12}Man{13}That's what I think... Don't you agree?”{10}{6f}{18}
+
+### s052 m012 @03afc40+0c70
+{19}{12}Man{13}“Just like I told you, right?”{10}{6f}{18}
+
+### s052 m013 @03afc40+0c90
+{19}{12}Man{13}“Good things don't last forever, you know.
+Well, here, have a drink of this.”{10}{01}
+“Got ‘Orange Juice’.”{10}{01}{6f}{18}
+
+### s052 m014 @03afc40+0cfc
+{19}{12}Man{13}“Good things don't last forever, you know.”{10}{6f}{18}
+
+### s052 m015 @03afc40+0d2c
+{19}{12}Man{13}“Good things don't last forever, you know.”{10}{6f}{18}
+
+### s052 m016 @03afc40+0d5c
+{19}{12}Man{13}“Well, let's take it easy.”{10}{6f}{18}
+
+### s052 m017 @03afc40+0d80
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Yeah.”
+“Oh, okay.”
+“I wish I could level up...”
+{50ef}{6f}{18}
+
+### s052 m018 @03afc40+0dcc
+{19}{12}Man{13}“Lovely weather...”{10}{6f}{18}
+
+### s052 m019 @03afc40+0dec
+{19}{12}Man{13}“Lovely weather...”{10}{6f}{18}
+
+### s052 m020 @03afc40+0e0c
+{19}{12}Man{13}“Hard work is never wasted, see.
+Why, you look a good two sizes bigger
+than when you first came here.”{10}{6f}{18}
+
+### s052 m021 @03afc40+0e84
+{19}{12}Happy & Lucky{13}“For Accessories, come to our shop!
+Peace of mind for every customer.”{10}{6f}{18}
+
+### s052 m022 @03afc40+0ec8
+{19}{12}Café Fantasian{13}“Enjoy delicious coffee and cookies ♥
+A lovely café with a view of the sea”{10}{6f}{18}
+
+### s052 m023 @03afc40+0f24
+{19}
+“{143c=?}...”{10}{18}
+
+### s052 m024 @03afc40+0f34
+{19}{12}Young Woman{13}“Do you know a shop called Fantasian?”{10}{6f}{18}
+
+### s052 m025 @03afc40+0f60
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Why, of course.”
+“Madoka's shop?”
+“Uhh, where was it again?”
+{50ef}{6f}{18}
+
+### s052 m026 @03afc40+0fb0
+{19}{12}Young Woman{13}“That place...
+Madoka's cute, and the coffee is
+sooo good... but, well, you know.”{10}{6f}{18}
+
+### s052 m027 @03afc40+1014
+{19}{12}Young Woman{13}“If you want coffee, it's got to be
+‘Fantasian’, right? As for the cookies...
+maybe I'll eat those at home...”{10}{6f}{18}
+
+### s052 m028 @03afc40+1078
+{19}{12}Young Woman{13}“See you, {1400=主人公}.”{10}{6f}{18}
+
+### s052 m029 @03afc40+1094
+{19}
+“{143c=?}...”{10}{18}
+
+### s052 m030 @03afc40+10a4
+{19}{12}Young Man{13}“I just don't get it...
+Madoka from Fantasian came through
+the Black Fog just fine, right?”{10}{6f}{18}
+
+### s052 m031 @03afc40+1100
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“That's right.”
+“Can you really call that ‘fine’?”
+“Yeah, probably.”
+{50ef}{6f}{18}
+
+### s052 m032 @03afc40+1150
+{19}{12}Young Man{13}“Looks like the kids were fine,
+but it got me good...
+What's the difference, I wonder?”{10}{6f}{18}
+
+### s052 m033 @03afc40+11bc
+{19}{12}Young Man{13}“I don't think Madoka's young enough
+to be called a ‘kid’, though...
+I just don't get it.”{10}{6f}{18}
+
+### s052 m034 @03afc40+1224
+{19}{12}Young Man{13}“Thanks, {1400=主人公}.”{10}{6f}{18}
+
+### s052 m035 @03afc40+1240
+{19}{6007}{6140}{6206}{6e}{1107=Madoka}{701187}“Let's gooo!”{10}{6f}{18}
+
+### s052 m036 @03afc40+1264
+{19}{6007}{6140}{6209}{6e}{1107=Madoka}{701186}“Owww....{10}{01}{1107=Madoka}{701138}!! Oh no...
+My special powered suit
+is busted...”{10}{01}{6008}{6140}{6e}{1108=TwinBee}{70113e}“Madoka...
+This was too much for you after all, bee.”{10}{01}{6f}{18}
+
+### s052 m037 @03afc40+1304
+{19}{6007}{6140}{6202}{6e}{1107=Madoka}{701190}“That's weird...?{10}{01}{1107=Madoka}{70113d}I was sure this special powered suit
+would do the trick...
+I really was...”{10}{6f}{18}
+
+### s052 m038 @03afc40+1378
+{19}{6007}{6140}{6207}{6e}{1107=Madoka}{70118f}“Ah! W-wait a sec.{10}{01}{1107=Madoka}{6202}{701161}Sorry to ask at a time like this...
+but I have a favor to ask.{10}{01}{1107=Madoka}{70112a}See, I'm looking for some things...
+If you find them, please bring them to me.{10}{01}{1107=Madoka}{701108}Okay, so...
+‘{2302}Catnip{2300}’, ‘{2302}Kusaya{2300}’, and...
+‘{2302}Tonburi{2300}’, ‘{2302}Shoelaces{2300}’ and ‘{2302}Nameko{2300}’!{10}{01}{1107=Madoka}{701152}Those five things.
+If you find any of them, pretty please! ♥”{10}{01}{6f}{18}
+
+### s052 m039 @03afc40+14d8
+{19}{6005}{6140}{6e}{1105=Morte}{701180}“...We'll wait around here...”{10}{6f}{18}

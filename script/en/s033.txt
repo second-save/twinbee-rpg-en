@@ -1,0 +1,26 @@
+### s033 m000 @02caf28+0118
+{19}
+“?...”{10}{18}
+
+### s033 m001 @02caf28+0128
+{19}{12}Man{13}“Phew... I'm all right now.
+Are you okay?”{10}{6f}{18}
+
+### s033 m002 @02caf28+0168
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“As you can see, fit as a fiddle!”
+“So the fog knocked you out, mister?”
+“I'm making sure everyone is safe.”
+{50ef}{6f}{18}
+
+### s033 m003 @02caf28+01f0
+{19}{12}Man{13}“I was in my room, and suddenly the Black Fog
+came pouring in... Unless you're in a shelter,
+there's no escaping that stuff.”{10}{6f}{18}
+
+### s033 m004 @02caf28+0264
+{19}{12}Man{13}“I was in my room, and suddenly the Black Fog
+came pouring in... Unless you're in a shelter,
+there's no escaping that stuff.”{10}{6f}{18}
+
+### s033 m005 @02caf28+02d8
+{19}{12}Man{13}“Yep. See you around.”{10}{6f}{18}

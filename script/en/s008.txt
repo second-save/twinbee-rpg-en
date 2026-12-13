@@ -1,0 +1,42 @@
+### s008 m000 @00a4090+01c4
+{19}
+“?...”{10}{18}
+
+### s008 m001 @00a4090+01d4
+{19}{12}Woman{13}“Say, are you carrying any Fruit?”{10}{6f}{18}
+
+### s008 m002 @00a4090+01f4
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“You're not getting any.”
+“I have some.”
+“What are you talking about?”
+{50ef}{6f}{18}
+
+### s008 m003 @00a4090+0240
+{19}{12}Woman{13}“If you've got some, good. Hang on to it.
+Selling it's fine too, but now and then
+someone comes along who wants Fruit.”{10}{6f}{18}
+
+### s008 m004 @00a4090+02b0
+{19}{12}Woman{13}“Fruit makes juice, and it sells for
+money too, so you can't go wrong
+carrying some around.”{10}{6f}{18}
+
+### s008 m005 @00a4090+0310
+{19}{12}Woman{13}“Thank you so much for everything.”{10}{6f}{18}
+
+### s008 m006 @00a4090+0338
+{19}
+“?...”{10}{18}
+
+### s008 m007 @00a4090+0348
+{19}{12}Man{13}“Ah, that bridge over there leads to a
+place called City Island. But, y'know, I bet
+that fog still has it blocked off.”{10}{6f}{18}
+
+### s008 m008 @00a4090+03d8
+{19}{12}Man{13}“Ah, the bridge past there leads
+to a place called City Island.”{10}{6f}{18}
+
+### s008 m009 @00a4090+0424
+{19}{12}Man{13}“Oh! You've got the face of someone
+who's been through a lot. Good work!”{10}{6f}{18}

@@ -1,0 +1,53 @@
+### s059 m000 @05cd5f0+061c
+{19}{12}Receptionist{13}{7011cb}“Welcome to the Bigaro Hall Dance Contest!
+Will you be competing today?”{10}{6f}{18}
+
+### s059 m001 @05cd5f0+0670
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“No, I just came to watch.”
+“I'll compete.”
+“Sorry, I'm leaving.”
+{50e3}{6f}{18}
+
+### s059 m002 @05cd5f0+06c8
+{19}{12}Receptionist{13}{7011df}“In that case, please head to the
+audience seating.”{10}{6f}{18}
+
+### s059 m003 @05cd5f0+0700
+{19}{12}Receptionist{13}{7011d8}“Very well. Then please head to the
+waiting room.”{10}{6f}{18}
+
+### s059 m004 @05cd5f0+0740
+{19}{12}Receptionist{13}{7011e1}“All right, please come again.”{10}{6f}{18}
+
+### s059 m005 @05cd5f0+0770
+{19}{12}Receptionist{13}“Please come again.”{10}{6f}{18}
+
+### s059 m006 @05cd5f0+0798
+{19}{12}Receptionist{13}“Too bad.{10}{01}{12}Receptionist{13}Quickly press Left or Right twice to Spin.
+Combine a Spin with a pose and your
+score doubles!”{10}{01}{12}Receptionist{13}“Please come again.”{10}{01}{6f}{18}
+
+### s059 m007 @05cd5f0+084c
+{19}{12}Receptionist{13}“Congratulations on your victory!
+Your prize is ‘DHA Gold’.”{10}{01}{70050a}
+“Received ‘DHA Gold’.”{10}{01}{12}Receptionist{13}“Please come again.”{10}{01}{6f}{18}
+
+### s059 m008 @05cd5f0+08e4
+{19}{12}Receptionist{13}“Too bad.{10}{01}{12}Receptionist{13}Repeating the same pose won't get
+you a high score.”{10}{01}{70050a}
+“Received ‘Orange Juice’ as a prize.”{10}{01}{12}Receptionist{13}“Please come again.”{10}{01}{6f}{18}
+
+### s059 m009 @05cd5f0+0990
+{19}{12}Receptionist{13}“Too bad.{10}{01}{12}Receptionist{13}Pose in a certain order, like left hand,
+right hand, both hands, for bonus points.”{10}{01}{70050a}
+“Received ‘Refresh Drink’ as a prize.”{10}{01}{12}Receptionist{13}“Please come again.”{10}{01}{6f}{18}
+
+### s059 m010 @05cd5f0+0a64
+{19}{12}Receptionist{13}“Too bad.{10}{01}{12}Receptionist{13}Quickly press Down, then Up + both hands,
+for a high-scoring back flip.”{10}{01}{70050a}
+“Received ‘Wonder Drop’ as a prize.”{10}{01}{12}Receptionist{13}“Please come again.”{10}{01}{6f}{18}
+
+### s059 m011 @05cd5f0+0b18
+{19}{12}Receptionist{13}“Too bad.{10}{01}{12}Receptionist{13}Getting this far means you were close.
+Let's do our best next time.”{10}{01}{70050a}
+“Received ‘Fruit Drops’ as a prize.”{10}{01}{12}Receptionist{13}“Please come again.”{10}{01}{6f}{18}

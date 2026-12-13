@@ -1,0 +1,24 @@
+### s038 m000 @02e5760+0114
+{19}
+“?...”{10}{18}
+
+### s038 m001 @02e5760+0124
+{19}{12}Man{13}“Need something out here?”{10}{6f}{18}
+
+### s038 m002 @02e5760+014c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Hoping to find something good lying around.”
+“No, nothing really...”
+“Were you okay, mister?”
+{50ef}{6f}{18}
+
+### s038 m003 @02e5760+01b4
+{19}{12}Man{13}“Out at this end of the village, hardly
+anyone comes by... Even when I collapsed,
+nobody came. It's a bit lonely.”{10}{6f}{18}
+
+### s038 m004 @02e5760+0224
+{19}{12}Man{13}“So lonely...
+Guess I'm getting old.”{10}{6f}{18}
+
+### s038 m005 @02e5760+0258
+{19}{12}Man{13}“I'm grateful to you.”{10}{6f}{18}

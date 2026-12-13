@@ -1,0 +1,21 @@
+### s092 m000 @0995a3c+0214
+{19}{6009}{6140}{6203}{6e}{1109=WinBee}{701160}“......Uhhn...{10}{01}{1109=WinBee}{6204}{70111c}Ah!!
+P... Pastel... where's Pastel?
+Have you seen Pastel, bee?{10}{01}{1109=WinBee}{701150}Pastel and I split up
+at Dessert Junior High, bee.{10}{01}{1109=WinBee}{70113a}We split up so we could each help
+get everyone to safety, but...{10}{01}{1109=WinBee}{7010f7}Then that fog got really bad,
+and all my instruments just conked out,
+and so... well, here I am, bee..{10}{01}{1109=WinBee}{70114f}I'm so sorry, bee. Really sorry, bee!”{10}{6f}{18}
+
+### s092 m001 @0995a3c+039c
+{19}{6009}{6140}{6205}{6e}{1109=WinBee}{701101}“I'm heading back to the Lab for now, bee.
+I seem to be a bit broken,
+so I'll get the Doctor to fix me, bee!”{10}{6f}{18}
+
+### s092 m002 @0995a3c+0410
+{19}{12}Puppeton{13}{701018}“{03}YOU... PEOPLE... WHY...
+...ARE YOU... AWAKE...
+...?”{10}{6f}{18}
+
+### s092 m003 @0995a3c+0468
+{19}{12}Puppeton{13}“{03}...I DO NOT... UNDERSTAND... WHY...?”{10}{6f}{18}

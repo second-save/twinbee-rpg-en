@@ -1,0 +1,24 @@
+### s047 m000 @0367ce0+00dc
+{19}{12}Old Man{13}“Well, if it isn't TwinBee.
+What brings you to this village?
+Here to see the mayor?”{10}{6f}{18}
+
+### s047 m001 @0367ce0+0124
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“I just met the mayor.”
+“The mayor lives up high and acts big.”
+“I wanted to talk to you, old man...♥”
+{50ef}{6f}{18}
+
+### s047 m002 @0367ce0+01a4
+{19}{12}Old Man{13}“Then shall I tell you about the mayor?
+Young as he is, he's quite the fellow.{10}{01}{12}Old Man{13}After all, he's my son! Ho ho ho.”{10}{6f}{18}
+
+### s047 m003 @0367ce0+022c
+{19}{12}Old Man{13}“The mayor is a busy man, you know.
+He's never in the village.
+Ho ho ho ho ho.”{10}{6f}{18}
+
+### s047 m004 @0367ce0+0288
+{19}{12}Old Man{13}“Oh ho, {1400=主人公}.
+You're quite something yourself...
+Almost as great as my son the mayor...”{10}{6f}{18}

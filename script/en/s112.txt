@@ -1,0 +1,11 @@
+### s112 m000 @0b9b134+014c
+{19}“{143c=?}...”{10}{18}
+
+### s112 m001 @0b9b134+0158
+{19}{12}Old Guy{13}“Hey! If you like something, get it, yo.”{10}{6f}{18}
+
+### s112 m002 @0b9b134+018c
+{19}{12}Old Guy{13}“Thank-a you!!”{10}{6f}{18}
+
+### s112 m003 @0b9b134+01a8
+{19}{12}Old Guy{13}“Today, me and you, bye-bye, yo.”{10}{6f}{18}

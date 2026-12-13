@@ -1,0 +1,163 @@
+### s028 m000 @0263e10+0edc
+{19}
+“Ahead: toward Cape Eternity.
+To use the station, please enter
+from the Tulip Coast side.”{10}{18}
+
+### s028 m001 @0263e10+0f34
+{19}{6005}{6140}{6e}{1105=Morte}{7010d6}“{2301}Fieren{2300}, is it really this person?”{10}{01}{6006}{6140}{6e}{1106=Fieren}{701081}“...I'm... not really sure...
+But this person hasn't collapsed
+like everyone else...”{10}{01}{6005}{6140}{6e}{1105=Morte}{7010e4}“You can feel it... that it's them?”{10}{01}{6f}{18}
+
+### s028 m002 @0263e10+0fe0
+{19}{6006}{6140}{6e}{1106=Fieren}{7010de}“Mm-hm. I'm sure, {2301}Morte{2300}, sis.”{10}{01}{6005}{6140}{6e}{1105=Morte}{7010f3}“All right.”{10}{01}{6f}{18}
+
+### s028 m003 @0263e10+101c
+{19}{6005}{6140}{6e}{1105=Morte}{7010bb}“This ticket will take you to
+“{2302}Cinnamon Lab{2300}”... Here, it's yours.”{10}{6f}{18}
+
+### s028 m004 @0263e10+1060
+{19}{6006}{6140}{6e}{1106=Fieren}{7010b1}“Morte, sis...
+Let's hurry... over there...”{10}{6f}{18}
+
+### s028 m005 @0263e10+1094
+{19}{6005}{6140}{6e}{1105=Morte}{7010cf}“You're right, Fieren. Let's go...”{10}{6f}{18}
+
+### s028 m006 @0263e10+10c4
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“(What's with those girls...?)”
+“(Morte... she's kinda nice...)”
+“(Fieren... she's so cute...)”
+{50ef}{6f}{18}
+
+### s028 m007 @0263e10+112c
+{19}{6005}{6140}{6e}{1105=Morte}{7010ea}“Come on... Let's go.”{10}{6f}{18}
+
+### s028 m008 @0263e10+1154
+{19}{6005}{6140}{6e}{1105=Morte}{7010f5}“Huh......”{10}{6f}{18}
+
+### s028 m009 @0263e10+116c
+{19}{6006}{6140}{6e}{1106=Fieren}{7010ec}“......”{10}{6f}{18}
+
+### s028 m010 @0263e10+1184
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{7015ae}“Shiizu! Are you okay?”{10}{6f}{18}
+
+### s028 m011 @0263e10+11b0
+{19}{6003}{6140}{6203}{6e}{1103=Shiizu}{70158d}“Yeah. Sorry I worried you.
+...You finally did it, {1400=主人公}.”{10}{6f}{18}
+
+### s028 m012 @0263e10+11f8
+{19}{600d}{6140}{6e}{110d=Cinnamon}{7015ac}“Is everyone all right?”{10}{6f}{18}
+
+### s028 m013 @0263e10+121c
+{19}{6001}{6140}{6e}{1101=Pastel}{7015a2}“Doctor! Yes, everyone's safe.”{10}{01}{600d}{6140}{6205}{6e}{110d=Cinnamon}{701580}“Oh, good work, all of you...
+I'm truly glad you're safe...
+Light is on his way to you right now.”{10}{01}{6f}{18}
+
+### s028 m014 @0263e10+12b8
+{19}{600c}{6140}{6204}{6e}{110c=Light}{7015b2}“Heeeeeey!”{10}{6f}{18}
+
+### s028 m015 @0263e10+12d8
+{19}{6001}{6140}{6207}{6e}{1101=Pastel}{7015b0}“Light!?”{10}{01}{6002}{6140}{6203}{6e}{1102=Mint}{7015ab}“Babuu!”{10}{01}{6f}{18}
+
+### s028 m016 @0263e10+130c
+{19}{6001}{6140}{6207}{6e}{1101=Pastel}{7015a5}“Light!
+Are you okay now?”{10}{6f}{18}
+
+### s028 m017 @0263e10+1338
+{19}{600c}{6140}{6204}{6e}{110c=Light}{70158f}“Yeah. I was stuck inside the body
+of that “Greed” thing the whole time.”{10}{6f}{18}
+
+### s028 m018 @0263e10+1390
+{19}{600c}{6140}{6e}{110c=Light}{701584}“But thanks to that, I saw everything.
+Pastel and Mint giving it their all.
+And... {1400=主人公}.”{10}{6f}{18}
+
+### s028 m019 @0263e10+13f8
+{19}{600c}{6140}{6e}{110c=Light}{701591}“{1400=主人公}... thanks, pal.
+I can't thank you enough.”{10}{01}{6001}{6140}{6202}{6e}{1101=Pastel}{7015b1}“Light...”{10}{01}{6f}{18}
+
+### s028 m020 @0263e10+1454
+{19}{600c}{6140}{6201}{6e}{110c=Light}{70159c}“And thanks to you, I even got to ride
+in Black TwinBee with Salute...{10}{01}{110c=Light}{701589}That cramped cockpit, see, {8407010732}squeeeeze,
+the two of us, body to body... Hee hee hee!”{10}{6f}{18}
+
+### s028 m021 @0263e10+14ec
+{19}{6004}{6140}{6e}{1104=Salute}{7015aa}“......”{10}{6f}{18}
+
+### s028 m022 @0263e10+1500
+{19}{6001}{6140}{6214}{6e}{1101=Pastel}{701585}“Ugh, you're the worst!!
+You... you King of Perverts!!!!”{10}{6f}{18}
+
+### s028 m023 @0263e10+1544
+{19}{6001}{6140}{6204}{6e}{1101=Pastel}{70158e}“Even with your soul stolen all that time,
+you haven't changed one bit, have you!!”{10}{6f}{18}
+
+### s028 m024 @0263e10+159c
+{19}{600c}{6140}{6202}{6e}{110c=Light}{70159a}“Ow!! Ouch!!
+Like I'd ever change
+that easily!”{10}{6f}{18}
+
+### s028 m025 @0263e10+15fc
+{19}{6001}{6140}{6204}{6e}{1101=Pastel}{70158c}“Geez!! Keep living for your desires,
+and another thing like “Greed”
+is gonna pop up again!!”{10}{6f}{18}
+
+### s028 m026 @0263e10+1674
+{19}{6002}{6140}{6205}{6e}{1102=Mint}{7015b4}“Babu...”{10}{6f}{18}
+
+### s028 m027 @0263e10+1690
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{7015ad}“Huh...?
+Oh...”{10}{6f}{18}
+
+### s028 m028 @0263e10+16b4
+{19}{6001}{6140}{620c}{6e}{1101=Pastel}{7015a6}“Huh...? Princess Melora...{10}{01}{1101=Pastel}{701596}She still looks so gloomy... Why?”{10}{6f}{18}
+
+### s028 m029 @0263e10+1708
+{19}{600f}{6140}{6204}{6e}{110f=Warumon}{701582}“Gwahahahaha!!
+Die, die, die, die, die!
+Croak, the whole lot of you!!!”{10}{6f}{18}
+
+### s028 m030 @0263e10+1774
+{19}{600e}{6140}{6203}{6e}{110e=Zakobee}{701599}“Ma- Ma- Master!!
+Stop it, waru!”{10}{6f}{18}
+
+### s028 m031 @0263e10+17ac
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{7015a1}“Wh- Dr. Warumon!?”{10}{01}{600e}{6140}{6203}{6e}{110e=Zakobee}{701581}“Please save the Master, waru!
+All of a sudden, a moment ago,
+he started acting like this, waru!”{10}{01}{6f}{18}
+
+### s028 m032 @0263e10+1834
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{70159f}“Ah! That thing caught on his head...?”{10}{01}{600e}{6140}{6202}{6e}{110e=Zakobee}{701598}“Waru...!? Huh? Wh- what's this...?”{10}{01}{6f}{18}
+
+### s028 m033 @0263e10+18a0
+{19}{600e}{6140}{6e}{110e=Zakobee}{701590}“This is... I get it! It's that Bell
+that came flying at him earlier, waru!!”{10}{6f}{18}
+
+### s028 m034 @0263e10+18e8
+{19}{600e}{6140}{6203}{6e}{110e=Zakobee}{7015a9}“Masteeeer!!”{10}{6f}{18}
+
+### s028 m035 @0263e10+1908
+{19}{600c}{6140}{6e}{110c=Light}{7015af}“{1400=主人公},
+lend me that for a sec!{10}{01}{110c=Light}{7015b5}Take THIS!!”{10}{6f}{18}
+
+### s028 m036 @0263e10+1950
+{19}{600f}{6140}{6204}{6e}{110f=Warumon}{701592}“Tw... Ow...{6205}GWAAAAAAAHH!!!”{10}{6f}{18}
+
+### s028 m037 @0263e10+1988
+{19}{6001}{6140}{6211}{6e}{1101=Pastel}{7015a8}“...The Bell broke...”{10}{6f}{18}
+
+### s028 m038 @0263e10+19b4
+{19}{6005}{6140}{6208}{6e}{1105=Morte}{70158b}“It's all right now... The “Shine Bell”
+has had its wish granted...
+Right, Fieren...?”{10}{6f}{18}
+
+### s028 m039 @0263e10+1a0c
+{19}{6006}{6140}{6206}{6e}{1106=Fieren}{7015b7}“Mm-hm.”{10}{6f}{18}
+
+### s028 m040 @0263e10+1a28
+{19}{6001}{6140}{6211}{6e}{1101=Pastel}{7015a0}“...I see... You're right.”{10}{01}{6009}{6140}{6e}{1109=WinBee}{7015a7}“And they all lived happily ever after, bee.”{10}{01}{600a}{6140}{6203}{6e}{110a=GwinBee}{70159b}“Bee, so it would seem, bee.”{10}{01}{600c}{6140}{6204}{6e}{110c=Light}{7015a3}“All right, everyone, let's go home!”{10}{01}{6f}{18}
+
+### s028 m041 @0263e10+1ac8
+{19}{6005}{6140}{6202}{6e}{1105=Morte}{7014bd}“We took this “Dark Bell” to the
+“Niko Niko Mountain Ruins” to keep it
+as far from Greed's hands as we could.”{10}{6f}{18}

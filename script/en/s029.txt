@@ -1,0 +1,152 @@
+### s029 m000 @02ac380+0510
+{19}{6015}{6140}{6e}{1115=Little}{7012b9}“Hello there, Pastel!”{10}{6f}{18}
+
+### s029 m001 @02ac380+0538
+{19}{6015}{6140}{6e}{1115=Little}{701242}“Huh? Pastel isn't with you today?
+Aw, shucks...”{10}{6f}{18}
+
+### s029 m002 @02ac380+057c
+{19}{12}Kid{13}“‘Madler Land is packed with attractions,
+like the Ferris wheel and the Big Bang
+Shaker!’{10}{01}{12}Kid{13}...That's what it says in this guide.”{10}{6f}{18}
+
+### s029 m003 @02ac380+0600
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“But you can't go have fun there yet.”
+“You sure are carefree.”
+“You sure are cute.”
+{50ef}{6f}{18}
+
+### s029 m004 @02ac380+0664
+{19}{12}Kid{13}“Madler Land, huh... Lucky...”{10}{6f}{18}
+
+### s029 m005 @02ac380+0684
+{19}{12}Kid{13}“Madler Land... so lucky...
+I wanna go there...”{10}{6f}{18}
+
+### s029 m006 @02ac380+06b4
+{19}{12}Kid{13}“‘Get all shook up on Madler Land's
+Big Bang Shaker!’{10}{01}{12}Kid{13}...That's what it says in this guide.”{10}{6f}{18}
+
+### s029 m007 @02ac380+0720
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Can we go have fun there now?”
+“Have you ever been there?”
+“Never mind that, you're cute.”
+{50ef}{6f}{18}
+
+### s029 m008 @02ac380+0784
+{19}{12}Kid{13}“...Madler Land... so lucky...”{10}{6f}{18}
+
+### s029 m009 @02ac380+07a0
+{19}{12}Kid{13}“Madler Land... so lucky...
+I wanna go there...”{10}{6f}{18}
+
+### s029 m010 @02ac380+07d0
+{19}{12}Kid{13}“‘The view from Madler Land's Ferris wheel
+is the best! Ride it with your girlfriend ♥
+and then... ♥♥♥’{10}{01}{12}Kid{13}...Wouldn't that be nice.”{10}{6f}{18}
+
+### s029 m011 @02ac380+0840
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Huh!? You've got a girlfriend?”
+“Cute face, but what a cheeky little brat.”
+“Yeah, it would.”
+{50ef}{6f}{18}
+
+### s029 m012 @02ac380+08a4
+{19}{12}Kid{13}“So lucky... A girlfriend, huh...”{10}{6f}{18}
+
+### s029 m013 @02ac380+08c8
+{19}{12}Kid{13}“A girlfriend, huh...”{10}{6f}{18}
+
+### s029 m014 @02ac380+08e0
+{19}{12}Kid{13}“{1400=主人公}, you're awesome!”{10}{6f}{18}
+
+### s029 m015 @02ac380+0900
+{19}{12}Orange Item Shop{13}“Meticulous customers
+can enjoy shopping
+at special prices.”{10}{6f}{18}
+
+### s029 m016 @02ac380+0964
+{19}
+“?...”{10}{18}
+
+### s029 m017 @02ac380+0974
+{19}{12}Man{13}“Phew... The weird creatures around here
+are gone, but it looks like there's
+still a barrier up in the sky.”{10}{6f}{18}
+
+### s029 m018 @02ac380+09dc
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“You can see it? You've got good eyes.”
+“Donburi Island's still in big trouble.”
+“Dr. Cinnamon made it for everyone.”
+{50ef}{6f}{18}
+
+### s029 m019 @02ac380+0a5c
+{19}{12}Man{13}“As long as that barrier's up there,
+no need to worry about baddies
+swarming in from the sky.”{10}{6f}{18}
+
+### s029 m020 @02ac380+0ab0
+{19}{12}Man{13}“As long as that barrier's up there,
+I guess we're safe for a while?”{10}{6f}{18}
+
+### s029 m021 @02ac380+0af8
+{19}{12}Man{13}“Looks like the barrier in the sky is gone.
+Which means Donburi Island must be
+pretty much back to normal now.”{10}{6f}{18}
+
+### s029 m022 @02ac380+0b70
+{19}{12}Man{13}“I'm grateful to you.”{10}{6f}{18}
+
+### s029 m023 @02ac380+0b90
+{19}
+“?...”{10}{18}
+
+### s029 m024 @02ac380+0ba0
+{19}{12}Woman{13}“Once you have more allies, try
+“{2302}Reorder{2300}” in the menu.
+You've got to use more than the hammer.”{10}{6f}{18}
+
+### s029 m025 @02ac380+0c10
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Huh?”
+“Got it.”
+“Why tell me that...?”
+{50ef}{6f}{18}
+
+### s029 m026 @02ac380+0c54
+{19}{12}Woman{13}“Hm? Did I just say something?”{10}{6f}{18}
+
+### s029 m027 @02ac380+0c78
+{19}{12}Woman{13}“Try “{2302}Reorder{2300}” in the menu?
+I said that? Me?
+Oh my... I don't remember a thing...”{10}{6f}{18}
+
+### s029 m028 @02ac380+0ce8
+{19}{12}Woman{13}“Oh my, what brings you all the way
+out here?
+The hero of Donburi Island, no less.”{10}{6f}{18}
+
+### s029 m029 @02ac380+0d38
+{19}
+“?...”{10}{18}
+
+### s029 m030 @02ac380+0d48
+{19}{12}Young Woman{13}“Got any Fruit?
+If you do, the shops will
+turn it into money for you.”{10}{6f}{18}
+
+### s029 m031 @02ac380+0d94
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“I already knew that.”
+“Oh, is that so...”
+“I like Fruit more than money...”
+{50ef}{6f}{18}
+
+### s029 m032 @02ac380+0df4
+{19}{12}Young Woman{13}“Why not try a place
+with a signboard out front?”{10}{6f}{18}
+
+### s029 m033 @02ac380+0e28
+{19}{12}Young Woman{13}“A shop? It's where you see a sign.”{10}{6f}{18}
+
+### s029 m034 @02ac380+0e58
+{19}{12}Young Woman{13}“{1400=主人公}, come visit
+Donburi Island again anytime.”{10}{6f}{18}

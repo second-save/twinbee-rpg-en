@@ -1,0 +1,43 @@
+### s132 m000 @0d347a8+026c
+{19}{12}Young Woman{13}“Welcome! If you see anything you like,
+just let me know.”{10}{6f}{18}
+
+### s132 m001 @0d347a8+02bc
+{19}
+“?...”{10}{18}
+
+### s132 m002 @0d347a8+02cc
+{19}{12}Young Man{13}“Phew...
+They've got so much stuff here,
+I always buy things I don't need.”{10}{6f}{18}
+
+### s132 m003 @0d347a8+0328
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“That's no good.”
+“It's nice that they have so much.”
+“Hmm.”
+{50ef}{6f}{18}
+
+### s132 m004 @0d347a8+0388
+{19}{12}Young Man{13}“What was I gonna buy today...?
+Uhh... I already got that...”{10}{6f}{18}
+
+### s132 m005 @0d347a8+03d4
+{19}{12}Young Man{13}“What was I gonna buy today...?
+Uhh... I already got that...”{10}{6f}{18}
+
+### s132 m006 @0d347a8+0420
+{19}{12}Young Man{13}“Thanks, {1400=主人公}.”{10}{6f}{18}
+
+### s132 m007 @0d347a8+043c
+{19}
+“Got a raffle ticket.”{10}{18}
+
+### s132 m008 @0d347a8+0458
+{19}
+“Got a raffle ticket.”{10}{18}
+
+### s132 m009 @0d347a8+0474
+{19}{12}Young Woman{13}“Thank you very much.”{10}{6f}{18}
+
+### s132 m010 @0d347a8+0498
+{19}{12}Young Woman{13}“Please come again.”{10}{6f}{18}

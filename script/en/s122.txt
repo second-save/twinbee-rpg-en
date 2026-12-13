@@ -1,0 +1,673 @@
+### s122 m000 @0cad410+2df0
+{19}{600d}{6140}{6e}{110d=Cinnamon}{7015f8}“{1400=主人公}, you came to us from Princess
+Melora's temple, didn't you...?”{10}{6f}{18}
+
+### s122 m001 @0cad410+2e38
+{19}{600d}{6140}{6e}{110d=Cinnamon}{7015f8}“{1400=主人公}, you came to us from Princess
+Melora's temple, didn't you...?”{10}{6f}{18}
+
+### s122 m002 @0cad410+2e80
+{19}{600d}{6140}{6e}{110d=Cinnamon}{7015f8}“{1400=主人公}, you came to us from Princess
+Melora's temple, didn't you...?”{10}{6f}{18}
+
+### s122 m003 @0cad410+2ec8
+{19}{600d}{6140}{6e}{110d=Cinnamon}{70105b}“Hmm, this is...”{10}{6f}{18}
+
+### s122 m004 @0cad410+2eec
+{19}{6001}{6140}{6e}{1101=Pastel}{7015f7}“...Princess Melora must be showing
+{1400=主人公} the way to go...”{10}{6f}{18}
+
+### s122 m005 @0cad410+2f30
+{19}{6001}{6140}{6e}{1101=Pastel}{7015f7}“...Princess Melora must be showing
+{1400=主人公} the way to go...”{10}{6f}{18}
+
+### s122 m006 @0cad410+2f74
+{19}{6009}{6140}{6e}{1109=WinBee}{701602}“{1400=主人公}...
+I'm a teeny bit lonely, bee...”{10}{6f}{18}
+
+### s122 m007 @0cad410+2fa8
+{19}{6009}{6140}{6e}{1109=WinBee}{701602}“{1400=主人公}...
+I'm a teeny bit lonely, bee...”{10}{6f}{18}
+
+### s122 m008 @0cad410+2fdc
+{19}{6002}{6140}{6e}{1102=Mint}{7015e6}“Baabu baabu. Babuu baaabuu baabu.”{10}{6f}{18}
+
+### s122 m009 @0cad410+3014
+{19}{600a}{6140}{6e}{110a=GwinBee}{7015f5}“{1400=主人公}, she says it was fun, like
+having a big sibling, bee...”{10}{6f}{18}
+
+### s122 m010 @0cad410+3058
+{19}{6002}{6140}{6e}{1102=Mint}{7015e6}“Baabu baabu. Babuu baaabuu baabu.”{10}{6f}{18}
+
+### s122 m011 @0cad410+3090
+{19}{600a}{6140}{6e}{110a=GwinBee}{7015f5}“{1400=主人公}, she says it was fun, like
+having a big sibling, bee...”{10}{6f}{18}
+
+### s122 m012 @0cad410+30d4
+{19}{6002}{6140}{6e}{1102=Mint}{7015e6}“Baabu baabu. Babuu baaabuu baabu.”{10}{6f}{18}
+
+### s122 m013 @0cad410+310c
+{19}{600a}{6140}{6e}{110a=GwinBee}{7015f5}“{1400=主人公}, she says it was fun, like
+having a big sibling, bee...”{10}{6f}{18}
+
+### s122 m014 @0cad410+3150
+{19}{6002}{6140}{6e}{1102=Mint}{7015e6}“Baabu baabu. Babuu baaabuu baabu.”{10}{6f}{18}
+
+### s122 m015 @0cad410+3188
+{19}{600a}{6140}{6e}{110a=GwinBee}{7015f5}“{1400=主人公}, she says it was fun, like
+having a big sibling, bee...”{10}{6f}{18}
+
+### s122 m016 @0cad410+31cc
+{19}{6008}{6140}{6e}{1108=TwinBee}{701601}“Bee, want to ride me one more time?”{10}{6f}{18}
+
+### s122 m017 @0cad410+31f8
+{19}{6008}{6140}{6e}{1108=TwinBee}{701601}“Bee, want to ride me one more time?”{10}{6f}{18}
+
+### s122 m018 @0cad410+3224
+{19}{6003}{6140}{6e}{1103=Shiizu}{701605}“...See ya.”{10}{6f}{18}
+
+### s122 m019 @0cad410+3240
+{19}{6003}{6140}{6e}{1103=Shiizu}{701605}“...See ya.”{10}{6f}{18}
+
+### s122 m020 @0cad410+325c
+{19}{6004}{6140}{6e}{1104=Salute}{7015e0}“...So you're going home. No, you have to.
+Back to that place you call your own world...”{10}{6f}{18}
+
+### s122 m021 @0cad410+32bc
+{19}{6004}{6140}{6e}{1104=Salute}{7015e0}“...So you're going home. No, you have to.
+Back to that place you call your own world...”{10}{6f}{18}
+
+### s122 m022 @0cad410+331c
+{19}{6007}{6140}{6e}{1107=Madoka}{7015f6}“You're leaving...?
+Going home... for good...?
+......”{10}{6f}{18}
+
+### s122 m023 @0cad410+335c
+{19}{6007}{6140}{6e}{1107=Madoka}{7015f6}“You're leaving...?
+Going home... for good...?
+......”{10}{6f}{18}
+
+### s122 m024 @0cad410+339c
+{19}{600c}{6140}{6e}{110c=Light}{7015f2}“So ‘your fight’ is finally over...
+You really saved us. Thanks, pal.”{10}{6f}{18}
+
+### s122 m025 @0cad410+33f4
+{19}{600c}{6140}{6e}{110c=Light}{7015f2}“So ‘your fight’ is finally over...
+You really saved us. Thanks, pal.”{10}{6f}{18}
+
+### s122 m026 @0cad410+344c
+{19}{600d}{6140}{6e}{110d=Cinnamon}{70107a}“Oho, looks like TwinBee and the others are back.
+Hmm. The fog around here seems to have cleared.
+Now, to lower the lab's barrier...”{10}{6f}{18}
+
+### s122 m027 @0cad410+34c4
+{19}{600d}{6140}{6e}{110d=Cinnamon}{70109d}“I couldn't reach you, so I was worried...
+What on earth happened?”{10}{01}{6008}{6140}{6205}{6e}{1108=TwinBee}{7010cb}“Bee, w-well, it's terrible, bee!”{10}{01}{6f}{18}
+
+### s122 m028 @0cad410+3548
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{7010df}“...And that's what happened, bee.”{10}{6f}{18}
+
+### s122 m029 @0cad410+3574
+{19}{600d}{6140}{6201}{6e}{110d=Cinnamon}{7010bc}“Good heavens... So {2301}Light{2300}
+isn't with you right now?”{10}{6f}{18}
+
+### s122 m030 @0cad410+35bc
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{7010dd}“Bee. Look, he's right here.”{10}{6f}{18}
+
+### s122 m031 @0cad410+35dc
+{19}{6008}{6140}{6205}{6e}{1108=TwinBee}{7010f4}“Bee?”{10}{6f}{18}
+
+### s122 m032 @0cad410+35f4
+{19}{600d}{6140}{6e}{110d=Cinnamon}{7010be}“T-...TwinBee, who is this person?”{10}{6f}{18}
+
+### s122 m033 @0cad410+3620
+{19}{6008}{6140}{6205}{6e}{1108=TwinBee}{701099}“Bee-bee! Since when?! Wh-why is
+a total stranger riding me, bee?!”{10}{6f}{18}
+
+### s122 m034 @0cad410+367c
+{19}{600d}{6140}{6e}{110d=Cinnamon}{7010d2}“But you're the one who brought them here!”{10}{6f}{18}
+
+### s122 m035 @0cad410+36b0
+{19}{6008}{6140}{6202}{6e}{1108=TwinBee}{701097}“Bee...
+...???...
+I don't remember, bee...”{10}{6f}{18}
+
+### s122 m036 @0cad410+36ec
+{19}{600d}{6140}{6e}{110d=Cinnamon}{7010c6}“Hmm, this isn't like you at all, TwinBee...{10}{01}{110d=Cinnamon}{7010ad}You may have bumped something
+when you broke through the barrier...{10}{01}{110d=Cinnamon}{6202}{70109b}Ah, how do you do.
+Er, my name is Cinnamon.
+I am the... of this lab...”{10}{6f}{18}
+
+### s122 m037 @0cad410+37b0
+{19}{600d}{6140}{6201}{6e}{110d=Cinnamon}{7010d7}“Oh?! Something's on the radar?”{10}{6f}{18}
+
+### s122 m038 @0cad410+37e8
+{19}{600d}{6140}{6201}{6e}{110d=Cinnamon}{7010a4}“Just for an instant, a {2301}WinBee{2300} signal!
+TwinBee, hurry to {2301}Pastel{2300}...”{10}{6f}{18}
+
+### s122 m039 @0cad410+3840
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{7010d1}“I know, bee! Let's go, Light!”{10}{6f}{18}
+
+### s122 m040 @0cad410+3874
+{19}{600d}{6140}{6e}{110d=Cinnamon}{701091}“Hey, TwinBee! That person isn't Light...
+Too late, they're gone...{10}{01}{110d=Cinnamon}{701096}How strange, though... that person
+had TwinBee flying just fine...{10}{01}{110d=Cinnamon}{7010c2}I thought only Light could pilot him...”{10}{6f}{18}
+
+### s122 m041 @0cad410+3934
+{19}{600d}{6140}{6e}{110d=Cinnamon}{701165}“Oh, you're safe, Pastel.
+And look, WinBee's here too.”{10}{6f}{18}
+
+### s122 m042 @0cad410+3970
+{19}{6009}{6140}{6202}{6e}{1109=WinBee}{70116f}“Beeeee, Pasteeel!”{10}{6f}{18}
+
+### s122 m043 @0cad410+3994
+{19}{6001}{6140}{6207}{6e}{1101=Pastel}{7011a1}“WinBee!”{10}{6f}{18}
+
+### s122 m044 @0cad410+39ac
+{19}{6009}{6140}{6206}{6e}{1109=WinBee}{70116e}“Pastel, I'm so glad you're safe, bee!”{10}{01}{6001}{6140}{6e}{1101=Pastel}{701136}“Same to you, WinBee.
+I heard you were being repaired,
+so I was worried. Are you OK?”{10}{01}{6009}{6140}{6e}{1109=WinBee}{701158}“Sorry I worried you, bee.
+I'm all better now.”{10}{01}{6008}{6140}{6e}{1108=TwinBee}{70111f}“That's great, bee.
+We can only use our full power
+once we have our pilots, bee.”{10}{01}{6f}{18}
+
+### s122 m045 @0cad410+3ab8
+{19}{600d}{6140}{6e}{110d=Cinnamon}{701105}“Thank you so very much.
+Oh... I haven't asked your name yet.
+How rude of me.”{10}{6f}{18}
+
+### s122 m046 @0cad410+3b28
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“I'm {c1}.”
+“My name is TwinBee!”
+“You first, please.”
+{50ef}{6f}{18}
+
+### s122 m047 @0cad410+3b70
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{701147}“...I'm TwinBee, bee.
+Doctor, this is {2301}{1400=主人公}{2300}, bee.”{10}{6f}{18}
+
+### s122 m048 @0cad410+3bb0
+{19}{600d}{6140}{6e}{110d=Cinnamon}{701115}“Oh, how rude of me.
+I never did finish introducing myself.{10}{01}{110d=Cinnamon}{701118}My name is {2301}Cinnamon{2300}.
+I am the director of this lab.
+A pleasure to meet you...”{10}{6f}{18}
+
+### s122 m049 @0cad410+3c68
+{19}{6008}{6140}{6e}{1108=TwinBee}{7011a9}“This is {2301}{1400=主人公}{2300}, bee.”{10}{6f}{18}
+
+### s122 m050 @0cad410+3c90
+{19}{600d}{6140}{6e}{110d=Cinnamon}{70112d}“{1400=主人公}, is it?
+Hmm. Not a name one hears
+much around these parts.{10}{01}{110d=Cinnamon}{70110c}Are you from somewhere far away?
+Ah... perhaps I'm prying
+where I shouldn't.”{10}{6f}{18}
+
+### s122 m051 @0cad410+3d48
+{19}{6001}{6140}{6e}{1101=Pastel}{701177}“Seriously, {1400=主人公}
+helped me out so much.{10}{01}{1101=Pastel}{701122}So... Doctor,
+what about Light and Mint...?
+Have you heard from them?”{10}{6f}{18}
+
+### s122 m052 @0cad410+3dc0
+{19}{600d}{6140}{6201}{6e}{110d=Cinnamon}{701104}“Well, you see...
+because of that fog, communications
+across the island still aren't back.{10}{01}{110d=Cinnamon}{701131}We're fixing them as fast as we can.
+Please wait just a little longer.”{10}{01}{6001}{6140}{6202}{6e}{1101=Pastel}{70110b}“I see... OK, got it.
+Hey, TwinBee,
+do you know where you split up from Light?”{10}{01}{6f}{18}
+
+### s122 m053 @0cad410+3eac
+{19}{6008}{6140}{6205}{6e}{1108=TwinBee}{70110e}“W-well, um...
+my instruments were acting up then,
+so I'm not really sure, bee.”{10}{01}{600d}{6140}{6e}{110d=Cinnamon}{701130}“TwinBee was wobbling all over
+the place when he got here, too.”{10}{01}{6f}{18}
+
+### s122 m054 @0cad410+3f54
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{701196}“I see...{10}{01}{1101=Pastel}{6200}{70110d}I don't think Mint went very far
+from where she and I split up,
+so I'll go look for Mint first.{10}{01}{1101=Pastel}{701144}Please, {1400=主人公}.
+Will you ride TwinBee...?
+I want you to come with me.”{10}{01}{6f}{18}
+
+### s122 m055 @0cad410+4034
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“OK, let's go together.”
+“Whaaat? Why me?”
+“If you'll go on a date with me...”
+{50ef}{6f}{18}
+
+### s122 m056 @0cad410+4098
+{19}{6001}{6140}{6201}{6e}{1101=Pastel}{701195}“Thanks! Let's go!”{10}{6f}{18}
+
+### s122 m057 @0cad410+40c4
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{701176}“...Going alone... is scary...”{10}{6f}{18}
+
+### s122 m058 @0cad410+40f4
+{19}{600d}{6140}{6e}{110d=Cinnamon}{701129}“{1400=主人公}.
+I ask this trusting in your skill.
+Won't you please go with Pastel?”{10}{6f}{18}
+
+### s122 m059 @0cad410+415c
+{19}{6001}{6140}{6206}{6e}{1101=Pastel}{701155}“Haha... I'll think about it...
+Let's go!”{10}{6f}{18}
+
+### s122 m060 @0cad410+4190
+{19}{600d}{6140}{6e}{110d=Cinnamon}{7011a0}“Oh, by the way,
+{1400=主人公}, that thing you're carrying...{10}{01}{110d=Cinnamon}{701168}Might I take a quick look
+at that ‘{2302}Chip{2300}’?”{10}{6f}{18}
+
+### s122 m061 @0cad410+4204
+{19}{600d}{6140}{6202}{6e}{110d=Cinnamon}{70115e}“If you'll excuse me...
+Hmm, this is...{10}{01}{110d=Cinnamon}{701154}TwinBee, would you bring your hammer
+and come with me for a moment?”{10}{6f}{18}
+
+### s122 m062 @0cad410+4270
+{19}{600d}{6140}{6e}{110d=Cinnamon}{70115d}“Sorry to keep you waiting.
+How's that, TwinBee?”{10}{6f}{18}
+
+### s122 m063 @0cad410+42a8
+{19}{6008}{6140}{6201}{6e}{1108=TwinBee}{70116a}“Amazing, bee!
+My hammer has...”{10}{6f}{18}
+
+### s122 m064 @0cad410+42d8
+{19}{6008}{6140}{6201}{6e}{1108=TwinBee}{701185}“...gotten way more powerful, bee!”{10}{6f}{18}
+
+### s122 m065 @0cad410+4308
+{19}
+“The hammer's power went up.”{10}{18}
+
+### s122 m066 @0cad410+432c
+{19}{600d}{6140}{6e}{110d=Cinnamon}{70111b}“From now on, whenever you find
+something unusual, would you
+bring it here to me?{10}{01}{110d=Cinnamon}{701126}It might lead to a power-up
+like this one again...{10}{01}{110d=Cinnamon}{701116}Oh yes, yes, and another thing.
+From now on you'll probably want
+to keep records in all sorts of places...”{10}{6f}{18}
+
+### s122 m067 @0cad410+444c
+{19}{600d}{6140}{6e}{110d=Cinnamon}{70113f}“Take this with you as well.
+It's a ‘{2302}Card{2300}’ for recording your journey.{10}{01}{110d=Cinnamon}{70110f}{810682758604ed}{820130064a0000}Use it anywhere there's a ‘{2302}Slot{2300}’ like this,
+and it will save a record of your journey so far.
+You'll find it handy.”{10}{6f}{18}
+
+### s122 m068 @0cad410+451c
+{19}{600d}{6140}{6e}{110d=Cinnamon}{70118e}“Well then, I'm counting on you.”{10}{6f}{18}
+
+### s122 m069 @0cad410+454c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Understood.”
+“But...”
+“You'll go on a date with me later, right?”
+{50ef}{6f}{18}
+
+### s122 m070 @0cad410+459c
+{19}{6001}{6140}{6201}{6e}{1101=Pastel}{701195}“Thanks! Let's go!”{10}{6f}{18}
+
+### s122 m071 @0cad410+45c8
+{19}{6001}{6140}{6e}{1101=Pastel}{701167}“Pretty please? Come on, let's go!”{10}{6f}{18}
+
+### s122 m072 @0cad410+45fc
+{19}{600d}{6140}{6e}{110d=Cinnamon}{701100}“Eh? A date with me?!
+Mmmm... whatever shall I do...”{10}{01}{6001}{6140}{6201}{6e}{1101=Pastel}{70116d}“Hehehe... Come on, let's go!”{10}{01}{6f}{18}
+
+### s122 m073 @0cad410+4674
+{19}{600d}{6140}{6e}{110d=Cinnamon}{7011a0}“Oh, by the way,
+{1400=主人公}, that thing you're carrying...{10}{01}{110d=Cinnamon}{701168}Might I take a quick look
+at that ‘{2302}Chip{2300}’?”{10}{6f}{18}
+
+### s122 m074 @0cad410+46e8
+{19}{600d}{6140}{6202}{6e}{110d=Cinnamon}{70115e}“If you'll excuse me...
+Hmm, this is...{10}{01}{110d=Cinnamon}{701154}TwinBee, would you bring your hammer
+and come with me for a moment?”{10}{6f}{18}
+
+### s122 m075 @0cad410+4754
+{19}{600d}{6140}{6e}{110d=Cinnamon}{70115d}“Sorry to keep you waiting.
+How's that, TwinBee?”{10}{6f}{18}
+
+### s122 m076 @0cad410+478c
+{19}{6008}{6140}{6201}{6e}{1108=TwinBee}{70116a}“Amazing, bee!
+My hammer has...”{10}{6f}{18}
+
+### s122 m077 @0cad410+47bc
+{19}{6008}{6140}{6201}{6e}{1108=TwinBee}{701185}“...gotten way more powerful, bee!”{10}{6f}{18}
+
+### s122 m078 @0cad410+47ec
+{19}
+“The hammer's power went up.”{10}{18}
+
+### s122 m079 @0cad410+4810
+{19}{600d}{6140}{6e}{110d=Cinnamon}{70111b}“From now on, whenever you find
+something unusual, would you
+bring it here to me?{10}{01}{110d=Cinnamon}{701126}It might lead to a power-up
+like this one again...{10}{01}{110d=Cinnamon}{701116}Oh yes, yes, and another thing.
+From now on you'll probably want
+to keep records in all sorts of places...”{10}{6f}{18}
+
+### s122 m080 @0cad410+4930
+{19}{600d}{6140}{6e}{110d=Cinnamon}{70113f}“Take this with you as well.
+It's a ‘{2302}Card{2300}’ for recording your journey.{10}{01}{110d=Cinnamon}{70110f}{810682758604ed}{820130064a0000}Use it anywhere there's a ‘{2302}Slot{2300}’ like this,
+and it will save a record of your journey so far.
+You'll find it handy.”{10}{6f}{18}
+
+### s122 m081 @0cad410+4a00
+{19}{600d}{6140}{6e}{110d=Cinnamon}{70118e}“Well then, I'm counting on you.”{10}{6f}{18}
+
+### s122 m082 @0cad410+4a30
+{19}{600d}{6140}{6e}{110d=Cinnamon}{701298}“Oh, welcome back, everyone.”{10}{6f}{18}
+
+### s122 m083 @0cad410+4a58
+{19}{600d}{6140}{6e}{110d=Cinnamon}{70122d}“{1400=主人公}, here, take this...
+It's a ‘{2302}Teleporter{2300}’ I made a little while ago.
+Take it with you.{10}{01}{110d=Cinnamon}{701225}From almost anywhere on this island,
+it should bring you back here in a flash.”{10}{6f}{18}
+
+### s122 m084 @0cad410+4b18
+{19}{600d}{6140}{6e}{110d=Cinnamon}{70105b}“Hmm, this is...”{10}{6f}{18}
+
+### s122 m085 @0cad410+4b3c
+{19}{600d}{6140}{6201}{6e}{110d=Cinnamon}{7011fc}“Mmm, what on earth is this...
+There's not a scratch on his body,
+yet he just won't regain consciousness...”{10}{6f}{18}
+
+### s122 m086 @0cad410+4ba4
+{19}{6008}{6140}{6203}{6e}{1108=TwinBee}{701292}“Liiight! Wake up, bee!”{10}{6f}{18}
+
+### s122 m087 @0cad410+4bd4
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{70128f}“Why won't he wake up?
+Doctor...”{10}{6f}{18}
+
+### s122 m088 @0cad410+4c10
+{19}{600d}{6140}{6201}{6e}{110d=Cinnamon}{701224}“I haven't the faintest idea...
+It's as if Light's heart is somewhere
+far, far away...”{10}{6f}{18}
+
+### s122 m089 @0cad410+4c70
+{19}{6001}{6140}{620c}{6e}{1101=Pastel}{701251}“No...
+How can we save him...?
+Light...”{10}{6f}{18}
+
+### s122 m090 @0cad410+4cb4
+{19}{6008}{6140}{6202}{6e}{1108=TwinBee}{7012bb}“Bee...”{10}{6f}{18}
+
+### s122 m091 @0cad410+4cd0
+{19}{600d}{6140}{6201}{6e}{110d=Cinnamon}{7012b3}“What a fix we're in...”{10}{6f}{18}
+
+### s122 m092 @0cad410+4cf4
+{19}{6001}{6140}{620a}{6e}{1101=Pastel}{701210}“I... I have to go.
+Moping around right now...
+won't solve anything...{10}{01}{1101=Pastel}{6202}{701260}I'm sure Light wouldn't want that either.
+I have to go...”{10}{6f}{18}
+
+### s122 m093 @0cad410+4d88
+{19}{6009}{6140}{6205}{6e}{1109=WinBee}{701228}“Pastel,
+when you say go... do you mean the
+‘{2302}Niko Niko Mountain Ruins{2300}’ from before, bee?”{10}{6f}{18}
+
+### s122 m094 @0cad410+4de4
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{70122e}“Yeah. I know what I told
+Dr. Warumon, but maybe
+they're connected after all...{10}{01}{1101=Pastel}{7012b2}So I'm going to go check it out!”{10}{6f}{18}
+
+### s122 m095 @0cad410+4e70
+{19}{600d}{6140}{6e}{110d=Cinnamon}{701291}“Oh, do be careful out there.”{10}{6f}{18}
+
+### s122 m096 @0cad410+4ea0
+{19}{6001}{6140}{620d}{6e}{1101=Pastel}{7012aa}“Hey, what about you, {1400=主人公}...?
+Will you come with me?”{10}{6f}{18}
+
+### s122 m097 @0cad410+4edc
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“OK, to Niko Niko Mountain!”
+“Hmm, what should I do?”
+“Of course! I'm always with Pastel!”
+{50ef}{6f}{18}
+
+### s122 m098 @0cad410+4f40
+{19}{6001}{6140}{6201}{6e}{1101=Pastel}{7012a6}“OK♥ Let's GO!”{10}{6f}{18}
+
+### s122 m099 @0cad410+4f6c
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{70126c}“Don't say that.
+Come with me? Please?”{10}{6f}{18}
+
+### s122 m100 @0cad410+4fb0
+{19}{6001}{6140}{6206}{6e}{1101=Pastel}{70123e}“Ah... haha, thanks.
+Well then, shall we go...?”{10}{6f}{18}
+
+### s122 m101 @0cad410+4ff4
+{19}{6001}{6140}{6204}{6e}{1101=Pastel}{701363}“Ugh, the WORST!!
+Doctor, you're such a pervert!”{10}{6f}{18}
+
+### s122 m102 @0cad410+5038
+{19}{600d}{6140}{6e}{110d=Cinnamon}{70136a}“No, no, that was a misunderstanding, Pastel...”{10}{6f}{18}
+
+### s122 m103 @0cad410+5068
+{19}{6001}{6140}{6204}{6e}{1101=Pastel}{701330}“Hmph! Peeking at my
+alluring bath scene...
+I can't believe you!”{10}{6f}{18}
+
+### s122 m104 @0cad410+50c8
+{19}{600d}{6140}{6203}{6e}{110d=Cinnamon}{701322}“Mmmrgh...
+Whatever I say to Pastel right now,
+she'll just get angrier...”{10}{6f}{18}
+
+### s122 m105 @0cad410+511c
+{19}{6001}{6140}{6204}{6e}{1101=Pastel}{7013aa}{6401}“Hmph, so there.”{10}{6f}{18}
+
+### s122 m106 @0cad410+513c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Now, now, don't be so mad.”
+“What a dirty old man, Dr. Cinnamon.”
+“A bath... I wish I'd peeked...”
+{50ef}{6f}{18}
+
+### s122 m107 @0cad410+51b4
+{19}{6001}{6140}{6204}{6e}{1101=Pastel}{70133d}“...I know, but...
+just let me be mad a little longer.”{10}{6f}{18}
+
+### s122 m108 @0cad410+51f4
+{19}{6001}{6140}{6204}{6e}{1101=Pastel}{70135b}“What about you, {1400=主人公}?
+{1400=主人公}, you're not like that, right?”{10}{6f}{18}
+
+### s122 m109 @0cad410+523c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Of course not!”
+“I confess. I tried to peek.”
+“If it were Dr. Cinnamon's bath...”
+{50ef}{6f}{18}
+
+### s122 m110 @0cad410+52a0
+{19}{600d}{6140}{6201}{6e}{110d=Cinnamon}{7013a8}{6401}“...Ahem...”{10}{6f}{18}
+
+### s122 m111 @0cad410+52c4
+{19}{6001}{6140}{6e}{1101=Pastel}{7013a0}“Phew, what a relief.”{10}{6f}{18}
+
+### s122 m112 @0cad410+52e8
+{19}{6001}{6140}{6206}{6e}{1101=Pastel}{7013a5}“......Huh?”{10}{6f}{18}
+
+### s122 m113 @0cad410+5304
+{19}{600d}{6140}{6e}{110d=Cinnamon}{70139e}“......Hmm?”{10}{6f}{18}
+
+### s122 m114 @0cad410+5320
+{19}{6008}{6140}{6202}{6e}{1108=TwinBee}{701379}“...Bee......bee-bee...”{10}{6f}{18}
+
+### s122 m115 @0cad410+5344
+{19}{6002}{6140}{6208}{6e}{1102=Mint}{70138e}“......Babuu.”{10}{6f}{18}
+
+### s122 m116 @0cad410+5364
+{19}{6001}{6140}{6205}{6e}{1101=Pastel}{70139d}“...Brrr, that was chilly...”{10}{6f}{18}
+
+### s122 m117 @0cad410+5380
+{19}{6001}{6140}{6214}{6e}{1101=Pastel}{701336}“...Men are ALL
+BEASTS!!!{10}{01}{1101=Pastel}{6213}{701342}Listen, Mint. When you grow up,
+don't you ever turn out like
+the beast standing here.”{10}{6f}{18}
+
+### s122 m118 @0cad410+5418
+{19}{6002}{6140}{6e}{1102=Mint}{70137f}“Babaabuu. Baaabu. Babu.”{10}{6f}{18}
+
+### s122 m119 @0cad410+5448
+{19}{600a}{6140}{6202}{6e}{110a=GwinBee}{70131d}“She says she already takes baths with
+Pastel, so she's seen plenty. No need
+to peek now, bee.”{10}{6f}{18}
+
+### s122 m120 @0cad410+54b0
+{19}{6001}{6140}{6205}{6e}{1101=Pastel}{70137a}“Haaah...... I give up...”{10}{6f}{18}
+
+### s122 m121 @0cad410+54d8
+{19}{6008}{6140}{6e}{1108=TwinBee}{70136f}“Well, Doctor? Can you read the writing, bee?”{10}{6f}{18}
+
+### s122 m122 @0cad410+5514
+{19}{600d}{6140}{6201}{6e}{110d=Cinnamon}{70138d}“Hmm... well,{10}{01}{110d=Cinnamon}{70130e}the script is so very ancient that
+just skimming it won't be enough
+to decipher it, I'm afraid...”{10}{6f}{18}
+
+### s122 m123 @0cad410+559c
+{19}{6002}{6140}{6e}{1102=Mint}{70135a}“Baabu. Babaabu baabuu. Baaabu.”{10}{6f}{18}
+
+### s122 m124 @0cad410+55d4
+{19}{600a}{6140}{6202}{6e}{110a=GwinBee}{70130c}“She says she looked it all over...
+but without a proper machine,
+she can't read all of it, bee.”{10}{6f}{18}
+
+### s122 m125 @0cad410+5634
+{19}{600d}{6140}{6e}{110d=Cinnamon}{701369}“Oh, Mint, so you can read
+a little of it, then?”{10}{6f}{18}
+
+### s122 m126 @0cad410+5670
+{19}{6002}{6140}{6202}{6e}{1102=Mint}{70133c}“Babuu. Buuu. Baabu.”{10}{6f}{18}
+
+### s122 m127 @0cad410+56a0
+{19}{600a}{6140}{6e}{110a=GwinBee}{70132e}“She says this part seems to
+say ‘{2301}Melora{2300}’, bee...
+...Bee-bee?”{10}{6f}{18}
+
+### s122 m128 @0cad410+56fc
+{19}{600a}{6140}{6201}{6e}{110a=GwinBee}{70135d}“M-Mint!
+By Melora, you mean
+Princess Melora, bee?”{10}{6f}{18}
+
+### s122 m129 @0cad410+5738
+{19}{6002}{6140}{6202}{6e}{1102=Mint}{7013a7}“Babu.”{10}{6f}{18}
+
+### s122 m130 @0cad410+5754
+{19}{600a}{6140}{6202}{6e}{110a=GwinBee}{701385}“...She says probably, bee.”{10}{6f}{18}
+
+### s122 m131 @0cad410+577c
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{7012ea}“Oh! Now that I think of it, inside the ruins
+there was a mural of a woman... Looking back,
+she really looked like Princess Melora...”{10}{6f}{18}
+
+### s122 m132 @0cad410+57f0
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Then I've met her.”
+“Princess Melora?”
+{506f}{6f}{18}
+
+### s122 m133 @0cad410+5830
+{19}{6008}{6140}{6e}{1108=TwinBee}{701341}“Princess Melora is the one who
+always watches over Donburi Island,
+bee.”{10}{6f}{18}
+
+### s122 m134 @0cad410+5884
+{19}{600d}{6140}{6e}{110d=Cinnamon}{701368}“A gathering of minds... was it?”{10}{6f}{18}
+
+### s122 m135 @0cad410+58b4
+{19}{6001}{6140}{6e}{1101=Pastel}{701335}“When something happens to Donburi Island,
+sometimes you can see her up in the sky.”{10}{6f}{18}
+
+### s122 m136 @0cad410+5904
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“I think I met her at a temple...”
+“Then I've met her.”
+{506f}{6f}{18}
+
+### s122 m137 @0cad410+595c
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{701399}“{1400=主人公}, r-really, bee?”{10}{6f}{18}
+
+### s122 m138 @0cad410+5988
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“No, I must be mistaken.”
+“At some temple, I think...”
+“She was really beautiful.”
+{50ef}{6f}{18}
+
+### s122 m139 @0cad410+59ec
+{19}{6001}{6140}{6e}{1101=Pastel}{701356}“Right, right! She is... wait,
+{1400=主人公},
+where did you meet her?”{10}{6f}{18}
+
+### s122 m140 @0cad410+5a40
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“At some temple, I think...”
+“No, I must be mistaken.”
+{506f}{6f}{18}
+
+### s122 m141 @0cad410+5a8c
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{701321}“Really? I thought you saw it
+with me, {1400=主人公}.
+The mural on Niko Niko Mountain...”{10}{6f}{18}
+
+### s122 m142 @0cad410+5af0
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“I think I met her at a temple...”
+“Then I've met her.”
+{506f}{6f}{18}
+
+### s122 m143 @0cad410+5b48
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{70131b}“A temple? Is there a temple
+of Princess Melora on Donburi
+Island, bee? Doctor...”{10}{6f}{18}
+
+### s122 m144 @0cad410+5b94
+{19}{600d}{6140}{6e}{110d=Cinnamon}{7012f8}“Hmm...... If you met Princess Melora,
+it must be a place that's still
+used as a temple even today...{10}{01}{110d=Cinnamon}{701374}A place like that...
+Oh, now that you mention it.”{10}{6f}{18}
+
+### s122 m145 @0cad410+5c38
+{19}{6001}{6140}{6207}{6e}{1101=Pastel}{7013ac}“There is one?”{10}{6f}{18}
+
+### s122 m146 @0cad410+5c54
+{19}{600d}{6140}{6202}{6e}{110d=Cinnamon}{7012f4}“Well, I can't say for sure, but you know,
+near Eternal Cape Station on the Crab Train,
+there are ruins being excavated right now.”{10}{6f}{18}
+
+### s122 m147 @0cad410+5cd0
+{19}{6008}{6140}{6e}{1108=TwinBee}{701352}“Ah, the ruins on top of the mountain
+all covered in green, bee.”{10}{6f}{18}
+
+### s122 m148 @0cad410+5d10
+{19}{600d}{6140}{6e}{110d=Cinnamon}{701340}“Nobody knows yet what those ruins were,
+but it just might be...”{10}{6f}{18}
+
+### s122 m149 @0cad410+5d64
+{19}{6001}{6140}{6e}{1101=Pastel}{701393}“Then let's head there right away!”{10}{6f}{18}
+
+### s122 m150 @0cad410+5d98
+{19}{600d}{6140}{6201}{6e}{110d=Cinnamon}{701349}“Pastel, are you all right?
+Don't push yourself too hard.”{10}{6f}{18}
+
+### s122 m151 @0cad410+5ddc
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{701346}“But...
+But I have a feeling that once this is solved...{10}{01}{1101=Pastel}{70133f}...maybe
+Light will wake up too.
+That's what I keep thinking...{10}{01}{1101=Pastel}{6200}{701392}So...... And besides...”{10}{6f}{18}
+
+### s122 m152 @0cad410+5e90
+{19}{6008}{6140}{6e}{1108=TwinBee}{7013ad}“What is it, bee?”{10}{6f}{18}
+
+### s122 m153 @0cad410+5eac
+{19}{600d}{6140}{6e}{110d=Cinnamon}{70138c}“Oho... is that so.”{10}{6f}{18}
+
+### s122 m154 @0cad410+5ed4
+{19}{6008}{6140}{6201}{6e}{1108=TwinBee}{70132d}“Wow, getting Pastel to say that...
+you're pretty smooth, bee!”{10}{6f}{18}
+
+### s122 m155 @0cad410+5f20
+{19}{6001}{6140}{6205}{6e}{1101=Pastel}{70138a}“Even if they're a bit of a beast...”{10}{6f}{18}
+
+### s122 m156 @0cad410+5f4c
+{19}{600d}{6140}{6202}{6e}{110d=Cinnamon}{701395}“Hmmm...”{10}{6f}{18}
+
+### s122 m157 @0cad410+5f6c
+{19}{6002}{6140}{6204}{6e}{1102=Mint}{701390}“Baabuu...”{10}{6f}{18}
+
+### s122 m158 @0cad410+5f8c
+{19}{600d}{6140}{6e}{110d=Cinnamon}{70138c}“Oho... is that so.”{10}{6f}{18}
+
+### s122 m159 @0cad410+5fb4
+{19}{6008}{6140}{6201}{6e}{1108=TwinBee}{70132d}“Wow, getting Pastel to say that...
+you're pretty smooth, bee!”{10}{6f}{18}
+
+### s122 m160 @0cad410+6000
+{19}{6002}{6140}{6208}{6e}{1102=Mint}{70147d}“Baaabuu...”{10}{6f}{18}

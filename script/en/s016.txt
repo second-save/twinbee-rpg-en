@@ -1,0 +1,104 @@
+### s016 m000 @01384c0+0618
+{19}
+“Crab Train out of service.
+Ticket sales suspended.”{10}{18}
+
+### s016 m001 @01384c0+0640
+{19}{12}Girl{13}“I heard a big KABOOM a minute ago.
+Was it some kind of explosion?”{10}{6f}{18}
+
+### s016 m002 @01384c0+0684
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Maybe that's why... the Crab Train stopped.”
+“Yep, an explosion. Scary, huh?”
+“Was there a sound like that?”
+{50ef}{6f}{18}
+
+### s016 m003 @01384c0+06f4
+{19}{12}Girl{13}“Hey, hey, did the ‘Crab Twain’
+stop going?”{10}{6f}{18}
+
+### s016 m004 @01384c0+0730
+{19}{12}Girl{13}“Hey, hey, did the ‘Crab Twain’
+stop going?”{10}{6f}{18}
+
+### s016 m005 @01384c0+076c
+{19}{12}Girl{13}“Is the ‘Crab Twain’ going
+scuttle-scuttle again yet?”{10}{6f}{18}
+
+### s016 m006 @01384c0+07ac
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“No idea.”
+“Hmm, maybe I should go and look.”
+“Isn't it more of a clatter-clatter?”
+{50ef}{6f}{18}
+
+### s016 m007 @01384c0+0818
+{19}{12}Girl{13}“The ‘Crab Twain’, see, it goes
+scuttle-scuttle-scuttle, scuttle-scuttle!
+That's how it moves!”{10}{6f}{18}
+
+### s016 m008 @01384c0+0878
+{19}{12}Girl{13}“The ‘Crab Twain’, see, it goes
+scuttle-scuttle-scuttle, scuttle-scuttle!
+That's how it moves!”{10}{6f}{18}
+
+### s016 m009 @01384c0+08d8
+{19}{12}Girl{13}“Yaaay!”{10}{6f}{18}
+
+### s016 m010 @01384c0+08f0
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{701355}“I guess just saying ‘what do we do...’
+won't get us anywhere.”{10}{6f}{18}
+
+### s016 m011 @01384c0+0930
+{19}{6001}{6140}{6e}{1101=Pastel}{701318}“The barrier still covers the whole island,
+so if we want to go anywhere far,
+the Crab Train's our only option.”{10}{01}{6008}{6140}{6e}{1108=TwinBee}{7013a1}“Bee...”{10}{01}{6001}{6140}{6202}{6e}{1101=Pastel}{701359}“Oh, I'm not blaming you Bees for it,
+TwinBee.
+Sorry.”{10}{01}{6008}{6140}{6201}{6e}{1108=TwinBee}{70138f}“I know, bee. Pastel...”{10}{01}{6f}{18}
+
+### s016 m012 @01384c0+0a1c
+{19}{12}Conductor{13}{70136e}“We sincerely apologize to all passengers
+for the delay.{10}{01}{12}Conductor{13}{70135f}The train bound for the Eternal Cape
+will be departing shortly.”{10}{6f}{18}
+
+### s016 m013 @01384c0+0aa4
+{19}{6001}{6140}{6e}{1101=Pastel}{70133e}“Oh, perfect timing!
+Come on, everyone, hurry, hurry!
+The Crab Train's starting to move!”{10}{6f}{18}
+
+### s016 m014 @01384c0+0b00
+{19}{6005}{6140}{6e}{1105=Morte}{701380}“Fieren...
+Why did you stop the Crab Train...?”{10}{6f}{18}
+
+### s016 m015 @01384c0+0b30
+{19}{6006}{6140}{6e}{1106=Fieren}{701310}“...I don't know...
+I just thought...
+it'd be nice if it broke...”{10}{6f}{18}
+
+### s016 m016 @01384c0+0b84
+{19}{6005}{6140}{6e}{1105=Morte}{701387}“...And if you broke it,
+what were you going to do...?”{10}{6f}{18}
+
+### s016 m017 @01384c0+0bbc
+{19}{6006}{6140}{6e}{1106=Fieren}{70132c}“How should I know?
+I can't... see the future anymore lately.”{10}{6f}{18}
+
+### s016 m018 @01384c0+0c08
+{19}{6005}{6140}{6e}{1105=Morte}{70136b}“Fieren... listen, maybe we should...”{10}{6f}{18}
+
+### s016 m019 @01384c0+0c30
+{19}{6006}{6140}{6e}{1106=Fieren}{70133b}“No!
+I read what you're thinking... Morte, sis.{10}{01}{1106=Fieren}{70132f}But... I don't want that.
+I'm... I'm fine...”{10}{6f}{18}
+
+### s016 m020 @01384c0+0ca0
+{19}{12}Cat{13}{70139b}“Meow...”{10}{6f}{18}
+
+### s016 m021 @01384c0+0cb8
+{19}{6006}{6140}{6e}{1106=Fieren}{7013a3}“...Shut up!!”{10}{6f}{18}
+
+### s016 m022 @01384c0+0cdc
+{19}{12}Cat{13}{7013a6}“Fsssh!”{10}{6f}{18}
+
+### s016 m023 @01384c0+0cf4
+{19}{6005}{6140}{6202}{6e}{1105=Morte}{7014ca}“And so Fieren has already lost
+almost all... of her power of foresight...”{10}{6f}{18}

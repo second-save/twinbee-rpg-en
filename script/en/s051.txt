@@ -1,0 +1,25 @@
+### s051 m000 @03832e0+00dc
+{19}{12}Woman{13}“Oh my, oh my, TwinBee...
+Thank you so much.
+You saved us...”{10}{6f}{18}
+
+### s051 m001 @03832e0+0124
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Well, sure.”
+“That was Light.”
+“Are you all right?”
+{50ef}{6f}{18}
+
+### s051 m002 @03832e0+0164
+{19}{12}Woman{13}“To save us,
+Light... he...
+I'm so sorry. And thank you, truly.”{10}{6f}{18}
+
+### s051 m003 @03832e0+01b8
+{19}{12}Woman{13}“To save us,
+Light... he...
+I'm so sorry. And thank you, truly.”{10}{6f}{18}
+
+### s051 m004 @03832e0+020c
+{19}{12}Woman{13}“Oh, {1400=主人公}.
+Let me thank you too.
+Thank you so much.”{10}{6f}{18}

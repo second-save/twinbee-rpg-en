@@ -1,0 +1,136 @@
+### s101 m000 @0a8fa60+0554
+{19}{12}Girl{13}“Save my daddy!!”{10}{6f}{18}
+
+### s101 m001 @0a8fa60+0578
+{19}{12}Girl{13}“I always wanted to ride
+the Ferris wheel here♥”{10}{6f}{18}
+
+### s101 m002 @0a8fa60+05b4
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Oh, is that so.”
+“Good for you.”
+“Shall we ride it together...♥”
+{50ef}{6f}{18}
+
+### s101 m003 @0a8fa60+0604
+{19}{12}Girl{13}“...I'm riding it alone.”{10}{6f}{18}
+
+### s101 m004 @0a8fa60+0628
+{19}{12}Girl{13}“Today I'm riding this
+Ferris wheel all by myself.”{10}{6f}{18}
+
+### s101 m005 @0a8fa60+065c
+{19}{12}Girl{13}“It's {1400=主人公}!”{10}{6f}{18}
+
+### s101 m006 @0a8fa60+0678
+{19}
+“?...”{10}{18}
+
+### s101 m007 @0a8fa60+0688
+{19}{12}Man{13}“Can I help you?”{10}{6f}{18}
+
+### s101 m008 @0a8fa60+06a4
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Your daughter is adorable, sir.”
+“Mister, you're dreamy♥”
+“No, nothing...”
+{50ef}{6f}{18}
+
+### s101 m009 @0a8fa60+06f8
+{19}{12}Man{13}“I'm on daughter-sitting
+duty all day today.”{10}{6f}{18}
+
+### s101 m010 @0a8fa60+0728
+{19}{12}Man{13}“I'm looking after
+my daughter all day today.”{10}{6f}{18}
+
+### s101 m011 @0a8fa60+0758
+{19}{12}Man{13}“Oh! If it isn't {1400=主人公}!
+Ha, my kid's turned into
+a huge fan of yours.”{10}{6f}{18}
+
+### s101 m012 @0a8fa60+07b0
+{19}
+“?...”{10}{18}
+
+### s101 m013 @0a8fa60+07c0
+{19}{12}Man{13}“It looked like fun,
+so I came along...
+but it's no fun alone.”{10}{6f}{18}
+
+### s101 m014 @0a8fa60+0804
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Well, obviously.”
+“Then how about with yours truly...♥”
+“That's a shame.”
+{50ef}{6f}{18}
+
+### s101 m015 @0a8fa60+0854
+{19}{12}Man{13}“Maybe I'll head home.”{10}{6f}{18}
+
+### s101 m016 @0a8fa60+0874
+{19}{12}Man{13}“Maybe I'll head home.
+Uh, now,
+which way was the exit again?”{10}{6f}{18}
+
+### s101 m017 @0a8fa60+08c0
+{19}{12}Man{13}“You're not even from Donburi Island,
+yet you worked so hard for us.
+Thank you, truly.”{10}{6f}{18}
+
+### s101 m018 @0a8fa60+0910
+{19}{12}Girl{13}“Mommy suddenly fell asleep!!
+What do I do...?”{10}{6f}{18}
+
+### s101 m019 @0a8fa60+094c
+{19}{12}Girl{13}“We came today because
+Mom said she wanted to.”{10}{6f}{18}
+
+### s101 m020 @0a8fa60+098c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Huh, is that so.”
+“Must be tough for you too.”
+“Ditch a mom like that and go home.”
+{50ef}{6f}{18}
+
+### s101 m021 @0a8fa60+09ec
+{19}{12}Girl{13}“Mom, what are we riding next?”{10}{6f}{18}
+
+### s101 m022 @0a8fa60+0a18
+{19}{12}Girl{13}“Mom, what are we riding next?”{10}{6f}{18}
+
+### s101 m023 @0a8fa60+0a44
+{19}{12}Girl{13}“Ahh! {1400=主人公}!
+So cool!”{10}{6f}{18}
+
+### s101 m024 @0a8fa60+0a70
+{19}
+“?...”{10}{18}
+
+### s101 m025 @0a8fa60+0a80
+{19}{12}Woman{13}“Well, I heard Madler Land
+had reopened, so I wanted to go
+and came right away.”{10}{6f}{18}
+
+### s101 m026 @0a8fa60+0adc
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“I see.”
+“Ma'am, you're just like a kid.”
+“How selfish.”
+{50ef}{6f}{18}
+
+### s101 m027 @0a8fa60+0b30
+{19}{12}Woman{13}“I'm glad Madler Land
+is back to normal.”{10}{6f}{18}
+
+### s101 m028 @0a8fa60+0b64
+{19}{12}Woman{13}“I'm glad Madler Land
+is back to normal.”{10}{6f}{18}
+
+### s101 m029 @0a8fa60+0b98
+{19}{12}Woman{13}“Oh, thank you
+for saving Donburi Island.”{10}{6f}{18}
+
+### s101 m030 @0a8fa60+0bcc
+{19}
+“Ride the Ferris wheel?”{10}{18}
+
+### s101 m031 @0a8fa60+0be8
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Ride”
+“Don't ride”
+{506f}{6f}{18}

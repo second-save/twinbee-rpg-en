@@ -1,0 +1,154 @@
+### s024 m000 @01a3ad0+091c
+{19}
+“Sunset Park ahead”{10}{18}
+
+### s024 m001 @01a3ad0+0938
+{19}
+“I meant to make this a field, but ordinary
+crops just won't grow here. Anyone who still
+wants to try planting is welcome. - Cinnamon”{10}{18}
+
+### s024 m002 @01a3ad0+09ac
+{19}{6008}{6140}{6e}{1108=TwinBee}{701102}“This is the field where Dr. Cinnamon tried
+to grow edamame, bee.
+He wanted them as snacks with his beer, bee!{10}{01}{1108=TwinBee}{70111a}But in this field,
+even when you plant normal seeds,
+nothing grows at all, bee.{10}{01}{1108=TwinBee}{70110a}According to Dr. Cinnamon, some strange
+waves seem to be coming from somewhere
+deep underground here, bee...{10}{01}{1108=TwinBee}{701109}So if the seeds weren't normal ones,
+maybe something would grow, bee.
+Want to try planting something, bee?”{10}{6f}{18}
+
+### s024 m003 @01a3ad0+0b44
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Don't plant anything.”
+“Try planting something.”
+{506f}{6f}{18}
+
+### s024 m004 @01a3ad0+0b74
+{19}
+“You planted a Yellow Bell.”{10}{18}
+
+### s024 m005 @01a3ad0+0b98
+{19}
+“You don't have a Yellow Bell.”{10}{18}
+
+### s024 m006 @01a3ad0+0bc0
+{19}{6008}{6140}{6e}{1108=TwinBee}{701143}“This is a strange field, bee.
+Want to try planting something?”{10}{6f}{18}
+
+### s024 m007 @01a3ad0+0c04
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Don't plant anything.”
+“Try planting something.”
+{506f}{6f}{18}
+
+### s024 m008 @01a3ad0+0c34
+{19}
+“You planted a Yellow Bell.”{10}{18}
+
+### s024 m009 @01a3ad0+0c58
+{19}
+“You don't have a Yellow Bell.”{10}{18}
+
+### s024 m010 @01a3ad0+0c80
+{19}{6008}{6140}{6e}{1108=TwinBee}{701175}“...No change yet, bee.”{10}{6f}{18}
+
+### s024 m011 @01a3ad0+0cb0
+{19}{6008}{6140}{6e}{1108=TwinBee}{701184}“Oh! It's sprouted, bee!”{10}{6f}{18}
+
+### s024 m012 @01a3ad0+0cd8
+{19}{6008}{6140}{6e}{1108=TwinBee}{70115c}“Look, bee!
+Something amazing is happening!”{10}{6f}{18}
+
+### s024 m013 @01a3ad0+0d18
+{19}{6008}{6140}{6e}{1108=TwinBee}{70119e}“Should we give it some fertilizer, bee?”{10}{6f}{18}
+
+### s024 m014 @01a3ad0+0d3c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Don't give fertilizer.”
+“Give fertilizer.”
+{506f}{6f}{18}
+
+### s024 m015 @01a3ad0+0d74
+{19}
+“You don't have any fertilizer.”{10}{18}
+
+### s024 m016 @01a3ad0+0d94
+{19}{6008}{6140}{6e}{1108=TwinBee}{70111d}“...It's withered, bee.
+I bet it's because we didn't
+give it any fertilizer, bee.”{10}{6f}{18}
+
+### s024 m017 @01a3ad0+0df8
+{19}{6001}{6140}{6211}{6e}{1101=Pastel}{7015e1}“Look! Princess Melora...
+She's not gloomy anymore. She's smiling!”{10}{6f}{18}
+
+### s024 m018 @01a3ad0+0e3c
+{19}{6008}{6140}{6e}{1108=TwinBee}{7015f9}“That way is... Melora Temple, bee.”{10}{6f}{18}
+
+### s024 m019 @01a3ad0+0e68
+{19}{6008}{6140}{6e}{1108=TwinBee}{701175}“...No change yet, bee.”{10}{6f}{18}
+
+### s024 m020 @01a3ad0+0e98
+{19}{6008}{6140}{6e}{1108=TwinBee}{701175}“...No change yet, bee.”{10}{6f}{18}
+
+### s024 m021 @01a3ad0+0ec8
+{19}{6008}{6140}{6e}{1108=TwinBee}{70113b}“Huh? I...
+What have I been doing all this time, bee...?{10}{01}{1108=TwinBee}{701112}Oh, right, the one piloting me right now...
+who are you, bee? Tell me your name!”{10}{6f}{18}
+
+### s024 m022 @01a3ad0+0f4c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“It's {c1}.”
+“It's TwinBee.”
+{506f}{6f}{18}
+
+### s024 m023 @01a3ad0+0f74
+{19}{6008}{6140}{6e}{1108=TwinBee}{701182}“I'm {2301}TwinBee{2300}, bee. Nice to meet you.”{10}{6f}{18}
+
+### s024 m024 @01a3ad0+0fa4
+{19}{6008}{6140}{6205}{6e}{1108=TwinBee}{701117}“...No, bee, not MY name!
+I mean yours, the one inside me, bee.”{10}{6f}{18}
+
+### s024 m025 @01a3ad0+0ffc
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“It's {c1}.”
+“It's TwinBee.”
+{506f}{6f}{18}
+
+### s024 m026 @01a3ad0+1024
+{19}{6008}{6140}{6e}{1108=TwinBee}{701182}“I'm {2301}TwinBee{2300}, bee. Nice to meet you.”{10}{6f}{18}
+
+### s024 m027 @01a3ad0+1054
+{19}{6008}{6140}{6205}{6e}{1108=TwinBee}{701197}“{143c=?}.”{10}{6f}{18}
+
+### s024 m028 @01a3ad0+106c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Sorry, sorry. It's really {c1}.”
+“It's TwinBee.”
+{506f}{6f}{18}
+
+### s024 m029 @01a3ad0+10a8
+{19}{6008}{6140}{6e}{1108=TwinBee}{70117a}“I'm {2301}TwinBee{2300}, bee. Nice to meet you.”{10}{6f}{18}
+
+### s024 m030 @01a3ad0+10d8
+{19}{6008}{6140}{6205}{6e}{1108=TwinBee}{701197}“{143c=?}.”{10}{6f}{18}
+
+### s024 m031 @01a3ad0+10f0
+{19}{6008}{6140}{6e}{1108=TwinBee}{701172}“Still, you're really good at piloting me, bee.{10}{01}{1108=TwinBee}{701111}Sorry to ask, but right now I'm off to rescue
+our friend {2301}WinBee{2300}, and her pilot,
+a girl named {2301}Pastel{2300}, bee.{10}{01}{1108=TwinBee}{701139}With skills like yours, I'd really like you
+to come along. Please, bee!”{10}{6f}{18}
+
+### s024 m032 @01a3ad0+11d8
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Must be fate. Let's go!”
+“Sure, I've got nothing better to do.”
+“Sorry, but...”
+{50ef}{6f}{18}
+
+### s024 m033 @01a3ad0+1244
+{19}{6008}{6140}{6201}{6e}{1108=TwinBee}{7010fc}“Then let's go, bee! ...Although,
+there's a barrier up in the sky now...
+we'll ride the Crab Train!{84ff020007} Tickets, bee!”{10}{6f}{18}
+
+### s024 m034 @01a3ad0+12c0
+{19}{6008}{6140}{6201}{6e}{1108=TwinBee}{7010f8}“That's a big help, bee. Let's go... Although,
+there's a barrier up in the sky now...
+we'll ride the Crab Train.{84ff020007} Tickets, bee!”{10}{6f}{18}
+
+### s024 m035 @01a3ad0+1340
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{70117f}“I'm begging you, bee. Please, bee.”{10}{6f}{18}

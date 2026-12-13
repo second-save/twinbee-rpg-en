@@ -1,0 +1,192 @@
+### s054 m000 @03df060+0b04
+{19}{12}Kid{13}“Oh no! Oh no!!
+Everybody's fallen down!!!”{10}{6f}{18}
+
+### s054 m001 @03df060+0b40
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Yep, they've fallen down!!”
+“We have to do something...”
+“Not my problem.”
+{50ef}{6f}{18}
+
+### s054 m002 @03df060+0b98
+{19}{12}Kid{13}“This is sooo bad!”{10}{6f}{18}
+
+### s054 m003 @03df060+0bb4
+{19}{12}Kid{13}“Oh no!”{10}{6f}{18}
+
+### s054 m004 @03df060+0bcc
+{19}{12}Kid{13}“The grown-ups came back to life!
+Whoa!!{10}{01}{12}Kid{13}But I'm glad.”{10}{6f}{18}
+
+### s054 m005 @03df060+0c18
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“I'm really glad.”
+“All thanks to yours truly!!”
+“Technically, they weren't dead, it seems.”
+{50ef}{6f}{18}
+
+### s054 m006 @03df060+0c88
+{19}{12}Kid{13}“I'm so glad~.”{10}{6f}{18}
+
+### s054 m007 @03df060+0ca0
+{19}{12}Kid{13}“I'm so glad~.”{10}{6f}{18}
+
+### s054 m008 @03df060+0cb8
+{19}{12}Kid{13}“Heheh.”{10}{6f}{18}
+
+### s054 m009 @03df060+0ccc
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Good thing everyone's safe.”
+“What are you laughing at?”
+“Heheh.”
+{50ef}{6f}{18}
+
+### s054 m010 @03df060+0d20
+{19}{12}Kid{13}“Heheh, I'm so glad.”{10}{6f}{18}
+
+### s054 m011 @03df060+0d40
+{19}{12}Kid{13}“Heheh.”{10}{6f}{18}
+
+### s054 m012 @03df060+0d54
+{19}{12}Kid{13}“{1400=主人公}, thank you so much!”{10}{6f}{18}
+
+### s054 m013 @03df060+0d7c
+{19}
+“{143c=?}...”{10}{18}
+
+### s054 m014 @03df060+0d8c
+{19}{12}Buy a ticket to where?{13}{3000}“Smiley Mountain Gate Station”
+“Cancel”
+{506f}{6f}{18}
+
+### s054 m015 @03df060+0dcc
+{19}{6005}{6140}{6e}{1105=Morte}“{70118a}Well, we'll be going now...”{10}{6f}{18}
+
+### s054 m016 @03df060+0df8
+{19}{6006}{6140}{6e}{1106=Fieren}“{70119c}......See you...”{10}{6f}{18}
+
+### s054 m017 @03df060+0e18
+{19}{12}PIT INN Dandelion{13}“Rest and relaxation for all”{10}{6f}{18}
+
+### s054 m018 @03df060+0e4c
+{19}{12}Sanshichido Item Shop{13}“Same price for
+every customer!”{10}{6f}{18}
+
+### s054 m019 @03df060+0e88
+{19}
+“{143c=?}”{10}{18}
+
+### s054 m020 @03df060+0e94
+{19}{12}Young Woman{13}“Phew.
+TwinBee and friends saved us.
+Oh, I bet everyone's been telling you that?”{10}{6f}{18}
+
+### s054 m021 @03df060+0ef0
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“It never gets old hearing it.”
+“Oh, no, it was nothing.”
+“Are you all right?”
+{50ef}{6f}{18}
+
+### s054 m022 @03df060+0f54
+{19}{12}Young Woman{13}“Oh right, I make
+Accessories, you know. They're sold at
+the shop over there, so take a look!”{10}{6f}{18}
+
+### s054 m023 @03df060+0fa8
+{19}{12}Young Woman{13}“Accessories aren't just
+about looking pretty, you know.
+They have all kinds of effects.”{10}{6f}{18}
+
+### s054 m024 @03df060+0ff8
+{19}{12}Young Woman{13}“{1400=主人公}, come visit
+Donburi Island again anytime.”{10}{6f}{18}
+
+### s054 m025 @03df060+1030
+{19}
+“{143c=?}.”{10}{18}
+
+### s054 m026 @03df060+103c
+{19}{12}Young Man{13}“Ah, TwinBee, just in time.
+Please help~ I'm lost.
+What do I do...?”{10}{6f}{18}
+
+### s054 m027 @03df060+1098
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Well, I'm new around here myself...”
+“Hold the {0203} button down.”
+“Sorry I can't be of help.”
+{50ef}{6f}{18}
+
+### s054 m028 @03df060+1114
+{19}{12}Young Man{13}“Huh? Hold the {0203} button down?
+Ah, ah, ah...”{10}{6f}{18}
+
+### s054 m029 @03df060+1158
+{19}{12}Young Man{13}“I see! Got it!
+Thanks, TwinBee!”{10}{6f}{18}
+
+### s054 m030 @03df060+118c
+{19}{12}Young Man{13}“If you hold the {0203} button down,
+you can see the whole area. Let me
+jot that down. You saved me.”{10}{6f}{18}
+
+### s054 m031 @03df060+11f8
+{19}{12}Young Man{13}“Thanks to {1400=主人公},
+it feels like peace is back
+on Donburi Island.”{10}{6f}{18}
+
+### s054 m032 @03df060+123c
+{19}
+“{143c=?}...”{10}{18}
+
+### s054 m033 @03df060+124c
+{19}{12}Old Man{13}“It's my first time
+coming to Dandelion Town...
+My, what a big town it is.”{10}{6f}{18}
+
+### s054 m034 @03df060+1298
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Is it?”
+“Yeah, I got lost too...”
+“It sure is.”
+{50ef}{6f}{18}
+
+### s054 m035 @03df060+12ec
+{19}{12}Old Man{13}“The town's so big,
+I've plumb forgotten
+where I was headed.”{10}{6f}{18}
+
+### s054 m036 @03df060+1348
+{19}{12}Old Man{13}“Let's see...
+Was Dessert Middle School that way...?
+Was Fantasian over there...?”{10}{6f}{18}
+
+### s054 m037 @03df060+13b0
+{19}{12}Old Man{13}“See you.”{10}{6f}{18}
+
+### s054 m038 @03df060+13c4
+{19}
+“Dessert Middle School”{10}{18}
+
+### s054 m039 @03df060+13dc
+{19}{6008}{6140}{6201}{6e}{1108=TwinBee}{7011a2}“Let's buzz off, {1400=主人公}!”{10}{6f}{18}
+
+### s054 m040 @03df060+1404
+{19}{6006}{6140}{6e}{1106=Fieren}{7011a6}“...{1400=主人公}...
+......See you again...”{10}{01}{6005}{6140}{6e}{1105=Morte}{701121}“...Sorry, but we're heading to
+{2302}Dandelion Town{2300}'s...
+{2302}Wreath Castle Studio{2300}...”{10}{01}{6f}{18}
+
+### s054 m041 @03df060+1478
+{19}{6008}{6140}{6201}{6e}{1108=TwinBee}{7011a2}“Let's buzz off, {1400=主人公}!”{10}{6f}{18}
+
+### s054 m042 @03df060+14a0
+{19}{6005}{6140}{6e}{1105=Morte}{701149}“Then let's go together.
+It's a bit dangerous from here on...”{10}{6f}{18}
+
+### s054 m043 @03df060+14f0
+{19}{6005}{6140}{6e}{1105=Morte}{701121}“...Sorry, but we're heading to
+{2302}Dandelion Town{2300}'s...
+{2302}Wreath Castle Studio{2300}...”{10}{6f}{18}
+
+### s054 m044 @03df060+1540
+{19}{6005}{6140}{6e}{1105=Morte}“{70118a}Well, we'll be going now...”{10}{6f}{18}
+
+### s054 m045 @03df060+156c
+{19}{6006}{6140}{6e}{1106=Fieren}“{70119c}......See you...”{10}{6f}{18}

@@ -1,0 +1,69 @@
+### s139 m000 @0d92450+0274
+{19}{600e}{6140}{6202}{6e}{110e=Zakobee}{701507}“Master...”{10}{6f}{18}
+
+### s139 m001 @0d92450+0290
+{19}{600f}{6140}{6203}{6e}{110f=Warumon}{701504}“What is it, Zakobee?”{10}{6f}{18}
+
+### s139 m002 @0d92450+02b0
+{19}{600e}{6140}{6202}{6e}{110e=Zakobee}{7014e3}“Are you really... really set on
+living here, waru?”{10}{6f}{18}
+
+### s139 m003 @0d92450+02f0
+{19}{600f}{6140}{6206}{6e}{110f=Warumon}{7014b5}“Hmph! What a spoiled little whiner...
+True, I did once think of moving
+somewhere a bit nicer...”{10}{6f}{18}
+
+### s139 m004 @0d92450+0368
+{19}{600f}{6140}{6203}{6e}{110f=Warumon}{7014a8}“But this place is splendid! Nobody here!
+The perfect land for a lone genius such
+as the great Warumon! Don't you agree?”{10}{6f}{18}
+
+### s139 m005 @0d92450+03ec
+{19}{600f}{6140}{6207}{6e}{110f=Warumon}{7014bf}“With nooo... body around,
+my research will advance all the faster.
+Right?”{10}{6f}{18}
+
+### s139 m006 @0d92450+0450
+{19}{600e}{6140}{6201}{6e}{110e=Zakobee}{7014e8}“W-well... you could say that, waru...”{10}{6f}{18}
+
+### s139 m007 @0d92450+0484
+{19}{600f}{6140}{6206}{6e}{110f=Warumon}{7014ac}“Well, that mech I built the other day,
+you know, the “Iron King Mk-III”... I went
+a teensy bit into debt to build it.”{10}{6f}{18}
+
+### s139 m008 @0d92450+0504
+{19}{600f}{6140}{6e}{110f=Warumon}{7014b4}“And then TwinBee and his lot
+smashed it to bits in the blink
+of an eye... Blast them...”{10}{6f}{18}
+
+### s139 m009 @0d92450+0564
+{19}{600e}{6140}{6203}{6e}{110e=Zakobee}{7014b6}“D-don't tell me... Master,
+you're... running... from debt collectors...?”{10}{6f}{18}
+
+### s139 m010 @0d92450+05ac
+{19}{600f}{6140}{6202}{6e}{110f=Warumon}{7014a5}“Silence! Quit your yammering!
+Once the world hails me as its greatest
+scientist, these hardships will... Hm?!”{10}{6f}{18}
+
+### s139 m011 @0d92450+0628
+{19}{600e}{6140}{6200}{6e}{110e=Zakobee}{7014ec}“Master?! W-what's wrong, waru?”{10}{6f}{18}
+
+### s139 m012 @0d92450+0658
+{19}{600f}{6140}{6200}{6e}{110f=Warumon}{7014cb}“Someone's coming this way... Hm?!
+T-T-TwinBee and his gang!”{10}{6f}{18}
+
+### s139 m013 @0d92450+069c
+{19}{600f}{6140}{6206}{6e}{110f=Warumon}{7014cc}“Grrr! Here I am, living a pure, poor but
+noble life, and they come barging in...”{10}{6f}{18}
+
+### s139 m014 @0d92450+06f0
+{19}{600f}{6140}{6207}{6e}{110f=Warumon}{7014a4}“Are these brats so eager to see my face?
+Very well, I shall go out and greet them!
+Zakobee!! Ready to launch?!”{10}{6f}{18}
+
+### s139 m015 @0d92450+0780
+{19}{600e}{6140}{6200}{6e}{110e=Zakobee}{701501}“W-waruuu!”{10}{6f}{18}
+
+### s139 m016 @0d92450+07a0
+{19}{600e}{6140}{6202}{6e}{110e=Zakobee}{7014ba}“...Say what he likes, I bet the Master
+just gets lonely, waru.”{10}{6f}{18}

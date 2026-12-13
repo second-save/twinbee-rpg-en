@@ -1,0 +1,8 @@
+### s049 m000 @0382ecc+00fc
+{19}{12}Woman{13}“Hiii, welcome!”{10}{6f}{18}
+
+### s049 m001 @0382ecc+011c
+{19}{12}Woman{13}“Thank you, dear!”{10}{6f}{18}
+
+### s049 m002 @0382ecc+0138
+{19}{12}Woman{13}“Awww... Buy something next time, okay?”{10}{6f}{18}

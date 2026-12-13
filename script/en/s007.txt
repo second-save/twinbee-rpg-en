@@ -1,0 +1,20 @@
+### s007 m000 @0088a34+00b8
+{19}{12}Young Woman{13}“...Will you believe
+what I'm about to tell you...?”{10}{6f}{18}
+
+### s007 m001 @0088a34+00ec
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What's wrong? Are you all right?”
+“Hmm, I'm not so sure.”
+“Yes.”
+{50ef}{6f}{18}
+
+### s007 m002 @0088a34+0144
+{19}{12}Young Woman{13}“I... I was...
+a ball of light... and I was somewhere
+so very lonely...{10}{01}{12}Young Woman{13}But when I looked around, there were
+lots of balls of light like me...
+It almost looked like a village...{10}{01}{12}Young Woman{13}...Such a realistic dream...
+Was it really just a dream...?”{10}{6f}{18}
+
+### s007 m003 @0088a34+0244
+{19}{12}Young Woman{13}“...I guess it was just a dream after all...”{10}{6f}{18}

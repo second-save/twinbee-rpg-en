@@ -1,0 +1,95 @@
+### s129 m000 @0d01bbc+0380
+{19}{6003}{6140}{6e}{1103=Shiizu}{701617}“There's a guest book. We staying the night?”{10}{6f}{18}
+
+### s129 m001 @0d01bbc+03b4
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Save”
+{50ef}{6f}{18}
+
+### s129 m002 @0d01bbc+03ec
+{19}{12}Man{13}“Yes, yes! Welcome, welcome!
+Oh? Well now...... hmm......{10}{01}{12}Man{13}Aren't you a precocious little thing......{10}{01}{12}Man{13}It's 360 yen a night. What'll it be?”{10}{6f}{18}
+
+### s129 m003 @0d01bbc+0484
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Exchange”
+{50ef}{6f}{18}
+
+### s129 m004 @0d01bbc+04bc
+{19}{12}Man{13}“What! You can't pay!? Bye-bye.”{10}{6f}{18}
+
+### s129 m005 @0d01bbc+04ec
+{19}{12}Man{13}“Yes, yes! Welcome, welcome!
+Oh? You look like a fun sort
+of customer.{10}{01}{12}Man{13}All right! 240 yen a night will do.
+Looks like I won't be bored
+with you around.”{10}{6f}{18}
+
+### s129 m006 @0d01bbc+05b4
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Exchange”
+{50ef}{6f}{18}
+
+### s129 m007 @0d01bbc+05ec
+{19}{12}Man{13}“What! You can't pay!? Bye-bye.”{10}{6f}{18}
+
+### s129 m008 @0d01bbc+061c
+{19}{12}Man{13}“Yes, yes! Welcome, welcome!
+Oh? Well now...... hmm......
+I can tell just by looking. P-E-R-V-Y ♥{10}{01}{12}Man{13}Bet it's tough, huh. I know how it is......{10}{01}{12}Man{13}For a customer like you, a special deal!!
+Half off the usual 300, just 150 yen a night!
+So? Let's have a nice long talk, you and me......”{10}{6f}{18}
+
+### s129 m009 @0d01bbc+073c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Exchange”
+{50ef}{6f}{18}
+
+### s129 m010 @0d01bbc+0774
+{19}{12}Man{13}“What! You can't pay!? Bye-bye.”{10}{6f}{18}
+
+### s129 m011 @0d01bbc+07a4
+{19}{12}Man{13}“Yes, yes! Welcome, welcome!
+Oh? Well now...... hmm......
+It's 300 yen a night. Staying?”{10}{6f}{18}
+
+### s129 m012 @0d01bbc+0814
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Exchange”
+{50ef}{6f}{18}
+
+### s129 m013 @0d01bbc+084c
+{19}{12}Man{13}“What! You can't pay!? Bye-bye.”{10}{6f}{18}
+
+### s129 m014 @0d01bbc+087c
+{19}{6003}{6140}{6e}{1103=Shiizu}{701618}“Wanna save?”{10}{6f}{18}
+
+### s129 m015 @0d01bbc+08a0
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s129 m016 @0d01bbc+08cc
+{19}{12}Man{13}“I can save for you too, if you like. Well?”{10}{6f}{18}
+
+### s129 m017 @0d01bbc+08fc
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s129 m018 @0d01bbc+0928
+{19}{12}Man{13}“No saving, then.”{10}{6f}{18}
+
+### s129 m019 @0d01bbc+094c
+{19}{12}Man{13}“Come back any time!”{10}{6f}{18}
+
+### s129 m020 @0d01bbc+0970
+{19}{6003}{6140}{6e}{1103=Shiizu}{701619}“How long you gonna sleep? Let's go.”{10}{6f}{18}
+
+### s129 m021 @0d01bbc+09a0
+{19}{6001}{6140}{6e}{1101=Pastel}{70161d}“Come on, let's go!”{10}{6f}{18}

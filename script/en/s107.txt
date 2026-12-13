@@ -1,0 +1,44 @@
+### s107 m000 @0ad2d70+01a8
+{19}{6001}{6140}{620e}{6e}{1101=Pastel}{7012e4}“Huh? Oh, it was just the door...
+Ahahahaha, hah... That's bad for my heart...”{10}{6f}{18}
+
+### s107 m001 @0ad2d70+0208
+{19}{6001}{6140}{620d}{6e}{1101=Pastel}{701373}“Sorry, {1400=主人公}.
+I keep causing you trouble...{10}{01}{1101=Pastel}{701320}But you know, {1400=主人公}, how do I put it...
+you're really dependable...
+It's funny... I wonder why that is.{10}{01}{1101=Pastel}{620e}{70136d}Oops, calling you funny is kind of
+rude, huh? Sorry, sorry!”{10}{6f}{18}
+
+### s107 m002 @0ad2d70+02ec
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{701311}“Um... you know...
+There's... something I've been thinking
+about... Will you listen?”{10}{6f}{18}
+
+### s107 m003 @0ad2d70+033c
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{7012fc}“Up to now, I always thought I was fighting
+alongside Light and the others
+for the peace of Donburi Island.{10}{01}{1101=Pastel}{6202}{701351}{6401}But maybe I never really, truly
+thought about it at all...{10}{01}{1101=Pastel}{701367}Light was always the one
+pulling me along...{10}{01}{1101=Pastel}{6202}{7012e8}So now that Light's ended up like that,
+when I think about why I'm fighting...
+honestly, I'm not so sure of myself...{10}{01}{1101=Pastel}{6200}{70131f}So? What about you, {1400=主人公}?
+Are you only fighting...
+because I asked you to?”{10}{6f}{18}
+
+### s107 m004 @0ad2d70+0508
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“It's for everyone.”
+“Hmm... why, I wonder...?”
+“Yes. I'm doing it for you.”
+{50ef}{6f}{18}
+
+### s107 m005 @0ad2d70+0568
+{19}{6001}{6140}{6201}{6e}{1101=Pastel}{70132a}“Yeah... right, that's it!
+I'm so glad I talked to you about it...”{10}{6f}{18}
+
+### s107 m006 @0ad2d70+05b8
+{19}{6001}{6140}{6205}{6e}{1101=Pastel}{70134e}“...Did I... just make you
+even more worried... maybe...?”{10}{6f}{18}
+
+### s107 m007 @0ad2d70+0600
+{19}{6001}{6140}{6206}{6e}{1101=Pastel}{7012f7}“Aha... W-well, if that's how it is...
+then, um, I'm counting on you from now on...”{10}{6f}{18}

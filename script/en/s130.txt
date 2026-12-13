@@ -1,0 +1,47 @@
+### s130 m000 @0d02588+01a4
+{19}
+“?......”{10}{18}
+
+### s130 m001 @0d02588+01b4
+{19}{12}Man{13}“When you're stuck, there's nothing for it.
+At times like that, sleep's the answer.”{10}{6f}{18}
+
+### s130 m002 @0d02588+01fc
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Good point. Maybe I'll hit the hay.”
+“Must be nice, being so carefree.”
+“Huh, really?”
+{50ef}{6f}{18}
+
+### s130 m003 @0d02588+025c
+{19}{12}Man{13}“When there's nothing left to do,
+a nap's not a bad idea.
+Me, I'm always sleeping...... zzz......”{10}{6f}{18}
+
+### s130 m004 @0d02588+02c4
+{19}{12}Man{13}“When there's nothing left to do,
+a nap's not a bad idea.
+Me, I'm always sleeping...... zzz......”{10}{6f}{18}
+
+### s130 m005 @0d02588+032c
+{19}{12}Man{13}“My kid said just now that
+“the barrier in the sky is gone.”
+There was a barrier up there?”{10}{6f}{18}
+
+### s130 m006 @0d02588+0394
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Oh right, you didn't know.”
+“Must be nice, being so carefree.”
+“Huh, really?”
+{50ef}{6f}{18}
+
+### s130 m007 @0d02588+03f8
+{19}{12}Man{13}“If Dr. Cinnamon's emergency barrier
+was up, something really bad must have
+happened...... while I wasn't looking.”{10}{6f}{18}
+
+### s130 m008 @0d02588+0474
+{19}{12}Man{13}“If Dr. Cinnamon's emergency barrier
+was up, something really bad must have
+happened...... while I wasn't looking.”{10}{6f}{18}
+
+### s130 m009 @0d02588+04f0
+{19}{12}Man{13}“Peace sure is nice.”{10}{6f}{18}

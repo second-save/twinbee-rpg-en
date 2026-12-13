@@ -1,0 +1,74 @@
+### s056 m000 @0406490+04b0
+{19}{6008}{6140}{6e}{1108=TwinBee}{7010ce}“Doctooor! This is bad, bee!!”{10}{6f}{18}
+
+### s056 m001 @0406490+04e0
+{19}
+“It looks like you can buy tickets here.”{10}{18}
+
+### s056 m002 @0406490+04fc
+{19}{12}Debug Guy{13}“You can pass once you have Light”{10}{6f}{18}
+
+### s056 m003 @0406490+0528
+{19}{12}About Smiley Mountain{13}“Smiley Mountain, which looks like it
+has a smiling face, is also famous
+for its ruins.”{10}{6f}{18}
+
+### s056 m004 @0406490+0594
+{19}
+“Shortcut to Smiley Mountain Gate Station.
+Please watch your step.”{10}{18}
+
+### s056 m005 @0406490+05d8
+{19}{12}Old Man{13}“Hm... Going to jump, are you?
+Then go from one level up.
+Show me one that'll knock my socks off!”{10}{6f}{18}
+
+### s056 m006 @0406490+063c
+{19}
+“Jump down?”{10}{18}
+
+### s056 m007 @0406490+0654
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Jump”
+“Don't jump”
+{506f}{6f}{18}
+
+### s056 m008 @0406490+0684
+{19}{12}Old Man{13}“Ooh!!!
+{143c=?} good!
+That one was great... Here, your prize.”{10}{6f}{18}
+
+### s056 m009 @0406490+06c8
+{19}
+“Got a 10 yen prize.”{10}{18}
+
+### s056 m010 @0406490+06ec
+{19}{12}Old Man{13}“Ooh!!!
+{143c=?} good!
+That one was great... Here, your prize.”{10}{6f}{18}
+
+### s056 m011 @0406490+0730
+{19}
+“Got a 20 yen prize.”{10}{18}
+
+### s056 m012 @0406490+0754
+{19}{12}Old Man{13}“Ooh!!!
+{143c=?} good!
+That one was great... Here, your prize.”{10}{6f}{18}
+
+### s056 m013 @0406490+0798
+{19}
+“Got a 50 yen prize.”{10}{18}
+
+### s056 m014 @0406490+07bc
+{19}{12}Old Man{13}“Ooh!!!
+{143c=?} good!
+That one was great... Here, your prize.”{10}{6f}{18}
+
+### s056 m015 @0406490+0800
+{19}
+“Got a 100 yen prize.”{10}{18}
+
+### s056 m016 @0406490+0824
+{19}{12}Old Man{13}“Hmm...
+That one was... a bit meh...
+If you want a prize, try harder.”{10}{6f}{18}

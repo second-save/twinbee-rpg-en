@@ -1,0 +1,29 @@
+### s110 m000 @0b9abb0+012c
+{19}
+“{143c=?}...”{10}{18}
+
+### s110 m001 @0b9abb0+013c
+{19}{12}Woman{13}“The fish caught in the seas around here
+are so good for you. Look at me: I'm
+seventy already, and see? ♥ Fresh as ever!”{10}{6f}{18}
+
+### s110 m002 @0b9abb0+01ac
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Wow, it's true. Amazing.”
+“Back off! You're creeping me out!”
+“But you were collapsed a minute ago...”
+{50ef}{6f}{18}
+
+### s110 m003 @0b9abb0+0224
+{19}{12}Woman{13}“If you ever get the chance, you
+simply must try the fish here.
+Hee hee, it even makes a fine juice...”{10}{6f}{18}
+
+### s110 m004 @0b9abb0+0298
+{19}{12}Woman{13}“If you ever get the chance, you
+simply must try the fish here.
+Hee hee, it even makes a fine juice...”{10}{6f}{18}
+
+### s110 m005 @0b9abb0+030c
+{19}{12}Woman{13}“I'm so glad TwinBee and
+the others were here for us...
+And it's all thanks to you, {1400=主人公}.”{10}{6f}{18}

@@ -1,0 +1,118 @@
+### s131 m000 @0d337a0+0780
+{19}
+“?...”{10}{18}
+
+### s131 m001 @0d337a0+0790
+{19}{12}Man{13}“Ugh... Black Fog...
+Gotta crush that TwinBee... Huh?”{10}{6f}{18}
+
+### s131 m002 @0d337a0+07c8
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Pull yourself together, sir.”
+“I can't let you crush him.”
+“You picking a fight with me?!”
+{50ef}{6f}{18}
+
+### s131 m003 @0d337a0+0838
+{19}{12}Man{13}“Crush TwinBee, it said...
+Somehow I just felt like doing it...
+No, I'm fine now. Sorry about that.”{10}{6f}{18}
+
+### s131 m004 @0d337a0+08a0
+{19}{12}Man{13}“Crush TwinBee, it said...
+Somehow I just felt like doing it...
+No, I'm fine now. Sorry about that.”{10}{6f}{18}
+
+### s131 m005 @0d337a0+0908
+{19}{12}Man{13}“Really, thank you for
+everything you did for
+Donburi Island.”{10}{6f}{18}
+
+### s131 m006 @0d337a0+0940
+{19}
+“?...”{10}{18}
+
+### s131 m007 @0d337a0+0950
+{19}{12}Old Man{13}“W-where's that sh-shady shop?
+I hear there's a S-Secrets of the W-World
+Show... I m-must see it...”{10}{6f}{18}
+
+### s131 m008 @0d337a0+09c8
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Whoa! W-where is it?”
+“Not interested... No idea.”
+“You're the shady one here, old man...”
+{50ef}{6f}{18}
+
+### s131 m009 @0d337a0+0a38
+{19}{12}Old Man{13}“I-I heard it was on City Island, so I
+came all the way from Ryusei Village, but
+I got dizzy before I saw the show... Koff.”{10}{6f}{18}
+
+### s131 m010 @0d337a0+0abc
+{19}{12}Old Man{13}“S-S-Secrets of the World Show...
+Until I've seen it, I c-can't...
+Koff koff... I c-can't die yet...”{10}{6f}{18}
+
+### s131 m011 @0d337a0+0b24
+{19}{12}Old Man{13}“Phew... I got to see the
+“Secrets of the World Show”... {1400=主人公},
+thank you so very much...”{10}{6f}{18}
+
+### s131 m012 @0d337a0+0b88
+{19}
+“?...”{10}{18}
+
+### s131 m013 @0d337a0+0b98
+{19}{12}Woman{13}“...Phew.”{10}{6f}{18}
+
+### s131 m014 @0d337a0+0bac
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What's wrong?”
+“...Phew.”
+“Need something?”
+{50ef}{6f}{18}
+
+### s131 m015 @0d337a0+0be8
+{19}{12}Woman{13}“Wasn't there some weird monster thing
+in the plaza a little while ago? I didn't
+see it, but somehow I remember it.”{10}{6f}{18}
+
+### s131 m016 @0d337a0+0c64
+{19}{12}Woman{13}“Wasn't there some weird monster thing
+in the plaza a little while ago? I didn't
+see it, but somehow I remember it.”{10}{6f}{18}
+
+### s131 m017 @0d337a0+0ce0
+{19}{12}Woman{13}“Thank you so much for everything.”{10}{6f}{18}
+
+### s131 m018 @0d337a0+0d08
+{19}
+“Got a raffle ticket.”{10}{18}
+
+### s131 m019 @0d337a0+0d24
+{19}
+“Got a raffle ticket.”{10}{18}
+
+### s131 m020 @0d337a0+0d40
+{19}{12}Python{13}{70104f}“{03}Think you can beat us...?”{10}{6f}{18}
+
+### s131 m021 @0d337a0+0d70
+{19}{12}Natasha{13}{701006}“{03}We made this armor out of human souls
+and the souls of all the pals
+you lot have beaten up so far.{10}{01}{12}Natasha{13}{701054}...We're not as soft as you think.”{10}{6f}{18}
+
+### s131 m022 @0d337a0+0e34
+{19}{12}Python{13}{701037}“{03}That's enough chitchat, Natasha.”{10}{01}{12}Natasha{13}{70103b}“{03}Right. Let's tidy them up, then.”{10}{01}{6f}{18}
+
+### s131 m023 @0d337a0+0ea8
+{19}{12}Python & Natasha{13}“Why...? This can't be...
+Lord Greed... we return these bodies
+to you...”{10}{6f}{18}
+
+### s131 m024 @0d337a0+0efc
+{19}
+“Members only.
+Non-members strictly not admitted.”{10}{18}
+
+### s131 m025 @0d337a0+0f34
+{19}
+“Members only.
+Non-members strictly not admitted.”{10}{18}

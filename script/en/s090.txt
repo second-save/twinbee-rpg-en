@@ -1,0 +1,15 @@
+### s090 m000 @09955a0+0230
+{19}{6005}{6140}{6e}{1105=Morte}{7014f9}“Fieren, Fieren?!”{10}{6f}{18}
+
+### s090 m001 @09955a0+024c
+{19}{6008}{6140}{6e}{1108=TwinBee}{70114a}“What was that just now...?
+Could it be... psychic powers, bee?”{10}{6f}{18}
+
+### s090 m002 @09955a0+0288
+{19}{6006}{6140}{6201}{6e}{1106=Fieren}{7011a5}“......”{10}{6f}{18}
+
+### s090 m003 @09955a0+02a0
+{19}{6005}{6140}{6202}{6e}{1105=Morte}{70111e}“Compared to other people... we do have
+a bit of a special “power”, but...{10}{01}{1105=Morte}{701107}That's all. Otherwise we're no different.
+Fieren and I are both
+just... ordinary girls.”{10}{6f}{18}

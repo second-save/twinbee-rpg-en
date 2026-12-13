@@ -1,0 +1,153 @@
+### s046 m000 @036706c+04d8
+{19}{12}Man{13}“Yes yes yes~.
+Welcome-y~! It's 84 yen a night~.”{10}{6f}{18}
+
+### s046 m001 @036706c+0518
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Exchange”
+{50ef}{6f}{18}
+
+### s046 m002 @036706c+0550
+{19}{12}Man{13}“Hmmmmmmm~.
+You don't have enough money~~~~~.
+Can't let you stay~~~.”{10}{6f}{18}
+
+### s046 m003 @036706c+05b0
+{19}{12}Man{13}“Yes yes yes...
+It'sh 144 yen a night...”{10}{6f}{18}
+
+### s046 m004 @036706c+05ec
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Exchange”
+{50ef}{6f}{18}
+
+### s046 m005 @036706c+0624
+{19}{12}Man{13}“Hmmmmmmm~.
+You don't have enough money~~~~~.
+Can't let you stay~~~.”{10}{6f}{18}
+
+### s046 m006 @036706c+0684
+{19}{12}Man{13}“Yes yes yes...
+It'sh 120 yen a night...”{10}{6f}{18}
+
+### s046 m007 @036706c+06c0
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Exchange”
+{50ef}{6f}{18}
+
+### s046 m008 @036706c+06f8
+{19}{12}Man{13}“Hmmmmmmm~.
+You don't have enough money~~~~~.
+Can't let you stay~~~.”{10}{6f}{18}
+
+### s046 m009 @036706c+0758
+{19}{12}Man{13}“Yes yes yes~.
+Welcome-y~! It's 84 yen a night~.”{10}{6f}{18}
+
+### s046 m010 @036706c+0798
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Exchange”
+{50ef}{6f}{18}
+
+### s046 m011 @036706c+07d0
+{19}{12}Man{13}“Hmmmmmmm~.
+You don't have enough money~~~~~.
+Can't let you stay~~~.”{10}{6f}{18}
+
+### s046 m012 @036706c+0830
+{19}{12}Man{13}“Yes yes yes...
+It'sh 144 yen a night...”{10}{6f}{18}
+
+### s046 m013 @036706c+086c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Exchange”
+{50ef}{6f}{18}
+
+### s046 m014 @036706c+08a4
+{19}{12}Man{13}“Hmmmmmmm~.
+You don't have enough money~~~~~.
+Can't let you stay~~~.”{10}{6f}{18}
+
+### s046 m015 @036706c+0904
+{19}{6001}{6140}{6e}{1101=Pastel}{701616}“All right! Let's give it our all today too!”{10}{6f}{18}
+
+### s046 m016 @036706c+093c
+{19}{6001}{6140}{6e}{1101=Pastel}{70161d}“Come on, let's go!”{10}{6f}{18}
+
+### s046 m017 @036706c+0960
+{19}{6003}{6140}{6e}{1103=Shiizu}{701619}“How long you gonna sleep? Let's move.”{10}{6f}{18}
+
+### s046 m018 @036706c+0990
+{19}{12}Man{13}“Wanna save~?”{10}{6f}{18}
+
+### s046 m019 @036706c+09a8
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s046 m020 @036706c+09d4
+{19}{12}Man{13}“No save, then~.”{10}{6f}{18}
+
+### s046 m021 @036706c+09f0
+{19}{12}Man{13}“Thank you very much~!”{10}{6f}{18}
+
+### s046 m022 @036706c+0a18
+{19}{12}Man{13}“Would you like to save?”{10}{6f}{18}
+
+### s046 m023 @036706c+0a30
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s046 m024 @036706c+0a5c
+{19}{12}Man{13}“No save, then.”{10}{6f}{18}
+
+### s046 m025 @036706c+0a78
+{19}{12}Man{13}“Thank you very much.”{10}{6f}{18}
+
+### s046 m026 @036706c+0a9c
+{19}{12}Man{13}“Would you like to save?”{10}{6f}{18}
+
+### s046 m027 @036706c+0ab4
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s046 m028 @036706c+0ae0
+{19}{12}Man{13}“No save, then.”{10}{6f}{18}
+
+### s046 m029 @036706c+0afc
+{19}{12}Man{13}“Thank you very much.”{10}{6f}{18}
+
+### s046 m030 @036706c+0b20
+{19}{12}Man{13}“Wanna save~?”{10}{6f}{18}
+
+### s046 m031 @036706c+0b38
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s046 m032 @036706c+0b64
+{19}{12}Man{13}“No save, then~.”{10}{6f}{18}
+
+### s046 m033 @036706c+0b80
+{19}{12}Man{13}“Thank you very much~!”{10}{6f}{18}
+
+### s046 m034 @036706c+0ba8
+{19}{12}Man{13}“Would you like to save?”{10}{6f}{18}
+
+### s046 m035 @036706c+0bc0
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s046 m036 @036706c+0bec
+{19}{12}Man{13}“No save, then.”{10}{6f}{18}
+
+### s046 m037 @036706c+0c08
+{19}{12}Man{13}“Thank you very much.”{10}{6f}{18}

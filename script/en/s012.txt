@@ -1,0 +1,78 @@
+### s012 m000 @00d16b8+025c
+{19}{12}Kid{13}“Guess what, guess what! The FM show at
+Wreath Castle Studio was doing a phone
+quiz where you can win awesome prizes.{10}{01}{12}Kid{13}But guess what, guess what? A while ago
+the phone stopped connecting!”{10}{6f}{18}
+
+### s012 m001 @00d16b8+030c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“So the phones are out too...”
+“Oh, really.”
+“Nothing I can do about it.”
+{50ef}{6f}{18}
+
+### s012 m002 @00d16b8+0368
+{19}{12}Kid{13}“Guess what, the phone still doesn't work.
+So no quiz either.”{10}{6f}{18}
+
+### s012 m003 @00d16b8+03a8
+{19}{12}Kid{13}“Is the quiz on yet?”{10}{6f}{18}
+
+### s012 m004 @00d16b8+03c8
+{19}{12}Kid{13}“Guess what, the grown-ups woke up,
+but the phone still won't connect.”{10}{6f}{18}
+
+### s012 m005 @00d16b8+0414
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“I see.”
+“Looks like phones still don't work.”
+“This is no time to worry about that!”
+{50ef}{6f}{18}
+
+### s012 m006 @00d16b8+047c
+{19}{12}Kid{13}“Guess what, the phone still isn't back.”{10}{6f}{18}
+
+### s012 m007 @00d16b8+04a0
+{19}{12}Kid{13}“Guess what, the phone still isn't back.”{10}{6f}{18}
+
+### s012 m008 @00d16b8+04c4
+{19}{12}Kid{13}“Guess what! The phone works again!
+Now I can enter the
+“RING RING Quiz”!{10}{01}{12}Kid{13}...Umm, so...
+Huh? What was the phone number
+for Wreath Castle Studio again...?”{10}{6f}{18}
+
+### s012 m009 @00d16b8+0580
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Hey, tell me too!”
+“Sorry. I don't know it.”
+“What could it be?”
+{50ef}{6f}{18}
+
+### s012 m010 @00d16b8+05d8
+{19}{12}Kid{13}“Oh yeah! Guess what, guess what,
+I think it was OOX-O♥XO.{10}{01}{12}Kid{13}Huh?{10}{01}{12}Kid{13}Or was it OOX-X♥O♥...?”{10}{6f}{18}
+
+### s012 m011 @00d16b8+0654
+{19}{12}Kid{13}“Oh yeah! Guess what, guess what,
+I think it was OOX-O♥XO.{10}{01}{12}Kid{13}Huh?{10}{01}{12}Kid{13}Or was it OOX-X♥O♥...?”{10}{6f}{18}
+
+### s012 m012 @00d16b8+06d0
+{19}{12}Kid{13}“The “RING RING Quiz” is
+all out of prizes!”{10}{6f}{18}
+
+### s012 m013 @00d16b8+071c
+{19}{12}Kid{13}“{1400=主人公}, thank you so much!”{10}{6f}{18}
+
+### s012 m014 @00d16b8+0744
+{19}{12}Radio{13}“?...”{10}{6f}{18}
+
+### s012 m015 @00d16b8+0758
+{19}{12}Radio{13}“Have YOU called in yet?
+It's the smash-hit phone-in quiz show,
+the “RING RING Quiz”!!{10}{01}{12}Radio{13}Answer every question right, and an
+awesome prize is waiting for you!{10}{01}{12}Radio{13}Now, who's our next challenger?!”{10}{6f}{18}
+
+### s012 m016 @00d16b8+083c
+{19}{12}Radio{13}“Have YOU called in yet?
+It's the smash-hit phone-in quiz show,
+the “RING RING Quiz”!!{10}{01}{12}Radio{13}Our champion {1400=主人公}
+has snagged the prize, so
+the quiz is taking a little break!{10}{01}{12}Radio{13}See you again someday!! Bye now!”{10}{6f}{18}

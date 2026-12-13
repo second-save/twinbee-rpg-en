@@ -1,0 +1,8 @@
+### s023 m000 @0183d70+010c
+{19}{6001}{6140}{6e}{1101=Pastel}{701616}“All right! Let's give it our all today too!”{10}{6f}{18}
+
+### s023 m001 @0183d70+0144
+{19}{6001}{6140}{6e}{1101=Pastel}{70161d}“Come on, let's go!”{10}{6f}{18}
+
+### s023 m002 @0183d70+0168
+{19}{6003}{6140}{6e}{1103=Shiizu}{701619}“How long are you gonna sleep? Let's move.”{10}{6f}{18}

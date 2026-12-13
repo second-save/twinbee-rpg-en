@@ -1,0 +1,32 @@
+### s102 m000 @0a9c560+0360
+{19}{6002}{6140}{6e}{1102=Mint}{7011d2}“Baabu! Babubuu!”{10}{6f}{18}
+
+### s102 m001 @0a9c560+0388
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{7011ec}“Ah! Miiint!!
+{6202}...Please, {1400=主人公},{10}{01}{1101=Pastel}{7011d7}fling me, I mean WinBee,
+over there! Hurry!”{10}{6f}{18}
+
+### s102 m002 @0a9c560+03f8
+{19}
+“TwinBee and WinBee
+learned “{2302}Fling{2300}”!”{10}{18}
+
+### s102 m003 @0a9c560+0428
+{19}{600a}{6140}{6204}{6e}{110a=GwinBee}{7011e0}“Mint, are you all right, bee?”{10}{01}{6001}{6140}{6202}{6e}{1101=Pastel}{7011e7}“Who on earth left Mint in a place like this...?”{10}{01}{6002}{6140}{6e}{1102=Mint}{7011ca}“Babu! Babubaabuu.”{10}{01}{6f}{18}
+
+### s102 m004 @0a9c560+04a8
+{19}{600a}{6140}{6202}{6e}{110a=GwinBee}{7011c4}“Mint says, “I'm fine,
+so don't worry.
+I'm coming with you,” bee.”{10}{6f}{18}
+
+### s102 m005 @0a9c560+0500
+{19}{6002}{6140}{6e}{1102=Mint}{7011e6}“Baaaabu?”{10}{01}{6001}{6140}{6e}{1101=Pastel}{7011d1}“Oh, Mint.
+Listen, the one flying TwinBee now
+is called {1400=主人公}.{10}{01}{1101=Pastel}{6202}{7011da}Light is... still... you know...”{10}{01}{6f}{18}
+
+### s102 m006 @0a9c560+0588
+{19}{6002}{6140}{6202}{6e}{1102=Mint}{7011d4}“Babuu, baabuu. Babuu.”{10}{01}{600a}{6140}{6e}{110a=GwinBee}{7011d6}“Mint says, “I get the picture.
+Nice to meet you, {1400=主人公},”
+bee.”{10}{01}{6002}{6140}{6203}{6e}{1102=Mint}{7011d3}“Baabubabaaabu.”{10}{01}{600a}{6140}{6203}{6e}{110a=GwinBee}{7011c7}“Mint also says it's amazing
+that {1400=主人公} can
+pilot TwinBee, bee.”{10}{6f}{18}

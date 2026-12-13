@@ -1,0 +1,125 @@
+### s026 m000 @01ee630+05c8
+{19}
+“The phone cord has been cut...”{10}{18}
+
+### s026 m001 @01ee630+05ec
+{19}
+“Beeep...
+Looks like the phone works.”{10}{18}
+
+### s026 m002 @01ee630+0618
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Dial **#~*♥#*”
+“Dial **#~#♥*♥”
+“Do nothing”
+{50ef}{6f}{18}
+
+### s026 m003 @01ee630+0664
+{19}{12}RING RING Quiz Studio{13}“Hello! This is the RING RING Quiz!
+Oh, a new challenger, huh?
+Here we go! Let the quiz begin!!”{10}{6f}{18}
+
+### s026 m004 @01ee630+06f4
+{19}
+“The number you have dialed
+is not in service.”{10}{18}
+
+### s026 m005 @01ee630+072c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Dial **#~*♥#*”
+“Dial **#~#♥*♥”
+“Do nothing”
+{50ef}{6f}{18}
+
+### s026 m006 @01ee630+0778
+{19}{12}RING RING Quiz Studio{13}“Hello! This is the RING RING Quiz!
+Oh, a new challenger, huh?
+Here we go! Let the quiz begin!!”{10}{6f}{18}
+
+### s026 m007 @01ee630+0808
+{19}
+“The number you have dialed
+is not in service.”{10}{18}
+
+### s026 m008 @01ee630+0840
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Dial **#~*♥#*”
+“Dial **#~#♥*♥”
+“Do nothing”
+{50ef}{6f}{18}
+
+### s026 m009 @01ee630+088c
+{19}{12}RING RING Quiz Studio{13}“We're sorry.
+All our lines are busy right now.
+Please try again later.”{10}{6f}{18}
+
+### s026 m010 @01ee630+0908
+{19}
+“The number you have dialed
+is not in service.”{10}{18}
+
+### s026 m011 @01ee630+0940
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Dial **#~*♥#*”
+“Dial **#~#♥*♥”
+“Do nothing”
+{50ef}{6f}{18}
+
+### s026 m012 @01ee630+098c
+{19}
+“The RING RING Quiz
+has now ended.
+Thank you for playing.”{10}{18}
+
+### s026 m013 @01ee630+09e4
+{19}
+“The number you have dialed
+is not in service.”{10}{18}
+
+### s026 m014 @01ee630+0a1c
+{19}{6008}{6140}{6e}{1108=TwinBee}{7011c3}“Bee? {8110be6d60299a}{8201400c300000}Somebody stacked a bunch of stuff
+up to the height of the receiver, bee.”{10}{6f}{18}
+
+### s026 m015 @01ee630+0a80
+{19}{600a}{6140}{6202}{6e}{110a=GwinBee}{7011c0}“I bet it was Mint, bee!
+Mint is still little, so she can't
+reach the receiver without it, bee.”{10}{6f}{18}
+
+### s026 m016 @01ee630+0ae8
+{19}{6009}{6140}{6204}{6e}{1109=WinBee}{7011c2}“But, but this phone...
+Isn't the cord cut, right
+by the receiver...?{10}{01}{1109=WinBee}{7011cc}And it's cut in a funny way, bee... Ah!”{10}{6f}{18}
+
+### s026 m017 @01ee630+0b74
+{19}{6005}{6140}{6e}{1105=Morte}“......”{10}{6f}{18}
+
+### s026 m018 @01ee630+0b88
+{19}{6001}{6140}{6201}{6e}{1101=Pastel}{7011eb}“Hello. We meet again.”{10}{6f}{18}
+
+### s026 m019 @01ee630+0bb8
+{19}{6006}{6140}{6201}{6e}{1106=Fieren}{7011f3}“......”{10}{01}{6001}{6140}{6e}{1101=Pastel}{6202}{7011de}“???
+Is... something wrong?”{10}{01}{6f}{18}
+
+### s026 m020 @01ee630+0bfc
+{19}{6005}{6140}{6202}{6e}{1105=Morte}{7011f1}“Go on, Fieren...”{10}{6f}{18}
+
+### s026 m021 @01ee630+0c1c
+{19}{6006}{6140}{6e}{1106=Fieren}{7011ce}“...I know...
+...about Mint......”{10}{01}{600a}{6140}{6202}{6e}{110a=GwinBee}{7011ef}“R-really, bee!?”{10}{01}{6f}{18}
+
+### s026 m022 @01ee630+0c78
+{19}{6006}{6140}{6201}{6e}{1106=Fieren}{7011b6}“...Madler Land...
+...taken away...
+by a person... with a dark, evil heart...”{10}{6f}{18}
+
+### s026 m023 @01ee630+0cc8
+{19}{6006}{6140}{6201}{6e}{1106=Fieren}{7011e4}“...taken away...{10}{01}{1106=Fieren}{7011f2}That way...”{10}{6f}{18}
+
+### s026 m024 @01ee630+0d04
+{19}{600a}{6140}{6201}{6e}{110a=GwinBee}{7011ee}“W-we're going right now, bee!”{10}{6f}{18}
+
+### s026 m025 @01ee630+0d2c
+{19}{6001}{6140}{6e}{1101=Pastel}{7011e8}“Thank you for telling us...”{10}{6f}{18}
+
+### s026 m026 @01ee630+0d5c
+{19}{6005}{6140}{6202}{6e}{1105=Morte}{7011f4}“......”{10}{6f}{18}
+
+### s026 m027 @01ee630+0d74
+{19}{6005}{6140}{6202}{6e}{1105=Morte}{7014c8}“And then... we couldn't let go anymore...
+No matter how much I begged, it was no use...”{10}{6f}{18}

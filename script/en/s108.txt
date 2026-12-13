@@ -1,0 +1,4 @@
+### s108 m000 @0b346a0+0178
+{19}{600f}{6140}{6204}{6e}{110f=Warumon}{70157f}“All riiight!!
+Now then, time to drop my special Warumon Bomb!!
+Ready! Launch in 10 seconds: 9, 8...”{10}{6f}{18}

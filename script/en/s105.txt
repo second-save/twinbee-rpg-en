@@ -1,0 +1,44 @@
+### s105 m000 @0ad2430+03a8
+{19}{6001}{6140}{620f}{6e}{1101=Pastel}{70139c}“Heeelp!!”{10}{6f}{18}
+
+### s105 m001 @0ad2430+03cc
+{19}{6001}{6140}{620f}{6e}{1101=Pastel}{70134f}“...Waaah!! Somebody!!
+Heeelp!”{10}{6f}{18}
+
+### s105 m002 @0ad2430+040c
+{19}{6001}{6140}{6207}{6e}{1101=Pastel}{701383}“Ah!! {1400=主人公}!
+I'm saved...”{10}{6f}{18}
+
+### s105 m003 @0ad2430+0440
+{19}{6001}{6140}{6208}{6e}{1101=Pastel}{701301}“Phew... Thanks, {1400=主人公}.
+You know, I just had a feeling that
+you'd come for me, {1400=主人公}...”{10}{6f}{18}
+
+### s105 m004 @0ad2430+04b8
+{19}{6001}{6140}{6e}{1101=Pastel}{7012fa}“Whew... Upsy-daisy.
+See, I thought I saw Morte and Fieren
+go in here.{10}{01}{1101=Pastel}{7012cf}But... maybe I was seeing things.
+This place is totally empty, any way you
+look at it... Still, it's a kind of weird house.{10}{01}{1101=Pastel}{6201}{70135c}Oh, I know! Since we're here anyway,
+why don't we explore it a bit, just us two?”{10}{6f}{18}
+
+### s105 m005 @0ad2430+05d4
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{70137c}“Huh!? You're leaving without looking around?”{10}{6f}{18}
+
+### s105 m006 @0ad2430+0610
+{19}{6001}{6140}{6203}{6e}{1101=Pastel}{7013ae}“Huh!?”{10}{6f}{18}
+
+### s105 m007 @0ad2430+062c
+{19}{6001}{6140}{6205}{6e}{1101=Pastel}{7013a9}“...No way!?”{10}{6f}{18}
+
+### s105 m008 @0ad2430+0650
+{19}{6001}{6140}{6206}{6e}{1101=Pastel}{701337}“A... a gh... a ghost?”{10}{6f}{18}
+
+### s105 m009 @0ad2430+0678
+{19}{6001}{6140}{620f}{6e}{1101=Pastel}{70139c}“Heeelp!!”{10}{6f}{18}
+
+### s105 m010 @0ad2430+069c
+{19}{6001}{6140}{620f}{6e}{1101=Pastel}{70139c}“Heeelp!!”{10}{6f}{18}
+
+### s105 m011 @0ad2430+06c0
+{19}{6001}{6140}{620f}{6e}{1101=Pastel}{70139c}“Heeelp!!”{10}{6f}{18}

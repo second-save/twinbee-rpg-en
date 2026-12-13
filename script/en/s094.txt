@@ -1,0 +1,18 @@
+### s094 m000 @09bc8e0+0134
+{19}{6009}{6140}{6e}{1109=WinBee}“{7010e6}......Uhhn....{10}{01}{1109=WinBee}{7010a7}Huh!!
+P... Pastel...?
+Have you seen Pastel, bee?{10}{01}{1109=WinBee}{7010db}Pastel and I split up
+at Dessert Junior High, bee.{10}{01}{1109=WinBee}{7010c6}We said we'd split up to get
+everyone to safety, bee, but...{10}{01}{1109=WinBee}{701082}Then the fog got really thick,
+my instruments went totally dead,
+and so... here I am, as you see, bee..{10}{01}{1109=WinBee}{7010da}I'm so sorry, bee. Really sorry, bee!”{10}{18}
+
+### s094 m001 @09bc8e0+02d4
+{19}{6009}{6140}{6e}{1109=WinBee}“{70108c}I'm heading back to the Lab for now.
+Something seems to be broken,
+so I'll get the Doctor to fix me, bee!”{10}{18}
+
+### s094 m002 @09bc8e0+034c
+{19}“You... all...? Why...
+...are you... awake...?
+...How...?”{10}{18}

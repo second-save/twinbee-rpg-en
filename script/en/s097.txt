@@ -1,0 +1,349 @@
+### s097 m000 @09e3d70+0784
+{19}{600b}{6140}{6201}{6e}{110b=Melora}{7010a6}“That form must make things hard for you.”{10}{6f}{18}
+
+### s097 m001 @09e3d70+07c0
+{19}{6f}{110b=Melora}{701082}“I beg of you... By the way,
+shall I record your journey so far?”{10}{6f}{18}
+
+### s097 m002 @09e3d70+0818
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Yes”
+“No”
+{5062}{6f}{18}
+
+### s097 m003 @09e3d70+083c
+{19}{6f}{110b=Melora}{7010d8}“Very well...”{10}{6f}{18}
+
+### s097 m004 @09e3d70+0854
+{19}{6f}{110b=Melora}{7010c1}“You do not wish to record, then?”{10}{6f}{18}
+
+### s097 m005 @09e3d70+0884
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Yes”
+“No”
+{5062}{6f}{18}
+
+### s097 m006 @09e3d70+08a8
+{19}{6f}{110b=Melora}{7010d8}“Very well...”{10}{6f}{18}
+
+### s097 m007 @09e3d70+08c0
+{19}{6f}{110b=Melora}{701386}“...{1400=主人公}...
+We meet again.{10}{01}{110b=Melora}{70130d}{6304}This disaster on Donburi Island
+was, in the end, unavoidable.{10}{01}{110b=Melora}{7012df}{6304}But thanks to you and TwinBee and the others,
+little by little, the island is regaining
+its will to live.{10}{01}{110b=Melora}{701376}{6304}I am truly grateful...”{10}{6f}{18}
+
+### s097 m008 @09e3d70+09c0
+{19}{6008}{6140}{6203}{6e}{1108=TwinBee}{701305}“Bee... “this time,” you said...
+Princess Melora, do you know a lot
+about all this, bee?{10}{01}{1108=TwinBee}{6202}{701302}{6304}And Princess Melora...
+have you always been here, bee?
+There's so much I don't know, bee...”{10}{6f}{18}
+
+### s097 m009 @09e3d70+0a70
+{19}{6f}{110b=Melora}{7012ee}“...Even I do not understand
+everything...
+Nor am I always here like this.{10}{01}{110b=Melora}{7012e9}{6304}I am a gathering of minds...
+I exist in a different way from you all.{10}{01}{110b=Melora}{70131c}{6304}Because of that, I can hold
+knowledge that you cannot.{10}{01}{110b=Melora}{70130a}{6304}Within the bounds of what I know,
+I can tell you how things stand...”{10}{6f}{18}
+
+### s097 m010 @09e3d70+0bc0
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What is the Black Fog?”
+“Why won't Light wake up?”
+“Why am I here? Can I go home?”
+{50ef}{6f}{18}
+
+### s097 m011 @09e3d70+0c30
+{19}{6f}{110b=Melora}{7012e5}“...That fog seems to have been made
+by someone, with malice, in order
+to steal people's souls.{10}{01}{110b=Melora}{7012eb}{6304}That malice reacts strongly to the
+“guilt” in the souls of those it engulfs.{10}{01}{110b=Melora}{701343}{6304}And in that moment, the soul falters.{10}{01}{110b=Melora}{7012f1}{6304}In that instant, the fog tears the soul
+from the body and carries it off
+to some unknown place.{10}{01}{110b=Melora}{7012de}{6304}But... who did this, and for what
+purpose, even I cannot yet
+say for certain...”{10}{6f}{18}
+
+### s097 m012 @09e3d70+0ddc
+{19}{6f}{110b=Melora}{701319}“The Black Fog must be carrying
+souls away somewhere.”{10}{6f}{18}
+
+### s097 m013 @09e3d70+0e24
+{19}{6008}{6140}{6e}{1108=TwinBee}{701316}“But Pastel and the others...
+when we beat the enemies nearby,
+it seemed like they woke up, bee.”{10}{6f}{18}
+
+### s097 m014 @09e3d70+0e80
+{19}{6f}{110b=Melora}{7012e3}“...It seems human souls are the
+energy that gives shape to the monsters
+that appeared on Donburi Island.{10}{01}{110b=Melora}{701307}{6304}Strong souls may be serving
+as energy for the strongest of them.”{10}{6f}{18}
+
+### s097 m015 @09e3d70+0f48
+{19}{6f}{110b=Melora}{701315}“{1400=主人公}, you responded
+to the message I was sending
+to TwinBee.{10}{01}{110b=Melora}{7012ff}{6304}But I sense that my wish alone
+was not the reason
+it happened.{10}{01}{110b=Melora}{7012d9}{6304}Perhaps someone other than me...
+someone in this world, made a wish
+that called you here.{10}{01}{110b=Melora}{7012fe}{6304}Their strong wish may have resonated
+with your heart, there in
+your other world...{10}{01}{110b=Melora}{7012dd}{6304}So once that someone's wish is granted,
+it may perhaps become possible
+for you to return to your own world...”{10}{6f}{18}
+
+### s097 m016 @09e3d70+1128
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What is the Black Fog?”
+“Why won't Light wake up?”
+“Why am I here? Can I go home?”
+{50ef}{6f}{18}
+
+### s097 m017 @09e3d70+1198
+{19}{6f}{110b=Melora}{701304}“...To steal souls...
+Beyond that, I cannot
+say for now...”{10}{6f}{18}
+
+### s097 m018 @09e3d70+11e4
+{19}{6f}{110b=Melora}{701319}“The Black Fog must be carrying
+souls away somewhere.”{10}{6f}{18}
+
+### s097 m019 @09e3d70+122c
+{19}{6008}{6140}{6e}{1108=TwinBee}{701316}“But Pastel and the others...
+when we beat the enemies nearby,
+it seemed like they woke up, bee.”{10}{6f}{18}
+
+### s097 m020 @09e3d70+1288
+{19}{6f}{110b=Melora}{7012e3}“...It seems human souls are the
+energy that gives shape to the monsters
+that appeared on Donburi Island.{10}{01}{110b=Melora}{701307}{6304}Strong souls may be serving
+as energy for the strongest of them.”{10}{6f}{18}
+
+### s097 m021 @09e3d70+1350
+{19}{6f}{110b=Melora}{701315}“{1400=主人公}, you responded
+to the message I was sending
+to TwinBee.{10}{01}{110b=Melora}{7012ff}{6304}But I sense that my wish alone
+was not the reason
+it happened.{10}{01}{110b=Melora}{7012d9}{6304}Perhaps someone other than me...
+someone in this world, made a wish
+that called you here.{10}{01}{110b=Melora}{7012fe}{6304}Their strong wish may have resonated
+with your heart, there in
+your other world...{10}{01}{110b=Melora}{7012dd}{6304}So once that someone's wish is granted,
+it may perhaps become possible
+for you to return to your own world...”{10}{6f}{18}
+
+### s097 m022 @09e3d70+1530
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What is the Black Fog?”
+“Why won't Light wake up?”
+“Why am I here? Can I go home?”
+{50ef}{6f}{18}
+
+### s097 m023 @09e3d70+15a0
+{19}{6f}{110b=Melora}{701304}“...To steal souls...
+Beyond that, I cannot
+say for now...”{10}{6f}{18}
+
+### s097 m024 @09e3d70+15ec
+{19}{6f}{110b=Melora}{701313}“...I believe it is because souls
+have become their source of energy...{10}{01}{110b=Melora}{7012e7}{6304}But... there is a place where I faintly
+sense Light's consciousness.
+A little way from Donburi Island...{10}{01}{110b=Melora}{7012ed}{6304}To the southwest, I see a small island...
+Beyond that, I cannot
+say for now...”{10}{6f}{18}
+
+### s097 m025 @09e3d70+16ec
+{19}{6f}{110b=Melora}{701315}“{1400=主人公}, you responded
+to the message I was sending
+to TwinBee.{10}{01}{110b=Melora}{7012ff}{6304}But I sense that my wish alone
+was not the reason
+it happened.{10}{01}{110b=Melora}{7012d9}{6304}Perhaps someone other than me...
+someone in this world, made a wish
+that called you here.{10}{01}{110b=Melora}{7012fe}{6304}Their strong wish may have resonated
+with your heart, there in
+your other world...{10}{01}{110b=Melora}{7012dd}{6304}So once that someone's wish is granted,
+it may perhaps become possible
+for you to return to your own world...”{10}{6f}{18}
+
+### s097 m026 @09e3d70+18cc
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What is the Black Fog?”
+“Why won't Light wake up?”
+“Why am I here? Can I go home?”
+{50ef}{6f}{18}
+
+### s097 m027 @09e3d70+193c
+{19}{6f}{110b=Melora}{7012e5}“...That fog seems to have been made
+by someone, with malice, in order
+to steal people's souls.{10}{01}{110b=Melora}{7012eb}{6304}That malice reacts strongly to the
+“guilt” in the souls of those it engulfs.{10}{01}{110b=Melora}{701343}{6304}And in that moment, the soul falters.{10}{01}{110b=Melora}{7012f1}{6304}In that instant, the fog tears the soul
+from the body and carries it off
+to some unknown place.{10}{01}{110b=Melora}{7012de}{6304}But... who did this, and for what
+purpose, even I cannot yet
+say for certain...”{10}{6f}{18}
+
+### s097 m028 @09e3d70+1ae8
+{19}{6f}{110b=Melora}{701313}“...I believe it is because souls
+have become their source of energy...{10}{01}{110b=Melora}{7012e7}{6304}But... there is a place where I faintly
+sense Light's consciousness.
+A little way from Donburi Island...{10}{01}{110b=Melora}{7012ed}{6304}To the southwest, I see a small island...
+Beyond that, I cannot
+say for now...”{10}{6f}{18}
+
+### s097 m029 @09e3d70+1be8
+{19}{6f}{110b=Melora}{701315}“{1400=主人公}, you responded
+to the message I was sending
+to TwinBee.{10}{01}{110b=Melora}{7012ff}{6304}But I sense that my wish alone
+was not the reason
+it happened.{10}{01}{110b=Melora}{7012d9}{6304}Perhaps someone other than me...
+someone in this world, made a wish
+that called you here.{10}{01}{110b=Melora}{7012fe}{6304}Their strong wish may have resonated
+with your heart, there in
+your other world...{10}{01}{110b=Melora}{7012dd}{6304}So once that someone's wish is granted,
+it may perhaps become possible
+for you to return to your own world...”{10}{6f}{18}
+
+### s097 m030 @09e3d70+1dc8
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What is the Black Fog?”
+“Why won't Light wake up?”
+“Why am I here? Can I go home?”
+{50ef}{6f}{18}
+
+### s097 m031 @09e3d70+1e38
+{19}{6f}{110b=Melora}{7012e5}“...That fog seems to have been made
+by someone, with malice, in order
+to steal people's souls.{10}{01}{110b=Melora}{7012eb}{6304}That malice reacts strongly to the
+“guilt” in the souls of those it engulfs.{10}{01}{110b=Melora}{701343}{6304}And in that moment, the soul falters.{10}{01}{110b=Melora}{7012f1}{6304}In that instant, the fog tears the soul
+from the body and carries it off
+to some unknown place.{10}{01}{110b=Melora}{7012de}{6304}But... who did this, and for what
+purpose, even I cannot yet
+say for certain...”{10}{6f}{18}
+
+### s097 m032 @09e3d70+1fe4
+{19}{6f}{110b=Melora}{701313}“...I believe it is because souls
+have become their source of energy...{10}{01}{110b=Melora}{7012e7}{6304}But... there is a place where I faintly
+sense Light's consciousness.
+A little way from Donburi Island...{10}{01}{110b=Melora}{7012ed}{6304}To the southwest, I see a small island...
+Beyond that, I cannot
+say for now...”{10}{6f}{18}
+
+### s097 m033 @09e3d70+20e4
+{19}{6f}{110b=Melora}{7012fb}“...I sense someone's strong wish...
+Beyond that, I cannot
+say for now...”{10}{6f}{18}
+
+### s097 m034 @09e3d70+213c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What is the Black Fog?”
+“Why won't Light wake up?”
+“Why am I here? Can I go home?”
+{50ef}{6f}{18}
+
+### s097 m035 @09e3d70+21ac
+{19}{6f}{110b=Melora}{7012e5}“...That fog seems to have been made
+by someone, with malice, in order
+to steal people's souls.{10}{01}{110b=Melora}{7012eb}{6304}That malice reacts strongly to the
+“guilt” in the souls of those it engulfs.{10}{01}{110b=Melora}{701343}{6304}And in that moment, the soul falters.{10}{01}{110b=Melora}{7012f1}{6304}In that instant, the fog tears the soul
+from the body and carries it off
+to some unknown place.{10}{01}{110b=Melora}{7012de}{6304}But... who did this, and for what
+purpose, even I cannot yet
+say for certain...”{10}{6f}{18}
+
+### s097 m036 @09e3d70+2358
+{19}{6f}{110b=Melora}{701319}“The Black Fog must be carrying
+souls away somewhere.”{10}{6f}{18}
+
+### s097 m037 @09e3d70+23a0
+{19}{6008}{6140}{6e}{1108=TwinBee}{701316}“But Pastel and the others...
+when we beat the enemies nearby,
+it seemed like they woke up, bee.”{10}{6f}{18}
+
+### s097 m038 @09e3d70+23fc
+{19}{6f}{110b=Melora}{7012e3}“...It seems human souls are the
+energy that gives shape to the monsters
+that appeared on Donburi Island.{10}{01}{110b=Melora}{701307}{6304}Strong souls may be serving
+as energy for the strongest of them.”{10}{6f}{18}
+
+### s097 m039 @09e3d70+24c4
+{19}{6f}{110b=Melora}{7012fb}“...I sense someone's strong wish...
+Beyond that, I cannot
+say for now...”{10}{6f}{18}
+
+### s097 m040 @09e3d70+2520
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What is the Black Fog?”
+“Why won't Light wake up?”
+“Why am I here? Can I go home?”
+{50ef}{6f}{18}
+
+### s097 m041 @09e3d70+2590
+{19}{6f}{110b=Melora}{701304}“...To steal souls...
+Beyond that, I cannot
+say for now...”{10}{6f}{18}
+
+### s097 m042 @09e3d70+25dc
+{19}{6f}{110b=Melora}{701319}“The Black Fog must be carrying
+souls away somewhere.”{10}{6f}{18}
+
+### s097 m043 @09e3d70+2624
+{19}{6008}{6140}{6e}{1108=TwinBee}{701316}“But Pastel and the others...
+when we beat the enemies nearby,
+it seemed like they woke up, bee.”{10}{6f}{18}
+
+### s097 m044 @09e3d70+2680
+{19}{6f}{110b=Melora}{7012e3}“...It seems human souls are the
+energy that gives shape to the monsters
+that appeared on Donburi Island.{10}{01}{110b=Melora}{701307}{6304}Strong souls may be serving
+as energy for the strongest of them.”{10}{6f}{18}
+
+### s097 m045 @09e3d70+2748
+{19}{6f}{110b=Melora}{7012fb}“...I sense someone's strong wish...
+Beyond that, I cannot
+say for now...”{10}{6f}{18}
+
+### s097 m046 @09e3d70+27a4
+{19}{6f}{110b=Melora}{701303}“...{1400=主人公}, TwinBee.
+In truth, trusting in your power,
+I have a favor to ask of you.{10}{01}{110b=Melora}{701306}{6304}This fog is also affecting
+the islands around
+Donburi Island.{10}{01}{110b=Melora}{701323}{6304}Would you go to “{2302}Renge Island{2300}”
+and help the people in trouble there?”{10}{6f}{18}
+
+### s097 m047 @09e3d70+2888
+{19}{6008}{6140}{6e}{1108=TwinBee}{701370}““{2302}Renge Island{2300}”, bee?
+It's real close by, bee.{10}{01}{1108=TwinBee}{701331}{6304}But right now there's a barrier around
+the whole island, so we can't get there
+even if we try, bee...”{10}{6f}{18}
+
+### s097 m048 @09e3d70+2914
+{19}{6f}{110b=Melora}{7012f0}“...Even I do not know how much
+strength I can lend you
+as things stand now...”{10}{6f}{18}
+
+### s097 m049 @09e3d70+2970
+{19}{6f}{110b=Melora}{701328}“Ahh...
+As I feared... the evil power...”{10}{6f}{18}
+
+### s097 m050 @09e3d70+29a0
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{70139f}“Princess Melora!”{10}{6f}{18}
+
+### s097 m051 @09e3d70+29bc
+{19}
+“...{1400=主人公}...”{10}{18}
+
+### s097 m052 @09e3d70+29d0
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What is the Black Fog?”
+“Why won't Light wake up?”
+“Why am I here? Can I go home?”
+{50ef}{6f}{18}
+
+### s097 m053 @09e3d70+2a40
+{19}{6f}{110b=Melora}{701304}“...To steal souls...
+Beyond that, I cannot
+say for now...”{10}{6f}{18}
+
+### s097 m054 @09e3d70+2a8c
+{19}{6f}{110b=Melora}{701313}“...I believe it is because souls
+have become their source of energy...{10}{01}{110b=Melora}{7012e7}{6304}But... there is a place where I faintly
+sense Light's consciousness.
+A little way from Donburi Island...{10}{01}{110b=Melora}{7012ed}{6304}To the southwest, I see a small island...
+Beyond that, I cannot
+say for now...”{10}{6f}{18}
+
+### s097 m055 @09e3d70+2b8c
+{19}{6f}{110b=Melora}{7012fb}“...I sense someone's strong wish...
+Beyond that, I cannot
+say for now...”{10}{6f}{18}

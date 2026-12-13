@@ -1,0 +1,200 @@
+### s081 m000 @0897140+0c64
+{19}{12}Greed{13}{701528}“Welcome.
+How nice of you... to come all this way to die.”{10}{6f}{18}
+
+### s081 m001 @0897140+0ca4
+{19}{6008}{6140}{6e}{1108=TwinBee}{70153e}“So this... is “{2301}Greed{2300}”... bee?”{10}{6f}{18}
+
+### s081 m002 @0897140+0cd4
+{19}{12}Greed{13}{70155d}“That's right, TwinBee.{10}{01}{12}Greed{13}{701516}My minions told me all about you lot.
+I figured you'd be showing up
+right about now... yep.{10}{01}{12}Greed{13}{70151b}So, I've been thinking...
+{1400=主人公}...
+you and I are probably from the same world.”{10}{6f}{18}
+
+### s081 m003 @0897140+0dc0
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{70157c}“...What...?!”{10}{6f}{18}
+
+### s081 m004 @0897140+0de0
+{19}{12}Greed{13}{701538}“Heh heh heh... Look at you, all surprised.”{10}{6f}{18}
+
+### s081 m005 @0897140+0e10
+{19}{12}Greed{13}{701519}“...I hated that world...
+Everyone made fun of me, called me
+slow, called me gloomy...{10}{01}{12}Greed{13}{701525}So I wanted to rule the world,
+and do whatever I liked, however I liked...{10}{01}{12}Greed{13}{701512}I wished for it so hard that...
+something called the “{2302}Dark Bell{2300}” summoned me.
+As ruler of this world, no less...”{10}{6f}{18}
+
+### s081 m006 @0897140+0f48
+{19}{12}Greed{13}{701543}“So, you see... {1400=主人公},
+you're a real pain in my neck.”{10}{6f}{18}
+
+### s081 m007 @0897140+0f94
+{19}{12}Greed{13}{701513}“Who do you think you are?
+Wiping out every minion I made...
+Why don't YOU just disappear...{10}{01}{12}Greed{13}{701510}Playing the hero of justice, huh?
+From where I stand, I'M the good guy.
+You're just pests running wild.{10}{01}{12}Greed{13}{70153d}When you think about it, maybe that's
+the truth, huh...?”{10}{6f}{18}
+
+### s081 m008 @0897140+10ac
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{701557}“That can't be true!
+Because...”{10}{6f}{18}
+
+### s081 m009 @0897140+10e0
+{19}{12}Greed{13}{70154a}“Because you've got the “{2302}Shine Bell{2300}”...?”{10}{6f}{18}
+
+### s081 m010 @0897140+111c
+{19}{6001}{6140}{620c}{6e}{1101=Pastel}{70152d}“Y... yes, exactly!
+Nobody can hold that Bell
+without a strong, just heart!”{10}{6f}{18}
+
+### s081 m011 @0897140+1170
+{19}{12}Greed{13}{70151a}“Is that so...
+Maybe you only look like the good guys
+'cause you happen to have the “{2302}Shine Bell{2300}”...”{10}{6f}{18}
+
+### s081 m012 @0897140+11e8
+{19}{12}Greed{13}{701530}“...Am I wrong, O “Hero of Justice”...?
+Heh heh heh!”{10}{6f}{18}
+
+### s081 m013 @0897140+1224
+{19}{6000}{6140}{6202}{6e}{1100=主人公}{3000}“Maybe you're right”
+“No way, absolutely not!”
+{506f}{6f}{18}
+
+### s081 m014 @0897140+126c
+{19}{12}Greed{13}{701526}“Fwahaha! See? Ahhahaha!”{10}{6f}{18}
+
+### s081 m015 @0897140+12a0
+{19}{6001}{6140}{6209}{6e}{1101=Pastel}{70156a}“...{1400=主人公}! Snap out of it!!”{10}{6f}{18}
+
+### s081 m016 @0897140+12d0
+{19}{12}Greed{13}{70154b}“Heh heh! Stubborn, aren't you?”{10}{6f}{18}
+
+### s081 m017 @0897140+12f4
+{19}{6002}{6140}{6202}{6e}{1102=Mint}{701546}“Babu! Baabuu!”{10}{6f}{18}
+
+### s081 m018 @0897140+1320
+{19}{600a}{6140}{6202}{6e}{110a=GwinBee}{701541}“There's no need to listen to a guy
+like this! That's what she says, bee!”{10}{6f}{18}
+
+### s081 m019 @0897140+1364
+{19}{12}Greed{13}{701556}“Quit your babu-babbling.”{10}{6f}{18}
+
+### s081 m020 @0897140+1390
+{19}{6002}{6140}{6202}{6e}{1102=Mint}{70155c}“Ba! ...Babuuu!”{10}{6f}{18}
+
+### s081 m021 @0897140+13b8
+{19}{12}Greed{13}{70152b}“Anyway, even if you all came
+at me together...
+you think you could beat me?{10}{01}{12}Greed{13}{701565}No way, right?”{10}{6f}{18}
+
+### s081 m022 @0897140+1438
+{19}{12}Greed{13}{701514}“...You've probably noticed by now,
+but my minions and I need Soul Armor,
+made from the souls of the people here.”{10}{6f}{18}
+
+### s081 m023 @0897140+14b8
+{19}{12}Greed{13}{70150f}“And my own Soul Armor is made
+from the liveliest soul of them all...
+heh heh heh...”{10}{6f}{18}
+
+### s081 m024 @0897140+1528
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{70152a}“...W-wait, could that be...
+Light?!
+You mean it's Light's soul?!{10}{01}{1101=Pastel}{701555}That's... that's horrible!!”{10}{6f}{18}
+
+### s081 m025 @0897140+159c
+{19}{12}Greed{13}{701527}“And that fresh soul I picked up
+just a moment ago is pretty good too...”{10}{6f}{18}
+
+### s081 m026 @0897140+15e4
+{19}{6001}{6140}{620c}{6e}{1101=Pastel}{70151d}“!! ...Fieren...
+Why...
+Greed, why on earth would you...”{10}{6f}{18}
+
+### s081 m027 @0897140+1634
+{19}{12}Greed{13}{701515}“Why?
+Because I wanted it.
+Wish for anything and it's yours. Sweet, huh?”{10}{6f}{18}
+
+### s081 m028 @0897140+1684
+{19}{6001}{6140}{6209}{6e}{1101=Pastel}{701522}“That's awful...
+...Greed... you're...
+You're the worst!!”{10}{6f}{18}
+
+### s081 m029 @0897140+16c8
+{19}{12}Greed{13}{70152f}“Hmph... Guess I talked too much.
+I was getting a little bored...{10}{01}{12}Greed{13}{701529}But I'm done now.
+You're noisy,
+so how about you hurry up and die?”{10}{6f}{18}
+
+### s081 m030 @0897140+1754
+{19}{12}Greed{13}{701511}“Ahahaha... Doesn't work, doesn't work.
+The “{2302}Dark Bell{2300}” really is something.
+It was such a pain to get my hands on...{10}{01}{12}Greed{13}{70152c}Even with your “{2302}Shine Bell{2300}”,
+what good is it if your attacks can't reach me?”{10}{6f}{18}
+
+### s081 m031 @0897140+1834
+{19}{12}Greed{13}{701549}“Hah hahahaha!!”{10}{6f}{18}
+
+### s081 m032 @0897140+1854
+{19}{12}Greed{13}{701579}“What?!”{10}{6f}{18}
+
+### s081 m033 @0897140+186c
+{19}{6003}{6140}{6204}{6e}{1103=Shiizu}{701578}“Tch.”{10}{6f}{18}
+
+### s081 m034 @0897140+1888
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{70156f}“Shiizu!”{10}{01}{6003}{6140}{6204}{6e}{1103=Shiizu}{70153b}“Guess the repairs still weren't
+quite perfect...”{10}{01}{6001}{6140}{6202}{6e}{1101=Pastel}{701537}“Shiizu... you knew that machine
+couldn't handle this...”{10}{01}{6003}{6140}{6202}{6e}{1103=Shiizu}{70154d}“In for a penny, in for a pound...{10}{01}{1103=Shiizu}{701517}You lot can't touch this Dark Bell,
+can you?
+Being... human and all.”{10}{01}{6f}{18}
+
+### s081 m035 @0897140+19a4
+{19}{12}Greed{13}{701551}“Raaagh...”{10}{6f}{18}
+
+### s081 m036 @0897140+19bc
+{19}{12}Greed{13}{701563}“...I wonder...{10}{01}{12}Greed{13}{70154c}Are you really... “in the right”...?”{10}{6f}{18}
+
+### s081 m037 @0897140+1a0c
+{19}{6000}{6140}{6203}{6e}{1100=主人公}{3000}“Yeah, I'm not wrong!”
+“...Probably...”
+{506f}{6f}{18}
+
+### s081 m038 @0897140+1a4c
+{19}{12}Greed{13}{701568}“...Smart-mouth!”{10}{6f}{18}
+
+### s081 m039 @0897140+1a68
+{19}{12}Greed{13}{701577}“Heh...”{10}{6f}{18}
+
+### s081 m040 @0897140+1a7c
+{19}{12}Greed{13}{70153c}“...I'm... fading away...{10}{01}{12}Greed{13}{701521}Do I... have to go back...?
+To that world......”{10}{6f}{18}
+
+### s081 m041 @0897140+1adc
+{19}{12}Greed{13}{701523}“Uh... uwooooaaagh...”{10}{6f}{18}
+
+### s081 m042 @0897140+1b00
+{19}{600e}{6140}{6200}{6e}{110e=Zakobee}{701593}“Master. Looks like those guys
+went in here, waru.”{10}{01}{600f}{6140}{6200}{6e}{110f=Warumon}{70158a}“Excellent! Now, how are TwinBee
+and his little friends doing?
+...Let's see, let's see...”{10}{01}{6f}{18}
+
+### s081 m043 @0897140+1ba0
+{19}{600f}{6140}{6205}{6e}{110f=Warumon}{7015b6}“!! Nngah?!”{10}{01}{600e}{6140}{6202}{6e}{110e=Zakobee}{70159d}“M... Master! What's wrong, waru!!”{10}{01}{6f}{18}
+
+### s081 m044 @0897140+1bf0
+{19}{600f}{6140}{6204}{6e}{110f=Warumon}{701588}“...Heh heh heh heh...
+Mwaaahahahahahahaha!!!”{10}{01}{600e}{6140}{6202}{6e}{110e=Zakobee}{701595}“...? Master...?”{10}{01}{6f}{18}
+
+### s081 m045 @0897140+1c58
+{19}{600e}{6140}{6203}{6e}{110e=Zakobee}{701587}“Waru! Master! It's dangerous, waru!
+Run, waru!!”{10}{6f}{18}
+
+### s081 m046 @0897140+1c98
+{19}{600f}{6140}{6204}{6e}{110f=Warumon}{701586}“Heh heh heh heh heh heh...
+I am... the ruler of this world...!”{10}{01}{600e}{6140}{6203}{6e}{110e=Zakobee}{70159e}“Master! Never mind that, run, waru!”{10}{01}{600f}{6140}{6204}{6e}{110f=Warumon}{701583}“Fwahahahahaaa!!
+All you swine shall perish!!”{10}{01}{600e}{6140}{6203}{6e}{110e=Zakobee}{7015a4}“Maaasteeer!!”{10}{01}{6f}{18}

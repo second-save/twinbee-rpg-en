@@ -1,0 +1,16 @@
+### s121 m000 @0c74eb0+01ec
+{19}{600f}{6140}{6206}{6e}{110f=Warumon}{701603}“Say, Zakobee...”{10}{01}{600e}{6140}{6202}{6e}{110e=Zakobee}{7015fb}“Yes, Master. What is it, waru?”{10}{01}{6f}{18}
+
+### s121 m001 @0c74eb0+022c
+{19}{600f}{6140}{6206}{6e}{110f=Warumon}{7015e9}“Why, oh why, am I, the great Warumon...
+rowing this contraption right now...?”{10}{6f}{18}
+
+### s121 m002 @0c74eb0+0274
+{19}{600e}{6140}{6202}{6e}{110e=Zakobee}{7015f1}“...Master, I'm sure something good
+will come along one day, waru...”{10}{6f}{18}
+
+### s121 m003 @0c74eb0+02b4
+{19}{600f}{6140}{6202}{6e}{110f=Warumon}{7015cb}“......Curses!!!
+Someday... someday for sure...
+the age of my rule shall come!{10}{01}{110f=Warumon}{6202}{7015eb}{6304}Until then, you just wait,
+TwinBee and friends!!!”{10}{6f}{18}

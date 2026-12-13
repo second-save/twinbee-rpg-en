@@ -33,7 +33,7 @@ def build_inv():
 INV = build_inv()
 
 
-NAME_TAB, NAME_N = 0x8017E280, 60          # insert strings for opcodes 11/14 xx (entry 0 = player name)
+NAME_TAB, NAME_N = 0x8017E280, 61         # insert strings for opcodes 11/14 xx (entry 0 = player name)
 
 
 def names():

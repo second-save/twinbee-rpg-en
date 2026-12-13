@@ -1,0 +1,64 @@
+### s093 m000 @0995ef8+0248
+{19}
+“?...”{10}{18}
+
+### s093 m001 @0995ef8+0258
+{19}{12}Man{13}“Just wait a little longer
+till we're back on the air, OK?”{10}{6f}{18}
+
+### s093 m002 @0995ef8+028c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“OK.”
+“Whaaat?”
+“Hurry it up, already!”
+{50ef}{6f}{18}
+
+### s093 m003 @0995ef8+02c8
+{19}{12}Man{13}“And the line to Donburi Island
+still isn't back up either...”{10}{6f}{18}
+
+### s093 m004 @0995ef8+02fc
+{19}{12}Man{13}“Looks like it'll take a little longer
+to get the line to Donburi Island back.”{10}{6f}{18}
+
+### s093 m005 @0995ef8+0338
+{19}{12}Young Man{13}“You can win the prize here
+if you answer every question right
+in the “RING RING Quiz”!”{10}{6f}{18}
+
+### s093 m006 @0995ef8+0394
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“I'll give it a shot.”
+“Just give it to me now!”
+“Now where was that phone...?”
+{50ef}{6f}{18}
+
+### s093 m007 @0995ef8+03e8
+{19}{12}Young Man{13}“Go on, give the “RING RING Quiz”
+your best shot!”{10}{6f}{18}
+
+### s093 m008 @0995ef8+042c
+{19}{12}Man{13}“Oh! It's {1400=主人公}, with a perfect score!
+Congratulations!!
+Here's your prize!!{10}{01}{12}Man{13}Congratulations, really!”{10}{01}
+“Received “DHA Gold”.”{10}{01}{6f}{18}
+
+### s093 m009 @0995ef8+04b8
+{19}{12}Man{13}“Call again soon!”{10}{6f}{18}
+
+### s093 m010 @0995ef8+04d4
+{19}{12}Man{13}“Whoooa!
+Another perfect score from {1400=主人公}!
+Congratulations!!{10}{01}{12}Man{13}This is our very last prize!!
+Congratulations, really!”{10}{01}
+“Received “Fero Medicine”.”{10}{01}{6f}{18}
+
+### s093 m011 @0995ef8+0574
+{19}{12}Man{13}“We're all out of prizes now!”{10}{6f}{18}
+
+### s093 m012 @0995ef8+05a4
+{19}{12}Young Man{13}“Go on, give the “RING RING Quiz”
+your best shot!”{10}{6f}{18}
+
+### s093 m013 @0995ef8+05e8
+{19}{12}Young Man{13}“Thanks to {1400=主人公},
+it feels like peace has come back
+to Donburi Island again.”{10}{6f}{18}

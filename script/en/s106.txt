@@ -1,0 +1,9 @@
+### s106 m000 @0ad2b1c+010c
+{19}{6001}{6140}{6203}{6e}{1101=Pastel}{701338}“!!
+S... something's on my baaack!?{10}{01}{1101=Pastel}{620f}{701378}G... get it off!!
+Get it off, get it off, {1400=主人公}!!”{10}{6f}{18}
+
+### s106 m001 @0ad2b1c+0174
+{19}{6001}{6140}{6206}{6e}{1101=Pastel}{7012ec}“Hah... hah... hah... hah...
+Ugh, that was so gross...
+Thanks...”{10}{6f}{18}

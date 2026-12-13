@@ -1,0 +1,293 @@
+### s098 m000 @0a25ee0+0ca8
+{19}{12}Girl{13}“Mommy! Mommy!!
+Mommyyy!!!”{10}{6f}{18}
+
+### s098 m001 @0a25ee0+0cdc
+{19}{12}Girl{13}“Mommy! Juice!!”{10}{6f}{18}
+
+### s098 m002 @0a25ee0+0d08
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What a spoiled kid.”
+“Come to think of it, I'm thirsty too.”
+“Ma'am! Juice over here too!!”
+{50ef}{6f}{18}
+
+### s098 m003 @0a25ee0+0d7c
+{19}{12}Girl{13}“After my juice, y'know,
+I wanna ride the Ferris wheel!”{10}{6f}{18}
+
+### s098 m004 @0a25ee0+0dbc
+{19}{12}Girl{13}“After my juice, y'know,
+I wanna ride the Ferris wheel!”{10}{6f}{18}
+
+### s098 m005 @0a25ee0+0dfc
+{19}{12}Girl{13}“{1400=主人公}, thank you so much!”{10}{6f}{18}
+
+### s098 m006 @0a25ee0+0e28
+{19}
+“?...”{10}{18}
+
+### s098 m007 @0a25ee0+0e38
+{19}{12}Woman{13}“I'm a bit worn out from walking.”{10}{6f}{18}
+
+### s098 m008 @0a25ee0+0e58
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“That must be tough.”
+“Getting old, huh?”
+“Buy me a juice!!”
+{50ef}{6f}{18}
+
+### s098 m009 @0a25ee0+0ea8
+{19}{12}Woman{13}“Maybe I'll have a juice too.”{10}{6f}{18}
+
+### s098 m010 @0a25ee0+0ed0
+{19}{12}Woman{13}“Maybe I'll have a juice.”{10}{6f}{18}
+
+### s098 m011 @0a25ee0+0ef4
+{19}{12}Woman{13}“Thank you so much for everything.”{10}{6f}{18}
+
+### s098 m012 @0a25ee0+0f1c
+{19}{12}Boy{13}“...Have you seen
+my dad and my big sister...?”{10}{6f}{18}
+
+### s098 m013 @0a25ee0+0f58
+{19}{12}Boy{13}“Daaad! Siiis!!”{10}{6f}{18}
+
+### s098 m014 @0a25ee0+0f8c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Lost, are you?”
+“Better leave him be.”
+“What's wrong?”
+{50ef}{6f}{18}
+
+### s098 m015 @0a25ee0+0fc8
+{19}{12}Boy{13}“H-have you seen my dad...?
+Have you seen my big sister?”{10}{6f}{18}
+
+### s098 m016 @0a25ee0+100c
+{19}{12}Boy{13}“H-have you seen my dad...?
+Have you seen my big sister?”{10}{6f}{18}
+
+### s098 m017 @0a25ee0+1050
+{19}{12}Boy{13}“H-have you seen my dad...?
+Have you seen my big sister?”{10}{6f}{18}
+
+### s098 m018 @0a25ee0+1094
+{19}{12}{13}{3000}“I'll help you look”
+“Leave him be”
+{506f}{6f}{18}
+
+### s098 m019 @0a25ee0+10bc
+{19}{12}Boy{13}“...Sniff...”{10}{6f}{18}
+
+### s098 m020 @0a25ee0+10d8
+{19}{12}Boy{13}“Daaad! Siiis!!”{10}{6f}{18}
+
+### s098 m021 @0a25ee0+110c
+{19}{12}{13}{3000}“I'll help you look”
+“Leave him be”
+{506f}{6f}{18}
+
+### s098 m022 @0a25ee0+1134
+{19}{12}Boy{13}“...Sniff...”{10}{6f}{18}
+
+### s098 m023 @0a25ee0+1150
+{19}{12}Boy{13}“Daaad! Siiis!!”{10}{6f}{18}
+
+### s098 m024 @0a25ee0+1184
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Lost, are you?”
+“Better leave him be.”
+“What's wrong?”
+{50ef}{6f}{18}
+
+### s098 m025 @0a25ee0+11c0
+{19}{12}Boy{13}“H-have you seen my dad...?
+Have you seen my big sister?”{10}{6f}{18}
+
+### s098 m026 @0a25ee0+1204
+{19}{12}Boy{13}“H-have you seen my dad...?
+Have you seen my big sister?”{10}{6f}{18}
+
+### s098 m027 @0a25ee0+1248
+{19}{12}Boy{13}“Daaad! Siiis!!{10}{01}{12}Boy{13}H-have you seen my dad...?
+Have you seen my big sister?”{10}{6f}{18}
+
+### s098 m028 @0a25ee0+12b8
+{19}{12}{13}{3000}“I'll help you look”
+“Leave him be”
+{506f}{6f}{18}
+
+### s098 m029 @0a25ee0+12e0
+{19}{12}Boy{13}“R-...really?!”{10}{6f}{18}
+
+### s098 m030 @0a25ee0+1300
+{19}“Couldn't find them...”{10}{18}
+
+### s098 m031 @0a25ee0+1318
+{19}{12}Boy{13}“......Sniff......
+......Daaaaad!!
+Siiiis!! Waaaaaah!!”{10}{6f}{18}
+
+### s098 m032 @0a25ee0+1370
+{19}{12}Boy{13}“...Sniff...”{10}{6f}{18}
+
+### s098 m033 @0a25ee0+138c
+{19}{12}Boy{13}“Daaad! Siiis!!”{10}{6f}{18}
+
+### s098 m034 @0a25ee0+13c0
+{19}{12}{13}{3000}“I'll help you look”
+“Leave him be”
+{506f}{6f}{18}
+
+### s098 m035 @0a25ee0+13e8
+{19}{12}Boy{13}“R-...really?!”{10}{6f}{18}
+
+### s098 m036 @0a25ee0+1408
+{19}“Couldn't find them...”{10}{18}
+
+### s098 m037 @0a25ee0+1420
+{19}{12}Boy{13}“......Sniff......
+......Daaaaad!!
+Siiiis!! Waaaaaah!!”{10}{6f}{18}
+
+### s098 m038 @0a25ee0+1478
+{19}{12}Boy{13}“...Sniff...”{10}{6f}{18}
+
+### s098 m039 @0a25ee0+1494
+{19}{12}Boy{13}“{1400=主人公}, you're awesome!”{10}{6f}{18}
+
+### s098 m040 @0a25ee0+14b8
+{19}
+“?...”{10}{18}
+
+### s098 m041 @0a25ee0+14c8
+{19}{12}Man{13}“Oh, hey, hey, have you seen my kid?”{10}{6f}{18}
+
+### s098 m042 @0a25ee0+14fc
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“No idea.”
+“Did I see him...?”
+“Never seen any such kid.”
+{50ef}{6f}{18}
+
+### s098 m043 @0a25ee0+154c
+{19}{12}Man{13}“Honestly, where'd that kid get to?
+Hey! Where are you?”{10}{6f}{18}
+
+### s098 m044 @0a25ee0+1588
+{19}{12}Man{13}“Where'd my kid get to? Heeey!”{10}{6f}{18}
+
+### s098 m045 @0a25ee0+15b8
+{19}{12}Man{13}“Hey, good work there.
+Thanks a lot for this time.”{10}{6f}{18}
+
+### s098 m046 @0a25ee0+15ec
+{19}
+“?...”{10}{18}
+
+### s098 m047 @0a25ee0+15fc
+{19}{12}Young Woman{13}“Oh, hey, have you seen a little boy?”{10}{6f}{18}
+
+### s098 m048 @0a25ee0+1638
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Did I see one...?”
+“Dunno!”
+“Miss, you look lovely♥”
+{50ef}{6f}{18}
+
+### s098 m049 @0a25ee0+1680
+{19}{12}Young Woman{13}“I bet he went and got himself lost...”{10}{6f}{18}
+
+### s098 m050 @0a25ee0+16bc
+{19}{12}Young Woman{13}“I bet he went and got himself lost...”{10}{6f}{18}
+
+### s098 m051 @0a25ee0+16f8
+{19}{12}Young Woman{13}“See you, {1400=主人公}.”{10}{6f}{18}
+
+### s098 m052 @0a25ee0+171c
+{19}{12}Boy{13}“Thanks for finding
+my dad and my big sister!”{10}{6f}{18}
+
+### s098 m053 @0a25ee0+1764
+{19}{12}Boy{13}“{1400=主人公}, you're awesome!”{10}{6f}{18}
+
+### s098 m054 @0a25ee0+1788
+{19}{12}Man{13}“Looks like my kid caused you
+some trouble... Sorry about that.”{10}{6f}{18}
+
+### s098 m055 @0a25ee0+17d0
+{19}{12}Man{13}“Oh, if it isn't TwinBee!”{10}{6f}{18}
+
+### s098 m056 @0a25ee0+17f8
+{19}{12}Young Woman{13}“This kid is always darting
+around...
+When will he ever settle down?”{10}{6f}{18}
+
+### s098 m057 @0a25ee0+185c
+{19}{12}Young Woman{13}“Thank you for the other day.
+Keep up the good work!”{10}{6f}{18}
+
+### s098 m058 @0a25ee0+18ac
+{19}{6007}{6140}{6203}{6e}{1107=Madoka}{70125c}“Yaaay, what nice weather!
+So, which ride first?”{10}{01}{6f}{18}
+
+### s098 m059 @0a25ee0+18ec
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Let's ride the Ferris wheel.”
+“How about the Big Bang Shaker?”
+“Let's sunbathe on a bench.”
+{50ef}{6f}{18}
+
+### s098 m060 @0a25ee0+1960
+{19}{6007}{6140}{6e}{1107=Madoka}{701200}“The sun's so nice and warm.
+Eating some special homemade cookies
+here would feel so good... right?”{10}{01}{6f}{18}
+
+### s098 m061 @0a25ee0+19cc
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Yeah.”
+“Your cookies are a bit...”
+{506f}{6f}{18}
+
+### s098 m062 @0a25ee0+1a04
+{19}{6007}{6140}{6203}{6e}{1107=Madoka}{701208}“Hehe, right, right, riiight?
+I knew you'd say that, so I brought some♥
+Here you go!”{10}{6f}{18}
+
+### s098 m063 @0a25ee0+1a78
+{19}{6007}{6140}{6201}{6e}{1107=Madoka}{7012c4}“Huh...?{10}{01}{1107=Madoka}{70126f}You don't like cookies?
+Oh well, never mind then.”{10}{6f}{18}
+
+### s098 m064 @0a25ee0+1ac8
+{19}{6007}{6140}{6e}{1107=Madoka}{7012b1}“Shall we head home soon?”{10}{6f}{18}
+
+### s098 m065 @0a25ee0+1aec
+{19}{6007}{6140}{6e}{1107=Madoka}{7012b7}“OK, which ride next?”{10}{01}{6f}{18}
+
+### s098 m066 @0a25ee0+1b18
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Let's ride the Ferris wheel.”
+“How about the Big Bang Shaker?”
+“Let's go home now.”
+{50ef}{6f}{18}
+
+### s098 m067 @0a25ee0+1b78
+{19}{6007}{6140}{6202}{6e}{1107=Madoka}{701223}“Awww... You're leaving already?
+...Right, you've got a lot on your plate...{10}{01}{1107=Madoka}{6200}{701278}Sorry about today. But thank you!”{10}{6f}{18}
+
+### s098 m068 @0a25ee0+1bf4
+{19}{6007}{6140}{6202}{6e}{1107=Madoka}{70126a}“...Ugh... I might not be OK...”{10}{01}{6f}{18}
+
+### s098 m069 @0a25ee0+1c1c
+{19}{12}Boy{13}“R-...really?!”{10}{6f}{18}
+
+### s098 m070 @0a25ee0+1c3c
+{19}{12}Boy{13}“...Sniff...
+Daaaaaaaaaaaaaaaaaad!!
+Siiiiiiiiiiiiiiiiis!!!!”{10}{6f}{18}
+
+### s098 m071 @0a25ee0+1ca4
+{19}{12}Man{13}“Masaru!!
+Where have you been?!
+You had me worried sick...!!”{10}{01}{12}Young Woman{13}“Honestly... We looked everywhere!”{10}{01}{6f}{18}
+
+### s098 m072 @0a25ee0+1d0c
+{19}{12}Boy{13}“Thanks for finding
+my dad and my big sister...
+Here, it's half-drunk, but you can have it!”{10}{6f}{18}
+
+### s098 m073 @0a25ee0+1d74
+{19}
+“Got Orange Juice.”{10}{18}

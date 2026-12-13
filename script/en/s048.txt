@@ -1,0 +1,24 @@
+### s048 m000 @0382c20+00dc
+{19}{12}Young Man{13}“Ah, ah, TwinBee.
+H-have you seen my grandpa?”{10}{6f}{18}
+
+### s048 m001 @0382c20+011c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Nope, no idea!”
+“Sorry, I really don't know.”
+“Maybe I did, maybe I didn't.”
+{50ef}{6f}{18}
+
+### s048 m002 @0382c20+017c
+{19}{12}Young Man{13}“G-Grandpa... he slipped off
+somewhere again in all the confusion...
+honestly...”{10}{6f}{18}
+
+### s048 m003 @0382c20+01dc
+{19}{12}Young Man{13}“My grandpa is... a d-d-dirty old man...
+I bet he's sniffed something out
+again...{10}{01}{12}Young Man{13}And going out without t-telling me...
+that's so mean...”{10}{6f}{18}
+
+### s048 m004 @0382c20+0274
+{19}{12}Young Man{13}“{1400=主人公}, you really
+saved us, you know.”{10}{6f}{18}

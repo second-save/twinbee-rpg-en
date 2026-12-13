@@ -1,0 +1,98 @@
+### s088 m000 @0960db0+03a8
+{19}{6006}{6140}{6e}{1106=Fieren}{7011ae}“......”{10}{6f}{18}
+
+### s088 m001 @0960db0+03bc
+{19}{6005}{6140}{6e}{1105=Morte}{7010f6}“...Um, your name... what's your name?
+Oh, sorry. I'm {2301}Morte{2300}.
+That girl is my little sister, {2301}Fieren{2300}.”{10}{01}{6006}{6140}{6e}{1106=Fieren}{7011ad}“......{1400=主人公}...?”{10}{01}{6f}{18}
+
+### s088 m002 @0960db0+0448
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“That's right. I'm {c1}.”
+“I'm TwinBee.”
+“I can't tell you that.”
+{50ef}{6f}{18}
+
+### s088 m003 @0960db0+04a8
+{19}{6006}{6140}{6205}{6e}{1106=Fieren}{701179}“...Morte, sis.”{10}{01}{6005}{6140}{6206}{6e}{1105=Morte}{701183}“Fieren, so you thought so too.”{10}{01}{6f}{18}
+
+### s088 m004 @0960db0+04f0
+{19}{6006}{6140}{6e}{1106=Fieren}{7011ae}“......”{10}{01}{6008}{6140}{6205}{6e}{1108=TwinBee}{701174}“Hey, that's MY name, bee...”{10}{01}{6f}{18}
+
+### s088 m005 @0960db0+052c
+{19}{6006}{6140}{6e}{1106=Fieren}{7011ad}“......{1400=主人公}...?”{10}{01}{6005}{6140}{6e}{1105=Morte}{7011a8}“...That's right, isn't it?”{10}{01}{6f}{18}
+
+### s088 m006 @0960db0+0564
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“I'm {c1}.”
+“I'm TwinBee.”
+“I can't tell you that.”
+{50ef}{6f}{18}
+
+### s088 m007 @0960db0+05b8
+{19}{6006}{6140}{6e}{1106=Fieren}{701179}“...Morte, sis.”{10}{01}{6005}{6140}{6206}{6e}{1105=Morte}{701183}“Fieren, so you thought so too.”{10}{01}{6f}{18}
+
+### s088 m008 @0960db0+0600
+{19}{6006}{6140}{6e}{1106=Fieren}{7011ad}“......{1400=主人公}...?”{10}{01}{6005}{6140}{6e}{1105=Morte}{7011a8}“...That's right, isn't it?”{10}{01}{6f}{18}
+
+### s088 m009 @0960db0+0638
+{19}{6006}{6140}{6e}{1106=Fieren}{7011ad}“......{1400=主人公}...?”{10}{01}{6005}{6140}{6e}{1105=Morte}{7011a7}“...That's right, isn't it?”{10}{01}{6f}{18}
+
+### s088 m010 @0960db0+0670
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“That's right.”
+“I can't tell you that.”
+{506f}{6f}{18}
+
+### s088 m011 @0960db0+06bc
+{19}{6006}{6140}{6e}{1106=Fieren}{701189}“...Morte, sis.”{10}{01}{6005}{6140}{6206}{6e}{1105=Morte}{70117e}“So this is the one after all, Fieren.”{10}{01}{6f}{18}
+
+### s088 m012 @0960db0+0708
+{19}{6006}{6140}{6e}{1106=Fieren}{7011ad}“......{1400=主人公}...?”{10}{01}{6005}{6140}{6e}{1105=Morte}{7011a7}“...That's right, isn't it?”{10}{01}{6f}{18}
+
+### s088 m013 @0960db0+0740
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“That's right.”
+“I can't tell you that.”
+{506f}{6f}{18}
+
+### s088 m014 @0960db0+078c
+{19}{6006}{6140}{6e}{1106=Fieren}{701189}“...Morte, sis.”{10}{01}{6005}{6140}{6206}{6e}{1105=Morte}{70117e}“So this is the one after all, Fieren.”{10}{01}{6f}{18}
+
+### s088 m015 @0960db0+07d8
+{19}{6006}{6140}{6e}{1106=Fieren}{7011ab}“......”{10}{01}{6005}{6140}{6e}{1105=Morte}{701164}“...You don't have to say it. “Yes” is
+written all over your face.”{10}{01}{6f}{18}
+
+### s088 m016 @0960db0+0838
+{19}{6008}{6140}{6202}{6e}{1108=TwinBee}{701181}“H... how can you tell, bee?!”{10}{01}{6005}{6140}{6e}{1105=Morte}{7011a4}“.....”{10}{01}{6006}{6140}{6e}{1106=Fieren}{701114}“...Now... you'll save... {2301}Pastel{2300}...
+...and meet... {2301}Madoka{2300}...”{10}{01}{6008}{6140}{6204}{6e}{1108=TwinBee}{7010fe}“{2301}Madoka{2300}?! Oh right, is {2301}Madoka{2300} OK, bee...
+{1400=主人公}, was it? When we get off at
+{2302}Dandelion Town{2300} station, let's visit Madoka's shop!{10}{01}{1108=TwinBee}{701124}{2301}Madoka{2300} is our friend, bee.
+She always looks after {2301}Light{2300} and {2301}Pastel{2300}.{10}{01}{1108=TwinBee}{701151}That fog just now might have
+knocked her out, bee...{10}{01}{1108=TwinBee}{70112c}But if we go, we might learn something, bee.
+What do you say, bee?{10}{01}{6005}{6140}{6e}{1105=Morte}{701146}“If you're heading to {2302}Dandelion Town{2300},
+want to come... with us?”{10}{01}{6f}{18}
+
+### s088 m017 @0960db0+0a64
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Let's go to {2301}Madoka{2300}'s shop.”
+“Let's go look for {2301}Pastel{2300}.”
+{506f}{6f}{18}
+
+### s088 m018 @0960db0+0aa8
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{70137e}“Huh...?
+What? What's going on?”{10}{6f}{18}
+
+### s088 m019 @0960db0+0ae0
+{19}{6008}{6140}{6e}{1108=TwinBee}{701362}“The Crab Train stopping mid-run?
+That's never happened before, bee.”{10}{6f}{18}
+
+### s088 m020 @0960db0+0b28
+{19}{12}Announcement{13}{701361}“An internal fault has occurred.
+An internal fault has occurred.{10}{01}{12}Announcement{13}{7012fd}This Crab Train has entered
+self-repair mode. We apologize, but
+service is suspended for the time being.”{10}{6f}{18}
+
+### s088 m021 @0960db0+0be4
+{19}{6009}{6140}{6203}{6e}{1109=WinBee}{7013a4}“Whaaaaaaaaaaat?!”{10}{6f}{18}
+
+### s088 m022 @0960db0+0c14
+{19}{12}Announcement{13}{70130b}“We will proceed slowly to the nearest station.
+Please exit the train promptly on arrival.{10}{01}{12}Announcement{13}{7012f6}The cause and the time this transit system
+will be restored are currently unknown.
+Repeating: an internal fault has occurred.”{10}{6f}{18}

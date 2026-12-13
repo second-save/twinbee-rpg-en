@@ -1,0 +1,27 @@
+### s006 m000 @0088518+02e0
+{19}“It's the mayor”{10}{18}
+
+### s006 m001 @0088518+02f0
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{7012c0}“Light!!”{10}{6f}{18}
+
+### s006 m002 @0088518+030c
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{7012c3}“Liiight!!”{10}{6f}{18}
+
+### s006 m003 @0088518+032c
+{19}{12}Mayor{13}{70122f}“Light, you say his name is?
+This gentleman did a great deal
+for us, he did.{10}{01}{12}Mayor{13}{701207}Sadly, many people in my village
+collapsed in that “Black Fog”.
+But...{10}{01}{12}Mayor{13}{701212}Some of us, myself included, hid in
+the safe of the village Accessory shop,
+thanks to Light's quick thinking.{10}{01}{12}Mayor{13}{7011f9}That is why we are safe now.
+But because of it, Light......
+We can never thank him enough, we can't.”{10}{6f}{18}
+
+### s006 m004 @0088518+04b4
+{19}{6001}{6140}{6212}{6e}{1101=Pastel}{70125a}“...Light...
+We came to get you...
+Let's go home...”{10}{6f}{18}
+
+### s006 m005 @0088518+04ec
+{19}{6008}{6140}{6203}{6e}{1108=TwinBee}{701299}“Bee, let's put him on GwinBee.”{10}{6f}{18}

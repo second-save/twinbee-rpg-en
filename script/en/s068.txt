@@ -1,0 +1,211 @@
+### s068 m000 @0682b30+0748
+{19}{6011}{6140}{6201}{6401}{6e}{1111=Peach}“{6300}........”{10}{6f}{18}
+
+### s068 m001 @0682b30+0764
+{19}{6011}{6140}{6201}{6401}{6e}{1111=Peach}“{6300}.......”{10}{6f}{18}
+
+### s068 m002 @0682b30+0780
+{19}{6011}{6140}{6201}{6e}{1111=Peach}{7010fb}“Haaah... Oh, my?
+What on earth happened to me...?”{10}{6f}{18}
+
+### s068 m003 @0682b30+07c8
+{19}{12}Student{13}{701132}“Miss... Miss Peach, are you here?
+I hurt myself... Ow!”{10}{6f}{18}
+
+### s068 m004 @0682b30+0810
+{19}{6011}{6140}{6200}{6e}{1111=Peach}{70114d}“Oh dear! I'll patch you up right away,
+so have a seat.”{10}{6f}{18}
+
+### s068 m005 @0682b30+0854
+{19}{12}Student{13}{70119f}“Thanks, Miss Peach!”{10}{6f}{18}
+
+### s068 m006 @0682b30+0874
+{19}{6011}{6140}{6e}{1111=Peach}{701119}“Phew...
+Oh, that's right, thank you so much
+for earlier, TwinBee, Light.”{10}{6f}{18}
+
+### s068 m007 @0682b30+08c8
+{19}{6008}{6140}{6e}{1108=TwinBee}{701166}“Well, actually, Light and Mint are...”{10}{6f}{18}
+
+### s068 m008 @0682b30+08f8
+{19}{6011}{6140}{6201}{6e}{1111=Peach}{7010fa}“My...... I see, everyone's in trouble...
+Then I'll stay here and keep looking
+after the people who are feeling ill.{10}{01}{1111=Peach}{6200}{701159}TwinBee, you and your friends go help
+the other people who are in trouble.{10}{01}{1111=Peach}{70116b}I hope you find them soon...
+Light and Mint, I mean.”{10}{6f}{18}
+
+### s068 m009 @0682b30+09dc
+{19}{6011}{6140}{6e}{1111=Peach}{701106}“Oh? What's wrong?
+You don't need any... treatment.
+You're both fit as a fiddle!”{10}{6f}{18}
+
+### s068 m010 @0682b30+0a44
+{19}{6011}{6140}{6e}{1111=Peach}{70114c}“Oh? What's wrong?
+Do you need some treatment too?”{10}{6f}{18}
+
+### s068 m011 @0682b30+0a84
+{19}{6011}{6140}{6202}{6e}{1111=Peach}{70119a}“......There, all done!”{10}{6f}{18}
+
+### s068 m012 @0682b30+0aa8
+{19}{12}Student{13}“I suddenly felt sick and passed out,
+and even after I came to I was dizzy,
+so I took a little tumble.”{10}{6f}{18}
+
+### s068 m013 @0682b30+0b10
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“How pathetic.”
+“Are you OK?”
+“So it's the Black Fog after all?”
+{50ef}{6f}{18}
+
+### s068 m014 @0682b30+0b54
+{19}{12}Student{13}“So now I'm gonna have
+Miss Peach patch me up.”{10}{6f}{18}
+
+### s068 m015 @0682b30+0b90
+{19}{12}Student{13}“Miss Peach is gonna patch me up.”{10}{6f}{18}
+
+### s068 m016 @0682b30+0bbc
+{19}{12}Student{13}“And I thought I was in great shape...
+Why'd I pass out, anyway...?
+At times like this, Miss Peach is the best.”{10}{6f}{18}
+
+### s068 m017 @0682b30+0c30
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Take care.”
+“Don't be such a wimp.”
+“You just want to see Miss Peach, huh?”
+{50ef}{6f}{18}
+
+### s068 m018 @0682b30+0c88
+{19}{12}Student{13}“Still, Miss Peach sure has it rough.”{10}{6f}{18}
+
+### s068 m019 @0682b30+0cb4
+{19}{12}Student{13}“Miss Peach really has it rough, huh.”{10}{6f}{18}
+
+### s068 m020 @0682b30+0ce0
+{19}
+“?...”{10}{18}
+
+### s068 m021 @0682b30+0cf0
+{19}{12}Schoolboy{13}“...I'm not feeling so hot,
+so I'm heading home.”{10}{6f}{18}
+
+### s068 m022 @0682b30+0d30
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Are you OK?”
+“Is it the Black Fog's fault?”
+“What a wimp.”
+{50ef}{6f}{18}
+
+### s068 m023 @0682b30+0d78
+{19}{12}Schoolboy{13}“Did you see the Black Fog?
+I bet that thing's to blame...”{10}{6f}{18}
+
+### s068 m024 @0682b30+0db8
+{19}{12}Schoolboy{13}“That Black Fog is making me
+feel totally awful.”{10}{6f}{18}
+
+### s068 m025 @0682b30+0df4
+{19}{12}Schoolboy{13}“{1400=主人公}! You're awesome!”{10}{6f}{18}
+
+### s068 m026 @0682b30+0e1c
+{19}
+“?...”{10}{18}
+
+### s068 m027 @0682b30+0e2c
+{19}{12}Schoolgirl{13}“I wonder if everyone's safe...
+I'm so worried.”{10}{6f}{18}
+
+### s068 m028 @0682b30+0e68
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Yep, thanks to yours truly.”
+“Everyone around here is fine now.”
+“Are YOU all right? ♥”
+{50ef}{6f}{18}
+
+### s068 m029 @0682b30+0ed4
+{19}{12}Schoolgirl{13}“I was passed out too until just now.
+But I'm fine now.”{10}{6f}{18}
+
+### s068 m030 @0682b30+0f1c
+{19}{12}Schoolgirl{13}“I was passed out too until just now.
+But I'm fine now.”{10}{6f}{18}
+
+### s068 m031 @0682b30+0f64
+{19}{12}Schoolgirl{13}“Oh, {1400=主人公}... ♥
+{1400=主人公}, you're really amazing!”{10}{6f}{18}
+
+### s068 m032 @0682b30+0fa0
+{19}
+“?...”{10}{18}
+
+### s068 m033 @0682b30+0fb0
+{19}{12}Schoolboy{13}“If you're heading outside,
+this way's quicker.”{10}{6f}{18}
+
+### s068 m034 @0682b30+0fec
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Mind your own business.”
+“Is that so.”
+“Not my problem.”
+{50ef}{6f}{18}
+
+### s068 m035 @0682b30+1034
+{19}{12}Schoolboy{13}“From here you can get
+straight out to the sports field.”{10}{6f}{18}
+
+### s068 m036 @0682b30+1078
+{19}{12}Schoolboy{13}“From here you can get
+straight out to the sports field, man.”{10}{6f}{18}
+
+### s068 m037 @0682b30+10bc
+{19}{12}Schoolboy{13}“You're shining, man...”{10}{6f}{18}
+
+### s068 m038 @0682b30+10e4
+{19}
+“?...”{10}{18}
+
+### s068 m039 @0682b30+10f4
+{19}{12}Schoolboy{13}“First-years use this floor.
+Second floor's second-years, third's third.
+Didn't you know?”{10}{6f}{18}
+
+### s068 m040 @0682b30+1154
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“I see.”
+“Well, I don't go to this school...”
+“Who cares about that?”
+{50ef}{6f}{18}
+
+### s068 m041 @0682b30+11bc
+{19}{12}Schoolboy{13}“The first floor's so handy.
+When you're about to be late, first floor
+versus third floor makes a huge difference.”{10}{6f}{18}
+
+### s068 m042 @0682b30+1220
+{19}{12}Schoolboy{13}“Upstairs are the second-year classrooms.
+The second floor also has the walkway
+to the gym.”{10}{6f}{18}
+
+### s068 m043 @0682b30+127c
+{19}{12}Schoolboy{13}“I heard all about it! {1400=主人公}, you rock!”{10}{6f}{18}
+
+### s068 m044 @0682b30+12a8
+{19}
+“?...”{10}{18}
+
+### s068 m045 @0682b30+12b8
+{19}{12}Schoolboy{13}“!!”{10}{6f}{18}
+
+### s068 m046 @0682b30+12d0
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What's with you?”
+“!!!”
+“What are you doing in here?!”
+{50ef}{6f}{18}
+
+### s068 m047 @0682b30+1320
+{19}{12}Schoolboy{13}“I... I just came back for something I forgot.
+I d-d-definitely did NOT put a l-letter
+in Miru's desk or anything!”{10}{6f}{18}
+
+### s068 m048 @0682b30+1394
+{19}{12}Schoolboy{13}“Now, what I forgot was... um... uh...”{10}{6f}{18}
+
+### s068 m049 @0682b30+13bc
+{19}{12}Schoolboy{13}“Wah! Whoa!
+N-no, I didn't do anything...”{10}{6f}{18}

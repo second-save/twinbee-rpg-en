@@ -1,0 +1,21 @@
+### s060 m000 @05df260+0270
+{19}{600a}{6140}{6204}{6e}{110a=GwinBee}“.....”{10}{6f}{18}
+
+### s060 m001 @05df260+0288
+{19}{600a}{6140}{6204}{6e}{110a=GwinBee}“.....”{10}{6f}{18}
+
+### s060 m002 @05df260+02a0
+{19}{600a}{6140}{6204}{6e}{110a=GwinBee}{7011d5}“Bee... bee-beee...”{10}{01}{6008}{6140}{6203}{6e}{1108=TwinBee}{7011bd}“GwinBee! Are you OK, bee?
+And... is Mint
+there with you, bee?”{10}{01}{600a}{6140}{6204}{6e}{110a=GwinBee}{7011b9}“I'm... OK... bee...
+Mint is right... here... Bee?!{10}{01}{110a=GwinBee}{6201}{7011c8}He's gone, bee! Mint's gone, bee!
+Does anybody know where Mint went?!”{10}{01}{6f}{18}
+
+### s060 m003 @05df260+0398
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{7011d0}“Oh, look... right around here,
+there are crawling tracks on the ground.{10}{01}{1101=Pastel}{7011dd}I bet Mint crawled outside
+to go get help!”{10}{6f}{18}
+
+### s060 m004 @05df260+041c
+{19}{600a}{6140}{6202}{6e}{110a=GwinBee}{7011cf}“Oh no, bee!
+W-w-we have to go find him right now, bee!”{10}{6f}{18}

@@ -1,0 +1,55 @@
+### s123 m000 @0cdcc50+0314
+{19}
+“?......”{10}{18}
+
+### s123 m001 @0cdcc50+0324
+{19}{12}Man{13}“Oh! Working hard again today, I see.”{10}{6f}{18}
+
+### s123 m002 @0cdcc50+034c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Nah, not really.”
+“Yep.”
+“Only because you all fell sick, mister.”
+{50ef}{6f}{18}
+
+### s123 m003 @0cdcc50+03a0
+{19}{12}Man{13}“Did you know this island has two shops
+and two places to sleep? Prices change
+with how well you get on with the owner.”{10}{6f}{18}
+
+### s123 m004 @0cdcc50+0428
+{19}{12}Man{13}“Did you know this island has two shops
+and two places to sleep? Prices change
+with how well you get on with the owner.”{10}{6f}{18}
+
+### s123 m005 @0cdcc50+04b0
+{19}{12}Man{13}“Hey, good work out there.
+Thanks for everything this time.”{10}{6f}{18}
+
+### s123 m006 @0cdcc50+04e4
+{19}{600d}{6140}{6200}{6e}{110d=Cinnamon}{70148e}“TwinBee, can you hear me?”{10}{01}{6008}{6140}{6200}{6e}{1108=TwinBee}{7014a1}“What is it, bee?”{10}{01}{600d}{6140}{6200}{6e}{110d=Cinnamon}{70146a}“It seems that “{2302}Black Fog{2300}” has
+vanished completely from the whole island.{10}{01}{110d=Cinnamon}{70145c}Donburi Island's systems are fully restored
+too, so I think it's time I lowered the
+emergency barrier.{10}{01}{110d=Cinnamon}{701488}Now you can fly wherever you like.”{10}{01}{6f}{18}
+
+### s123 m007 @0cdcc50+05f4
+{19}{6008}{6140}{6201}{6e}{1108=TwinBee}{701484}“Hooray, bee!! Oh, Doctor.”{10}{01}{600d}{6140}{6200}{6e}{110d=Cinnamon}{7014a2}“What is it?”{10}{01}{6008}{6140}{6204}{6e}{1108=TwinBee}{701449}“In that fight just now, Black TwinBee
+seems to have broken down a bit, bee.
+And Salute's left hand is......”{10}{01}{6f}{18}
+
+### s123 m008 @0cdcc50+0698
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{701481}“Doctor, can you fix them, bee?”{10}{01}{6004}{6140}{6204}{6e}{1104=Salute}{701497}“Ah......”{10}{01}{6003}{6140}{6203}{6e}{1103=Shiizu}{70149d}“Hey......”{10}{01}{600d}{6140}{6202}{6e}{110d=Cinnamon}{701445}“Hmm...... Well, I can't say much
+until I've had a look, but for now,
+come on back here, all of you.”{10}{01}{6f}{18}
+
+### s123 m009 @0cdcc50+0760
+{19}{6008}{6140}{6201}{6e}{1108=TwinBee}{701499}“Roger that!”{10}{6f}{18}
+
+### s123 m010 @0cdcc50+077c
+{19}{12}Controls{13}“Hold the {0203} button to show the world map.
+Choose where to go with the D-pad.
+Then press {0200} to travel there.”{10}{6f}{18}
+
+### s123 m011 @0cdcc50+080c
+{19}{12}Explain again?{13}{3000}“Yes”
+“No”
+{5062}{6f}{18}

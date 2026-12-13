@@ -1,0 +1,36 @@
+### s127 m000 @0cde87c+0214
+{19}{6000}{6140}{6e}{1100=主人公}“......?”{10}{6f}{18}
+
+### s127 m001 @0cde87c+0228
+{19}{12}Old Guy{13}“Ah, you can't use that unless
+you buy a CD here first.”{10}{6f}{18}
+
+### s127 m002 @0cde87c+0264
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Play the Gradius CD”
+“Never mind”
+{5062}{6f}{18}
+
+### s127 m003 @0cde87c+02a0
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Play the Speed King CD”
+“Never mind”
+{5062}{6f}{18}
+
+### s127 m004 @0cde87c+02e0
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Play the Gradius CD”
+“Play the Speed King CD”
+“Never mind”
+{50e3}{6f}{18}
+
+### s127 m005 @0cde87c+0340
+{19}“?......”{10}{18}
+
+### s127 m006 @0cde87c+034c
+{19}{12}Old Guy{13}“Oh, so you found this place, huh?{10}{01}{12}Old Guy{13}Well, some folks say it's a bit
+too geeky, but......
+take a look at whatever you like.”{10}{6f}{18}
+
+### s127 m007 @0cde87c+03d0
+{19}{12}Old Guy{13}“Thanks a lot!”{10}{6f}{18}
+
+### s127 m008 @0cde87c+03e8
+{19}{12}Old Guy{13}“See ya!”{10}{6f}{18}

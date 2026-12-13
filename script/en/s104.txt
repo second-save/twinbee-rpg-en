@@ -1,0 +1,35 @@
+### s104 m000 @0aae340+027c
+{19}{6007}{6140}{6204}{6e}{1107=Madoka}{70120d}“Wow, this feels great.
+I always wanted to ride this Ferris wheel once!”{10}{6f}{18}
+
+### s104 m001 @0aae340+02d0
+{19}{6007}{6140}{6e}{1107=Madoka}“{6202}{701247}...Sorry for dragging you along today.
+Are you mad at me, maybe?”{10}{01}{6f}{18}
+
+### s104 m002 @0aae340+0320
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Well, kind of...”
+“Not at all.”
+{506f}{6f}{18}
+
+### s104 m003 @0aae340+0360
+{19}{6007}{6140}{6202}{6e}{1107=Madoka}{70129c}“I see... I'm sorry.”{10}{6f}{18}
+
+### s104 m004 @0aae340+0388
+{19}{6007}{6140}{6e}{1107=Madoka}{701281}“Really!? Phew, I'm so glad.”{10}{6f}{18}
+
+### s104 m005 @0aae340+03b4
+{19}{6007}{6140}{6e}{1107=Madoka}{7012a5}“So, what should we ride next?”{10}{01}{6f}{18}
+
+### s104 m006 @0aae340+03e0
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Let's sunbathe on a bench.”
+“How about the Big Bang Shaker?”
+“Let's head home.”
+{50ef}{6f}{18}
+
+### s104 m007 @0aae340+044c
+{19}{6007}{6140}{6202}{6e}{1107=Madoka}{701223}“Awww... You're leaving already?
+...Right, you've got a lot going on...{10}{01}{1107=Madoka}{6200}{701278}Sorry about today. But thank you!”{10}{6f}{18}
+
+### s104 m008 @0aae340+04c8
+{19}
+“Riding it alone just makes me want to cry...”{10}{18}

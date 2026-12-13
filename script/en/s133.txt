@@ -1,0 +1,120 @@
+### s133 m000 @0d34c68+0534
+{19}{12}Young Woman{13}“You just can't stay away... What'll it be?”{10}{6f}{18}
+
+### s133 m001 @0d34c68+055c
+{19}
+“?...”{10}{18}
+
+### s133 m002 @0d34c68+056c
+{19}{12}Young Woman{13}“Welcome iiin, sugar~♥
+Ooh. First time here, hm?♥”{10}{6f}{18}
+
+### s133 m003 @0d34c68+05a8
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Y-y-yes.”
+“What a dump.”
+“Miss...♥”
+{50ef}{6f}{18}
+
+### s133 m004 @0d34c68+05e8
+{19}{12}Young Woman{13}“Make yourself at home, sugar♥
+Do catch the “Secrets of the World Show”♥
+Oh, and remember: no touching♥”{10}{6f}{18}
+
+### s133 m005 @0d34c68+0660
+{19}{12}Young Woman{13}“Oh my♥
+I said no touching, silly♥
+Stop that, you♥”{10}{6f}{18}
+
+### s133 m006 @0d34c68+06a8
+{19}{12}Young Woman{13}“Ooh.
+{1400=主人公}, sugar.
+Thank you♥”{10}{6f}{18}
+
+### s133 m007 @0d34c68+06d8
+{19}
+“?...”{10}{18}
+
+### s133 m008 @0d34c68+06e8
+{19}{12}Young Woman{13}“Hee hee♥”{10}{6f}{18}
+
+### s133 m009 @0d34c68+06fc
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“♥♥♥”
+“♥♥♥♥♥”
+“♥♥♥♥♥♥♥”
+{50ef}{6f}{18}
+
+### s133 m010 @0d34c68+0738
+{19}{12}Young Woman{13}“Aren't you cute... Here, take this♥”{10}{6f}{18}
+
+### s133 m011 @0d34c68+0760
+{19}
+“Got a raffle ticket.”{10}{18}
+
+### s133 m012 @0d34c68+077c
+{19}{12}Young Woman{13}“Aren't you cute...”{10}{6f}{18}
+
+### s133 m013 @0d34c68+0798
+{19}{12}Young Woman{13}“See you, {1400=主人公}.”{10}{6f}{18}
+
+### s133 m014 @0d34c68+07b4
+{19}
+“?...”{10}{18}
+
+### s133 m015 @0d34c68+07c4
+{19}{12}Man{13}“M-more “secrets”! Show us mooore!!
+Hah. Hah. Hah.”{10}{6f}{18}
+
+### s133 m016 @0d34c68+0808
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Mister...”
+“Grown-ups are so gross.”
+“Yeah! Show us mooore!”
+{50ef}{6f}{18}
+
+### s133 m017 @0d34c68+085c
+{19}{12}Man{13}“What're you lookin' at, kid?
+Never mind, I'm busy here.
+Show! Us! More! Show! Us! More!”{10}{6f}{18}
+
+### s133 m018 @0d34c68+08b4
+{19}{12}Man{13}“Show! Us! More! Show! Us! More!”{10}{6f}{18}
+
+### s133 m019 @0d34c68+08dc
+{19}{12}Man{13}“Ooh. That's the face of someone who's
+been through a lot. Good work!”{10}{6f}{18}
+
+### s133 m020 @0d34c68+0918
+{19}
+“?...”{10}{18}
+
+### s133 m021 @0d34c68+0928
+{19}{12}Man{13}“Isn't it lovely~.
+Isn't it splendiferous~.
+I feel younger already~.”{10}{6f}{18}
+
+### s133 m022 @0d34c68+0974
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“I'd rather not get any younger.”
+“Isn't it just~.”
+“Man, I can't take this place.”
+{50ef}{6f}{18}
+
+### s133 m023 @0d34c68+09e0
+{19}{12}Man{13}“Ahh!
+Mimi just looked my way, didn't she~.
+My heart's going pitter-pat~!!”{10}{6f}{18}
+
+### s133 m024 @0d34c68+0a3c
+{19}{12}Man{13}“I-I-I can't stand it~.”{10}{6f}{18}
+
+### s133 m025 @0d34c68+0a64
+{19}{12}Man{13}“See ya.”{10}{6f}{18}
+
+### s133 m026 @0d34c68+0a78
+{19}{12}Jukebox{13}{3000}“Listen”
+“Don't listen”
+{5062}{6f}{18}
+
+### s133 m027 @0d34c68+0aa8
+{19}{12}Young Woman{13}“Here you go.”{10}{6f}{18}
+
+### s133 m028 @0d34c68+0abc
+{19}{12}Young Woman{13}“...”{10}{6f}{18}

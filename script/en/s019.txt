@@ -1,0 +1,8 @@
+### s019 m000 @01396e4+0144
+{19}{12}Young Woman{13}“Welcome.”{10}{6f}{18}
+
+### s019 m001 @01396e4+0164
+{19}{12}Young Woman{13}“Thank you very much.”{10}{6f}{18}
+
+### s019 m002 @01396e4+0188
+{19}{12}Young Woman{13}“...Running a shop is so hard...”{10}{6f}{18}

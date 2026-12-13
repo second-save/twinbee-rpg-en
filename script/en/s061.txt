@@ -1,0 +1,35 @@
+### s061 m000 @06084e0+0420
+{19}{6013}{6140}{6201}{6401}{6e}{1113=Mustard}“.....”{10}{6f}{18}
+
+### s061 m001 @06084e0+043c
+{19}{6013}{6140}{6201}{6e}{1113=Mustard}{7011b7}“Whoa, man...
+Wh-what happened to me?{10}{01}{1113=Mustard}{7011b8}Is the dance contest... over already?
+Huh? Not yet? There's bigger trouble?{10}{01}{1113=Mustard}{7011b5}I've been training in secret
+for this day, baby!
+Don't you dare cancel it on me...{10}{01}{1113=Mustard}{6200}{7011bb}Alright! Leave it to me!
+I'll get everything set up so the
+dance contest can start up again!”{10}{6f}{18}
+
+### s061 m002 @06084e0+05ac
+{19}{6013}{6140}{6202}{6e}{1113=Mustard}{7011db}“Just leave it to me! Woo-hoo!”{10}{6f}{18}
+
+### s061 m003 @06084e0+05e0
+{19}{12}Terobelt{13}{70100a}“{03}...So there's still someone moving...
+Then I'll take your souls too...{10}{01}{12}Terobelt{13}{70103c}......Bon appétit...”{10}{6f}{18}
+
+### s061 m004 @06084e0+066c
+{19}{12}See the controls?{13}{3000}“Yes”
+“No”
+{5062}{6f}{18}
+
+### s061 m005 @06084e0+06a0
+{19}{12}Controls{13}“Press a button on the controller
+and you'll strike a matching pose.”{10}{01}{12}Basic Controls{13}“{0203} raises your right hand, {0200} your left.
+Up on the D-pad jumps, down crouches,
+and left or right turns that way.”{10}{01}
+“Strike each pose in time with the music,
+so the trick is to press a little early.”{10}{01}{6f}{18}
+
+### s061 m006 @06084e0+07d0
+{19}{12}Terobelt{13}“{03}...I lost...?
+...B-but why...??”{10}{6f}{18}

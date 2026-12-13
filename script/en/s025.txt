@@ -1,0 +1,194 @@
+### s025 m000 @01cbcf0+0600
+{19}
+“?......”{10}{18}
+
+### s025 m001 @01cbcf0+0610
+{19}{12}Man{13}“Oh! If it isn't TwinBee.
+I heard you got rid of those weirdos
+hanging around here. Thanks a bunch!”{10}{6f}{18}
+
+### s025 m002 @01cbcf0+068c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“I'm just glad everyone is safe.”
+“Easy peasy.”
+“It wasn't free, you know!”
+{50ef}{6f}{18}
+
+### s025 m003 @01cbcf0+06f8
+{19}{12}Man{13}“Thanks, pal.
+Keep up the good work!”{10}{6f}{18}
+
+### s025 m004 @01cbcf0+0728
+{19}{12}Man{13}“Keep it up!”{10}{6f}{18}
+
+### s025 m005 @01cbcf0+0740
+{19}{12}Man{13}“Hey there, nice work.
+Thanks for everything this time.”{10}{6f}{18}
+
+### s025 m006 @01cbcf0+0774
+{19}
+“?......”{10}{18}
+
+### s025 m007 @01cbcf0+0784
+{19}{12}Young Woman{13}“Ugh... what happened to me...?”{10}{6f}{18}
+
+### s025 m008 @01cbcf0+07ac
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“You were napping in the middle of the road.”
+“Probably that Black Fog from before...”
+“It was embarrassing just to watch.”
+{50ef}{6f}{18}
+
+### s025 m009 @01cbcf0+0828
+{19}{12}Young Woman{13}“Some kind of Black Fog showed up, right?
+Then I went, like, all woozy...
+...Oh, but I'm totally fine now. Totally.”{10}{6f}{18}
+
+### s025 m010 @01cbcf0+08a8
+{19}{12}Young Woman{13}“Some kind of Black Fog showed up, right?
+Then I went, like, all woozy...
+...Oh, but I'm totally fine now. Totally.”{10}{6f}{18}
+
+### s025 m011 @01cbcf0+0928
+{19}{12}Young Woman{13}“I was going to enter the dance contest,
+but I was just passed out on the road...
+So I'll only watch this time. And you?”{10}{6f}{18}
+
+### s025 m012 @01cbcf0+09b8
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Maybe I'll enter! ♥”
+“Where was Bigaro Hall again?”
+“Not really my thing.”
+{50ef}{6f}{18}
+
+### s025 m013 @01cbcf0+0a20
+{19}{12}Young Woman{13}“Huh? Bigaro Hall?
+Walk from here toward the station,
+and it's on your right.”{10}{6f}{18}
+
+### s025 m014 @01cbcf0+0a80
+{19}{12}Young Woman{13}“Bigaro Hall?
+Walk from here toward the station,
+and it's on your right.”{10}{6f}{18}
+
+### s025 m015 @01cbcf0+0ad8
+{19}{12}Young Woman{13}“{1400=主人公}, come visit
+Donburi Island again anytime!”{10}{6f}{18}
+
+### s025 m016 @01cbcf0+0b10
+{19}{12}Kid{13}“Help! My big sister suddenly
+fell down, and she won't move!”{10}{6f}{18}
+
+### s025 m017 @01cbcf0+0b5c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What do I do? Panic, panic!”
+“Was it that fog from before...?”
+“I'll do something. You stay with her.”
+{50ef}{6f}{18}
+
+### s025 m018 @01cbcf0+0bd4
+{19}{12}Kid{13}“Ever since the Black Fog came out...”{10}{6f}{18}
+
+### s025 m019 @01cbcf0+0bf8
+{19}{12}Kid{13}“My sister fell down
+because of that Black Fog...”{10}{6f}{18}
+
+### s025 m020 @01cbcf0+0c34
+{19}{12}Kid{13}“My sister woke up all of a sudden!”{10}{6f}{18}
+
+### s025 m021 @01cbcf0+0c68
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“I'm so glad she's all right.”
+“She sure is a handful, huh?”
+“Woo-hoo! Congratulations!!”
+{50ef}{6f}{18}
+
+### s025 m022 @01cbcf0+0cd0
+{19}{12}Kid{13}“My sister suddenly fell down,
+and then suddenly she got better.”{10}{6f}{18}
+
+### s025 m023 @01cbcf0+0d0c
+{19}{12}Kid{13}“Suddenly down, suddenly better.”{10}{6f}{18}
+
+### s025 m024 @01cbcf0+0d38
+{19}{12}Kid{13}“Hee hee.
+Now me and my sister are going to
+Bigaro Hall to watch the dance contest!”{10}{6f}{18}
+
+### s025 m025 @01cbcf0+0d98
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Good for you.”
+“Lucky! Maybe I'll go too.”
+“Be careful.”
+{50ef}{6f}{18}
+
+### s025 m026 @01cbcf0+0de8
+{19}{12}Kid{13}“Dance, dance, daaance!”{10}{6f}{18}
+
+### s025 m027 @01cbcf0+0e08
+{19}{12}Kid{13}“Dance, dance, daaance!”{10}{6f}{18}
+
+### s025 m028 @01cbcf0+0e28
+{19}{12}Kid{13}“{1400=主人公}!
+{1400=主人公}!
+Thank you so much!”{10}{6f}{18}
+
+### s025 m029 @01cbcf0+0e60
+{19}{12}PIT INN Chirco{13}“We welcome diligent customers.
+Being too contrary won't
+get you anywhere, you know.”{10}{6f}{18}
+
+### s025 m030 @01cbcf0+0ed8
+{19}
+“?......”{10}{18}
+
+### s025 m031 @01cbcf0+0ee8
+{19}{12}Old Man{13}“Wh-what in the world...
+W-w-weirdos, right in the middle of town...”{10}{6f}{18}
+
+### s025 m032 @01cbcf0+0f34
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Be careful. It's still dangerous.”
+“Too much excitement for an old man?”
+“Want to fight alongside me?”
+{50ef}{6f}{18}
+
+### s025 m033 @01cbcf0+0fa8
+{19}{12}Old Man{13}“Eeek, I'm an old man! Save me!”{10}{6f}{18}
+
+### s025 m034 @01cbcf0+0fe4
+{19}{12}Old Man{13}“Eeek, seems I was half out
+of my wits until a moment ago...
+My old legs are all wobbly...”{10}{6f}{18}
+
+### s025 m035 @01cbcf0+1048
+{19}{12}Old Man{13}“Ooooh...
+Things are so dangerous these days...
+Do your best, for my sake too...”{10}{6f}{18}
+
+### s025 m036 @01cbcf0+10a4
+{19}{12}Old Man{13}“Yes, yes, yes.
+Thank you, {1400=主人公}.
+Yes indeed.”{10}{6f}{18}
+
+### s025 m037 @01cbcf0+10e4
+{19}
+“?......”{10}{18}
+
+### s025 m038 @01cbcf0+10f4
+{19}{12}Young Man{13}“Do you know White from that house?
+He was bragging all about TwinBee.”{10}{6f}{18}
+
+### s025 m039 @01cbcf0+1144
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“I don't think I know anyone like that...?”
+“Aw, you're making me blush.”
+“Indeed! Who wouldn't brag about me?”
+{50ef}{6f}{18}
+
+### s025 m040 @01cbcf0+11b4
+{19}{12}Young Man{13}“Ah, White's house is right over there.”{10}{6f}{18}
+
+### s025 m041 @01cbcf0+11e4
+{19}{12}Young Man{13}“White's house is right over there.”{10}{6f}{18}
+
+### s025 m042 @01cbcf0+1210
+{19}{12}Young Man{13}“Thanks, {1400=主人公}.”{10}{6f}{18}
+
+### s025 m043 @01cbcf0+122c
+{19}
+“Madler Land ahead.
+‘Big Bang Shaker’ now
+a huge hit!!”{10}{18}

@@ -1,0 +1,296 @@
+### s076 m000 @07885d0+1458
+{19}{6005}{6140}{6202}{6e}{1105=Morte}{701550}“This is all I can do for you...”{10}{6f}{18}
+
+### s076 m001 @07885d0+1490
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Recover”
+“Save”
+“Do nothing”
+{50e3}{6f}{18}
+
+### s076 m002 @07885d0+14c8
+{19}{6006}{6140}{6200}{6401}{6e}{1106=Fieren}“{143c=?}...”{10}{6f}{18}
+
+### s076 m003 @07885d0+14e0
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{7014b9}“It looks just like Princess Melora's temple...
+So does that mean only the chosen
+can get in here too...?”{10}{6f}{18}
+
+### s076 m004 @07885d0+1554
+{19}{6008}{6140}{6200}{6e}{1108=TwinBee}{7014c5}“If Princess Melora's is the ‘Light’...
+then is this the temple of ‘Darkness’, bee...?”{10}{6f}{18}
+
+### s076 m005 @07885d0+15a4
+{19}{6001}{6140}{620c}{6e}{1101=Pastel}{7014c0}“Hey! TwinBee, don't say such
+scary things...
+It does have that kind of vibe, though...”{10}{6f}{18}
+
+### s076 m006 @07885d0+160c
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{70150a}“Ah!”{10}{6f}{18}
+
+### s076 m007 @07885d0+1628
+{19}{6006}{6140}{6200}{6e}{1106=Fieren}“{143c=?}.”{10}{6f}{18}
+
+### s076 m008 @07885d0+163c
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{7014da}“Huh? N-No way!
+But why...?”{10}{6f}{18}
+
+### s076 m009 @07885d0+1674
+{19}{6002}{6140}{6202}{6e}{1102=Mint}{7014f0}“Baabuu!! Babu!”{10}{6f}{18}
+
+### s076 m010 @07885d0+169c
+{19}{600a}{6140}{6202}{6e}{110a=GwinBee}{7014d5}“He says these two are the ones who
+kidnapped him in Madler Land, bee!”{10}{6f}{18}
+
+### s076 m011 @07885d0+16dc
+{19}{6009}{6140}{6203}{6e}{1109=WinBee}{7014d9}“B-But these two
+saved me, bee.”{10}{6f}{18}
+
+### s076 m012 @07885d0+171c
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{7014c4}“They saved me too... Huh?!
+Aaah, I don't get any of this anymore...”{10}{6f}{18}
+
+### s076 m013 @07885d0+1774
+{19}{6001}{6140}{620c}{6e}{1101=Pastel}{7014c1}“Who... are you two, really?
+Are you on our side? Or... our enemies?!”{10}{6f}{18}
+
+### s076 m014 @07885d0+17c4
+{19}{6006}{6140}{6208}{6e}{1106=Fieren}{7014ce}“Will... you... get in... my WAY...?”{10}{6f}{18}
+
+### s076 m015 @07885d0+17f8
+{19}{6008}{6140}{6200}{6e}{1108=TwinBee}{7014f2}“Bee? What do you mean, bee?”{10}{6f}{18}
+
+### s076 m016 @07885d0+1828
+{19}{6005}{6140}{6205}{6e}{1105=Morte}{701503}“Fieren...”{10}{6f}{18}
+
+### s076 m017 @07885d0+1844
+{19}{6006}{6140}{6208}{6e}{1106=Fieren}{7014e0}“I SENSE... the POWER of LIGHT
+in YOU...{10}{01}{1106=Fieren}{6207}{7014e5}{6304}You will GO no FURTHER...
+......VANISH!!!”{10}{6f}{18}
+
+### s076 m018 @07885d0+18c8
+{19}{6001}{6140}{620c}{6e}{1101=Pastel}{7014b3}“Stop... I don't want to fight you.
+Please... stop...
+Stop iiit!”{10}{6f}{18}
+
+### s076 m019 @07885d0+1928
+{19}{6008}{6140}{6200}{6e}{1108=TwinBee}{7014fa}“Bee? What's this...?”{10}{6f}{18}
+
+### s076 m020 @07885d0+194c
+{19}{6005}{6140}{6205}{6e}{1105=Morte}{7014d3}“The {2302}Dark Bell{2300}...
+A terrifying bell with a vast dark power...{10}{01}{1105=Morte}{7014c9}Through Fieren's... power of foresight,
+we knew the {2302}Dark Bell{2300} was being hunted
+by someone called {2301}Greed{2300}...{10}{01}{1105=Morte}{7014d4}And we knew that Donburi Island
+was headed for terrible trouble...”{10}{6f}{18}
+
+### s076 m021 @07885d0+1a50
+{19}{6005}{6140}{6205}{6401}{6e}{1105=Morte}{7014cd}“That's why we knew about you, {1400=主人公},
+even before we met...
+And that you'd face a hard fight...”{10}{6f}{18}
+
+### s076 m022 @07885d0+1ac0
+{19}{6006}{6140}{6203}{6e}{1106=Fieren}{7014a3}“...At first... I still... Even when we
+took Mint away... I knew right away...
+...that it was wrong...”{10}{6f}{18}
+
+### s076 m023 @07885d0+1b44
+{19}{6006}{6140}{6e}{1106=Fieren}{7014a6}“But... little by little... looking at
+this ‘Dark Bell’... it was so pretty...
+and it made me feel so good...{10}{01}{1106=Fieren}{7014bc}The more bad things I did, as the Bell
+wished, the better I felt...
+And so...{10}{01}{1106=Fieren}{7014e7}I just... couldn't let go of it anymore...{10}{01}{1106=Fieren}{6203}{7014e6}{6401}...I'm really...
+really sorry...”{10}{6f}{18}
+
+### s076 m024 @07885d0+1c74
+{19}{6005}{6140}{6205}{6e}{1105=Morte}{7014f9}“Fieren! Fieren?!”{10}{6f}{18}
+
+### s076 m025 @07885d0+1c94
+{19}{6008}{6140}{6200}{6e}{1108=TwinBee}{7014eb}“It's OK, bee. She's just fainted, bee.”{10}{6f}{18}
+
+### s076 m026 @07885d0+1cd0
+{19}{6005}{6140}{6204}{6e}{1105=Morte}{7014b8}“Thank goodness...
+But Fieren and I truly did
+want to help all of you...”{10}{6f}{18}
+
+### s076 m027 @07885d0+1d30
+{19}{6005}{6140}{6204}{6e}{1105=Morte}{7014d0}{6401}“Please, believe that much... Otherwise...
+it's just too cruel for Fieren...”{10}{6f}{18}
+
+### s076 m028 @07885d0+1d84
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“It's OK. I believe you.”
+“I still think it's fishy.”
+{506f}{6f}{18}
+
+### s076 m029 @07885d0+1dd0
+{19}{6001}{6140}{6200}{6e}{1101=Pastel}{7014aa}“That's right. Of course we do...
+We all believe in you... Morte,
+and in Fieren too...”{10}{6f}{18}
+
+### s076 m030 @07885d0+1e3c
+{19}{6002}{6140}{6200}{6e}{1102=Mint}{7014e2}“Baabuu. Babuu. Baabu.”{10}{01}{600a}{6140}{6200}{6e}{110a=GwinBee}{7014cf}“He says you can tell if someone's bad
+just by looking in their eyes, bee!”{10}{01}{6f}{18}
+
+### s076 m031 @07885d0+1eb4
+{19}{6005}{6140}{6204}{6e}{1105=Morte}{701500}“Thank you... {10}{01}{1105=Morte}{701505}Thank you so much.”{10}{6f}{18}
+
+### s076 m032 @07885d0+1ef4
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{701502}“Hey, {1400=主人公}?!”{10}{6f}{18}
+
+### s076 m033 @07885d0+1f14
+{19}{6005}{6140}{6202}{6e}{1105=Morte}{7014d8}“......No, it's all right.
+I can't blame you for thinking that...”{10}{6f}{18}
+
+### s076 m034 @07885d0+1f60
+{19}{6002}{6140}{6202}{6e}{1102=Mint}{7014fb}“Babuu. Babu.”{10}{6f}{18}
+
+### s076 m035 @07885d0+1f84
+{19}{600a}{6140}{6202}{6e}{110a=GwinBee}{7014f7}“{1400=主人公}. He says he believes them, bee.”{10}{6f}{18}
+
+### s076 m036 @07885d0+1fbc
+{19}{6005}{6140}{6202}{6e}{1105=Morte}{7014c7}“...Thank you, Mint.
+But we brought this on ourselves...”{10}{6f}{18}
+
+### s076 m037 @07885d0+2010
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{701509}“...Morte...”{10}{6f}{18}
+
+### s076 m038 @07885d0+202c
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{7014d2}“Anyway... we have to do something
+about that ‘Dark Bell’...
+What do you think, WinBee?”{10}{6f}{18}
+
+### s076 m039 @07885d0+2084
+{19}{6009}{6140}{6e}{1109=WinBee}{7014f8}“Let's see...”{10}{6f}{18}
+
+### s076 m040 @07885d0+209c
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{7014ed}“Eek!! ...What IS this...?”{10}{6f}{18}
+
+### s076 m041 @07885d0+20d0
+{19}{6005}{6140}{6202}{6e}{1105=Morte}{7014f3}“At first, even I could touch it...{10}{01}{1105=Morte}{7014c6}But... it drained Fieren's energy,
+and its power of ‘Darkness’ grew
+far, far too great...{10}{01}{1105=Morte}{7014db}Unless it's Fieren, who held it all along,
+...probably... by now...”{10}{6f}{18}
+
+### s076 m042 @07885d0+21a4
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{7014ad}“But then the ‘Dark Bell’ would rule
+Fieren's heart all over again...
+We can't let that happen. ...Oh, I know!”{10}{6f}{18}
+
+### s076 m043 @07885d0+2220
+{19}{6001}{6140}{6200}{6e}{1101=Pastel}{70150c}“{1400=主人公}, what about you, {1400=主人公}? {10}{01}{1101=Pastel}{7014f6}You can hold the ‘Shine Bell’
+just fine, after all...”{10}{6f}{18}
+
+### s076 m044 @07885d0+2280
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“I'll try holding it.”
+“I don't want to touch it.”
+{506f}{6f}{18}
+
+### s076 m045 @07885d0+22b8
+{19}{6005}{6140}{6202}{6e}{1105=Morte}{7014c3}“Yes, I think you'd better not touch it...
+The ‘Dark Bell’ holds a powerful
+force of ‘Darkness’...”{10}{6f}{18}
+
+### s076 m046 @07885d0+2330
+{19}{6005}{6140}{6202}{6e}{1105=Morte}{7014d7}“{1400=主人公}, maybe the reason you can hold
+the ‘Shine Bell’ isn't only because
+the ‘Shine Bell’ called you...{10}{01}{1105=Morte}{7014ef}Maybe it's also because you have
+a truly strong heart.{10}{01}{1105=Morte}{6203}{7014df}{6304}A strong heart of ‘Light’
+that can stand against ‘Darkness’...”{10}{6f}{18}
+
+### s076 m047 @07885d0+2418
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{7014de}“Huh? What?
+What do you mean, the ‘Shine Bell’ called...?”{10}{6f}{18}
+
+### s076 m048 @07885d0+2468
+{19}{6005}{6140}{6205}{6e}{1105=Morte}{7014b7}“When Fieren foresaw the ‘Dark Bell’,
+she also learned of the ‘Shine Bell’...
+‘the bell that summons an envoy’.{10}{01}{1105=Morte}{7014a7}So, using Fieren's ‘power’, we sent
+our wish flying toward the ‘Shine Bell’.
+‘Please help us,’ with all our hearts...{10}{01}{1105=Morte}{7014ea}And then, we heard a bell ringing...”{10}{6f}{18}
+
+### s076 m049 @07885d0+2598
+{19}{6005}{6140}{6206}{6e}{1105=Morte}{7014f5}“...And then, you appeared, {1400=主人公}.”{10}{6f}{18}
+
+### s076 m050 @07885d0+25d0
+{19}{6001}{6140}{6200}{6e}{1101=Pastel}{7014a9}“So that's what happened... I see, that's why
+no matter how much we touched it, the bell
+never rang. That bell only rings once, right?”{10}{6f}{18}
+
+### s076 m051 @07885d0+2664
+{19}{6001}{6140}{6203}{6e}{1101=Pastel}{7014f4}“But, but, but... then {1400=主人公} is...”{10}{6f}{18}
+
+### s076 m052 @07885d0+2698
+{19}{6006}{6140}{6209}{6e}{1106=Fieren}{7014fe}“...Aah...ngh...”{10}{6f}{18}
+
+### s076 m053 @07885d0+26b8
+{19}{6005}{6140}{6205}{6e}{1105=Morte}{7014dd}“?!
+Fieren?!
+Fieren! Are you OK?!”{10}{6f}{18}
+
+### s076 m054 @07885d0+26ec
+{19}{6006}{6140}{6209}{6401}{6e}{1106=Fieren}{7014ae}“Morte... sis... ter...
+......I... can't...
+...I'm... so... sor...”{10}{6f}{18}
+
+### s076 m055 @07885d0+2740
+{19}{6005}{6140}{6207}{6e}{1105=Morte}{701506}“Fieren!!”{10}{6f}{18}
+
+### s076 m056 @07885d0+275c
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{7014e9}“Ah! Wh-What? Where are you going?
+Heeey, wait!!”{10}{6f}{18}
+
+### s076 m057 @07885d0+279c
+{19}{6005}{6140}{6207}{6401}{6e}{1105=Morte}{7014bb}“Fieren!!
+Give Fieren... give Fieren's soul back!!
+Give her baaack!!”{10}{6f}{18}
+
+### s076 m058 @07885d0+27ec
+{19}{6005}{6140}{6204}{6e}{1105=Morte}{7014af}“Oh... so what was foreseen can't be changed?
+Fieren's wishes, her suffering... will it
+all have been for nothing...?”{10}{6f}{18}
+
+### s076 m059 @07885d0+2864
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{7014fd}“Bee! A transmission, bee!”{10}{6f}{18}
+
+### s076 m060 @07885d0+288c
+{19}{600d}{6140}{6201}{6e}{110d=Cinnamon}{7014ab}“Is everyone safe?
+It's terrible, Light is...
+J-Just come back here for now, will you?”{10}{6f}{18}
+
+### s076 m061 @07885d0+28f4
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{701508}“Light?”{10}{01}{6001}{6140}{620b}{6e}{1101=Pastel}{7014fc}“What's wrong with Light, Doctor?!”{10}{01}{6f}{18}
+
+### s076 m062 @07885d0+2938
+{19}{6000}{6140}{6203}{6e}{1100=主人公}{3000}“OK, back to Cinnamon Lab.”
+“The Dark Bell worries me. Onward!”
+{506f}{6f}{18}
+
+### s076 m063 @07885d0+2988
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{7014dc}“Are we sure we shouldn't go back to the Lab?
+I'm worried...”{10}{6f}{18}
+
+### s076 m064 @07885d0+29cc
+{19}{6008}{6140}{6202}{6e}{1108=TwinBee}{7014d1}“Hmmm... but we have to get that
+‘Dark Bell’ back, and fast...”{10}{6f}{18}
+
+### s076 m065 @07885d0+2a1c
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{7014ee}“Hmmm, I guess so...”{10}{6f}{18}
+
+### s076 m066 @07885d0+2a44
+{19}{6005}{6140}{6202}{6e}{1105=Morte}{701524}“It seems this door stays open
+as long as Fieren is here...
+So we'll wait here for you.{10}{01}{1105=Morte}{701534}{1400=主人公}, everyone...
+please, save Fieren's soul...”{10}{6f}{18}
+
+### s076 m067 @07885d0+2ae4
+{19}{6005}{6140}{6202}{6e}{1105=Morte}{701550}“This is all I can do for you...”{10}{6f}{18}
+
+### s076 m068 @07885d0+2b20
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Recover”
+“Save”
+“Do nothing”
+{50e3}{6f}{18}
+
+### s076 m069 @07885d0+2b58
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{70154f}“It's dangerous here, bee! Hurry, bee!!”{10}{6f}{18}
+
+### s076 m070 @07885d0+2b8c
+{19}{6005}{6140}{6203}{6e}{1105=Morte}{701564}“Please... do your best...”{10}{6f}{18}

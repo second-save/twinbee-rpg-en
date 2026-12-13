@@ -1,0 +1,43 @@
+### s040 m000 @02e6964+018c
+{19}{6016}{6140}{6e}{1116=Fortune Teller}{70131e}“Phew...
+Oh? Now, you must be...
+{1400=主人公}... am I right?”{10}{6f}{18}
+
+### s040 m001 @02e6964+01cc
+{19}{6016}{6140}{6e}{1116=Fortune Teller}{701300}“...Heh heh heh...
+I've got a little bit of
+“power” myself, you see.{10}{01}{1116=Fortune Teller}{701326}Mind you, I'm nowhere near
+Morte or Fieren...”{10}{6f}{18}
+
+### s040 m002 @02e6964+0248
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{701381}“You know those two...?”{10}{6f}{18}
+
+### s040 m003 @02e6964+027c
+{19}{6016}{6140}{6e}{1116=Fortune Teller}{7012cb}“Oh, I know them. Good kids, they are...
+But, how to put it... it's a bit odd.
+Lately, they've been a little...{10}{01}{1116=Fortune Teller}{701396}Phew...”{10}{6f}{18}
+
+### s040 m004 @02e6964+02f0
+{19}{6001}{6140}{6203}{6e}{1101=Pastel}{70136c}“...Lately they've been wh-what?”{10}{6f}{18}
+
+### s040 m005 @02e6964+031c
+{19}{6016}{6140}{6e}{1116=Fortune Teller}{7012c7}“Hmm... Those kids always had “power”,
+but just lately it's started
+growing again, by leaps and bounds.{10}{01}{1116=Fortune Teller}{7012c9}But you know...
+maybe something awful happened to them...
+These days their hearts feel so dark...{10}{01}{1116=Fortune Teller}{701394}Phew...”{10}{6f}{18}
+
+### s040 m006 @02e6964+0414
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{701358}“Um, so what the townsfolk
+were talking about...”{10}{6f}{18}
+
+### s040 m007 @02e6964+0450
+{19}{6016}{6140}{6e}{1116=Fortune Teller}{7012cc}“Mm... I'm worried... Those kids are
+hurt enough already, with everyone
+spreading rumors about them...{10}{01}{1116=Fortune Teller}{7012f3}Me... All I can do is pray
+this whole business has nothing
+to do with those two...{10}{01}{1116=Fortune Teller}{7012d7}I can only sense a little
+of what's moving in their hearts...
+That's all I can tell you for now...{10}{01}{1116=Fortune Teller}{7012d6}Oh, that's right, {1400=主人公}.
+Shall I read your fortune too?
+For you, it's free this time. Well?”{10}{6f}{18}

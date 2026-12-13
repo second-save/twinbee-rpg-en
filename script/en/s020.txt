@@ -1,0 +1,3 @@
+### s020 m000 @0156730+008c
+{19}
+“You can reach Meteor Village from here too.”{10}{18}

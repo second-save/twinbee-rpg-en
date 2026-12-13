@@ -1,0 +1,72 @@
+### s013 m000 @00f24d0+0354
+{19}{12}Welcome to Madler Land!{13}“From little kids to grandmas and grandpas,
+Madler Land is an amusement park
+everyone can enjoy!”{10}{6f}{18}
+
+### s013 m001 @00f24d0+03d0
+{19}{12}Reception{13}“A one-day pass to Madler Land
+is 1000 yen.”{10}{6f}{18}
+
+### s013 m002 @00f24d0+0404
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Buy”
+“Don't buy”
+{5062}{6f}{18}
+
+### s013 m003 @00f24d0+042c
+{19}{12}Reception{13}“I'm afraid you don't have enough money...”{10}{6f}{18}
+
+### s013 m004 @00f24d0+0458
+{19}{12}Reception{13}“Thank you very much.
+Please enjoy your visit.”{10}{6f}{18}
+
+### s013 m005 @00f24d0+049c
+{19}{12}Reception{13}“Please come again.”{10}{6f}{18}
+
+### s013 m006 @00f24d0+04b8
+{19}{12}Reception{13}“A one-day pass to Madler Land
+is 1000 yen.”{10}{6f}{18}
+
+### s013 m007 @00f24d0+04ec
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Buy”
+“Don't buy”
+{5062}{6f}{18}
+
+### s013 m008 @00f24d0+0514
+{19}{12}Reception{13}“Looks like you're a little short...”{10}{6f}{18}
+
+### s013 m009 @00f24d0+0540
+{19}{12}Reception{13}“Thank you very much.
+Please enjoy your visit.”{10}{6f}{18}
+
+### s013 m010 @00f24d0+0584
+{19}{12}Reception{13}“Please come again.”{10}{6f}{18}
+
+### s013 m011 @00f24d0+05a0
+{19}{600d}{6140}{6e}{110d=Cinnamon}{70120e}“Hello, hello. This is a communications
+test. If you can hear this, would you
+try saying something for me?”{10}{6f}{18}
+
+### s013 m012 @00f24d0+0618
+{19}{6001}{6140}{6e}{1101=Pastel}{7011fd}“Oh, is that you, Doctor?
+Ummm, what should I say...
+Let's see... let's see...{10}{01}{1101=Pastel}{7012a2}Hellooo♥ It's Pastel!”{10}{6f}{18}
+
+### s013 m013 @00f24d0+0694
+{19}{6002}{6140}{6203}{6e}{1102=Mint}{701295}“Babu!”{10}{6f}{18}
+
+### s013 m014 @00f24d0+06b0
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Hellooo♥ It's {c1}!”
+“Testing, testing, one two three.”
+“Actually, Doctor, about you...”
+{50ef}{6f}{18}
+
+### s013 m015 @00f24d0+0714
+{19}{600d}{6140}{6e}{110d=Cinnamon}{701221}“Hmm... Looks like it got through.
+Sorry, but could you come back
+to the Lab for a bit?”{10}{01}{6001}{6140}{6e}{1101=Pastel}{701256}“Huh? That's all?
+Roger that. We're heading over now!{10}{01}{1101=Pastel}{6201}{701271}...So we can talk to each other again.
+Isn't that great, {1400=主人公}?”{10}{01}{6f}{18}
+
+### s013 m016 @00f24d0+07f8
+{19}
+“Please buy tickets at the booths on either side.”{10}{18}

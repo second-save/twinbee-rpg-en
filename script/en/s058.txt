@@ -1,0 +1,382 @@
+### s058 m000 @042dfa0+0e44
+{19}{600f}{6140}{6202}{6e}{110f=Warumon}{70121a}“You're late, you fools!!
+Just how long do you intend to keep
+the great Dr. Warumon waiting?!{10}{01}{110f=Warumon}{6200}{701205}Hmph... Well, no matter.
+With that brat out of the picture,
+my victory is as good as decided!”{10}{6f}{18}
+
+### s058 m001 @042dfa0+0ef8
+{19}{6001}{6140}{6200}{6e}{1101=Pastel}{70129f}“Huh? Looks like nobody's here yet.”{10}{01}{6009}{6140}{6203}{6e}{1109=WinBee}{7012b6}“Pastel! Over there!”{10}{01}{6f}{18}
+
+### s058 m002 @042dfa0+0f4c
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{7012b0}“Huh?! Oh...!”{10}{6f}{18}
+
+### s058 m003 @042dfa0+0f74
+{19}{6015}{6140}{6e}{1115=Little}{701231}“Ah... It's the real WinBee!
+And TwinBee and GwinBee too...”{10}{6f}{18}
+
+### s058 m004 @042dfa0+0fa4
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{701261}“Dr. Warumon will be here any minute, bee.
+WinBee, this kid...”{10}{6f}{18}
+
+### s058 m005 @042dfa0+0fec
+{19}{6015}{6140}{6e}{1115=Little}{70129e}“Little! My name is Little!”{10}{01}{6008}{6140}{6205}{6e}{1108=TwinBee}{70127f}“...Could you get Little somewhere
+safe for a bit, bee?”{10}{01}{6001}{6140}{6e}{1101=Pastel}{7012ab}“Sure. Let's go, WinBee.”{10}{01}{6009}{6140}{6e}{1109=WinBee}{7012ba}“Aye aye, sir, bee!”{10}{01}{6001}{6140}{6e}{1101=Pastel}{701267}“Come on, Little. It's dangerous here,
+so let's go somewhere safe for a bit.”{10}{01}{6015}{6140}{6e}{1115=Little}{7012af}“Y-yes! Right away, Pastel!!”{10}{01}{6f}{18}
+
+### s058 m006 @042dfa0+10f4
+{19}{6001}{6140}{6203}{6e}{1101=Pastel}{70127e}“Huh? How do you know my name?”{10}{6f}{18}
+
+### s058 m007 @042dfa0+112c
+{19}{6015}{6140}{6e}{1115=Little}{701245}“Not know someone as wonderful as you?
+Anyone who doesn't know Pastel
+is a phony Donburi Island native!!”{10}{6f}{18}
+
+### s058 m008 @042dfa0+1190
+{19}{6001}{6140}{6201}{6e}{1101=Pastel}{70129b}“My, aren't you a smooth talker, Little.”{10}{01}{6015}{6140}{6201}{6e}{1115=Little}{7012bd}“I'm being serious.”{10}{01}{6f}{18}
+
+### s058 m009 @042dfa0+11e4
+{19}{6001}{6140}{6206}{6e}{1101=Pastel}{701244}“Huh? Oh... ahaha...
+...W-well, anyway, let's go...”{10}{6f}{18}
+
+### s058 m010 @042dfa0+1228
+{19}{6008}{6140}{6201}{6e}{1108=TwinBee}{701275}“Uh-oh, {1400=主人公}...
+Looks like a tough rival just showed up, bee!”{10}{6f}{18}
+
+### s058 m011 @042dfa0+126c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“He's just a kid. Not interested.”
+“Maybe those two kind of like each other.”
+“I-I've lost...”
+{50ef}{6f}{18}
+
+### s058 m012 @042dfa0+12e8
+{19}{6001}{6140}{6e}{1101=Pastel}{701236}“Phew, I'm back.
+Oh, I had Little go take shelter
+over toward Chirco Town.”{10}{01}{6008}{6140}{6201}{6e}{1108=TwinBee}{70124d}“So? Did Little say anything
+about you, Pastel, bee?”{10}{01}{6001}{6140}{6201}{6e}{1101=Pastel}{701263}“Hee hee hee.
+Don't worry, nothing happened at all.
+Right, {1400=主人公}?”{10}{01}{6008}{6140}{6e}{1108=TwinBee}{701243}“Aw, I thought there'd be some drama,
+but it was nothing much, bee.”{10}{01}{6001}{6140}{6204}{6e}{1101=Pastel}{701274}“Geez!
+TwinBee, what were you expecting, huh?!{10}{01}{1101=Pastel}{620b}{701296}!! Ah!
+Here he comes! It's Dr. Warumon!!”{10}{01}{6f}{18}
+
+### s058 m013 @042dfa0+1484
+{19}{6001}{6140}{6e}{1101=Pastel}{701230}“Phew, I'm back.
+Oh, I had Little go take shelter
+over toward Chirco Town.”{10}{01}{6008}{6140}{6201}{6e}{1108=TwinBee}{701253}“So? Did Little say anything
+about you, Pastel, bee?”{10}{01}{6001}{6140}{6203}{6e}{1101=Pastel}{701272}“Huh?
+N-no, nothing in particular...”{10}{01}{6008}{6140}{6204}{6e}{1108=TwinBee}{701248}“Beeeeee?
+That sounds a little fishy, bee...”{10}{01}{6001}{6140}{6204}{6e}{1101=Pastel}{701288}“Geez!
+TwinBee, what are you thinking?!{10}{01}{1101=Pastel}{620b}{7012a3}!! Ah!
+Here he comes! It's Dr. Warumon!!”{10}{01}{6f}{18}
+
+### s058 m014 @042dfa0+15f4
+{19}{6001}{6140}{6e}{1101=Pastel}{701229}“Phew, I'm back.
+Oh, I had Little go take shelter
+over toward Chirco Town.”{10}{01}{6008}{6140}{6201}{6e}{1108=TwinBee}{70124f}“So? Did Little say anything
+about you, Pastel, bee?”{10}{01}{6001}{6140}{6206}{6e}{1101=Pastel}{701226}“Huh?!
+Well... um... you see, hee hee.{10}{01}{1101=Pastel}{701257}‘Would you go on a date with me sometime?’
+...That's what he asked me...”{10}{01}{6f}{18}
+
+### s058 m015 @042dfa0+1708
+{19}{6008}{6140}{6205}{6e}{1108=TwinBee}{701252}“What?!!
+S-s-so what did you tell him,
+Pastel, bee?!”{10}{01}{6001}{6140}{6204}{6e}{1101=Pastel}{70129a}“Geez!
+TwinBee, what are you thinking?!{10}{01}{1101=Pastel}{6200}{701213}Anyway, right now, saving everyone
+on Donburi Island comes first.
+So I told Little “sorry” for now..{10}{01}{1101=Pastel}{620b}{70128a}!! Ah!
+Here he comes! It's Dr. Warumon!!”{10}{01}{6f}{18}
+
+### s058 m016 @042dfa0+181c
+{19}{600f}{6140}{6e}{110f=Warumon}{701203}“Sorry to keep you waiting, everyone!!
+I'm afraid today is the day I finish
+you off once and for all!{10}{01}{110f=Warumon}{6201}{7011fb}Heh heh heh... Bwahahahahaha!!
+With that brat out of the picture,
+my victory is as good as decided!”{10}{6f}{18}
+
+### s058 m017 @042dfa0+18e8
+{19}{600e}{6140}{6201}{6e}{110e=Zakobee}{70120f}“...Master... um, still,
+that plan seems just a little bit
+unfair, waru...”{10}{01}{600f}{6140}{6202}{6e}{110f=Warumon}{70120c}“Bah! Shut uuup!
+All that matters is the result: ‘I won’!
+Yes, that's all there is to it.”{10}{01}{6f}{18}
+
+### s058 m018 @042dfa0+199c
+{19}{6004}{6140}{6204}{6e}{1104=Salute}{7012c6}“...Oh my....”{10}{01}{6003}{6140}{6e}{1103=Shiizu}{7012c2}“......Hmph.”{10}{01}{6f}{18}
+
+### s058 m019 @042dfa0+19d4
+{19}{600f}{6140}{6202}{6e}{110f=Warumon}{701277}“Hold it! Hey, you!
+{2301}Shiizu{2300}!! {2301}Salute{2300}!!!{10}{01}{110f=Warumon}{701237}I worked my fingers to the bone
+building you two, and this is my thanks?{10}{01}{110f=Warumon}{6206}{701215}Look at this situation!
+Don't you feel anything at all?!
+Like maybe lending a hand a bit, or...{10}{01}{110f=Warumon}{6202}{701276}You ungrateful, ungrateful brats!!”{10}{01}{6003}{6140}{6204}{6e}{1103=Shiizu}{701227}“...Not my problem.
+Sorry, but right now we've got
+bigger things to worry about.{10}{01}{1103=Shiizu}{70123f}Tch, how are we supposed to get
+off Donburi Island?
+Are we stuck, unable to go back to {2302}Renge Island{2300}?”{10}{01}{6004}{6140}{6e}{1104=Salute}{70122a}“Looks like our only option is
+to find a way through the emergency
+barrier covering this island....{10}{01}{1104=Salute}{6202}{7012c1}Let's hurry, Shiizu.”{10}{01}{6003}{6140}{6202}{6e}{1103=Shiizu}{70126e}“...So yeah, we're busy.
+You guys do your own thing.{10}{01}{1103=Shiizu}{6203}{70125d}Oh, right... a minute ago
+I saw some guy who looked like
+that headband dude....”{10}{01}{6f}{18}
+
+### s058 m020 @042dfa0+1ca4
+{19}{6001}{6140}{620b}{6e}{1101=Pastel}{70126d}“What! You saw Light?!
+W-where? Was he all right?”{10}{01}{6008}{6140}{6204}{6e}{1108=TwinBee}{7012bf}“Really, bee?!”{10}{01}{6003}{6140}{6e}{1103=Shiizu}{70123a}“I only caught a glimpse from the air.
+He was lying on the ground...
+That's all I know.{10}{01}{1103=Shiizu}{70123c}It's close by, if you want to go.
+The {2302}village past this park{2300}... Later.”{10}{01}{6001}{6140}{620b}{6e}{1101=Pastel}{7012a4}“Wa...wait a second, Shiizu!”{10}{01}{6f}{18}
+
+### s058 m021 @042dfa0+1dd8
+{19}{600e}{6140}{6202}{6e}{110e=Zakobee}{7012ae}“...Master....”{10}{6f}{18}
+
+### s058 m022 @042dfa0+1df4
+{19}{600f}{6140}{6206}{6e}{110f=Warumon}{701239}“Grrr....
+Maybe making those two so smart
+was a mistake....{10}{01}{110f=Warumon}{6207}{701206}Hmph. Fine, see if I care.
+Today I'll go all in with my masterpiece,
+the ‘Iron King Mk-III’!{10}{01}{110f=Warumon}{6201}{701290}Have at you, TwinBee and company!!”{10}{6f}{18}
+
+### s058 m023 @042dfa0+1ec8
+{19}{6001}{6140}{620c}{6e}{1101=Pastel}{7012b4}“S-sorry, but...”{10}{01}{6008}{6140}{6204}{6e}{1108=TwinBee}{701285}“We've got no time for this, bee.
+We're going to go find Light, bee!”{10}{01}{6f}{18}
+
+### s058 m024 @042dfa0+1f28
+{19}{600f}{6140}{6202}{6e}{110f=Warumon}{70120b}“W-w-wait! Wait, I say!
+Doesn't this crisis on Donburi Island
+mean anything to you?”{10}{6f}{18}
+
+### s058 m025 @042dfa0+1f94
+{19}{6008}{6140}{6e}{1108=TwinBee}{7012c5}“Bee?!”{10}{6f}{18}
+
+### s058 m026 @042dfa0+1fb0
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Do you know something?”
+“So it IS you, Dr. Warumon!”
+“I'm not really bothered by it...”
+{50ef}{6f}{18}
+
+### s058 m027 @042dfa0+201c
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{701265}“...But...
+do you know something, Dr. Warumon?”{10}{6f}{18}
+
+### s058 m028 @042dfa0+2054
+{19}{600f}{6140}{6e}{110f=Warumon}{701204}“Heh heh, they took the bait. Er, I mean...
+Ahem! If you want information,
+you'll have to beat me in battle!”{10}{6f}{18}
+
+### s058 m029 @042dfa0+20b8
+{19}{6001}{6140}{6203}{6e}{1101=Pastel}{7012a7}“Wait... hold on a sec”{10}{6f}{18}
+
+### s058 m030 @042dfa0+20d8
+{19}{600f}{6140}{6201}{6e}{110f=Warumon}{701268}“No more talk! Commence the attaaack!!”{10}{01}{600e}{6140}{6202}{6e}{110e=Zakobee}{7012a1}“Waru waruuu!”{10}{01}{6f}{18}
+
+### s058 m031 @042dfa0+2128
+{19}{600f}{6140}{6206}{6e}{110f=Warumon}{70127b}“Wh-why... how can this beee...?”{10}{6f}{18}
+
+### s058 m032 @042dfa0+2154
+{19}{600e}{6140}{6e}{110e=Zakobee}{701222}“Master... that TwinBee's
+pilot.....
+is pretty good, waru....”{10}{6f}{18}
+
+### s058 m033 @042dfa0+21a0
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What a pushover.”
+“So, about that information?”
+“Aw, he's kind of cute...”
+{50ef}{6f}{18}
+
+### s058 m034 @042dfa0+2204
+{19}{600f}{6140}{6e}{110f=Warumon}{701214}“Grrrrr!
+Fine! See if I care!
+I'm not telling yooou!”{10}{01}{600e}{6140}{6e}{110e=Zakobee}{7012ac}“Master....”{10}{01}{6f}{18}
+
+### s058 m035 @042dfa0+226c
+{19}{600f}{6140}{6e}{110f=Warumon}{7012be}“Wha?!”{10}{6f}{18}
+
+### s058 m036 @042dfa0+2288
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What a pushover.”
+“So, about that information?”
+“Aw, he's kind of cute...”
+{50ef}{6f}{18}
+
+### s058 m037 @042dfa0+22ec
+{19}{600f}{6140}{6e}{110f=Warumon}{701214}“Grrrrr!
+Fine! See if I care!
+I'm not telling yooou!”{10}{01}{600e}{6140}{6e}{110e=Zakobee}{7012ac}“Master....”{10}{01}{6f}{18}
+
+### s058 m038 @042dfa0+2354
+{19}{600f}{6140}{6e}{110f=Warumon}{7012ad}“Whaaat?!”{10}{6f}{18}
+
+### s058 m039 @042dfa0+2370
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What a pushover.”
+“So, about that information?”
+“Aw, he's kind of cute...”
+{50ef}{6f}{18}
+
+### s058 m040 @042dfa0+23d4
+{19}{600f}{6140}{6e}{110f=Warumon}{701214}“Grrrrr!
+Fine! See if I care!
+I'm not telling yooou!”{10}{01}{600e}{6140}{6e}{110e=Zakobee}{7012ac}“Master....”{10}{01}{6f}{18}
+
+### s058 m041 @042dfa0+243c
+{19}{600f}{6140}{6e}{110f=Warumon}{701284}“Y-you mean... me...?”{10}{6f}{18}
+
+### s058 m042 @042dfa0+2460
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What a pushover.”
+“So, about that information?”
+“Aw, he's kind of cute...”
+{50ef}{6f}{18}
+
+### s058 m043 @042dfa0+24c4
+{19}{600f}{6140}{6e}{110f=Warumon}{701214}“Grrrrr!
+Fine! See if I care!
+I'm not telling yooou!”{10}{01}{600e}{6140}{6e}{110e=Zakobee}{7012ac}“Master....”{10}{01}{6f}{18}
+
+### s058 m044 @042dfa0+252c
+{19}{600f}{6140}{6e}{110f=Warumon}{701249}“...Enough!
+I am NOT into that sort of thing!!
+Cut it ouuut!!”{10}{6f}{18}
+
+### s058 m045 @042dfa0+2588
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What a pushover.”
+“So, about that information?”
+“Aw, he's kind of cute...”
+{50ef}{6f}{18}
+
+### s058 m046 @042dfa0+25ec
+{19}{600f}{6140}{6e}{110f=Warumon}{7012a0}“Don't knooow!”{10}{01}{600e}{6140}{6e}{110e=Zakobee}{701280}“M...Master....”{10}{01}{6f}{18}
+
+### s058 m047 @042dfa0+2624
+{19}{600f}{6140}{6e}{110f=Warumon}{7012be}“Wha?!”{10}{6f}{18}
+
+### s058 m048 @042dfa0+2640
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What a pushover.”
+“So, about that information?”
+“Aw, he's kind of cute...”
+{50ef}{6f}{18}
+
+### s058 m049 @042dfa0+26a4
+{19}{600f}{6140}{6e}{110f=Warumon}{7012a0}“Don't knooow!”{10}{01}{600e}{6140}{6e}{110e=Zakobee}{701280}“M...Master....”{10}{01}{6f}{18}
+
+### s058 m050 @042dfa0+26dc
+{19}{600f}{6140}{6e}{110f=Warumon}{7012ad}“Whaaat?!”{10}{6f}{18}
+
+### s058 m051 @042dfa0+26f8
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What a pushover.”
+“So, about that information?”
+“Aw, he's kind of cute...”
+{50ef}{6f}{18}
+
+### s058 m052 @042dfa0+275c
+{19}{600f}{6140}{6e}{110f=Warumon}{7012a0}“Don't knooow!”{10}{01}{600e}{6140}{6e}{110e=Zakobee}{701280}“M...Master....”{10}{01}{6f}{18}
+
+### s058 m053 @042dfa0+2794
+{19}{600f}{6140}{6e}{110f=Warumon}{701284}“Y-you mean... me...?”{10}{6f}{18}
+
+### s058 m054 @042dfa0+27b8
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What a pushover.”
+“So, about that information?”
+“Aw, he's kind of cute...”
+{50ef}{6f}{18}
+
+### s058 m055 @042dfa0+281c
+{19}{600f}{6140}{6e}{110f=Warumon}{7012a0}“Don't knooow!”{10}{01}{600e}{6140}{6e}{110e=Zakobee}{701280}“M...Master....”{10}{01}{6f}{18}
+
+### s058 m056 @042dfa0+2854
+{19}{600f}{6140}{6e}{110f=Warumon}{701249}“...Enough!
+I am NOT into that sort of thing!!
+Cut it ouuut!!”{10}{6f}{18}
+
+### s058 m057 @042dfa0+28b0
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What a pushover.”
+“So, about that information?”
+“Aw, he's kind of cute...”
+{50ef}{6f}{18}
+
+### s058 m058 @042dfa0+2914
+{19}{600f}{6140}{6202}{6e}{110f=Warumon}{701202}“?...
+......Nnngrrraaah...
+You've got some nerve, you little...!{10}{01}{110f=Warumon}{701250}Right, Zakobee! All-out attack, again!!”{10}{01}{600e}{6140}{6203}{6e}{110e=Zakobee}{70128c}“W...Waruuu!”{10}{01}{6f}{18}
+
+### s058 m059 @042dfa0+29b0
+{19}{600f}{6140}{6e}{110f=Warumon}{7012be}“Wha?!”{10}{6f}{18}
+
+### s058 m060 @042dfa0+29cc
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What a pushover.”
+“So, about that information?”
+“Aw, he's kind of cute...”
+{50ef}{6f}{18}
+
+### s058 m061 @042dfa0+2a30
+{19}{600f}{6140}{6202}{6e}{110f=Warumon}{701202}“?...
+......Nnngrrraaah...
+You've got some nerve, you little...!{10}{01}{110f=Warumon}{701250}Right, Zakobee! All-out attack, again!!”{10}{01}{600e}{6140}{6203}{6e}{110e=Zakobee}{70128c}“W...Waruuu!”{10}{01}{6f}{18}
+
+### s058 m062 @042dfa0+2acc
+{19}{600f}{6140}{6e}{110f=Warumon}{7012ad}“Whaaat?!”{10}{6f}{18}
+
+### s058 m063 @042dfa0+2ae8
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What a pushover.”
+“So, about that information?”
+“Aw, he's kind of cute...”
+{50ef}{6f}{18}
+
+### s058 m064 @042dfa0+2b4c
+{19}{600f}{6140}{6202}{6e}{110f=Warumon}{701202}“?...
+......Nnngrrraaah...
+You've got some nerve, you little...!{10}{01}{110f=Warumon}{701250}Right, Zakobee! All-out attack, again!!”{10}{01}{600e}{6140}{6203}{6e}{110e=Zakobee}{70128c}“W...Waruuu!”{10}{01}{6f}{18}
+
+### s058 m065 @042dfa0+2be8
+{19}{600f}{6140}{6e}{110f=Warumon}{701284}“Y-you mean... me...?”{10}{6f}{18}
+
+### s058 m066 @042dfa0+2c0c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What a pushover.”
+“So, about that information?”
+“Aw, he's kind of cute...”
+{50ef}{6f}{18}
+
+### s058 m067 @042dfa0+2c70
+{19}{600f}{6140}{6202}{6e}{110f=Warumon}{701202}“?...
+......Nnngrrraaah...
+You've got some nerve, you little...!{10}{01}{110f=Warumon}{701250}Right, Zakobee! All-out attack, again!!”{10}{01}{600e}{6140}{6203}{6e}{110e=Zakobee}{70128c}“W...Waruuu!”{10}{01}{6f}{18}
+
+### s058 m068 @042dfa0+2d0c
+{19}{600f}{6140}{6e}{110f=Warumon}{701249}“...Enough!
+I am NOT into that sort of thing!!
+Cut it ouuut!!”{10}{6f}{18}
+
+### s058 m069 @042dfa0+2d68
+{19}{600f}{6140}{6208}{6e}{110f=Warumon}{70121c}“....I'm... all... wiped... out....”{10}{01}{600e}{6140}{6203}{6e}{110e=Zakobee}{701254}“Masterrrr!”{10}{01}{6f}{18}
+
+### s058 m070 @042dfa0+2db0
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“So, about that information?”
+{502f}{6f}{18}
+
+### s058 m071 @042dfa0+2ddc
+{19}{600f}{6140}{6203}{6e}{110f=Warumon}{701262}“Hmph....
+A promise is a promise. I'll tell you.{10}{01}{110f=Warumon}{701218}A little while ago, I was thinking it was
+about time I moved house... and I was
+looking for a nice spot somewhere...”{10}{01}{6001}{6140}{6206}{6e}{1101=Pastel}{70125b}“Um, we don't really need to hear
+your life story....”{10}{01}{600f}{6140}{6202}{6e}{110f=Warumon}{701201}“I'm not done yet! So...
+as I was looking around from the sky,
+I spotted a suspicious pair.{10}{01}{110f=Warumon}{6203}{7011fe}Near the “{2302}Nikoniko Mountain Ruins{2300}”!
+Even on Donburi Island, that area
+is still shrouded in mystery.{10}{01}{110f=Warumon}{6207}{70120a}And two kids were wandering around
+there. How suspicious is that?!
+Well?! Vital information, isn't it?!”{10}{01}{6f}{18}
+
+### s058 m072 @042dfa0+3000
+{19}{6008}{6140}{6e}{1108=TwinBee}{701283}“Was that before the fog showed up, bee?”{10}{01}{6f}{18}
+
+### s058 m073 @042dfa0+3034
+{19}{600f}{6140}{6201}{6e}{110f=Warumon}{701294}“Nope. A little after.”{10}{01}{6001}{6140}{6204}{6e}{1101=Pastel}{701258}“Then it has nothing to do with the fog!
+Geez! What a letdown.{10}{01}{1101=Pastel}{6204}{70128b}{6401}And I was kind of hoping, too.
+Well, we're in a hurry, so....”{10}{01}{6f}{18}
+
+### s058 m074 @042dfa0+30e0
+{19}{600f}{6140}{6202}{6e}{110f=Warumon}{701217}“Hmph! How dare you treat my precious
+information like that?!!!”{10}{01}{600e}{6140}{6201}{6e}{110e=Zakobee}{70121b}“Awww...
+Pastel...
+she's leaving, waru....”{10}{01}{600f}{6140}{6202}{6e}{110f=Warumon}{7011ff}“Bah, quit your blubbering!
+TwinBee and company! We'll settle
+this another time!{10}{01}{110f=Warumon}{6200}{701293}Until then, farewell!!”{10}{01}{6f}{18}
+

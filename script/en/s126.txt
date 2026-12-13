@@ -1,0 +1,45 @@
+### s126 m000 @0cde470+01b8
+{19}
+“?......”{10}{18}
+
+### s126 m001 @0cde470+01c8
+{19}{12}Woman{13}“Ooh, TwinBee, sweetie!
+Are you and your friends doing the raffle too?”{10}{6f}{18}
+
+### s126 m002 @0cde470+0204
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Ugh. This lady's awfully chummy.”
+“What raffle?”
+“We don't have time for that.”
+{50ef}{6f}{18}
+
+### s126 m003 @0cde470+0260
+{19}{12}Woman{13}“Ten raffle tickets get you one draw, dear.
+Oh, and I picked up a ticket just now.
+It's only one, but you can have it.”{10}{6f}{18}
+
+### s126 m004 @0cde470+02d4
+{19}
+“Got a Raffle Ticket.”{10}{18}
+
+### s126 m005 @0cde470+02f0
+{19}{12}Woman{13}“Oh, TwinBee, sweetie.
+Have you tried the raffle yet?”{10}{6f}{18}
+
+### s126 m006 @0cde470+031c
+{19}{12}Woman{13}“Oh, TwinBee, sweetie.
+Have you tried the raffle yet?”{10}{6f}{18}
+
+### s126 m007 @0cde470+0348
+{19}{12}Woman{13}“Ten raffle tickets get you one draw, dear.
+It's only one, but you can have it.”{10}{6f}{18}
+
+### s126 m008 @0cde470+0398
+{19}
+“Got a Raffle Ticket.”{10}{18}
+
+### s126 m009 @0cde470+03b4
+{19}{12}Woman{13}“Oh, TwinBee, sweetie.
+Have you tried the raffle yet?”{10}{6f}{18}
+
+### s126 m010 @0cde470+03e0
+{19}{12}Woman{13}“Thank you, {1400=主人公}.”{10}{6f}{18}

@@ -1,0 +1,175 @@
+### s045 m000 @0366030+0574
+{19}{12}Accessory Shop Pikapika{13}“Being serious is a good thing.
+But being fun is a good thing too.
+                      - The Manager”{10}{6f}{18}
+
+### s045 m001 @0366030+05f4
+{19}{12}Kid{13}“Ah! It's TwinBee!
+Thank you so much
+for saving my mom!”{10}{6f}{18}
+
+### s045 m002 @0366030+0640
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“?? Maybe Light saved her?”
+“Heh, you're welcome.”
+“Is everyone in the village okay?”
+{50ef}{6f}{18}
+
+### s045 m003 @0366030+0694
+{19}{12}Kid{13}“Oh yeah, now that I think of it...
+there was a weird fog a while ago.
+Does it have something to do with that?”{10}{6f}{18}
+
+### s045 m004 @0366030+06ec
+{19}{12}Kid{13}“Oh yeah, now that I think of it...
+there was a weird fog a while ago.
+Does it have something to do with that?”{10}{6f}{18}
+
+### s045 m005 @0366030+0744
+{19}{12}Kid{13}“Ah! Wow!
+It's the real {1400=主人公}!”{10}{6f}{18}
+
+### s045 m006 @0366030+0770
+{19}{12}Kid{13}“Hey! Got a Peach?”{10}{6f}{18}
+
+### s045 m007 @0366030+0798
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Do I have one?”
+“What did you say!?”
+“If you want one, it's yours.”
+{50ef}{6f}{18}
+
+### s045 m008 @0366030+07e0
+{19}{12}Kid{13}“Give me a Peach and I'll
+trade you something good~.”{10}{6f}{18}
+
+### s045 m009 @0366030+0820
+{19}
+“Give a Peach?”{10}{18}
+
+### s045 m010 @0366030+0840
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Give it”
+“Don't give it”
+{506f}{6f}{18}
+
+### s045 m011 @0366030+0868
+{19}
+“Traded a Peach for
+Gun Parts A.”{10}{18}
+
+### s045 m012 @0366030+08a0
+{19}{12}Kid{13}“Hey! Got a Peach?”{10}{6f}{18}
+
+### s045 m013 @0366030+08c8
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Do I have one?”
+“What did you say!?”
+“If you want one, it's yours.”
+{50ef}{6f}{18}
+
+### s045 m014 @0366030+0910
+{19}{12}Kid{13}“Give me a Peach and I'll
+trade you something good~.”{10}{6f}{18}
+
+### s045 m015 @0366030+0950
+{19}
+“Give a Peach?”{10}{18}
+
+### s045 m016 @0366030+0970
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Give it”
+“Don't give it”
+{506f}{6f}{18}
+
+### s045 m017 @0366030+0998
+{19}
+“You don't have a Peach.”{10}{18}
+
+### s045 m018 @0366030+09bc
+{19}{12}Kid{13}“Give me a Peach and I'll
+trade you something good~.”{10}{6f}{18}
+
+### s045 m019 @0366030+09fc
+{19}
+“Give a Peach?”{10}{18}
+
+### s045 m020 @0366030+0a1c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Give it”
+“Don't give it”
+{506f}{6f}{18}
+
+### s045 m021 @0366030+0a44
+{19}
+“Traded a Peach for
+Gun Parts A.”{10}{18}
+
+### s045 m022 @0366030+0a7c
+{19}{12}Kid{13}“Give me a Peach and I'll
+trade you something good~.”{10}{6f}{18}
+
+### s045 m023 @0366030+0abc
+{19}
+“Give a Peach?”{10}{18}
+
+### s045 m024 @0366030+0adc
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Give it”
+“Don't give it”
+{506f}{6f}{18}
+
+### s045 m025 @0366030+0b04
+{19}
+“You don't have a Peach.”{10}{18}
+
+### s045 m026 @0366030+0b28
+{19}{12}Kid{13}“Ah! {1400=主人公}!
+Hey, was the item I gave you
+any use?”{10}{6f}{18}
+
+### s045 m027 @0366030+0b74
+{19}{12}Kid{13}“Ah! It's {1400=主人公}!
+Are you sure you didn't need
+to trade items with me?”{10}{6f}{18}
+
+### s045 m028 @0366030+0bbc
+{19}{12}Old Woman{13}“That husband of mine...
+Where has he gone off to...
+When he gets back, he's gonna get it.”{10}{6f}{18}
+
+### s045 m029 @0366030+0c0c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“What's wrong?”
+“What a scary old hag.”
+“Gonna get what, exactly?”
+{50ef}{6f}{18}
+
+### s045 m030 @0366030+0c64
+{19}{12}Old Woman{13}“Honestly, at a time when everyone's
+in trouble, he just wanders off
+somewhere... Good grief.”{10}{6f}{18}
+
+### s045 m031 @0366030+0ccc
+{19}{12}Old Woman{13}“Now that I think of it, he said something
+about the “World's Secrets Show”...
+Where did that man get to...”{10}{6f}{18}
+
+### s045 m032 @0366030+0d34
+{19}{12}Old Woman{13}“Thank you, dear...
+Thank you so very much...”{10}{6f}{18}
+
+### s045 m033 @0366030+0d6c
+{19}{600c}{6140}{6205}{6e}{110c=Light}{7010da}“Wh-what in the world is going on...”{10}{01}{6f}{18}
+
+### s045 m034 @0366030+0da0
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{701088}“Light! Don't go too far, bee!
+We'd better head back to the Lab for now.
+It's dangerous, bee!!”{10}{01}{600c}{6140}{6200}{6e}{110c=Light}{7010e9}“Got it! I'm coming back!”{10}{01}{6f}{18}
+
+### s045 m035 @0366030+0e34
+{19}{12}Child's Voice{13}{7010a2}“Waaah... Mommy!
+Mommyyy!!”{10}{01}{6f}{18}
+
+### s045 m036 @0366030+0e7c
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{70108e}“Light! The fog's getting thicker, bee!
+We can't stay! We have to get out too, bee!
+Light!!”{10}{01}{6f}{18}
+
+### s045 m037 @0366030+0ee0
+{19}{600c}{6140}{6202}{6e}{110c=Light}{7010e8}“...TwinBee!”{10}{01}{6008}{6140}{6204}{6e}{1108=TwinBee}{7010ef}“Light!!”{10}{01}{600c}{6140}{6202}{6e}{110c=Light}{701092}“TwinBee! Go!
+Get back to the Lab and tell
+Dr. Cinnamon about this! Hurry!!”{10}{01}{6008}{6140}{6204}{6e}{1108=TwinBee}{7010c8}“You too, Light! Hurry back to the cockpit!”{10}{01}{600c}{6140}{6202}{6e}{110c=Light}{7010aa}“No, go!
+...At least you have to get out safe...!”{10}{01}{6008}{6140}{6200}{6e}{1108=TwinBee}{7010eb}“...Okay, bee!”{10}{01}{6008}{6140}{6204}{6e}{1108=TwinBee}{7010d9}“I'll come back for you, bee!!”{10}{01}{6f}{18}

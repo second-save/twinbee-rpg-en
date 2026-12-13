@@ -1,0 +1,100 @@
+### s009 m000 @00a4544+0318
+{19}{12}Kid{13}“Aww, I was gonna win the prize!
+I can't hear the radio quiz anymore.
+Is our radio broken or something?”{10}{6f}{18}
+
+### s009 m001 @00a4544+03a0
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“They say broadcasts are down right now.”
+“This is no time to be listening to radio!”
+“Then just throw that radio out~!”
+{50ef}{6f}{18}
+
+### s009 m002 @00a4544+0420
+{19}{12}Kid{13}“But... Mom's taking forever...
+She said she was going on a “quick” errand.
+It's not quick at all!”{10}{6f}{18}
+
+### s009 m003 @00a4544+0490
+{19}{12}Kid{13}“Mom's taking so long...”{10}{6f}{18}
+
+### s009 m004 @00a4544+04b0
+{19}{12}Kid{13}“Mom says this radio
+“isn't broken”, but
+I can't hear anything!”{10}{6f}{18}
+
+### s009 m005 @00a4544+0508
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Didn't you break it?”
+“The show probably isn't on yet.”
+“Maybe your mom's lying to you...”
+{50ef}{6f}{18}
+
+### s009 m006 @00a4544+0588
+{19}{12}Kid{13}“I wanna hear the “RING RING Quiz”!
+That show gives out awesome prizes!”{10}{6f}{18}
+
+### s009 m007 @00a4544+05ec
+{19}{12}Kid{13}“I wanna hear the “RING RING Quiz”!
+That show gives out awesome prizes!”{10}{6f}{18}
+
+### s009 m008 @00a4544+0650
+{19}{12}Kid{13}“Don't talk to me!
+Umm, question one is...
+Umm...”{10}{6f}{18}
+
+### s009 m009 @00a4544+0690
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Time to make some noise!”
+“(Better stay quiet.)”
+“Question one is...”
+{50ef}{6f}{18}
+
+### s009 m010 @00a4544+06e0
+{19}{12}Kid{13}“Uuummm...”{10}{6f}{18}
+
+### s009 m011 @00a4544+06fc
+{19}{12}Kid{13}“Uuummm...”{10}{6f}{18}
+
+### s009 m012 @00a4544+0718
+{19}{12}Kid{13}“They said the quiz is already over.”{10}{6f}{18}
+
+### s009 m013 @00a4544+0748
+{19}{12}Kid{13}“{1400=主人公}, you're amazing!”{10}{6f}{18}
+
+### s009 m014 @00a4544+0768
+{19}{12}Woman{13}“I'm so relieved my child is safe...”{10}{6f}{18}
+
+### s009 m015 @00a4544+0798
+{19}{12}Woman{13}“Now, what should I make
+for dinner tonight?”{10}{6f}{18}
+
+### s009 m016 @00a4544+07cc
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Isn't it curry?”
+“Must be hard, every single day.”
+“Myself, I'm partial to katsu curry.”
+{50ef}{6f}{18}
+
+### s009 m017 @00a4544+083c
+{19}{12}Woman{13}“Hmm, maybe I'll make katsu curry.”{10}{6f}{18}
+
+### s009 m018 @00a4544+086c
+{19}{12}Woman{13}“Katsu curry it is tonight!”{10}{6f}{18}
+
+### s009 m019 @00a4544+089c
+{19}{12}Woman{13}“I'm so glad TwinBee and the others
+were here for us...
+And you too, of course, {1400=主人公}.”{10}{6f}{18}
+
+### s009 m020 @00a4544+08f0
+{19}{12}Radio{13}“?...”{10}{6f}{18}
+
+### s009 m021 @00a4544+0908
+{19}{12}Radio{13}“Have YOU called in yet?
+It's the smash-hit phone-in quiz show,
+the “RING RING Quiz”!!{10}{01}{12}Radio{13}Answer every question right, and an
+awesome prize is waiting for you!{10}{01}{12}Radio{13}Now, who's our next challenger?!”{10}{6f}{18}
+
+### s009 m022 @00a4544+09ec
+{19}{12}Radio{13}“Have YOU called in yet?
+It's the smash-hit phone-in quiz show,
+the “RING RING Quiz”!!{10}{01}{12}Radio{13}Our champion {1400=主人公}
+has snagged the prize, so
+the quiz is taking a little break!{10}{01}{12}Radio{13}See you again someday!! Bye now!”{10}{6f}{18}

@@ -1,0 +1,26 @@
+### s034 m000 @02cb224+0114
+{19}
+“?...”{10}{18}
+
+### s034 m001 @02cb224+0124
+{19}{12}Woman{13}“Um... have you seen my child anywhere?”{10}{6f}{18}
+
+### s034 m002 @02cb224+0154
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Hmm...?”
+“What does your kid look like?”
+“Won't I do instead?”
+{50ef}{6f}{18}
+
+### s034 m003 @02cb224+01a4
+{19}{12}Woman{13}“Where could that child have gone...
+Once that kid starts reading a book,
+nothing else exists. Honestly...”{10}{6f}{18}
+
+### s034 m004 @02cb224+020c
+{19}{12}Woman{13}“Where could that child have gone...
+Once that kid starts reading a book,
+nothing else exists. Honestly...”{10}{6f}{18}
+
+### s034 m005 @02cb224+0274
+{19}{12}Woman{13}“I'm so glad you and your friends
+were here, {1400=主人公}...”{10}{6f}{18}

@@ -1,0 +1,9 @@
+### s018 m000 @013952c+0144
+{19}{12}Old Guy{13}“Welcooome!
+Now then, what'll it beee?”{10}{6f}{18}
+
+### s018 m001 @013952c+0180
+{19}{12}Old Guy{13}“Thank yooou!”{10}{6f}{18}
+
+### s018 m002 @013952c+0198
+{19}{12}Old Guy{13}“Come agaaain!”{10}{6f}{18}

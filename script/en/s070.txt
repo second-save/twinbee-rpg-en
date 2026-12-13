@@ -1,0 +1,175 @@
+### s070 m000 @06c99d0+06cc
+{19}{6f}{6001}{6140}{6210}{6e}{1101=Pastel}“{6304}......”{10}{6f}{18}
+
+### s070 m001 @06c99d0+06ec
+{19}{6f}{6001}{6140}{6210}{6e}{1101=Pastel}{7010fe}“{6304}Mmm... ow, ow, ow...
+Thanks, Light......{10}{01}{1101=Pastel}{6304}{620b}{701129}{6304}Huh!?
+You're... not Light?{10}{01}{1101=Pastel}{6304}{701103}You gave me a fright...
+But thank you. Um...?”{10}{6f}{18}
+
+### s070 m002 @06c99d0+07c0
+{19}{6f}{6000}{6140}{6e}{1100=主人公}{3000}“Nice to meet you, I'm {c1}.”
+“You're cute.”
+{56}{6f}{18}
+
+### s070 m003 @06c99d0+07fc
+{19}{6f}{6001}{6140}{6206}{6e}{1101=Pastel}{701102}“{6304}Huh!? Ha ha...
+Oh, stop it, you...
+*blush blush*...”{10}{6f}{18}
+
+### s070 m004 @06c99d0+084c
+{19}{6f}{6000}{6140}{6e}{1100=主人公}{3000}“Nice to meet you, I'm {c1}.”
+“You're cute.”
+{56}{6f}{18}
+
+### s070 m005 @06c99d0+0888
+{19}{6f}{6001}{6140}{6202}{6e}{1101=Pastel}{701117}“{6304}U-um... could we maybe
+put that aside for now...?”{10}{6f}{18}
+
+### s070 m006 @06c99d0+08d0
+{19}{6f}{6000}{6140}{6e}{1100=主人公}{3000}“Nice to meet you, I'm {c1}.”
+“You're cute.”
+{56}{6f}{18}
+
+### s070 m007 @06c99d0+090c
+{19}{6f}{6001}{6140}{6205}{6e}{1101=Pastel}{701135}“{6304}O-okay, I get it already...”{10}{6f}{18}
+
+### s070 m008 @06c99d0+0948
+{19}{6f}{6000}{6140}{6e}{1100=主人公}{3000}“Nice to meet you, I'm {c1}.”
+“You're cute.”
+{56}{6f}{18}
+
+### s070 m009 @06c99d0+0984
+{19}{6f}{6001}{6140}{6214}{6e}{1101=Pastel}{701174}“{6304}...Give it a REST already!!”{10}{6f}{18}
+
+### s070 m010 @06c99d0+09b8
+{19}{6f}{6001}{6140}{6e}{1101=Pastel}{701123}“{6304}...Nice to meet you too.
+By the way, where's Light?{10}{01}{1101=Pastel}{6304}{6202}{7010da}{6304}Light, Mint and I said we'd help
+the people of the island, the three of us...
+And then I'm the one who gets knocked out.{10}{01}{1101=Pastel}{6304}{701112}Mint, too... oh, he's my little brother.
+I hope he's all right...”{10}{6f}{18}
+
+### s070 m011 @06c99d0+0ab8
+{19}{6f}{6001}{6140}{6e}{1101=Pastel}{701157}“{6304}And also... um...?”{10}{01}{6f}{18}
+
+### s070 m012 @06c99d0+0aec
+{19}{6f}{6006}{6140}{6200}{6e}{1106=Fieren}{701173}“{6304}......”{10}{01}{6f}{6005}{6140}{6200}{6e}{1105=Morte}{701131}“{6304}I'm Morte,
+and this is my little sister, Fieren.”{10}{01}{6f}{18}
+
+### s070 m013 @06c99d0+0b50
+{19}{6f}{6001}{6140}{6201}{6e}{1101=Pastel}{70113a}“{6304}I'm Pastel.
+Thanks. You really saved me.{10}{01}{1101=Pastel}{6304}{6202}{701156}{6304}Oh, right! WinBee! What about WinBee!?”{10}{01}{6f}{18}
+
+### s070 m014 @06c99d0+0bcc
+{19}{6f}{6008}{6140}{6e}{1108=TwinBee}{70114b}“{6304}WinBee's being repaired
+at the lab right now, bee.”{10}{01}{6f}{6001}{6140}{6202}{6e}{1101=Pastel}{70110f}“{6304}What? Repaired...?
+How bad is the damage? Is it serious?”{10}{01}{6f}{6008}{6140}{6e}{1108=TwinBee}{701153}“{6304}Nah, looks like it's
+nothing too bad, bee.”{10}{01}{6f}{6001}{6140}{6202}{6e}{1101=Pastel}{70111b}“{6304}I see... Well, that's good,
+but I'm still a little worried.”{10}{01}{6f}{18}
+
+### s070 m015 @06c99d0+0cdc
+{19}“............”{10}{18}
+
+### s070 m016 @06c99d0+0cfc
+{19}{12}Student{13}“{6304}Today was supposed to be club practice
+...but everyone's saying
+we should call it off.”{10}{6f}{18}
+
+### s070 m017 @06c99d0+0d64
+{19}{6f}{6000}{6140}{6e}{1100=主人公}{3000}“Huh, okay.”
+“That must've been rough.”
+“Is everyone okay?”
+{5e}{6f}{18}
+
+### s070 m018 @06c99d0+0dac
+{19}{12}Student{13}“{6304}Maybe I'll just head home for today.”{10}{6f}{18}
+
+### s070 m019 @06c99d0+0ddc
+{19}{12}Student{13}“{6304}Maybe I'll just head home for today.”{10}{6f}{18}
+
+### s070 m020 @06c99d0+0e0c
+{19}{12}Student{13}“{6304}Oh! {1400=主人公}!
+I heard you saved Donburi Island.
+Thanks a lot.”{10}{6f}{18}
+
+### s070 m021 @06c99d0+0e60
+{19}{12}Student{13}“{6304}So TwinBee beat up
+all those bad guys, huh?”{10}{6f}{18}
+
+### s070 m022 @06c99d0+0ea8
+{19}{6f}{6000}{6140}{6e}{1100=主人公}{3000}“Something like that.”
+“All thanks to yours truly, inside it.”
+“Maybe.”
+{5e}{6f}{18}
+
+### s070 m023 @06c99d0+0f04
+{19}{12}Student{13}“{6304}TwinBee's always bailing us out.”{10}{6f}{18}
+
+### s070 m024 @06c99d0+0f44
+{19}{12}Student{13}“{6304}Really, TwinBee is
+always bailing us out.”{10}{6f}{18}
+
+### s070 m025 @06c99d0+0f90
+{19}{12}Student{13}“{6304}I'm most grateful. Yes indeed.”{10}{6f}{18}
+
+### s070 m026 @06c99d0+0fbc
+{19}{12}Student{13}“{6304}Uuugh...”{10}{6f}{18}
+
+### s070 m027 @06c99d0+0fe0
+{19}{6f}{6000}{6140}{6e}{1100=主人公}{3000}“Are you okay?”
+“S-so cute♥”
+“Are you still half asleep?”
+{5e}{6f}{18}
+
+### s070 m028 @06c99d0+1024
+{19}{12}Student{13}“{6304}Whew...
+My head's still spinning.”{10}{6f}{18}
+
+### s070 m029 @06c99d0+1060
+{19}{12}Student{13}“{6304}Ugh, I'm still
+a little dizzy...”{10}{6f}{18}
+
+### s070 m030 @06c99d0+109c
+{19}{12}Student{13}“{6304}You're... glowing...”{10}{6f}{18}
+
+### s070 m031 @06c99d0+10d0
+{19}{12}Student{13}“{6304}...I was planning
+to practice today too...
+But nobody's here!”{10}{6f}{18}
+
+### s070 m032 @06c99d0+1130
+{19}{6f}{6000}{6140}{6e}{1100=主人公}{3000}“Practice is off today, surely.”
+“So carefree, while everyone suffers!”
+“I guess so.”
+{5e}{6f}{18}
+
+### s070 m033 @06c99d0+1198
+{19}{12}Student{13}“{6304}An empty gym is
+kinda creepy, huh.”{10}{6f}{18}
+
+### s070 m034 @06c99d0+11d8
+{19}{12}Student{13}“{6304}An empty gym is
+kinda creepy, huh.”{10}{6f}{18}
+
+### s070 m035 @06c99d0+1218
+{19}{12}Student{13}“{6304}{1400=主人公}, you're awesome!”{10}{6f}{18}
+
+### s070 m036 @06c99d0+123c
+{19}{12}Student{13}“{6304}Looks like the captain and me
+are the only ones in the gym...”{10}{6f}{18}
+
+### s070 m037 @06c99d0+128c
+{19}{6f}{6000}{6140}{6e}{1100=主人公}{3000}“You two look suspicious.”
+“There's no practice today, is there?”
+“I guess so.”
+{5e}{6f}{18}
+
+### s070 m038 @06c99d0+12e8
+{19}{12}Student{13}“{6304}...Going home...”{10}{6f}{18}
+
+### s070 m039 @06c99d0+1310
+{19}{12}Student{13}“{6304}...Guess I'll head home soon...”{10}{6f}{18}
+
+### s070 m040 @06c99d0+1344
+{19}{12}Student{13}“{6304}That's amazing.
+I wanna be like you someday.”{10}{6f}{18}

@@ -1,0 +1,29 @@
+### s115 m000 @0be1050+0128
+{19}
+“......”{10}{18}
+
+### s115 m001 @0be1050+0138
+{19}{12}Lapis's Mom{13}“I'm so glad Lapis is safe.
+But oh dear, I've made that boy
+worry about me again. Sigh.”{10}{6f}{18}
+
+### s115 m002 @0be1050+0198
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Don't worry, that guy can take care of himself.”
+“Lapis was really worried about you.”
+“I was worried right alongside him.”
+{50ef}{6f}{18}
+
+### s115 m003 @0be1050+0224
+{19}{12}Lapis's Mom{13}“I need to be a little
+stronger too, just like
+Lapis.”{10}{6f}{18}
+
+### s115 m004 @0be1050+0260
+{19}{12}Lapis's Mom{13}“I need to be a little
+stronger too, just like
+Lapis.”{10}{6f}{18}
+
+### s115 m005 @0be1050+029c
+{19}{12}Lapis's Mom{13}“Thank you so very much.
+Please come and play with Lapis
+now and then, won't you?”{10}{6f}{18}

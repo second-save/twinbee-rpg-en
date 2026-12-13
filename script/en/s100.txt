@@ -1,0 +1,106 @@
+### s100 m000 @0a6fac0+061c
+{19}
+“?...”{10}{18}
+
+### s100 m001 @0a6fac0+062c
+{19}{12}Young Woman{13}“I came today to ride
+the “Big Bang Shaker”.”{10}{6f}{18}
+
+### s100 m002 @0a6fac0+0678
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Lucky you.”
+“Huh, is that so.”
+“Forget that, how about a date?”
+{50ef}{6f}{18}
+
+### s100 m003 @0a6fac0+06cc
+{19}{12}Young Woman{13}“...I wonder if the “Big Bang Shaker”
+is over that way.”{10}{6f}{18}
+
+### s100 m004 @0a6fac0+0710
+{19}{12}Young Woman{13}“I wonder if the “Big Bang Shaker”
+is over that way.”{10}{6f}{18}
+
+### s100 m005 @0a6fac0+0750
+{19}{12}Young Woman{13}“Oh, {1400=主人公}.
+Thank you so much for everything.”{10}{6f}{18}
+
+### s100 m006 @0a6fac0+078c
+{19}{12}Boy{13}“Sis!
+Hang in there!”{10}{6f}{18}
+
+### s100 m007 @0a6fac0+07c0
+{19}{12}Boy{13}“Yaaay!”{10}{6f}{18}
+
+### s100 m008 @0a6fac0+07d8
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Yaaay, yaaay!!”
+“Looks like you're having fun.”
+“This is no time to party!”
+{50ef}{6f}{18}
+
+### s100 m009 @0a6fac0+082c
+{19}{12}Boy{13}“I'm gonna ride the “Big Bang Shaker”!”{10}{6f}{18}
+
+### s100 m010 @0a6fac0+0864
+{19}{12}Boy{13}“I'm riding the “Big Bang Shaker”!”{10}{6f}{18}
+
+### s100 m011 @0a6fac0+089c
+{19}{12}Boy{13}“Ah, ah, it's {1400=主人公}!
+C-can I shake your hand...?”{10}{6f}{18}
+
+### s100 m012 @0a6fac0+08d8
+{19}
+“?...”{10}{18}
+
+### s100 m013 @0a6fac0+08e8
+{19}{12}Man{13}“I hear there were some weirdos
+in Madler Land too?
+What a pain.”{10}{6f}{18}
+
+### s100 m014 @0a6fac0+0928
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Yours truly took care of them.”
+“Tell me about it.”
+“Who cares, as long as today's fun.”
+{50ef}{6f}{18}
+
+### s100 m015 @0a6fac0+098c
+{19}{12}Man{13}“It's thanks to TwinBee and friends
+that we can have fun like this.
+We're grateful.”{10}{6f}{18}
+
+### s100 m016 @0a6fac0+09e0
+{19}{12}Man{13}“It's thanks to TwinBee and friends
+that we can have fun like this.
+We're grateful.”{10}{6f}{18}
+
+### s100 m017 @0a6fac0+0a34
+{19}{12}Man{13}“Oh, the hero of Donburi Island!”{10}{6f}{18}
+
+### s100 m018 @0a6fac0+0a58
+{19}{12}Boy{13}“The grown-ups keep collapsing!!
+Help us, TwinBee!”{10}{6f}{18}
+
+### s100 m019 @0a6fac0+0a94
+{19}{12}Boy{13}“I'm riding tons of rides before we go!”{10}{6f}{18}
+
+### s100 m020 @0a6fac0+0ac4
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Carefree, huh.”
+“Go for it.”
+“I see.”
+{50ef}{6f}{18}
+
+### s100 m021 @0a6fac0+0b00
+{19}{12}Boy{13}“But... can I ride everything today?”{10}{6f}{18}
+
+### s100 m022 @0a6fac0+0b38
+{19}{12}Boy{13}“Can I ride everything before we go?”{10}{6f}{18}
+
+### s100 m023 @0a6fac0+0b68
+{19}{12}Boy{13}“It's {1400=主人公}! So cool!”{10}{6f}{18}
+
+### s100 m024 @0a6fac0+0b90
+{19}{12}Gabriel{13}{701024}“{03}You should have stayed quiet...
+I won't let you meddle any further!”{10}{6f}{18}
+
+### s100 m025 @0a6fac0+0bf0
+{19}{12}Gabriel{13}“{03}Ngh... must... report...
+...Lord... Ree......”{10}{6f}{18}

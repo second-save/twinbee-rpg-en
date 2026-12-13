@@ -1,0 +1,32 @@
+### s002 m000 @00615d0+0230
+{19}{12}PIT INN One Star{13}“Cranks and perverts are trouble.
+Not welcome.
+                          The Manager”{10}{6f}{18}
+
+### s002 m001 @00615d0+0298
+{19}{12}Young Man{13}“Lots of folks in this village came through
+okay. The kids are all fine, and plenty of
+grown-ups were saved by Light.”{10}{6f}{18}
+
+### s002 m002 @00615d0+030c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“But I've been working hard too!”
+“Everyone's praising Light, huh.”
+“I'm glad you're all safe.”
+{50ef}{6f}{18}
+
+### s002 m003 @00615d0+0374
+{19}{12}Young Man{13}“Still... it seems some people
+haven't woken up even now.
+You've seen houses whose doors won't open?”{10}{6f}{18}
+
+### s002 m004 @00615d0+03e0
+{19}{12}Young Man{13}“You've seen houses whose doors won't open?
+It's worrying... I hope they're okay.”{10}{6f}{18}
+
+### s002 m005 @00615d0+042c
+{19}{12}Young Man{13}“Oh, thanks, pal.”{10}{6f}{18}
+
+### s002 m006 @00615d0+044c
+{19}{12}Mayor{13}{70124e}“You must be TwinBee and party.
+{8400020003}We have been expecting you, we have.
+This way, please...”{10}{6f}{18}

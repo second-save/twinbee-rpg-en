@@ -1,0 +1,198 @@
+### s117 m000 @0c0a06c+06a8
+{19}{6003}{6140}{6e}{1103=Shiizu}{701617}“There's a guestbook. You staying?”{10}{6f}{18}
+
+### s117 m001 @0c0a06c+06dc
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Save”
+{50ef}{6f}{18}
+
+### s117 m002 @0c0a06c+0714
+{19}
+“There is a guestbook. Will you stay?”{10}{18}
+
+### s117 m003 @0c0a06c+073c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Save”
+{50ef}{6f}{18}
+
+### s117 m004 @0c0a06c+0774
+{19}{12}Man{13}“Ohh, you'll be staying, you say?
+Why, it's been ages-- ahem, never mind...{10}{01}{12}Man{13}So... hmm-hmm...
+For an upstanding guest like yourself,
+how about 240 yen a night! Deal ♥”{10}{6f}{18}
+
+### s117 m005 @0c0a06c+0818
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Cash in”
+{50ef}{6f}{18}
+
+### s117 m006 @0c0a06c+0850
+{19}{12}Man{13}“Short on money, are you?
+Well then, sorry, but I can't let you stay.”{10}{6f}{18}
+
+### s117 m007 @0c0a06c+089c
+{19}{12}Man{13}“Ohh, you'll be staying, you say?
+Why, it's been ages-- ahem, never mind...{10}{01}{12}Man{13}So... oh my, how nice.
+A seasoned old hand like yourself!
+Let's call it 140 yen a night. How's that?”{10}{6f}{18}
+
+### s117 m008 @0c0a06c+094c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Cash in”
+{50ef}{6f}{18}
+
+### s117 m009 @0c0a06c+0984
+{19}{12}Man{13}“Short on money, are you?
+Well then, sorry, but I can't let you stay.”{10}{6f}{18}
+
+### s117 m010 @0c0a06c+09d0
+{19}{12}Man{13}“Ohh, you'll be staying, you say?
+Why, it's been ages-- ahem, never mind...{10}{01}{12}Man{13}So... hmmm...
+For a hard-working sort like yourself,
+I'd say about 200 yen a night.”{10}{6f}{18}
+
+### s117 m011 @0c0a06c+0a78
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Cash in”
+{50ef}{6f}{18}
+
+### s117 m012 @0c0a06c+0ab0
+{19}{12}Man{13}“Short on money, are you?
+Well then, sorry, but I can't let you stay.”{10}{6f}{18}
+
+### s117 m013 @0c0a06c+0afc
+{19}{12}Man{13}“Ohh, you'll be staying, you say?
+Why, it's been ages-- ahem, never mind...{10}{01}{12}Man{13}So... hmmm...
+For a joker of a guest like you,
+it'd be about 200 yen a night...?”{10}{6f}{18}
+
+### s117 m014 @0c0a06c+0b94
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Cash in”
+{50ef}{6f}{18}
+
+### s117 m015 @0c0a06c+0bcc
+{19}{12}Man{13}“Short on money, are you?
+Well then, sorry, but I can't let you stay.”{10}{6f}{18}
+
+### s117 m016 @0c0a06c+0c18
+{19}{12}Man{13}“Ohh, you'll be staying, you say?
+Why, it's been ages-- ahem, never mind...{10}{01}{12}Man{13}So... hmmmm...
+For a guest with such naughty eyes,
+that'll be 240 yen a night...?”{10}{6f}{18}
+
+### s117 m017 @0c0a06c+0cac
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Cash in”
+{50ef}{6f}{18}
+
+### s117 m018 @0c0a06c+0ce4
+{19}{12}Man{13}“Short on money, are you?
+Well then, sorry, but I can't let you stay.”{10}{6f}{18}
+
+### s117 m019 @0c0a06c+0d30
+{19}{6003}{6140}{6e}{1103=Shiizu}{701618}“Wanna save?”{10}{6f}{18}
+
+### s117 m020 @0c0a06c+0d54
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s117 m021 @0c0a06c+0d80
+{19}
+“You can save here. Save now?”{10}{18}
+
+### s117 m022 @0c0a06c+0da8
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s117 m023 @0c0a06c+0dd4
+{19}{6004}{6140}{6e}{1104=Salute}{7013fe}“...Hey...
+Hey... {1400=主人公}... are you awake?”{10}{6f}{18}
+
+### s117 m024 @0c0a06c+0e04
+{19}{6004}{6140}{6e}{1104=Salute}{701423}“...I want to show you something nice...{10}{01}{1104=Salute}{701406}Quietly... come on, let's go.”{10}{6f}{18}
+
+### s117 m025 @0c0a06c+0e50
+{19}{12}Man{13}“Want to save...?”{10}{6f}{18}
+
+### s117 m026 @0c0a06c+0e68
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s117 m027 @0c0a06c+0e94
+{19}{12}Man{13}“Very well, no saving... noted.”{10}{6f}{18}
+
+### s117 m028 @0c0a06c+0eb8
+{19}{12}Man{13}“Will you be saving...?”{10}{6f}{18}
+
+### s117 m029 @0c0a06c+0edc
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s117 m030 @0c0a06c+0f08
+{19}{12}Man{13}“Very well, no saving... noted.”{10}{6f}{18}
+
+### s117 m031 @0c0a06c+0f2c
+{19}{12}Man{13}“How about saving...?”{10}{6f}{18}
+
+### s117 m032 @0c0a06c+0f48
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s117 m033 @0c0a06c+0f74
+{19}{12}Man{13}“Very well, no saving... noted.”{10}{6f}{18}
+
+### s117 m034 @0c0a06c+0f98
+{19}{12}Man{13}“How about saving...?”{10}{6f}{18}
+
+### s117 m035 @0c0a06c+0fb4
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s117 m036 @0c0a06c+0fe0
+{19}{12}Man{13}“Very well, no saving... noted.”{10}{6f}{18}
+
+### s117 m037 @0c0a06c+1004
+{19}{12}Man{13}“How about saving...?”{10}{6f}{18}
+
+### s117 m038 @0c0a06c+1020
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s117 m039 @0c0a06c+104c
+{19}{12}Man{13}“Very well, no saving... noted.”{10}{6f}{18}
+
+### s117 m040 @0c0a06c+1070
+{19}{12}Man{13}“Thank you ever so much, yes-yes!”{10}{6f}{18}
+
+### s117 m041 @0c0a06c+10a4
+{19}{12}Man{13}“Please do come again, yes-yes!”{10}{6f}{18}
+
+### s117 m042 @0c0a06c+10d0
+{19}{12}Man{13}“Thank you very much, yes-yes!”{10}{6f}{18}
+
+### s117 m043 @0c0a06c+1100
+{19}{12}Man{13}“Thank you very much, yes-yes!”{10}{6f}{18}
+
+### s117 m044 @0c0a06c+1130
+{19}{12}Man{13}“Come again, yes-yes!”{10}{6f}{18}
+
+### s117 m045 @0c0a06c+1150
+{19}{6003}{6140}{6e}{1103=Shiizu}{701619}“How long you gonna sleep? Let's move.”{10}{6f}{18}
+
+### s117 m046 @0c0a06c+1180
+{19}{6001}{6140}{6e}{1101=Pastel}{70161d}“Come on, let's go!”{10}{6f}{18}

@@ -1,0 +1,8 @@
+### s053 m000 @03b1200+0148
+{19}{12}Old Guy{13}“Welcome! What'll it be, customer?”{10}{6f}{18}
+
+### s053 m001 @03b1200+017c
+{19}{12}Old Guy{13}“Come again soon!”{10}{6f}{18}
+
+### s053 m002 @03b1200+019c
+{19}{12}Old Guy{13}“Buy something next time, okay!”{10}{6f}{18}

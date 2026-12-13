@@ -1,0 +1,26 @@
+### s017 m000 @0139240+0118
+{19}
+“{143c=?}...”{10}{18}
+
+### s017 m001 @0139240+0128
+{19}{12}Woman{13}“Oh, say, say, TwinBee.
+Have you seen my cat anywhere?”{10}{6f}{18}
+
+### s017 m002 @0139240+0164
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“This is no time to worry about cats.”
+“A cat... was there a cat?”
+“Meeow, purr purr.”
+{50ef}{6f}{18}
+
+### s017 m003 @0139240+01c8
+{19}{12}Woman{13}“Oh, honestly...
+Where could my little Run have gone...?”{10}{6f}{18}
+
+### s017 m004 @0139240+0204
+{19}{12}Woman{13}“Little Run? She's brown, you see...
+with big round eyes... such a cute kitty.
+Oh dear, I'm so worried!”{10}{6f}{18}
+
+### s017 m005 @0139240+0264
+{19}{12}Woman{13}“Thank you so much, {1400=主人公}.
+Thanks to you, Run is just fine now.”{10}{6f}{18}

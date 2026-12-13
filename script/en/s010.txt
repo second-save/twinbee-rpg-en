@@ -1,0 +1,8 @@
+### s010 m000 @00a5038+0144
+{19}{12}Young Woman{13}“Welcome!”{10}{6f}{18}
+
+### s010 m001 @00a5038+0164
+{19}{12}Young Woman{13}“Thank you♥ See you!”{10}{6f}{18}
+
+### s010 m002 @00a5038+0184
+{19}{12}Young Woman{13}“Please come again.”{10}{6f}{18}

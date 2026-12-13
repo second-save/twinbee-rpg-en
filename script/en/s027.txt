@@ -1,0 +1,291 @@
+### s027 m000 @0226930+0af4
+{19}{12}Nice-do Item Shop{13}“Right now we have a special offer
+for naughty and contrary customers!”{10}{6f}{18}
+
+### s027 m001 @0226930+0b4c
+{19}{12}Accessory Shop Ennui{13}“You're a naughty one too, huh? ♥
+But customers who are only funny
+are kind of boring. ♥”{10}{6f}{18}
+
+### s027 m002 @0226930+0bac
+{19}{12}PIT INN TULIP{13}“Hee hee hee ♥
+♥♥♥ folks and contrary customers,
+step right in!”{10}{6f}{18}
+
+### s027 m003 @0226930+0c18
+{19}
+“?......”{10}{18}
+
+### s027 m004 @0226930+0c28
+{19}{12}Woman{13}“That fog, then those monsters... I give up!
+Are TwinBee and the others all right?”{10}{6f}{18}
+
+### s027 m005 @0226930+0c80
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Of course we are.”
+“You look pretty sturdy yourself, ma'am.”
+“I think this area is safe now.”
+{50ef}{6f}{18}
+
+### s027 m006 @0226930+0cf4
+{19}{12}Woman{13}“Sure, a housewife does the same thing
+every day, and it's dull as can be.{10}{01}{12}Woman{13}But you know, danger is still no good.
+Even if every day is the same,
+peace is better, no question about it.”{10}{6f}{18}
+
+### s027 m007 @0226930+0dac
+{19}{12}Woman{13}“Sure, a housewife does the same thing
+every day, and it's dull as can be.{10}{01}{12}Woman{13}But you know, danger is still no good.
+Even if every day is the same,
+peace is better, no question about it.”{10}{6f}{18}
+
+### s027 m008 @0226930+0e64
+{19}{12}Woman{13}“{1400=主人公},
+thank you so much.”{10}{6f}{18}
+
+### s027 m009 @0226930+0e94
+{19}
+“?......”{10}{18}
+
+### s027 m010 @0226930+0ea4
+{19}{12}Woman{13}“Two girls? Oh yes, in this village
+there are some kids who seem a little
+mysterious.”{10}{6f}{18}
+
+### s027 m011 @0226930+0f00
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Oh, really.”
+“The kids you ladies were gossiping about?”
+“A mysterious charm, you mean?”
+{50ef}{6f}{18}
+
+### s027 m012 @0226930+0f78
+{19}{12}Woman{13}“Not me, but someone says they saw them
+snap a tree in two and crack a stone
+without using their hands!”{10}{6f}{18}
+
+### s027 m013 @0226930+0ffc
+{19}{12}Woman{13}“Not me, but someone says they saw them
+snap a tree in two and crack a stone
+without using their hands!”{10}{6f}{18}
+
+### s027 m014 @0226930+1080
+{19}{12}Woman{13}“Why, if it isn't {1400=主人公}!
+You saved Donburi Island!?
+How wonderful!”{10}{6f}{18}
+
+### s027 m015 @0226930+10cc
+{19}
+“?......”{10}{18}
+
+### s027 m016 @0226930+10dc
+{19}{12}Woman{13}“Those kids? Ah...
+There are some strange children
+in a house down near the beach...”{10}{6f}{18}
+
+### s027 m017 @0226930+1144
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Morte and Fieren, maybe?”
+“You're a little strange too, ma'am.”
+“That's not a nice thing to say.”
+{50ef}{6f}{18}
+
+### s027 m018 @0226930+119c
+{19}{12}Woman{13}“Those kids... how long have they been here?
+...It's creepy that I can't
+even remember that.{10}{01}{12}Woman{13}...Hmm... but I don't think I've seen
+them these last few days.”{10}{6f}{18}
+
+### s027 m019 @0226930+1244
+{19}{12}Woman{13}“Those kids... how long have they been here?
+...It's creepy that I can't
+even remember that.{10}{01}{12}Woman{13}...Hmm... but I don't think I've seen
+them these last few days.”{10}{6f}{18}
+
+### s027 m020 @0226930+12ec
+{19}{12}Woman{13}“Thank you, {1400=主人公}.”{10}{6f}{18}
+
+### s027 m021 @0226930+130c
+{19}{12}Boy{13}“(...There's... something... out by the sea...)”{10}{6f}{18}
+
+### s027 m022 @0226930+1340
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“(G-gotta run, quick!)”
+“All right! I'll beat it up!”
+“What could it be? I'm curious.”
+{50ef}{6f}{18}
+
+### s027 m023 @0226930+13a8
+{19}{12}Boy{13}“(...I'm scared...)”{10}{6f}{18}
+
+### s027 m024 @0226930+13c8
+{19}{12}Boy{13}“(...I'm scared...)”{10}{6f}{18}
+
+### s027 m025 @0226930+13e8
+{19}{12}Boy{13}“Hey TwinBee, is it okay here now...?
+Is Tulip Village safe?
+Are the weird guys gone?”{10}{6f}{18}
+
+### s027 m026 @0226930+1444
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“M-maybe...”
+“Inside the village it's fine. But be careful.”
+“Don't count on other people!”
+{50ef}{6f}{18}
+
+### s027 m027 @0226930+14b0
+{19}{12}Boy{13}“The grown-ups are awake now too,
+so maybe it's okay...”{10}{6f}{18}
+
+### s027 m028 @0226930+14f4
+{19}{12}Boy{13}“The grown-ups are awake now too,
+so maybe it's okay...”{10}{6f}{18}
+
+### s027 m029 @0226930+1538
+{19}{12}Boy{13}“Whoa!
+Awesome!
+It's {1400=主人公}!”{10}{6f}{18}
+
+### s027 m030 @0226930+1568
+{19}
+“?......”{10}{18}
+
+### s027 m031 @0226930+1578
+{19}{12}Old Man{13}“Oh, TwinBee, you here for a fortune too?
+The old fortune-telling lady there
+is pretty well known around here.”{10}{6f}{18}
+
+### s027 m032 @0226930+15e4
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Huh, maybe I'll get my fortune told.”
+“No thanks, it looks fishy.”
+“Is yours a love fortune, mister?”
+{50ef}{6f}{18}
+
+### s027 m033 @0226930+1650
+{19}{12}Old Man{13}“I came for a fortune too, but I hear
+the old lady is rather fussy and
+only opens her shop now and then.”{10}{6f}{18}
+
+### s027 m034 @0226930+16c4
+{19}{12}Old Man{13}“I came for a fortune too, but I hear
+the old lady is rather fussy and
+only opens her shop now and then.”{10}{6f}{18}
+
+### s027 m035 @0226930+1738
+{19}{12}Old Man{13}“Looks like my love life will go well...
+All thanks to Donburi Island being safe...
+Thank you, {1400=主人公}.”{10}{6f}{18}
+
+### s027 m036 @0226930+1794
+{19}
+“?......”{10}{18}
+
+### s027 m037 @0226930+17a4
+{19}{12}Man{13}“!!
+Wh-what is it?”{10}{6f}{18}
+
+### s027 m038 @0226930+17c4
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Why are you hiding over there?”
+“No peeping, mister.”
+“Oh, nothing.”
+{50ef}{6f}{18}
+
+### s027 m039 @0226930+1830
+{19}{12}Man{13}“Shh! Not so loud...
+They'll h-hear you inside
+the Accessory shop...”{10}{6f}{18}
+
+### s027 m040 @0226930+1888
+{19}{12}Man{13}“The girl at this shop...
+She's swell...”{10}{6f}{18}
+
+### s027 m041 @0226930+18bc
+{19}{12}Man{13}“See ya.”{10}{6f}{18}
+
+### s027 m042 @0226930+18d0
+{19}{12}Young Woman{13}“There's nothing up ahead, you know.”{10}{6f}{18}
+
+### s027 m043 @0226930+1900
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Is that so.”
+“Tch.”
+“Got it. I won't go any further.”
+{50ef}{6f}{18}
+
+### s027 m044 @0226930+1954
+{19}{12}Young Woman{13}“Weird things are prowling up ahead.
+It's dangerous.”{10}{6f}{18}
+
+### s027 m045 @0226930+1994
+{19}{12}Young Woman{13}“Weird things are prowling up ahead.
+It's dangerous.”{10}{6f}{18}
+
+### s027 m046 @0226930+19d0
+{19}{12}Young Man{13}“Morte and Fieren?
+Oh, those girls live
+here in this village.”{10}{6f}{18}
+
+### s027 m047 @0226930+1a1c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“I see, so that's how it is.”
+“Morte? Fieren? Who are they?”
+“Not interested.”
+{50ef}{6f}{18}
+
+### s027 m048 @0226930+1a78
+{19}{12}Young Man{13}“Or maybe I should say they used to.
+I haven't seen them around lately.”{10}{6f}{18}
+
+### s027 m049 @0226930+1ac4
+{19}{12}Young Man{13}“Morte and Fieren?
+Hmm, they either live in this village,
+or they used to. One or the other.”{10}{6f}{18}
+
+### s027 m050 @0226930+1b14
+{19}{12}Cat{13}“Nyanwawawa nyaaan.”{10}{6f}{18}
+
+### s027 m051 @0226930+1b38
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Hssss!!”
+“(What a friendly cat.)”
+“I don't have any food.”
+{50ef}{6f}{18}
+
+### s027 m052 @0226930+1b88
+{19}{12}Cat{13}{7005c6}“Nya!”{10}{6f}{18}
+
+### s027 m053 @0226930+1ba0
+{19}{12}Cat{13}{7005c6}“Nya!”{10}{6f}{18}
+
+### s027 m054 @0226930+1bb8
+{19}{12}Cat{13}{7005c6}“Nyawaa~”{10}{6f}{18}
+
+### s027 m055 @0226930+1bd0
+{19}{12}Neptune{13}{701024}“{03}For all my comrades you've beaten...
+I'll settle this myself!!”{10}{6f}{18}
+
+### s027 m056 @0226930+1c28
+{19}{12}Neptune{13}“{03}Don't think this is over...”{10}{6f}{18}
+
+### s027 m057 @0226930+1c5c
+{19}{12}Woman{13}“Oh my, whatever came over me...?
+Are you ladies all right?”{10}{6f}{18}
+
+### s027 m058 @0226930+1cb8
+{19}{12}Woman{13}“Yes, b-b-but what was that just now...?
+I haven't felt that dizzy
+in years...”{10}{6f}{18}
+
+### s027 m059 @0226930+1d20
+{19}{12}Woman{13}“No, no, no, everyone feeling sick at once?
+That's not normal at all!{10}{01}{12}Woman{13}(Whisper whisper) Don't you think it's
+those kids from that house over there,
+with their weird powers...?”{10}{6f}{18}
+
+### s027 m060 @0226930+1dd8
+{19}{12}Woman{13}“Oh my! I don't like that one bit.
+Such a scary story... Those two look like
+cute little girls, after all...{10}{01}{12}Woman{13}Oh!!”{10}{6f}{18}
+
+### s027 m061 @0226930+1e50
+{19}{12}Woman{13}“Eeeek!! N-no!!”{10}{6f}{18}
+
+### s027 m062 @0226930+1e78
+{19}{12}Woman{13}“Thank you, TwinBee.
+But why would such strange monsters...”{10}{6f}{18}
+
+### s027 m063 @0226930+1ebc
+{19}{12}Woman{13}“I'm telling you, it's those two...
+Heaven help us.”{10}{6f}{18}

@@ -1,0 +1,25 @@
+### s050 m000 @0383038+00dc
+{19}{12}Man{13}“Ah, TwinBee.
+Light saved me back there.
+He's someone you can count on. Thanks a lot.”{10}{6f}{18}
+
+### s050 m001 @0383038+013c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“I'll pass that on to Light.”
+“Hmph. Everyone's all Light, Light...”
+“Well, sure.”
+{50ef}{6f}{18}
+
+### s050 m002 @0383038+0194
+{19}{12}Man{13}“Who'd have thought the Accessory shop's
+safe would work as a shelter? Thanks to it,
+we got through that fog just fine.”{10}{6f}{18}
+
+### s050 m003 @0383038+0208
+{19}{12}Man{13}“They say that Black Fog knocked out
+everyone, everywhere, don't they?
+What a mess.”{10}{6f}{18}
+
+### s050 m004 @0383038+0260
+{19}{12}Man{13}“{1400=主人公}, your power
+saved Donburi Island...
+I'm grateful.”{10}{6f}{18}

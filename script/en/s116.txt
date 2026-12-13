@@ -1,0 +1,74 @@
+### s116 m000 @0c093a0+0394
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{7013e3}“Wha!? What's going on, bee!
+{143c=?}
+Waaaaaah!!”{10}{6f}{18}
+
+### s116 m001 @0c093a0+03d8
+{19}{6008}{6140}{6203}{6e}{1108=TwinBee}{7013b4}“Bee-bee... wh-where... is this??
+Hmm, hmm... I see.
+And there's no barrier up in the sky...{10}{01}{1108=TwinBee}{6200}{701429}{1400=主人公},
+this is Renge Island, bee.{10}{01}{1108=TwinBee}{7013ec}Princess Melora's power must have
+warped us all the way here, bee!”{10}{6f}{18}
+
+### s116 m002 @0c093a0+0490
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{70141a}“Hello? TwinBee, can you hear me?”{10}{01}{6008}{6140}{6200}{6e}{1108=TwinBee}{701415}“TwinBee here, loud and clear, bee.”{10}{01}{6001}{6140}{6200}{6e}{1101=Pastel}{7013c5}“Phew, I finally got through...
+You never came out of that temple,
+so I got worried and kept calling you.{10}{01}{1101=Pastel}{6200}{701413}{6304}So? What's it like in there? Anything up?”{10}{01}{6008}{6140}{6200}{6e}{1108=TwinBee}{7013d1}“Pastel, about that... Right now we're
+on Renge Island, bee.”{10}{01}{6f}{18}
+
+### s116 m003 @0c093a0+05c4
+{19}{6001}{6140}{6203}{6e}{1101=Pastel}{7013cd}“Wh... what? Renge Island!?
+You went into the temple... so how
+did you end up over there?”{10}{01}{6008}{6140}{6204}{6e}{1108=TwinBee}{7013fd}“Well... it was like this, and like that,
+and so on...”{10}{01}{6001}{6140}{6202}{6e}{1101=Pastel}{7013ba}“Hmm... well, with that barrier up,
+we can't really get over there...
+Okay, got it.{10}{01}{1101=Pastel}{6200}{7013e2}We'll head back to the Cinnamon Lab
+for a bit.
+WinBee got hurt, after all.”{10}{01}{6009}{6140}{6205}{6e}{1109=WinBee}{7013f6}“Sorry about this, bee.
+I'll have the Doctor fix me right up.”{10}{01}{6002}{6140}{6202}{6e}{1102=Mint}{7013f9}“Baa-boo. Babu babuu, baa-bu.”{10}{01}{600a}{6140}{6202}{6e}{110a=GwinBee}{7013dc}“He says he wants to go back to the Lab
+too, and help decode that inscription
+from before, bee.”{10}{01}{6001}{6140}{6200}{6e}{1101=Pastel}{7013c4}“Did you hear everyone?
+Looks like we're splitting up for a while.
+Please, please be careful.”{10}{01}{6f}{18}
+
+### s116 m004 @0c093a0+0820
+{19}{6008}{6140}{6200}{6e}{1108=TwinBee}{7013f5}“Some weird guys are prowling around
+Renge Island too, bee...”{10}{6f}{18}
+
+### s116 m005 @0c093a0+0864
+{19}{6008}{6140}{6202}{6e}{1108=TwinBee}{701427}“Ow!
+Wh-what was that, bee!?”{10}{6f}{18}
+
+### s116 m006 @0c093a0+0894
+{19}{12}Boy{13}{7013bc}“So it was you! You put everyone to sleep!!
+Th-there's no v-village up ahead!!!
+D-don't come any closer!!”{10}{6f}{18}
+
+### s116 m007 @0c093a0+090c
+{19}{6008}{6140}{6205}{6e}{1108=TwinBee}{7013c3}“Owowowowow! I-I don't know, bee!
+What are you talking about? It wasn't us!
+I'm TwinBee, bee.”{10}{6f}{18}
+
+### s116 m008 @0c093a0+0974
+{19}{12}Boy{13}{7013d4}“Huh? Twin... Bee?
+You're TwinBee? From Donburi Island...?”{10}{6f}{18}
+
+### s116 m009 @0c093a0+09b4
+{19}{6008}{6140}{6201}{6e}{1108=TwinBee}{7013d0}“That's right, bee. You've heard of me?
+Guess we're pretty famous, huh, bee?”{10}{6f}{18}
+
+### s116 m010 @0c093a0+0a04
+{19}{12}Boy{13}{7013e8}“{2301}Shiizu{2300} told me about you.
+He said on Donburi Island there's a blue
+guy called “TwinBee”...{10}{01}{12}Boy{13}{7013f2}But they say {2301}Shiizu{2300} and his gang's
+{2301}Black TwinBee{2300} is way stronger.”{10}{6f}{18}
+
+### s116 m011 @0c093a0+0aa0
+{19}{6008}{6140}{6205}{6e}{1108=TwinBee}{701418}“I-is that so, bee...{10}{01}{1108=TwinBee}{6204}{7013ca}By the way, kiddo, could you tell me
+something, bee?
+Is something odd happening on Renge Island too?”{10}{6f}{18}
+
+### s116 m012 @0c093a0+0b20
+{19}{12}Boy{13}{7013f1}“What!? What did you say...?
+It's not just my village...?{10}{01}{12}Boy{13}{7013eb}Hey, come take a look at the village.
+I'm {2301}Lapis{2300}. Nice to meet you.”{10}{6f}{18}

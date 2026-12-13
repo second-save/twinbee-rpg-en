@@ -1,0 +1,11 @@
+### s111 m000 @0b9af5c+014c
+{19}“{143c=?}...”{10}{18}
+
+### s111 m001 @0b9af5c+0158
+{19}{12}Young Woman{13}“Hiii, welcome!”{10}{6f}{18}
+
+### s111 m002 @0b9af5c+0180
+{19}{12}Young Woman{13}“Thank you so much!”{10}{6f}{18}
+
+### s111 m003 @0b9af5c+01a8
+{19}{12}Young Woman{13}“Buy something next time, 'kay?”{10}{6f}{18}

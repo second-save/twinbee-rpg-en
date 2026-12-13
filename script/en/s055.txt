@@ -1,0 +1,29 @@
+### s055 m000 @03e062c+0138
+{19}
+“{143c=?}...”{10}{18}
+
+### s055 m001 @03e062c+0148
+{19}{12}Woman{13}“I hope nothing terrible has happened
+at Dessert Middle School too...
+You know, the school just over there...”{10}{6f}{18}
+
+### s055 m002 @03e062c+01ac
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“I see.”
+“Who cares.”
+“Really? Isn't school off today...?”
+{50ef}{6f}{18}
+
+### s055 m003 @03e062c+0208
+{19}{12}Woman{13}“There's no school today, but...
+I do wonder if it's all right.”{10}{6f}{18}
+
+### s055 m004 @03e062c+023c
+{19}{12}Woman{13}“There's no school today, but..
+I do wonder if it's all right.”{10}{6f}{18}
+
+### s055 m005 @03e062c+0274
+{19}{12}Woman{13}“So good to see everyone in town is well.
+Being healthy is what counts most! Right?”{10}{6f}{18}
+
+### s055 m006 @03e062c+02c0
+{19}{12}Woman{13}“Thank you so much for everything.”{10}{6f}{18}

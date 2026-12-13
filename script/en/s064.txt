@@ -1,0 +1,56 @@
+### s064 m000 @06519c0+0278
+{19}“?...”{10}{18}
+
+### s064 m001 @06519c0+0284
+{19}{12}Minigamer{13}“Nothing here yet!”{10}{6f}{18}
+
+### s064 m002 @06519c0+02a8
+{19}{12}Minigamer{13}“Still nothing here yet!”{10}{6f}{18}
+
+### s064 m003 @06519c0+02d0
+{19}
+“?...”{10}{18}
+
+### s064 m004 @06519c0+02e0
+{19}{12}Schoolgirl{13}“I'm going home for today.”{10}{6f}{18}
+
+### s064 m005 @06519c0+0304
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“I see. Goodbye.”
+“Then how about a date? ♥”
+“Get lost already!”
+{50ef}{6f}{18}
+
+### s064 m006 @06519c0+0370
+{19}{12}Schoolgirl{13}“...Bye, then.”{10}{6f}{18}
+
+### s064 m007 @06519c0+038c
+{19}{12}Schoolgirl{13}“I'm going home. Bye-bye.”{10}{6f}{18}
+
+### s064 m008 @06519c0+03bc
+{19}{12}Schoolgirl{13}“Oh, {1400=主人公}!
+You're so cool!”{10}{6f}{18}
+
+### s064 m009 @06519c0+03e4
+{19}
+“?...”{10}{18}
+
+### s064 m010 @06519c0+03f4
+{19}{12}Schoolgirl{13}“Oh, TwinBee.
+Is the trouble all taken care of?”{10}{6f}{18}
+
+### s064 m011 @06519c0+0428
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“As if.”
+“Maybe?”
+“Not even close.”
+{50ef}{6f}{18}
+
+### s064 m012 @06519c0+046c
+{19}{12}Schoolgirl{13}“Hang in there.”{10}{6f}{18}
+
+### s064 m013 @06519c0+0488
+{19}{12}Schoolgirl{13}“Hang in there ♥”{10}{6f}{18}
+
+### s064 m014 @06519c0+04a4
+{19}{12}Schoolgirl{13}“You're amazing, {1400=主人公}.
+Everybody's talking
+about you, you know.”{10}{6f}{18}

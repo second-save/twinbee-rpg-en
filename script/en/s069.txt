@@ -1,0 +1,200 @@
+### s069 m000 @06b2f1c+0728
+{19}{6001}{6140}{6210}{6e}{1101=Pastel}“.....”{10}{6f}{18}
+
+### s069 m001 @06b2f1c+0740
+{19}{12}Land Saber{13}{701036}“{03}What?!
+You... you plan to get in my way?!”{10}{6f}{18}
+
+### s069 m002 @06b2f1c+0790
+{19}{6001}{6140}{6210}{6e}{1101=Pastel}{701123}“Mmm... ow, ow, ow...
+Thanks, Light.....{10}{01}{1101=Pastel}{620b}{70114e}Huh?!
+You're... not Light?{10}{01}{1101=Pastel}{701128}You scared me...
+But thank you. Um... and you are?”{10}{6f}{18}
+
+### s069 m003 @06b2f1c+0834
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Nice to meet you, I'm {c1}.”
+“You're cute.”
+{506f}{6f}{18}
+
+### s069 m004 @06b2f1c+0870
+{19}{6001}{6140}{6206}{6e}{1101=Pastel}{701127}“Wha?! Haha...
+Oh, stop it, you're making me
+blush...”{10}{6f}{18}
+
+### s069 m005 @06b2f1c+08b8
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Nice to meet you, I'm {c1}.”
+“You're cute.”
+{506f}{6f}{18}
+
+### s069 m006 @06b2f1c+08f4
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{70113c}“U-um... say...
+Can we put that aside for now...?”{10}{6f}{18}
+
+### s069 m007 @06b2f1c+0930
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Nice to meet you, I'm {c1}.”
+“You're cute.”
+{506f}{6f}{18}
+
+### s069 m008 @06b2f1c+096c
+{19}{6001}{6140}{6205}{6e}{1101=Pastel}{70115a}“O-OK, I get it already...”{10}{6f}{18}
+
+### s069 m009 @06b2f1c+09a4
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Nice to meet you, I'm {c1}.”
+“You're cute.”
+{506f}{6f}{18}
+
+### s069 m010 @06b2f1c+09e0
+{19}{6001}{6140}{6214}{6e}{1101=Pastel}{701199}“...Cut it out already!!”{10}{6f}{18}
+
+### s069 m011 @06b2f1c+0a10
+{19}{6001}{6140}{6e}{1101=Pastel}{701148}“...Nice to meet you too.
+By the way, where's Light?{10}{01}{1101=Pastel}{6202}{7010ff}Light, Mint and I said the three of us
+would help out the people of the island...
+and then I go and pass out. Some help!{10}{01}{1101=Pastel}{701137}And Mint... oh, he's my little brother.
+I hope he's OK...”{10}{6f}{18}
+
+### s069 m012 @06b2f1c+0ae8
+{19}{6001}{6140}{6e}{1101=Pastel}{70117c}“And then... um... who are you?”{10}{01}{6f}{18}
+
+### s069 m013 @06b2f1c+0b10
+{19}{6006}{6140}{6200}{6e}{1106=Fieren}{701198}“......”{10}{01}{6005}{6140}{6200}{6e}{1105=Morte}{701156}“I'm Morte,
+and this is my little sister, Fieren.”{10}{01}{6f}{18}
+
+### s069 m014 @06b2f1c+0b58
+{19}{6001}{6140}{6201}{6e}{1101=Pastel}{70115f}“I'm Pastel.
+Thanks. You really saved me.{10}{01}{1101=Pastel}{6202}{70117b}Oh, right! WinBee! Where's WinBee?!”{10}{01}{6f}{18}
+
+### s069 m015 @06b2f1c+0bb0
+{19}{6008}{6140}{6e}{1108=TwinBee}{701170}“WinBee is getting fixed
+at the Lab right now, bee.”{10}{01}{6001}{6140}{6202}{6e}{1101=Pastel}{701134}“What? Fixed...?
+How badly is she damaged? Is it bad?”{10}{01}{6008}{6140}{6e}{1108=TwinBee}{701178}“Nah, it doesn't look
+like anything serious, bee.”{10}{01}{6001}{6140}{6202}{6e}{1101=Pastel}{701140}“I see... Good, then,
+but I'm still a bit worried.”{10}{01}{6f}{18}
+
+### s069 m016 @06b2f1c+0c9c
+{19}
+“?...”{10}{18}
+
+### s069 m017 @06b2f1c+0cac
+{19}{12}Schoolboy{13}“Today was supposed to be club practice
+...but they're talking about
+calling it off.”{10}{6f}{18}
+
+### s069 m018 @06b2f1c+0d0c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Huh. OK.”
+“Rough day, huh.”
+“Is everyone OK?”
+{50ef}{6f}{18}
+
+### s069 m019 @06b2f1c+0d54
+{19}{12}Schoolboy{13}“Maybe I'll just head home for today.”{10}{6f}{18}
+
+### s069 m020 @06b2f1c+0d80
+{19}{12}Schoolboy{13}“Maybe I'll just head home for today.”{10}{6f}{18}
+
+### s069 m021 @06b2f1c+0dac
+{19}{12}Schoolboy{13}“Oh! {1400=主人公}!
+I hear you saved Donburi Island.
+Thanks!”{10}{6f}{18}
+
+### s069 m022 @06b2f1c+0df4
+{19}
+“?...”{10}{18}
+
+### s069 m023 @06b2f1c+0e04
+{19}{12}Schoolboy{13}“So TwinBee beat up
+the bad guys for us?”{10}{6f}{18}
+
+### s069 m024 @06b2f1c+0e44
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Something like that.”
+“All thanks to me, riding inside!”
+“Maybe.”
+{50ef}{6f}{18}
+
+### s069 m025 @06b2f1c+0ea4
+{19}{12}Schoolboy{13}“TwinBee is always bailing us out.”{10}{6f}{18}
+
+### s069 m026 @06b2f1c+0edc
+{19}{12}Schoolboy{13}“Man, TwinBee is
+always bailing us out.”{10}{6f}{18}
+
+### s069 m027 @06b2f1c+0f1c
+{19}{12}Schoolboy{13}“I'm truly grateful. Yes, sir.”{10}{6f}{18}
+
+### s069 m028 @06b2f1c+0f48
+{19}
+“?...”{10}{18}
+
+### s069 m029 @06b2f1c+0f58
+{19}{12}Schoolboy{13}“Uuugh...”{10}{6f}{18}
+
+### s069 m030 @06b2f1c+0f74
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Are you OK?”
+“S-so cute! ♥”
+“Are you half asleep?”
+{50ef}{6f}{18}
+
+### s069 m031 @06b2f1c+0fb8
+{19}{12}Schoolboy{13}“Phew...
+My head's still spinning.”{10}{6f}{18}
+
+### s069 m032 @06b2f1c+0ff0
+{19}{12}Schoolboy{13}“Uhh, I'm still a bit
+dizzy...”{10}{6f}{18}
+
+### s069 m033 @06b2f1c+1024
+{19}{12}Schoolboy{13}“You're positively radiant, man...”{10}{6f}{18}
+
+### s069 m034 @06b2f1c+1050
+{19}
+“?...”{10}{18}
+
+### s069 m035 @06b2f1c+1060
+{19}{12}Schoolboy{13}“...I was planning
+to practice today too...
+But nobody's here!”{10}{6f}{18}
+
+### s069 m036 @06b2f1c+10b4
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Practice is off today, surely.”
+“Everyone's in trouble. Lucky you.”
+“I guess so.”
+{50ef}{6f}{18}
+
+### s069 m037 @06b2f1c+111c
+{19}{12}Schoolboy{13}“An empty gym is kinda
+creepy, isn't it?”{10}{6f}{18}
+
+### s069 m038 @06b2f1c+115c
+{19}{12}Schoolboy{13}“An empty gym is kinda
+creepy, isn't it?”{10}{6f}{18}
+
+### s069 m039 @06b2f1c+119c
+{19}{12}Schoolboy{13}“{1400=主人公}, you're awesome!”{10}{6f}{18}
+
+### s069 m040 @06b2f1c+11bc
+{19}
+“?...”{10}{18}
+
+### s069 m041 @06b2f1c+11cc
+{19}{12}Schoolboy{13}“Looks like the captain and me
+are the only ones in the gym...”{10}{6f}{18}
+
+### s069 m042 @06b2f1c+1214
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“You two look suspicious.”
+“Isn't practice off today?”
+“I guess so.”
+{50ef}{6f}{18}
+
+### s069 m043 @06b2f1c+1270
+{19}{12}Schoolboy{13}“...Going home...”{10}{6f}{18}
+
+### s069 m044 @06b2f1c+128c
+{19}{12}Schoolboy{13}“...Guess I'll head home soon...”{10}{6f}{18}
+
+### s069 m045 @06b2f1c+12b4
+{19}{12}Schoolboy{13}“That's amazing!
+I wanna be just like you someday.”{10}{6f}{18}
+
+### s069 m046 @06b2f1c+12f8
+{19}{12}Land Saber{13}“{03}...Damn it...
+How could a nobody like this...”{10}{6f}{18}

@@ -49,6 +49,19 @@ releases and Konami's English material); plain romanization for TwinBee RPG-only
 | — | ピコハンマー | Piko Hammer | TwinBee's squeaky toy hammer |
 | — | ワル (Zakobee tic) | "waru!" kept as a cry; make the meaning ("bad") clear from context once | |
 
+## Added from translator reports (2026-12-14) — use these in the consistency pass
+Mint: a baby boy, Pastel's little brother (he/him). Peach / Apple: teachers, "Miss Peach" / "Miss Apple".
+流星村 Meteor Village · 永久の岬 the Eternal Cape · 夕陽の公園 Sunset Park · メローラ神殿 Melora Temple ·
+都会島 City Island · チューリップ村 Tulip Village · ビガロホール Bigaro Hall · PIT INN ちるこ亭 PIT INN Chirco ·
+道具ならナイス堂 Nice-do Item Shop · アクセサリーの店アンニュイ Accessory Shop Ennui · ブラックツインビー
+Black TwinBee · テロベルト Terobelt · ランドセイバー Land Saber · ネプチューン Neptune · イエローベル Yellow Bell
+(… ベル = "<Colour> Bell") · ピコハンマー Piko Hammer · ワルモン爆弾 Warumon Bomb · ポリポリキャンバス
+Poli-Poli Canvas · ぐるぐるすぴん Guru-Guru Spin · ハンマーゲーム Hammer Game · ビッグバン・シェイカー Big Bang
+Shaker · ＲＩＮＧ・ＲＩＮＧクイズ RING RING Quiz · 福引券 Raffle Ticket.
+Menus: 記録する "Save" · 換金する "Cash in" · 宿帳 "guest book" · 泊まる "Stay" · 操作説明 "Controls" ·
+エン "yen". Labels: 女の子 Girl · 男の子 Boy · ネコ Cat · 車掌 Conductor · 生徒 Student · ちるこ亭主人 Chirco
+Innkeeper. Keep `{143c}` and `{c1}` commands unchanged (engine-supplied text).
+
 Pastel calling Light お兄ちゃん is affection, not family: write "Light". Kids calling the hero お兄ちゃん /
 お姉ちゃん: "mister" / "miss" or the player's name `{1400}`, whichever reads naturally.
 

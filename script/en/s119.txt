@@ -1,0 +1,31 @@
+### s119 m000 @0c53440+0334
+{19}{6003}{6140}{6202}{6e}{1103=Shiizu}{7013b6}“Hey, let's stick together from here on.
+They even did that to Lapis...
+I won't rest till I smash their boss!”{10}{01}{6004}{6140}{6200}{6e}{1104=Salute}{701408}“I'm asking you too.
+Please fight alongside us.”{10}{01}{6f}{18}
+
+### s119 m001 @0c53440+03fc
+{19}{6008}{6140}{6200}{6e}{1108=TwinBee}{701402}“{1400=主人公},
+we'd better work together here, bee.”{10}{6f}{18}
+
+### s119 m002 @0c53440+0438
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Sure.”
+“No way in heck.”
+“Salute... go on a date with me... ♥”
+{50ef}{6f}{18}
+
+### s119 m003 @0c53440+0488
+{19}{6008}{6140}{6205}{6e}{1108=TwinBee}{7013ce}“{1400=主人公}! What's the idea,
+saying something like that, bee?
+We should go with them, bee.”{10}{6f}{18}
+
+### s119 m004 @0c53440+04f0
+{19}{6003}{6140}{6204}{6e}{1103=Shiizu}{70142b}“Wh-what did you say!?”{10}{01}{6008}{6140}{6200}{6e}{1108=TwinBee}{7013ea}“{1400=主人公}... what are you saying, bee...”{10}{01}{6004}{6140}{6200}{6e}{1104=Salute}{7013d8}“I don't mind.
+That much is nothing...
+So if I say OK, you'll help us, right?”{10}{01}{6f}{18}
+
+### s119 m005 @0c53440+0598
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{701409}“Let's go with them, bee. Right, {1400=主人公}?”{10}{6f}{18}
+
+### s119 m006 @0c53440+05c8
+{19}{6003}{6140}{6202}{6e}{1103=Shiizu}{70141e}“All right, it's settled! Let's go!”{10}{6f}{18}

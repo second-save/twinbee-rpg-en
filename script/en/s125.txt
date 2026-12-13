@@ -1,0 +1,161 @@
+### s125 m000 @0cdd758+052c
+{19}{6003}{6140}{6e}{1103=Shiizu}{701617}“There's a guest book. We staying the night?”{10}{6f}{18}
+
+### s125 m001 @0cdd758+0560
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Save”
+{50ef}{6f}{18}
+
+### s125 m002 @0cdd758+0598
+{19}{12}Young Man{13}“Welcome~!
+...... Hmm. A real goody-goody, huh......
+I'll put you up for 336 yen.”{10}{6f}{18}
+
+### s125 m003 @0cdd758+0600
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Exchange”
+{50ef}{6f}{18}
+
+### s125 m004 @0cdd758+0638
+{19}{12}Young Man{13}“Oh, if you're short on money,
+kindly see yourself out. Come again.”{10}{6f}{18}
+
+### s125 m005 @0cdd758+0684
+{19}{12}Young Man{13}“Welcome~!
+...... Ooh, nice. Love that jaded look.
+I'll make it 196 yen. Staying?”{10}{6f}{18}
+
+### s125 m006 @0cdd758+06ec
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Exchange”
+{50ef}{6f}{18}
+
+### s125 m007 @0cdd758+0724
+{19}{12}Young Man{13}“Oh, if you're short on money,
+kindly see yourself out. Come again.”{10}{6f}{18}
+
+### s125 m008 @0cdd758+0770
+{19}{12}Young Man{13}“Welcome~!
+...... You look like the nitpicky type.
+I'll put you up for 336 yen.”{10}{6f}{18}
+
+### s125 m009 @0cdd758+07e0
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Exchange”
+{50ef}{6f}{18}
+
+### s125 m010 @0cdd758+0818
+{19}{12}Young Man{13}“Oh, if you're short on money,
+kindly see yourself out. Come again.”{10}{6f}{18}
+
+### s125 m011 @0cdd758+0864
+{19}{12}Young Man{13}“Welcome~!
+Heh...... What a funny little kid.
+I'll put you up for 280 yen.”{10}{6f}{18}
+
+### s125 m012 @0cdd758+08cc
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Exchange”
+{50ef}{6f}{18}
+
+### s125 m013 @0cdd758+0904
+{19}{12}Young Man{13}“Oh, if you're short on money,
+kindly see yourself out. Come again.”{10}{6f}{18}
+
+### s125 m014 @0cdd758+0950
+{19}{12}Young Man{13}“Welcome~!
+Heh...... What a cheeky brat.
+I'll put you up for 392 yen.”{10}{6f}{18}
+
+### s125 m015 @0cdd758+09b8
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Exchange”
+{50ef}{6f}{18}
+
+### s125 m016 @0cdd758+09f0
+{19}{12}Young Man{13}“Oh, if you're short on money,
+kindly see yourself out. Come again.”{10}{6f}{18}
+
+### s125 m017 @0cdd758+0a3c
+{19}{6003}{6140}{6e}{1103=Shiizu}{701618}“Wanna save?”{10}{6f}{18}
+
+### s125 m018 @0cdd758+0a60
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s125 m019 @0cdd758+0a8c
+{19}{12}Young Man{13}“So, you're not saving?”{10}{6f}{18}
+
+### s125 m020 @0cdd758+0ab0
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s125 m021 @0cdd758+0adc
+{19}{12}Young Man{13}“Whatever.”{10}{6f}{18}
+
+### s125 m022 @0cdd758+0af0
+{19}{12}Young Man{13}“How about saving?”{10}{6f}{18}
+
+### s125 m023 @0cdd758+0b08
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s125 m024 @0cdd758+0b34
+{19}{12}Young Man{13}“Not saving, then. Got it.”{10}{6f}{18}
+
+### s125 m025 @0cdd758+0b58
+{19}{12}Young Man{13}“Saving?”{10}{6f}{18}
+
+### s125 m026 @0cdd758+0b6c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s125 m027 @0cdd758+0b98
+{19}{12}Young Man{13}“Whatever.”{10}{6f}{18}
+
+### s125 m028 @0cdd758+0bac
+{19}{12}Young Man{13}“So, wanna save?”{10}{6f}{18}
+
+### s125 m029 @0cdd758+0bd0
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s125 m030 @0cdd758+0bfc
+{19}{12}Young Man{13}“Suit yourself.”{10}{6f}{18}
+
+### s125 m031 @0cdd758+0c14
+{19}{12}Young Man{13}“So, saving?”{10}{6f}{18}
+
+### s125 m032 @0cdd758+0c2c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s125 m033 @0cdd758+0c58
+{19}{12}Young Man{13}“Suit yourself.”{10}{6f}{18}
+
+### s125 m034 @0cdd758+0c70
+{19}{12}Young Man{13}“Thanks a bunch~.”{10}{6f}{18}
+
+### s125 m035 @0cdd758+0c94
+{19}{12}Young Man{13}“Later.”{10}{6f}{18}
+
+### s125 m036 @0cdd758+0ca8
+{19}{12}Young Man{13}“Thanks~.”{10}{6f}{18}
+
+### s125 m037 @0cdd758+0cbc
+{19}{6003}{6140}{6e}{1103=Shiizu}{701619}“How long you gonna sleep? Let's go.”{10}{6f}{18}
+
+### s125 m038 @0cdd758+0cec
+{19}{6001}{6140}{6e}{1101=Pastel}{70161d}“Come on, let's go!”{10}{6f}{18}

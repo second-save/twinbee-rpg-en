@@ -1,0 +1,172 @@
+### s039 m000 @02e59dc+0694
+{19}{6001}{6140}{6e}{1101=Pastel}{701613}“Oh, there's a guest book here.
+What do you wanna do? Stay the night?”{10}{6f}{18}
+
+### s039 m001 @02e59dc+06d8
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Save”
+{50ef}{6f}{18}
+
+### s039 m002 @02e59dc+0710
+{19}{12}Innkeeper{13}“Heyyy, welcome!
+...I'll put you up for 180 yen. How 'bout it?”{10}{6f}{18}
+
+### s039 m003 @02e59dc+0760
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Sell Fruit”
+{50ef}{6f}{18}
+
+### s039 m004 @02e59dc+0798
+{19}{12}Innkeeper{13}“Hmm. Bring some money next time. See ya.”{10}{6f}{18}
+
+### s039 m005 @02e59dc+07d0
+{19}{12}Innkeeper{13}“Welcome... Hmm,
+I'll give you a deal. How about 100 yen?”{10}{6f}{18}
+
+### s039 m006 @02e59dc+0818
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Sell Fruit”
+{50ef}{6f}{18}
+
+### s039 m007 @02e59dc+0850
+{19}{12}Innkeeper{13}“Hmm. Bring some money next time. See ya.”{10}{6f}{18}
+
+### s039 m008 @02e59dc+0888
+{19}{12}Innkeeper{13}“Heyyy, welcome!
+...I'll put you up for 200 yen. How 'bout it?”{10}{6f}{18}
+
+### s039 m009 @02e59dc+08d8
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Sell Fruit”
+{50ef}{6f}{18}
+
+### s039 m010 @02e59dc+0910
+{19}{12}Innkeeper{13}“Hmm. Bring some money next time. See ya.”{10}{6f}{18}
+
+### s039 m011 @02e59dc+0948
+{19}{12}Innkeeper{13}“...Hmmm...
+...One night'll be 240 yen, I'd say.”{10}{6f}{18}
+
+### s039 m012 @02e59dc+0988
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Sell Fruit”
+{50ef}{6f}{18}
+
+### s039 m013 @02e59dc+09c0
+{19}{12}Innkeeper{13}“Hmm. Bring some money next time. See ya.”{10}{6f}{18}
+
+### s039 m014 @02e59dc+09f8
+{19}{12}Innkeeper{13}“Uhihihi...
+100 yen, how 'bout it?
+I just love naughty-looking customers.”{10}{6f}{18}
+
+### s039 m015 @02e59dc+0a50
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
+“Don't stay”
+“Sell Fruit”
+{50ef}{6f}{18}
+
+### s039 m016 @02e59dc+0a88
+{19}{12}Innkeeper{13}“Hmm. Bring some money next time. See ya.”{10}{6f}{18}
+
+### s039 m017 @02e59dc+0ac0
+{19}{6001}{6140}{6e}{1101=Pastel}{701382}“Huh? Over there... isn't that
+Morte and her sister?”{10}{6f}{18}
+
+### s039 m018 @02e59dc+0afc
+{19}{6001}{6140}{6e}{1101=Pastel}{701360}“Exploring's over! Phew...{10}{01}{1101=Pastel}{701324}It was only a little while, but, well,
+maybe it was kinda... like... a date...?
+..........{10}{01}{1101=Pastel}{701327}Ahaha... Well, you know, I mean, see!
+Oh, stop it!! Let's just go!!!”{10}{6f}{18}
+
+### s039 m019 @02e59dc+0bc8
+{19}{6001}{6140}{6e}{1101=Pastel}{701616}“All right! Let's give it our all today!”{10}{6f}{18}
+
+### s039 m020 @02e59dc+0c00
+{19}{6001}{6140}{6e}{1101=Pastel}{70161d}“Okay, let's go!”{10}{6f}{18}
+
+### s039 m021 @02e59dc+0c24
+{19}{6003}{6140}{6e}{1103=Shiizu}{701619}“How long are you gonna sleep? Let's go.”{10}{6f}{18}
+
+### s039 m022 @02e59dc+0c54
+{19}{6001}{6140}{6e}{1101=Pastel}{701615}“Looks like we can save here too. Well?”{10}{6f}{18}
+
+### s039 m023 @02e59dc+0c8c
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s039 m024 @02e59dc+0cb8
+{19}{12}Innkeeper{13}“Wanna save?”{10}{6f}{18}
+
+### s039 m025 @02e59dc+0cd8
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s039 m026 @02e59dc+0d04
+{19}{12}Innkeeper{13}“I see.”{10}{6f}{18}
+
+### s039 m027 @02e59dc+0d20
+{19}{12}Innkeeper{13}“Thanks a bunch!”{10}{6f}{18}
+
+### s039 m028 @02e59dc+0d48
+{19}{12}Innkeeper{13}“Wanna save?”{10}{6f}{18}
+
+### s039 m029 @02e59dc+0d68
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s039 m030 @02e59dc+0d94
+{19}{12}Innkeeper{13}“Okay.”{10}{6f}{18}
+
+### s039 m031 @02e59dc+0da8
+{19}{12}Innkeeper{13}“Thanks a bunch! See ya.”{10}{6f}{18}
+
+### s039 m032 @02e59dc+0dd8
+{19}{12}Innkeeper{13}“Wanna save?”{10}{6f}{18}
+
+### s039 m033 @02e59dc+0df8
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s039 m034 @02e59dc+0e24
+{19}{12}Innkeeper{13}“I see.”{10}{6f}{18}
+
+### s039 m035 @02e59dc+0e40
+{19}{12}Innkeeper{13}“Thanks a bunch!”{10}{6f}{18}
+
+### s039 m036 @02e59dc+0e68
+{19}{12}Innkeeper{13}“Wanna save?”{10}{6f}{18}
+
+### s039 m037 @02e59dc+0e88
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s039 m038 @02e59dc+0eb4
+{19}{12}Innkeeper{13}“I see.”{10}{6f}{18}
+
+### s039 m039 @02e59dc+0ed0
+{19}{12}Innkeeper{13}“Thanks a bunch!”{10}{6f}{18}
+
+### s039 m040 @02e59dc+0ef8
+{19}{12}Innkeeper{13}“Wanna saaave?”{10}{6f}{18}
+
+### s039 m041 @02e59dc+0f18
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Save”
+“Don't save”
+{5062}{6f}{18}
+
+### s039 m042 @02e59dc+0f44
+{19}{12}Innkeeper{13}“Okay.”{10}{6f}{18}
+
+### s039 m043 @02e59dc+0f58
+{19}{12}Innkeeper{13}“Thanks a bunch!”{10}{6f}{18}

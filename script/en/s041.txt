@@ -1,0 +1,146 @@
+### s041 m000 @0302110+09b4
+{19}{12}Digger 1{13}{7010d5}“What's up? Hm, need somethin'?”{10}{6f}{18}
+
+### s041 m001 @0302110+09e4
+{19}{12}Digger 1{13}“...”{10}{6f}{18}
+
+### s041 m002 @0302110+09fc
+{19}{12}Digger 1{13}{7013a2}“Huh?{10}{01}{12}Digger 1{13}{701317}Ain't you the one I met here before...?
+Well, whatever, you saved our hides.
+Thanks. See ya around.”{10}{6f}{18}
+
+### s041 m003 @0302110+0a8c
+{19}{12}Digger 2{13}{7010d0}“What's up? Hm, need somethin'?”{10}{6f}{18}
+
+### s041 m004 @0302110+0abc
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“I'm looking for {2301}TwinBee{2300}.”
+“I need to talk to {2301}TvvinBee{2300}.”
+“Oh, nothing.”
+{50ef}{6f}{18}
+
+### s041 m005 @0302110+0b24
+{19}{12}Digger 1{13}{7010a0}“You're lookin' for {2301}TwinBee{2300} and pals?
+Then head to {2301}Dr. Cinnamon{2300}'s Lab.{10}{01}{12}Digger 1{13}{7010a8}There's a {2302}Crab Train{2300} station past here,
+just hop on that and you're set.”{10}{6f}{18}
+
+### s041 m006 @0302110+0bd0
+{19}{12}Digger 2{13}{701085}“?? Ya mean {2301}TwinBee{2300}, don'tcha?
+Then head to {2301}Dr. Cinnamon{2300}'s Lab.{10}{01}{12}Digger 2{13}{7010b2}There's a {2302}Crab Train{2300} station past here,
+just hop on that and you're set.”{10}{6f}{18}
+
+### s041 m007 @0302110+0c84
+{19}{12}Digger 1{13}{7010ed}“Oh, is that so...”{10}{6f}{18}
+
+### s041 m008 @0302110+0cac
+{19}{12}Digger 2{13}“...”{10}{6f}{18}
+
+### s041 m009 @0302110+0cc4
+{19}{12}Digger 2{13}{7012f9}“Oh yeah, this turned up while I was diggin'.
+Don't look historic to me, so it's yours.”{10}{6f}{18}
+
+### s041 m010 @0302110+0d2c
+{19}
+“Got Ribbon Patch B.”{10}{18}
+
+### s041 m011 @0302110+0d54
+{19}“...”{10}{18}
+
+### s041 m012 @0302110+0d5c
+{19}“...”{10}{18}
+
+### s041 m013 @0302110+0d64
+{19}{12}Digger 1{13}{7010b0}“Whoa?? ...Y-you there,
+didn't you just come outta there?{10}{01}{12}Digger 1{13}{70107b}Yeah, you sure came outta there...
+These ruins were only just found. We don't
+know what they are, or even the way in...”{10}{01}{12}Digger 2{13}{701093}“Hm? How'd an outsider get in here,
+besides us? It's dangerous, ya know.”{10}{01}{6f}{18}
+
+### s041 m014 @0302110+0ea4
+{19}{12}Digger 1{13}{7010e7}“Heeey.{10}{01}{12}Digger 1{13}{70107e}If ya see {2301}Dr. Cinnamon{2300}, ask him
+to build us a machine that'll finish
+diggin' up these ruins in a jiffy!”{10}{01}{12}Digger 2{13}{7010b9}“That'd be swell! Ha ha ha!”{10}{01}{6f}{18}
+
+### s041 m015 @0302110+0f7c
+{19}{12}Digger 2{13}{7010d4}“Heeey. Off somewhere?”{10}{6f}{18}
+
+### s041 m016 @0302110+0fb0
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{70138b}“WinBee, is your injury okay, bee?”{10}{6f}{18}
+
+### s041 m017 @0302110+0fdc
+{19}{6009}{6140}{6204}{6e}{1109=WinBee}{701332}“I'm fine, it's nothing, bee...
+...{84060107a8}Ow ow!”{10}{01}{6008}{6140}{6204}{6e}{1108=TwinBee}{701398}“Don't push yourself, bee.”{10}{01}{6001}{6140}{6202}{6e}{1101=Pastel}{701345}“Yeah...
+Maybe we should head back to the Lab
+for a bit? Right, WinBee?”{10}{01}{6f}{18}
+
+### s041 m018 @0302110+1084
+{19}{6009}{6140}{6204}{6e}{1109=WinBee}{701354}“...Okay, bee.
+......Bee-bee? Wh-what's that...?”{10}{6f}{18}
+
+### s041 m019 @0302110+10c4
+{19}{6002}{6140}{6e}{1102=Mint}{701344}“Baabu, buu!
+Babu baabu.”{10}{01}{600a}{6140}{6201}{6e}{110a=GwinBee}{701308}“She says light is leaking out,
+so maybe that's the entrance.
+Want to take a look, bee?”{10}{01}{6f}{18}
+
+### s041 m020 @0302110+1160
+{19}{600a}{6140}{6204}{6e}{110a=GwinBee}{701371}“...Bee, I can't get in, bee.”{10}{6f}{18}
+
+### s041 m021 @0302110+118c
+{19}
+“...{1400=主人公}...”{10}{18}
+
+### s041 m022 @0302110+119c
+{19}{6008}{6140}{6e}{1108=TwinBee}{70139a}“Bee!?
+What was that...?”{10}{6f}{18}
+
+### s041 m023 @0302110+11c4
+{19}
+{70131a}“...{1400=主人公}...
+{1400=主人公}... come inside...
+TwinBee, you as well, please...”{10}{18}
+
+### s041 m024 @0302110+1204
+{19}{6002}{6140}{6202}{6e}{1102=Mint}{70137b}“Baabu! Babuu baabu.”{10}{01}{600a}{6140}{6202}{6e}{110a=GwinBee}{701366}“She says maybe only the chosen
+can get in, bee.”{10}{01}{6f}{18}
+
+### s041 m025 @0302110+1274
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{7013ab}“Will you be okay?”{10}{6f}{18}
+
+### s041 m026 @0302110+1290
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“I'll be fine, don't worry.”
+“I'm kinda scared...”
+{506f}{6f}{18}
+
+### s041 m027 @0302110+12d0
+{19}{6001}{6140}{620d}{6e}{1101=Pastel}{701357}“Really?
+Still, I'm a little worried.
+Be careful...”{10}{6f}{18}
+
+### s041 m028 @0302110+1314
+{19}{6001}{6140}{6204}{6e}{1101=Pastel}{701329}“Oh, come on...
+Don't chicken out now, of all times!
+Come on! Pull yourself together!”{10}{6f}{18}
+
+### s041 m029 @0302110+1370
+{19}{6008}{6140}{6e}{1108=TwinBee}{701397}“Okay, {1400=主人公},
+let's go in and have a look, bee.”{10}{6f}{18}
+
+### s041 m030 @0302110+13a0
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{7015de}“You're leaving already, {1400=主人公}...
+Of course. I'm sure {1400=主人公} has
+people waiting back in their own world.{10}{01}{1101=Pastel}{8116086b6c2c9a}{82ff800cb40000}{6200}{7015d4}{6304}Really, thank you for everything.
+You helped me, Light and Mint so much,
+so we'll be fine now.{10}{01}{1101=Pastel}{6207}{7015f4}{6304}{84050105b2}But come and play anytime... on Donburi Island.”{10}{6f}{18}
+
+### s041 m031 @0302110+14bc
+{19}{6008}{6140}{6e}{1108=TwinBee}{7015df}“Bee-bee...
+I never thought anyone but Light
+could handle me this well, bee.{10}{01}{1108=TwinBee}{701604}{1400=主人公}... it was fun, bee.”{10}{6f}{18}
+
+### s041 m032 @0302110+1538
+{19}{12}Filarclaw{13}{70101e}“{03}I have grown strong on the power
+of the comrades who have fallen...{10}{01}{12}Filarclaw{13}{70103c}Now I shall show you that power!”{10}{6f}{18}
+
+### s041 m033 @0302110+15c4
+{19}{12}Filarclaw{13}“{03}What...?
+Still... I still needed more power...?”{10}{6f}{18}

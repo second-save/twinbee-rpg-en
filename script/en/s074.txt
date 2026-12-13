@@ -1,0 +1,252 @@
+### s074 m000 @072ebb0+0c98
+{19}{6007}{6140}{6e}{1107=Madoka}{70122c}“Hee hee, I've started selling
+coffee and cookies here.
+Care to try one?”{10}{6f}{18}
+
+### s074 m001 @072ebb0+0cf4
+{19}{6007}{6140}{6e}{1107=Madoka}{70122c}“Hee hee, I've started selling
+coffee and cookies here.
+Care to try one?”{10}{6f}{18}
+
+### s074 m002 @072ebb0+0d50
+{19}{6008}{6140}{6201}{6e}{1108=TwinBee}{701169}“Phew. Madoka is safe, bee.”{10}{6f}{18}
+
+### s074 m003 @072ebb0+0d7c
+{19}{6007}{6140}{6208}{6e}{1107=Madoka}{701133}“Haaah?...
+Why aren't any customers coming today?...{10}{01}{1107=Madoka}{6204}{701120}{6304}Is there some kind of event today?
+Or a TV show nobody wants to miss?...{10}{01}{1107=Madoka}{6204}{70114b}{6304}Or, or... is it the release day
+of some super fun video game?{10}{01}{1107=Madoka}{701145}Aaah, what could it be?
+Now I really, really want to know...{10}{01}{1107=Madoka}{6205}{70112f}{6304}What if me... maybe I've been
+left all alone while Donburi Island
+is having some huge crisis...{10}{01}{1107=Madoka}{6205}{701171}{6304}Mmmm, I have to know...{10}{01}{1107=Madoka}{6204}{701135}{6304}Maybe I should close the shop
+and go take a look outside...
+{6204}No, no, I mustn't do that.{10}{01}{1107=Madoka}{701193}Ugh, but...{10}{01}{1107=Madoka}{6205}{70116c}{6304}Aaah {840001067d}itchy itchy itchy...!{10}{01}{1107=Madoka}{6201}{7011b1}{840001058c}Oh?”{10}{01}{6f}{18}
+
+### s074 m004 @072ebb0+0fe0
+{19}{6008}{6140}{6e}{1108=TwinBee}{70119b}“You only just noticed, bee?”{10}{6f}{18}
+
+### s074 m005 @072ebb0+1008
+{19}{6007}{6140}{6e}{1107=Madoka}{701163}“Hey, hey, TwinBee.
+Who's this?”{10}{6f}{18}
+
+### s074 m006 @072ebb0+103c
+{19}{6008}{6140}{6201}{6e}{1108=TwinBee}{7011b0}“This is {1400=主人公}, bee.”{10}{6f}{18}
+
+### s074 m007 @072ebb0+1060
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Nice to meet you, I'm {c1}.”
+“You're a bit odd, huh?”
+“One lemon tea, then.”
+{50ef}{6f}{18}
+
+### s074 m008 @072ebb0+10c0
+{19}{6007}{6140}{6e}{1107=Madoka}{70118c}“I'm Madoka. Nice to meet you.”{10}{6f}{18}
+
+### s074 m009 @072ebb0+10ec
+{19}{6007}{6140}{6208}{6e}{1107=Madoka}{701110}“Whaaat!? You think so?
+I'm not odd at all.{6203} Oh, I know!
+Do you like cookies?{10}{01}{1107=Madoka}{6200}{701125}They're fresh out of the oven,
+my newest creation!
+I call them ‘{2302}Morning Cookies{2300}’!”{10}{01}{6f}{18}
+
+### s074 m010 @072ebb0+11b0
+{19}{6007}{6140}{6e}{1107=Madoka}{7011a3}“Go on, help yourself.”{10}{6f}{18}
+
+### s074 m011 @072ebb0+11d0
+{19}{6007}{6140}{6203}{6e}{1107=Madoka}{701103}“Tee hee, this batch is packed full
+of everything you'd find on a breakfast
+table. Such a bargain♥{10}{01}{1107=Madoka}{701113}First, there's rice and miso soup.
+Then there's natto,
+and some dried horse mackerel, and......”{10}{6f}{18}
+
+### s074 m012 @072ebb0+12a4
+{19}{6007}{6140}{6201}{6e}{1107=Madoka}{7011aa}“Oh?”{10}{6f}{18}
+
+### s074 m013 @072ebb0+12c0
+{19}{6008}{6140}{6e}{1108=TwinBee}{70117d}“...?”{10}{6f}{18}
+
+### s074 m014 @072ebb0+12d8
+{19}{6008}{6140}{6204}{6e}{1108=TwinBee}{701142}“H-hey, hold on... {1400=主人公},
+sorry, but this is no time to relax, bee.”{10}{01}{6007}{6140}{6202}{6e}{1107=Madoka}{7010f9}“Sorry, I'm out of lemons right now...
+Coffee's ready in a jiffy, is that okay?
+{6200}To make up for it, I'll add a cookie.{10}{01}{1107=Madoka}{70112b}They're fresh out of the oven,
+my newest creation!
+I call them ‘{2302}Creamy Cookies{2300}’!”{10}{01}{6f}{18}
+
+### s074 m015 @072ebb0+1400
+{19}{6007}{6140}{6e}{1107=Madoka}{70119d}“Go on, help yourself.”{10}{6f}{18}
+
+### s074 m016 @072ebb0+1420
+{19}{6007}{6140}{6203}{6e}{1107=Madoka}{7010fd}“...Take one bite, and your mouth
+fills with crunchy cookie in harmony
+with creamy miso mayonnaise!{10}{01}{1107=Madoka}{70115b}Mmm...
+It's my proudest work in ages♥”{10}{6f}{18}
+
+### s074 m017 @072ebb0+14d0
+{19}{6007}{6140}{6201}{6e}{1107=Madoka}{7011aa}“Oh?”{10}{6f}{18}
+
+### s074 m018 @072ebb0+14ec
+{19}{6008}{6140}{6205}{6e}{1108=TwinBee}{701173}“...?”{10}{6f}{18}
+
+### s074 m019 @072ebb0+1504
+{19}{6007}{6140}{6e}{1107=Madoka}{701192}“By the way, where's Light?”{10}{01}{6008}{6140}{6e}{1108=TwinBee}{701188}“W-well, the thing is...”{10}{01}{6f}{18}
+
+### s074 m020 @072ebb0+154c
+{19}{6007}{6140}{6202}{6e}{1107=Madoka}{70112e}“Wh-... but that's terrible!
+I'm coming with you! I want to help!”{10}{6f}{18}
+
+### s074 m021 @072ebb0+15a0
+{19}{6007}{6140}{6207}{6e}{1107=Madoka}{701191}“Eek! No peeking!”{10}{6f}{18}
+
+### s074 m022 @072ebb0+15cc
+{19}{6007}{6140}{6203}{6e}{1107=Madoka}{70118b}“Ta-daaa! Sorry to keep you waiting!{10}{01}{1107=Madoka}{6206}{701141}I've got this, made for me
+by my grandpa! I'll be fine!”{10}{6f}{18}
+
+### s074 m023 @072ebb0+1644
+{19}{6007}{6140}{6206}{6e}{1107=Madoka}{701162}“Let's go!! Where are the bad guys?”{10}{6f}{18}
+
+### s074 m024 @072ebb0+1680
+{19}{6007}{6140}{6203}{6e}{1107=Madoka}{70122b}“Wow! You came so quickly...
+I'm kinda a bit touched...♥”{10}{6f}{18}
+
+### s074 m025 @072ebb0+16d4
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“No, I just happened by.”
+“For you, Madoka...”
+“Are you giving me something?”
+{50ef}{6f}{18}
+
+### s074 m026 @072ebb0+1728
+{19}{6007}{6140}{6e}{1107=Madoka}{7011f5}“Oh, you're such a tease!
+But it's fine. You don't have to say it.
+You want a date with cute little me...{10}{01}{1107=Madoka}{6203}{701209}Then it's settled! Let's go♥
+Sorry, Pastel, mind the shop with Mint♥
+Come on!! Go, go!!!”{10}{6f}{18}
+
+### s074 m027 @072ebb0+1814
+{19}{6001}{6140}{620e}{6e}{1101=Pastel}{7012b5}“Wh-wh-wait a bit!!”{10}{6f}{18}
+
+### s074 m028 @072ebb0+183c
+{19}{6007}{6140}{6203}{6e}{1107=Madoka}{701211}“Eek, {1400=主人公}, you!!
+I mean, sure, even I think I'm
+a bit of a catch, but still...{10}{01}{1107=Madoka}{6204}{7011f8}Well, of course {1400=主人公} couldn't
+fail to notice my charms... Hee hee hee.
+I know♥ Let's go on a date! A date!!{10}{01}{1107=Madoka}{6203}{70124b}Sorry, Pastel, mind the shop with Mint♥
+Come on!! Go, go!!!”{10}{6f}{18}
+
+### s074 m029 @072ebb0+1980
+{19}{6001}{6140}{620e}{6e}{1101=Pastel}{7012b5}“Wh-wh-wait a bit!!”{10}{6f}{18}
+
+### s074 m030 @072ebb0+19a8
+{19}{6007}{6140}{6202}{6e}{1107=Madoka}{701255}“...Hmm......Ha ha ha...
+Well, something like that.”{10}{6f}{18}
+
+### s074 m031 @072ebb0+19e8
+{19}{6007}{6140}{6203}{6e}{1107=Madoka}{701269}“I'm baaack!
+Sorry for leaving you with the shop...”{10}{01}{6001}{6140}{6e}{1101=Pastel}{7011f6}“I'll say... But for friendship's sake,
+I'll let it slide just this once.
+...So, so, how was it? Was it fun?”{10}{01}{6f}{18}
+
+### s074 m032 @072ebb0+1a9c
+{19}{6007}{6140}{6203}{6e}{1107=Madoka}{70124a}“It was suuuper fun!
+Right, {1400=主人公}♥
+Hee hee♥”{10}{01}{6001}{6140}{6202}{6e}{1101=Pastel}{701232}“Hmmm, I see...
+So that's how {1400=主人公} is...
+Huh...”{10}{01}{6f}{18}
+
+### s074 m033 @072ebb0+1b3c
+{19}{6007}{6140}{6e}{1107=Madoka}{70128d}“Hmm. Well, it was fun.”{10}{01}{6001}{6140}{6202}{6e}{1101=Pastel}{701232}“Hmmm, I see...
+So that's how {1400=主人公} is...
+Huh...”{10}{01}{6f}{18}
+
+### s074 m034 @072ebb0+1bc0
+{19}{6007}{6140}{6e}{1107=Madoka}{70128d}“Hmm. Well, it was fun.”{10}{01}{6001}{6140}{6202}{6e}{1101=Pastel}{701232}“Hmmm, I see...
+So that's how {1400=主人公} is...
+Huh...”{10}{01}{6f}{18}
+
+### s074 m035 @072ebb0+1c44
+{19}{6007}{6140}{6208}{6e}{1107=Madoka}{70123b}“Weeell...
+It wasn't quite what I'd hoped for...”{10}{01}{6001}{6140}{6202}{6e}{1101=Pastel}{701232}“Hmmm, I see...
+So that's how {1400=主人公} is...
+Huh...”{10}{01}{6f}{18}
+
+### s074 m036 @072ebb0+1cdc
+{19}{6007}{6140}{6208}{6e}{1107=Madoka}{70123b}“Weeell...
+It wasn't quite what I'd hoped for...”{10}{01}{6001}{6140}{6202}{6e}{1101=Pastel}{701232}“Hmmm, I see...
+So that's how {1400=主人公} is...
+Huh...”{10}{01}{6f}{18}
+
+### s074 m037 @072ebb0+1d74
+{19}{6007}{6140}{6208}{6e}{1107=Madoka}{70123b}“Weeell...
+It wasn't quite what I'd hoped for...”{10}{01}{6001}{6140}{6202}{6e}{1101=Pastel}{701232}“Hmmm, I see...
+So that's how {1400=主人公} is...
+Huh...”{10}{01}{6f}{18}
+
+### s074 m038 @072ebb0+1e0c
+{19}{6007}{6140}{6e}{1107=Madoka}{701071}“Oh, right... Hey, have you been to
+Wreath Castle Studio yet?
+Something about it bugs me...”{10}{6f}{18}
+
+### s074 m039 @072ebb0+1e6c
+{19}{6007}{6140}{6e}{1107=Madoka}{701074}“Hey, aren't there people in trouble
+at Dessert Junior High too?”{10}{6f}{18}
+
+### s074 m040 @072ebb0+1eac
+{19}{6007}{6140}{6e}{1107=Madoka}{70106b}“Nothing to do... I'm a bit bored...
+But when that happens, I bet you guys
+head to the Cinnamon Lab first, right?”{10}{6f}{18}
+
+### s074 m041 @072ebb0+1f24
+{19}{6007}{6140}{6e}{1107=Madoka}{70106e}“Oh, hey, have you been to Bigaro Hall?
+It's usually pretty crowded there,
+but there's a pay phone outside. Handy!”{10}{6f}{18}
+
+### s074 m042 @072ebb0+1fac
+{19}{6007}{6140}{6e}{1107=Madoka}{701069}“Whew, I haven't had fun in ages.
+Have you ever been to Madler Land?
+Oh, but it's probably in trouble too...”{10}{6f}{18}
+
+### s074 m043 @072ebb0+2028
+{19}{6007}{6140}{6e}{1107=Madoka}{701070}“Oh yeah. Past Sunset Park,
+I think there's a tiny little village.
+I've never been there myself, though...”{10}{6f}{18}
+
+### s074 m044 @072ebb0+20a0
+{19}{6007}{6140}{6e}{1107=Madoka}{70106d}“Hey, hey, there are ruins on Mt. Niko Niko?
+I've always wondered about that mountain...
+Why is it smiling, anyway?”{10}{6f}{18}
+
+### s074 m045 @072ebb0+2120
+{19}{6007}{6140}{6e}{1107=Madoka}{70106f}“Hey, hey, you're going to the dig site
+by ‘Cape Eternity’ Station?
+Is there something there?”{10}{6f}{18}
+
+### s074 m046 @072ebb0+2198
+{19}{6007}{6140}{6e}{1107=Madoka}{70106c}“Hey, you went to City Island?
+Lucky... I hear the shopping street
+there has an amazing raffle going on.”{10}{6f}{18}
+
+### s074 m047 @072ebb0+221c
+{19}{6007}{6140}{6e}{1107=Madoka}{70106a}“Hey, they found Light's soul
+way up high in the clouds?
+That high up... oh, of course.{10}{01}{1107=Madoka}{701072}With TwinBee you can fly right there.
+But don't overdo it... Good luck.”{10}{6f}{18}
+
+### s074 m048 @072ebb0+22d4
+{19}{6007}{6140}{6e}{1107=Madoka}{701073}“No customers... I'm a bit bored...”{10}{6f}{18}
+
+### s074 m049 @072ebb0+2308
+{19}{6007}{6140}{6e}{1107=Madoka}{70128e}“Oh, {1400=主人公}.
+You brought it for me!{10}{01}{1107=Madoka}{701234}With this... hee hee.
+I think I can give you something special.”{10}{6f}{18}
+
+### s074 m050 @072ebb0+2388
+{19}{6007}{6140}{6203}{6e}{1107=Madoka}{7012a9}“For now, this is it!{10}{01}{1107=Madoka}{701282}Here, a p-r-e-s-e-n-t♥”{10}{6f}{18}
+
+### s074 m051 @072ebb0+23d4
+{19}{6007}{6140}{6e}{1107=Madoka}{701286}“I'm still a bit short on ingredients...{10}{01}{1107=Madoka}{701297}Bring me lots more stuff, okay?”{10}{6f}{18}
+
+### s074 m052 @072ebb0+2428
+{19}{6001}{6140}{6200}{6e}{1101=Pastel}{70123d}“Okay, {1400=主人公}, time to go.
+Dr. Warumon is waiting for us
+at Sunset Park...{10}{01}{1101=Pastel}{701246}We're past the time we agreed on...
+Do you think he's still there? He is, right?”{10}{6f}{18}
+

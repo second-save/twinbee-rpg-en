@@ -1,0 +1,136 @@
+### s103 m000 @0aa78a0+0420
+{19}{12}Game{13}{3000}“Maybe I'll give it a try”
+“No time for games”
+“Hear how to play”
+{50e2}{6f}{18}
+
+### s103 m001 @0aa78a0+0470
+{19}
+“Press {0201} to shoot, and {0200} or {0203} to throw
+the bombs you keep hidden on you.{10}{01}
+Press {0202} for the menu; choose EXIT to quit.{10}{01}
+Tap Up, Left or Right twice quickly to dash.
+When your LIFE runs out, it's game over.{10}{01}
+Shoot enemies down and grab the items they drop
+to power up. Bombing them scores more, but
+they won't drop any items.{10}{01}
+Take out a bunch at once with shots and you
+might get something nice. Go for a high score!”{10}{18}
+
+### s103 m002 @0aa78a0+0648
+{19}
+“It's a game.”{10}{18}
+
+### s103 m003 @0aa78a0+0658
+{19}
+“This one's a game too.”{10}{18}
+
+### s103 m004 @0aa78a0+066c
+{19}
+“Another game over here.”{10}{18}
+
+### s103 m005 @0aa78a0+0684
+{19}
+“This one's a game too.”{10}{18}
+
+### s103 m006 @0aa78a0+0698
+{19}
+“Looks like a game.”{10}{18}
+
+### s103 m007 @0aa78a0+06b0
+{19}{12}Poli-Poli Canvas{13}{3000}“Take a photo”
+“Never mind”
+{5062}{6f}{18}
+
+### s103 m008 @0aa78a0+06e4
+{19}{12}Who's in the photo?{13}{3000}“Just me...”
+“With Pastel”
+“With Mint”
+{50ef}{6f}{18}
+
+### s103 m009 @0aa78a0+0720
+{19}{12}Poli-Poli Canvas{13}{3000}“Take a photo”
+“Never mind”
+{5062}{6f}{18}
+
+### s103 m010 @0aa78a0+0754
+{19}{12}Who's in the photo?{13}{3000}“Just me...”
+“With Shiizu”
+“With Salute”
+{50ef}{6f}{18}
+
+### s103 m011 @0aa78a0+0790
+{19}{12}Poli-Poli Canvas{13}{3000}“Take a photo”
+“Never mind”
+{5062}{6f}{18}
+
+### s103 m012 @0aa78a0+07c4
+{19}{12}Who's in the photo?{13}{3000}“Just me...”
+“With Pastel”
+{506f}{6f}{18}
+
+### s103 m013 @0aa78a0+07f8
+{19}{12}Poli-Poli Canvas{13}{3000}“Take a photo”
+“Never mind”
+{5062}{6f}{18}
+
+### s103 m014 @0aa78a0+082c
+{19}{12}Poli-Poli Canvas{13}{3000}“Take a photo”
+“Never mind”
+{5062}{6f}{18}
+
+### s103 m015 @0aa78a0+0860
+{19}{12}Who's in the photo?{13}{3000}“Just me...”
+“With Pastel”
+“With Mint”
+{50ef}{6f}{18}
+
+### s103 m016 @0aa78a0+089c
+{19}{12}Poli-Poli Canvas{13}{3000}“Take a photo”
+“Never mind”
+{5062}{6f}{18}
+
+### s103 m017 @0aa78a0+08d0
+{19}{12}Who's in the photo?{13}{3000}“Just me...”
+“With Shiizu”
+“With Salute”
+{50ef}{6f}{18}
+
+### s103 m018 @0aa78a0+090c
+{19}{12}Poli-Poli Canvas{13}{3000}“Take a photo”
+“Never mind”
+{5062}{6f}{18}
+
+### s103 m019 @0aa78a0+0940
+{19}{12}Who's in the photo?{13}{3000}“Just me...”
+“With Pastel”
+{506f}{6f}{18}
+
+### s103 m020 @0aa78a0+0974
+{19}{12}Poli-Poli Canvas{13}{3000}“Take a photo”
+“Never mind”
+{5062}{6f}{18}
+
+### s103 m021 @0aa78a0+09a8
+{19}{12}Guru-Guru Spin{13}{3000}“Give it a go”
+“Nah, maybe not”
+“Hear how to play”
+{50e2}{6f}{18}
+
+### s103 m022 @0aa78a0+09f4
+{19}
+“Push the prizes up from below with the spinning
+pole and knock them off the front edge.{10}{01}
+Hold {0202} to move down; let go to stop.
+Hold {0203} to move right; let go and it stops
+and spins on the spot.”{10}{18}
+
+### s103 m023 @0aa78a0+0ab4
+{19}{12}Hammer Game{13}{3000}“Try it out”
+“I'll pass”
+{5062}{6f}{18}
+
+### s103 m024 @0aa78a0+0ae8
+{19}{12}Hammer Game{13}{3000}“Try it out”
+“I'll pass”
+{5062}{6f}{18}

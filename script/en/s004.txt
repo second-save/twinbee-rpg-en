@@ -1,0 +1,27 @@
+### s004 m000 @0088080+0114
+{19}{12}Shooting Star Tool Shop{13}“Today only: rock-bottom prices!
+Serious customers and funny customers
+get special deals!”{10}{6f}{18}
+
+### s004 m001 @0088080+017c
+{19}{12}Kid{13}“There was a huge noise over by the park,
+and then all kinds of stuff fell on the village.”{10}{6f}{18}
+
+### s004 m002 @0088080+01d8
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Wow, that sounds dangerous.”
+“One of Dr. Warumon's machines?”
+“Not interested.”
+{50ef}{6f}{18}
+
+### s004 m003 @0088080+0230
+{19}{12}Kid{13}“The guy from the shop was gathering up
+all the stuff that fell from the sky.
+Is he... gonna sell it, I wonder?”{10}{6f}{18}
+
+### s004 m004 @0088080+02a4
+{19}{12}Kid{13}“The guy from the shop was gathering up
+all the stuff that fell from the sky.
+Is he... gonna sell it, I wonder?”{10}{6f}{18}
+
+### s004 m005 @0088080+0318
+{19}{12}Kid{13}“Hooray for {1400=主人公}!”{10}{6f}{18}

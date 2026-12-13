@@ -1,0 +1,8 @@
+### s032 m000 @02cad80+0144
+{19}{12}Old Guy{13}“Welcome!”{10}{6f}{18}
+
+### s032 m001 @02cad80+0160
+{19}{12}Old Guy{13}“Thank you very much.”{10}{6f}{18}
+
+### s032 m002 @02cad80+0184
+{19}{12}Old Guy{13}“...Just looking, huh...”{10}{6f}{18}
