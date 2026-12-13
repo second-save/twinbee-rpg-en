@@ -14,719 +14,886 @@ u0012	1	15	迷黄照水{fd03}えエ
 u0013	1	11	{fa11}{f13c}{f0b5}{0206}	
 u0014	1	11	兄％{f61d}{f25f}	
 u0015	1	11	Ｑ{f838}{f25f}ぅ	
-u0016	1	15	認認認認認認{e000}	
-u0017	1	11	ブ{ff3f}{ff9f}{ff39}	
-u0018	1	7	広ヴ{01}	
-u0019	1	7	妹ピ	
-u0020	2	15	証{fc00}赤流あア行	
-u0021	1	11	証証証証証	
-u0022	9	7	労労労	
-u0023	3	11	了南連役紹	
-u0024	2	11	修起身{fd0f}	
-u0025	3	7	{f77e}{fd8e}	
-u0026	3	7	認オ	
-u0027	2	11	{f349}{f729}{ff72}{ff67}	
-u0028	2	7	ぜケ	
-u0029	2	7	認タ	
-u0030	2	23	辺奴利密徐、{fc04}{fd04}おオ	
-u0031	1	11	水水水水	
-u0032	1	7	訳訳	
-u0033	1	7	イ{ff09}	
-u0034	2	11	ポイント	Points
-u0035	1	7	ううう	
-u0036	1	7	うう	
-u0037	1	6	{f09a}ア	
-u0038	1	7	回あ	
-u0039	2	11	{fe6f}{fd5a}ぽ肥	
-u0040	1	7	パ{ff4e}	
-u0041	6	7	アア	
-u0042	1	7	ヤ{f36f}{fe4d}	
-u0043	1	11	ベアＺ主ベ{bf}	
-u0044	1	7	Ｚ主ベ{bf}	
-u0045	1	11	{ee01}用{fb01}{0202}	
-u0046	1	11	流畑{ea02}あ流{bc}	
-u0047	1	7	流ああ{bc}	
-u0048	1	7	鉄法	
-u0049	2	7	する	On
-u0050	2	7	しない	Off
-u0051	2	7	ふかん	Above
-u0052	2	7	ついび	Follow
-u0053	2	11	ダッシュ	Dash
-u0054	2	11	ゆっくり	Walk
-u0055	2	11	デフォルト	Default
-u0056	2	11	カスタム	Custom
-u0057	2	11	♥{f993}動対応	♥Vibration
-u0058	2	19	♥カメラ切り{fb63}え	♥Camera
-u0059	2	15	♥マップ表示	♥Map Display
-u0060	2	15	♥マップ{fa91}置	♥Map Position
-u0061	2	19	♥{0201}ボタン切り{fb63}え	♥{0201} Button
-u0062	2	15	シナモン研究所	Cinnamon Lab
-u0063	2	19	ニコニコ山乗り□駅	Mt. Niko Niko Stn
-u0064	2	19	タンポポタウン駅	Dandelion Stn
-u0065	1	15	デザート中学	DessertJrHigh
-u0066	1	19	リース{f996}スタジオ	Wreath Studio
-u0067	1	15	ファンタジアン	Fantasian
-u0068	2	15	チルコタウン駅	Chirco Stn
-u0069	2	15	ビガロホール	Bigaro Hall
-u0070	2	15	マドラーランド	Madler Land
-u0071	2	23	チューリップ村北□駅	Tulip Village N. Stn
-u0072	1	15	占いのやかた	Fortune House
-u0073	1	11	夕陽の公園	Sunset Pk.
-u0074	2	7	流星村	Meteor
-u0075	3	11	永久の岬駅	Cape Stn
-u0076	1	15	都会島中{fd02}広場	City Is. Plaza
-u0077	1	15	レンゲ島の村	Renge Village
-u0078	1	7	？雲	
-u0079	1	7	ア{f31e}	
-u0080	1	11	{f5a2}{0218}校隣	
-u0081	1	11	診{f5c6}正堂	
-u0082	1	7	{ff1f}ア	
-u0083	1	7	あばば	
-u0084	1	31	もじれつを\nひょうじするてすと	String\ndisplay test
-u0085	1	15	ひょうじょう	Expression
-u0086	1	11	いでぽん	
-u0087	7	10	パステル	Pastel
-u0088	4	6	ミント	Mint
-u0089	4	6	シーズ	Shiizu
-u0090	5	10	サリュート	Salute
-u0091	4	6	モルテ	Morte
-u0092	4	10	フィーレン	Fieren
-u0093	6	6	マドカ	Madoka
-u0094	6	10	ツインビー	TwinBee
-u0095	6	10	ウィンビー	WinBee
-u0096	6	10	グインビー	GwinBee
-u0097	2	11	メローラ	Melora
-u0098	3	7	ライト	Light
-u0099	4	11	シナモン	Cinnamon
-u0100	4	11	ザコビー	Zakobee
-u0101	6	11	ワルモン	Warumon
-u0102	2	11	アップル	Apple
-u0103	2	7	ピーチ	Peach
-u0104	2	11	ホワイト	White
-u0105	2	11	マスタード	Mustard
-u0106	2	7	ラピス	Lapis
-u0107	2	7	リトル	Little
-u0108	1	15	うらないババア	Fortune Hag
-u0109	1	11	ぶらっく１	Black 1
-u0110	1	11	ぶらっく２	Black 2
-u0111	1	15	ふろパステル	Bath Pastel
-u0112	1	11	ふろミント	Bath Mint
-u0113	1	15	おまけパステル	Bonus Pastel
-u0114	1	15	おまけマドカ	Bonus Madoka
-u0115	1	19	おまけサリュート	Bonus Salute
-u0116	1	15	おまけモルテ	Bonus Morte
-u0117	1	19	おまけフィーレン	Bonus Fieren
-u0118	1	15	おまけシナモン	Bonus Cinnamon
-u0119	1	15	おまけワルモン	Bonus Warumon
-u0120	3	26	つかえるものがありません	Nothing to use.
-u0121	1	15	{ff8c}証{e013}{0280}{e813}{0280}	
-u0122	1	7	？？？	???
-u0123	1	14	まだ作れません	Can't make yet
-u0124	1	7	攻撃力	Attack
-u0125	1	7	経験値	EXP
-u0126	1	19	つぎのレベルまで	To next level
-u0127	1	7	あと	Left
-u0128	1	11	ベルパワー	Bell Power
-u0129	1	11	協力攻撃	Team Atk
-u0130	1	15	アクセサリー	Accessory
-u0131	1	26	アクセサリーがありません	No accessories.
-u0132	1	6	はずす	Remove
-u0133	1	6	なし	None
-u0134	1	23	♥サウンドはどうする？	♥Sound mode?
-u0135	1	27	♥メッセージスピードは？	♥Message speed?
-u0136	1	27	♥せんとうのスピードは？	♥Battle speed?
-u0137	1	23	♥ウインドウのわくは？	♥Window frame?
-u0138	1	27	♥ウインドウのもようは？	♥Window pattern?
-u0139	2	11	ステレオ	Stereo
-u0140	2	11	モノラル	Mono
-u0141	2	7	はやい	Fast
-u0142	2	7	ふつう	Normal
-u0143	2	7	おそい	Slow
-u0144	1	7	一気に	Turbo
-u0145	1	14	おどった記録	Dance Record
-u0146	1	18	ぬいぐるみの記録	Plushie Record
-u0147	1	22	シューティングの記録	Shooting Record
-u0148	1	14	たたいた記録	Hammer Record
-u0149	1	14	思い出の写真	Memory Photos
-u0150	1	10	ひとりで	Alone
-u0151	1	10	パステルと	w/ Pastel
-u0152	1	10	ミントと	w/ Mint
-u0153	1	10	シーズと	w/ Shiizu
-u0154	1	14	サリュートと	w/ Salute
-u0155	1	7	枚目	Photo
-u0156	1	15	この写真の数：	Photo count:
-u0157	1	15	遊んだ回数：	Times played:
-u0158	1	14	とびおりた記録	Jump Record
-u0159	1	10	つりの記録	Fishing
-u0160	2	11	？？？？	????
-u0161	1	11	自己ベスト	My Best
-u0162	1	15	挑戦した回数：	Attempts:
-u0163	1	7	合計	Total
-u0164	1	7	たこ	Octo
-u0165	2	15	ジェニファー	Jennifer
-u0166	2	7	{fe84}り	Puri
-u0167	2	11	ジェリー	Jerry
-u0168	2	7	美味男	Yummo
-u0169	2	11	ねりもの	Fishcake
-u0170	2	11	トゲダラケ	Spikeball
-u0171	2	15	おめん好き♥	Mask Lover♥
-u0172	2	11	ドカンねこ	Boom Cat
-u0173	2	7	シーラ	Sheila
-u0174	2	7	さめ	Shark
-u0175	2	19	コバルトグローブ	Cobalt Glove
-u0176	2	11	{fe84}る{fe84}る	Wobbly
-u0177	2	15	キングかきち	King Kakichi
-u0178	2	11	ハワード{fc05}	Sir Howard
-u0179	3	6	{ff72}ラ	Wig
-u0180	2	15	大{fc02}ロマンチカ	Big Romantica
-u0181	2	11	ながぐつ	Rain Boot
-u0182	2	19	ミッドナイト{fb95}事	Midnight Affair
-u0183	3	14	かぶってポン	Pop-On Hat
-u0184	2	7	はにき	Haniki
-u0185	3	14	ブルマ（ＸＬ）	Bloomers XL
-u0186	2	19	シッポまであんこ	Stuffed to Tail
-u0187	3	14	伝説の{fc00}っぽい	Legendary-ish
-u0188	1	23	しばらくおまちください	Please wait...
-u0189	1	19	♥本日のお題目♥	♥Today's Topic♥
-u0190	1	39	もしＲＰＧの\n中に入れると\nしたら・・・	If you could\njump into an\nRPG...
-u0191	1	11	{0200}で聞く	{0200} Ask
-u0192	1	11	{0201}で戻る	{0201} Back
-u0193	1	14	キュアタッチ	Cure Touch
-u0194	1	51	投げキッスみたい\nなやさしい回復♥\n味方一人に有効	A gentle heal,\nlike a kiss♥\nOne ally
-u0195	1	14	リボンアタック	Ribbon Attack
-u0196	1	43	リボンのエッジで\n切りきざむ！\n敵単体に有効	Slices with the\nribbon's edge!\nOne enemy
-u0197	1	18	キューティテント	Cutie Tent
-u0198	1	43	ピンクのテントで\nみんな回復\n味方全貝に有効	A pink tent\nheals everyone\nAll allies
-u0199	1	22	プリティ・アラモード	Pretty a la Mode
-u0200	1	47	大気中の電子を\nまきこんで攻撃！\n敵全体に有効	Draws in the\nair's electrons!\nAll enemies
-u0201	1	18	ハートフルシフォン	Heartful Chiffon
-u0202	1	51	リボンで相手を\nつつみこんで攻撃\n同時に味方は回復	Wraps foes in\nribbons, and\nheals the party
-u0203	2	10	ぶんなげ	Big Toss
-u0204	1	43	ウィンビーが\nツインビーなげる\n敵単体に有効	WinBee throws\nTwinBee!\nOne enemy
-u0205	2	10	ガッチンコ	Ka-Bonk
-u0206	1	43	ツインビーと\nぶつかってみよう\n敵全体に有効	Try crashing\ninto TwinBee!\nAll enemies
-u0207	1	14	カーブレーザー	Curve Laser
-u0208	1	43	グインビーと\nくっついて攻撃\n敵全体に有効	Team up with\nGwinBee!\nAll enemies
-u0209	3	14	Ｓグインビー	S-GwinBee
-u0210	3	43	グインビーの\nスペシャル攻撃だ\n敵全体に有効	GwinBee's\nspecial attack!\nAll enemies
-u0211	1	18	イダテンカプセル	Speed Capsule
-u0212	1	43	スピードが{fb80}く\nなるカプセル\n味方一人に有効	A capsule that\nboosts speed\nOne ally
-u0213	1	18	ガラ・グレネード	Rattle Grenade
-u0214	1	39	ガラガラに\n見せかけた爆弾\n敵単体に有効	A bomb posing\nas a rattle\nOne enemy
-u0215	1	14	ミラクルボイス	Miracle Voice
-u0216	1	43	ミントの強力な\n泣き声で攻撃！\n敵全体に有効	Mint's mighty\nwail attacks!\nAll enemies
-u0217	1	14	ハードカプセル	Hard Capsule
-u0218	1	47	{fb12}御力アップの\nとくせいカプセル\n味方一人に有効	A special\ndefense capsule\nOne ally
-u0219	1	18	カミサマカプセル	Divine Capsule
-u0220	1	43	きぜつはこれで\n回復できる\n味方一人に有効	Fainting is\ncured by this\nOne ally
-u0221	2	14	ビッグショット	Big Shot
-u0222	1	39	ツインビーと\n一緒にうて！\n敵単体に有効	Fire along\nwith TwinBee!\nOne enemy
-u0223	2	14	デルタショット	Delta Shot
-u0224	2	43	するどいショット\nが敵を攻撃\n敵単体に有効	A sharp shot\nhits the foe\nOne enemy
-u0225	1	47	みじかいレーザー\nを連射して攻撃\n敵単体に有効	Rapid-fires\nshort lasers\nOne enemy
-u0226	1	10	ボンバー	Bomber
-u0227	1	43	パンチ連{fb81}で\n敵をノックアウト\n敵単体に有効	A punch flurry\nto KO the foe\nOne enemy
-u0228	2	10	合体ビーム	Combo Beam
-u0229	2	47	ブラックツインビ\nー最強の攻撃だ\n敵全体に有効	Black TwinBee's\nultimate attack\nAll enemies
-u0230	1	6	バリア	Shield
-u0231	1	47	直接攻撃なら３回\nたえるバリア\n味方一人に有効	Withstands 3\ndirect attacks\nOne ally
-u0232	1	10	レストア	Restore
-u0233	1	31	ＨＰ３００回復\n味方一人に有効	Heals 300 HP\nOne ally
-u0234	1	10	ヒーリング	Healing
-u0235	1	31	ＨＰが１００回復\n味方一人に有効	Heals 100 HP\nOne ally
-u0236	1	18	リフレクトオーラ	Reflect Aura
-u0237	1	43	一部の攻撃を\n反射するバリア\n味方一人に有効	Bounces back\nsome attacks\nOne ally
-u0238	1	22	リインカーネーション	Reincarnation
-u0239	1	47	きぜつした仲間を\nおこしてあげる\n味方一人に有効	Wakes up an\nally who fainted\nOne ally
-u0240	2	14	パワーフレア	Power Flare
-u0241	2	43	モルテとフィー\nレンの強力攻撃\n敵全体に有効	Morte & Fieren\nteam attack!\nAll enemies
-u0242	2	18	オールヒーリング	All Healing
-u0243	2	31	ＨＰ回復の超能力\n味方全貝に有効	Psychic healing\nAll allies
-u0244	1	14	サイコカッター	Psycho Cutter
-u0245	1	39	風をおこして\n敵を切り{fb77}く\n敵全体に有効	Wind that\nslices foes\nAll enemies
-u0246	1	10	ダウジング	Dowsing
-u0247	1	47	地中エネルギーを\nあつめて攻撃！\n敵単体に有効	Draws on the\nearth's energy!\nOne enemy
-u0248	1	22	ファイナルストライク	Final Strike
-u0249	1	47	くらったら最後\nあの世いき決定！\n敵全体に有効	One hit and\nit's lights out!\nAll enemies
-u0250	1	18	ギャラクティカボム	Galactica Bomb
-u0251	1	43	地{fd05}も{fd06}{fd07}も\nくずれるパワー\n敵全体に有効	Power to break\nearth and sky\nAll enemies
-u0252	1	18	ファイアオブデス	Fire of Death
-u0253	1	39	何もかもつつむ\n悪魔の{fd03}{fd10}\n敵全体に有効	Devil's flames\nengulf all\nAll enemies
-u0254	1	18	ラストアポカリプス	Last Apocalypse
-u0255	1	43	あとはほろびさる\nのみ・・・！\n敵全体に有効	All that's left\nis ruin...!\nAll enemies
-u0256	1	22	グレートデスペラード	Great Desperado
-u0257	1	43	ハチのすに\nしてやるぜ・・・\n敵全体に有効	Swiss cheese\ntime, punk...\nAll enemies
-u0258	1	22	ステューピドウィンド	Stupid Wind
-u0259	1	43	風のやいばで\n切りさきまくれ！\n敵全体に有効	Blades of wind\nshred 'em all!\nAll enemies
-u0260	1	26	売るアイテムがありません	Nothing to sell.
-u0261	1	22	フルーツがありません	You have no fruit.
-u0262	1	7	おかね	Money
-u0263	1	11	ごうけい	Total
-u0264	1	7	装備中	Worn
-u0265	2	11	ブブブブ	Bubububu
-u0266	2	7	ダン	Dan
-u0267	2	7	カフス	Cuffs
-u0268	2	15	ミスターダンス	Mister Dance
-u0269	2	7	エイダ	Ada
-u0270	2	7	ポニー	Pony
-u0271	2	11	コギャル	Kogal
-u0272	2	7	エディ	Eddie
-u0273	1	39	たすけて・・・たすけてください・・・	Help... please help me...
-u0274	1	7	主人公	Hero
-u0275	1	19	今回の{fb54}険の主役。	This quest's star.
-u0276	1	19	現実世界からきた	Came from reality,
-u0277	1	15	キミの分身だ。	It's YOU!
-u0278	1	19	本来ツインビーを	TwinBee's usual
-u0279	1	19	動かすパイロット。	pilot. But this
-u0280	1	15	だけど今回は？	time...?
-u0281	1	15	どんぶり島の	The idol of
-u0282	1	19	アイドル的存在♥	Donburi Island♥
-u0283	1	19	キミをサポート♥	Here to help you♥
-u0284	1	19	ばぶばぶと言って	Says goo-goo,
-u0285	1	19	いるけどホントは	but really he's
-u0286	1	19	天才の赤ちゃん。	a genius baby.
-u0287	1	15	今回キミが乗る	The mech you
-u0288	1	19	メカだ。ハンマー	ride. Swing his
-u0289	1	15	をふりまわせ！	hammer!
-u0290	1	19	ツインビーを元に	A mech based on
-u0291	1	15	作られたメカ。	TwinBee.
-u0292	1	15	女の子っぽい♥	Very girly♥
-u0293	1	19	ミントのお世話も	Mech who also
-u0294	1	19	かねているメカ。	babysits Mint.
-u0295	1	15	ややおっとり。	A bit dreamy.
-u0296	1	19	シナモン研究所の	The Cinnamon Lab's
-u0297	1	19	所長である博士。	head scientist.
-u0298	1	19	ちょっとエッチ？	A bit naughty?
-u0299	1	19	自称天才科学者。	Self-styled genius
-u0300	1	15	シナモン博士の	Dr. Cinnamon's
-u0301	1	19	永遠のライバル？	eternal rival?
-u0302	1	15	アンドロイド。	An android.
-u0303	1	19	ライトのライバル。	Light's rival.
-u0304	1	19	ワルモンが作った。	Built by Warumon.
-u0305	1	15	シーズの姉に	Shiizu's big
-u0306	1	19	あたる。ワルモン	sister. Built by
-u0307	1	15	に作られた。	Warumon.
-u0308	1	15	パステルたちの	Pastel & co.'s
-u0309	1	15	クラスメイトで	classmate, and
-u0310	1	15	喫茶店の店長。	a cafe owner.
-u0311	1	11	テンション	Tension
-u0312	1	31	{fa93}ターゲットを釣り上げた！{fa94}	{fa93}Reeled in the target!{fa94}
-u0313	1	19	{fa93}大物ゲーット！{fa94}	{fa93}Big catch!{fa94}
-u0314	1	35	{fa93}やった、超大物ゲーーーット！{fa94}	{fa93}Yes! A monster catch!{fa94}
-u0315	1	31	{fa93}ゴミを釣っちゃった・・・。{fa94}	{fa93}Fished up junk...{fa94}
-u0316	1	27	{fa93}ターゲットに逃げられた！	{fa93}The target got away!
-u0317	1	47	　　　　　　が低すぎるとターゲットに逃げられ、	            too low, and the target flees;
-u0318	1	43	　高すぎるとルアーを取られてしまいます。{fa94}	  too high, and you lose your lure.{fa94}
-u0319	1	19	{fa93}ルアーを失った！	{fa93}Lost the lure!
-u0320	1	23	ルアーを選んでください	Choose a lure.
-u0321	2	10	どんぐり隣	Acorny
-u0322	1	43	{fa93}水面近くの小物を狙う、どんぐり{fc17}ルアー。	{fa93}Acorn lure for small fry near the top.
-u0323	1	47	　うでをバタバタさせて、魚をおびきよせます。{fa94}	  Flaps its arms to lure fish in.{fa94}
-u0324	1	39	{fa93}中層の小物を狙う、{fc14}ばん{fc17}のルアー。	{fa93}Disc lure for small fry mid-depth.
-u0325	1	51	　止めると静かに浮き、動かすと回って沈みます。{fa94}	  Still: floats gently. Moved: spins, sinks.{fa94}
-u0326	2	6	ジーグ	Jig
-u0327	1	43	{fa93}低層の小物を狙う、ゴムでできたルアー。	{fa93}Rubber lure for small fry down deep.
-u0328	1	51	　止めるとゆっくり沈み、動かすとゆっくり浮く。{fa94}	  Still: sinks slowly. Moved: rises slowly.{fa94}
-u0329	2	10	ぴょんた	Hoppy
-u0330	1	39	{fa93}上層の小物を狙う、かえる{fc17}のルアー。	{fa93}Frog lure for small fry at the top.
-u0331	1	47	　止めるとすぐに浮き、動かすと少しだけ沈む。{fa94}	  Still: floats fast. Moved: sinks a bit.{fa94}
-u0332	2	10	ギョライ	Torpedo
-u0333	1	51	{fa93}小物から大物までを狙える、ばくだん{fc17}のルアー。	{fa93}Bomb lure for small fry to big fish.
-u0334	1	47	　水中では止まり、動かすとゆっくり浮きます。{fa94}	  Still: hovers. Moved: rises slowly.{fa94}
-u0335	2	10	ペンタロウ	Pentaro
-u0336	1	39	{fa93}低層の大物を狙う、ペンギン{fc17}ルアー。	{fa93}Penguin lure for big fish down deep.
-u0337	1	43	　止めると浮き上がり、動かすと沈みます。{fa94}	  Still: floats up. Moved: sinks.{fa94}
-u0338	2	14	まるんまるん	Marun Marun
-u0339	1	51	{fa93}上層から中層の大物を狙う、おねえさん{fc17}ルアー。	{fa93}Lady lure for big fish, top to middle.
-u0340	1	47	　止めると浮き上がり、動かすと沈んでいく。{fa94}	  Still: floats up. Moved: sinks down.{fa94}
-u0341	2	6	ねこ{fc01}	CatSub
-u0342	1	47	{fa93}低層の大物を狙う、ねこ{fc01}水かん{fc17}のルアー。	{fa93}Cat-sub lure for big fish down deep.
-u0343	1	47	　水中で止まり、動かすとゆっくり沈んでいく。{fa94}	  Still: hovers. Moved: sinks slowly.{fa94}
-u0344	2	14	ペンタロウＸ	Pentaro X
-u0345	1	51	{fa93}どこでも狙え、超大物も釣り上げる万能{fc17}ルアー。	{fa93}Works anywhere, lands even monsters!
-u0346	1	47	　重いのですぐ沈み、動かすとすぐ浮き上がる。{fa94}	  Heavy, sinks fast. Moved: rises fast.{fa94}
-u0347	1	23	{fa93}ルアーがありません。	{fa93}You don't have it.
-u0348	1	35	　別のルアーを選んでください。{fa94}	  Please choose another lure.{fa94}
-u0349	2	22	チャレンジャー（竹）	Challenger (Bamboo)
-u0350	1	39	{fa93}近場の小物を狙う、初心者用のさお。	{fa93}Beginner rod for small fry nearby.
-u0351	1	43	　無理に引くと、すぐに系が切れてしまう。{fa94}	  Pull too hard and the line snaps!{fa94}
-u0352	2	18	ショットキングＳＰ	Shot King SP
-u0353	1	35	{fa93}少し遠くを狙う、中{fb86}者用のさお。	{fa93}Intermediate rod, casts farther.
-u0354	1	51	　強度は弱いが、時には思わぬ大物が釣れるかも？{fa94}	  Flimsy, but it may land a surprise whopper?{fa94}
-u0355	2	18	フォースマスターズ	Force Masters
-u0356	1	35	{fa93}遠くまで狙える、上{fb86}者用のさお。	{fa93}Expert rod, casts a long way.
-u0357	1	35	　強度も{fa11}分、大物でもＯＫＯＫ！{fa94}	  Tough, too. Big fish? OK OK!{fa94}
-u0358	2	22	ゴールデンマグナム{fc72}	Golden Magnum
-u0359	1	39	{fa93}最も遠くを狙える、プロ仕様のさお。	{fa93}Pro rod, casts the farthest.
-u0360	1	47	　強度はクラス最高！　超大物もにがさない。{fa94}	  Top-class strength! No monster escapes.{fa94}
-u0361	1	23	{fa93}さおがありません。	{fa93}You don't have it.
-u0362	1	31	　別のさおを選んでください。{fa94}	  Please choose another rod.{fa94}
-u0363	1	47	{fa93}メニューから、ルアーとさおを選んでください。	{fa93}Pick a lure and a rod from the menu.
-u0364	1	35	　　　　　　で釣りをはじめます。	            to start fishing.
-u0365	1	47	　　　　　で釣りをやめてマップに戻ります。{fa94}	          to quit and return to the map.{fa94}
-u0366	1	43	{fa93}{0200}ボタンを押してパワーをため、はなすと	{fa93}{0200} button to build power, then release
-u0367	1	43	　キャスティング（ルアーを投げる）します。	  to cast (throw the lure).
-u0368	1	39	　また、{0202}ボタンでメニューが出ます。{fa94}	  {0202} button also opens the menu.{fa94}
-u0369	2	39	{fa93}{0200}ボタンを押すと、リールを{fc15}きます。	{fa93}{0200} button to reel in the line.
-u0370	1	47	　リズミカルに{fc15}いて、魚をおびきよせましょう。	  Reel in rhythm to lure the fish.
-u0371	1	51	　{0201}ボタンを押すと、キャスティングをやめます。{fa94}	  {0201} button cancels the cast.{fa94}
-u0372	1	51	{fa93}ヒットしたら　　　　　ゲージに注意してください。	{fa93}On a hit, watch the          gauge.
-u0373	1	51	　ゲージが右側にいきすぎるとルアーを取られます。	  Gauge too far right: you lose the lure.
-u0374	1	47	　{fc16}に左側すぎると魚に逃げられてしまいます。{fa94}	  Too far left and the fish gets away.{fa94}
-u0375	1	43	　リールを{fc15}くと　　　　　が上がります。	  Reel in and the          rises.
-u0376	1	47	　方向キーの左で、　　　　　が下がります。{fa94}	  Press Left and the          drops.{fa94}
-u0377	1	47	{fa93}　　　　　のゲージの動きに注意してください。	{fa93}          gauge: watch it closely.
-u0378	1	39	　{0200}ボタンまたは方向キーの左を押して、	  {0200} button or Left so
-u0379	1	51	　ゲージがなるべく中{fd02}にくるようにしましょう。{fa94}	  the gauge stays near the center.{fa94}
-u0380	1	35	{fa93}ルアーを全て失ってしまいました。	{fa93}You've lost all your lures.
-u0381	1	51	　ルアーを手に入れ、再度チャレンジして下さい。{fa94}	  Get more lures and try again!{fa94}
-u0382	1	11	グリード	Greed
-u0383	1	27	この名前でよろしいですか？	Is this name OK?
-u0384	1	7	はい	Yes
-u0385	1	7	いいえ	No
-u0386	1	11	　　　　{f000}	
-u0387	1	7	め{fc00}{10}{01}	
-u0388	1	7	{021e}{f12f}イ	
-u0389	1	7	さす	
-u0390	1	7	オ{f20d}{01}	
-u0391	2	6	{f23e}ハ	
-u0392	1	7	{fd10}て{10}	
-u0393	1	7	イ{fd13}{01}	
-u0394	1	11	{0200}で決定	{0200} OK
-u0395	1	15	{0201}でキャンセル	{0201} Cancel
-u0396	1	23	メモリーカード差込□１	Memory Card Slot 1
-u0397	1	23	メモリーカード差込□２	Memory Card Slot 2
-u0398	1	19	ＮＯ　　ＤＡＴＡ	NO DATA
-u0399	1	31	セーブデータがこわれています	Save data is corrupted
-u0400	1	15	タンポポタウン	Dandelion Town
-u0401	1	15	チルコタウン	Chirco Town
-u0402	1	11	ニコニコ山	Niko Niko
-u0403	1	15	チューリップ村	Tulip Village
-u0404	1	11	レンゲ島	Renge Isle
-u0405	1	7	都会島	City
-u0406	1	7	魂の村	Spirit
-u0407	1	15	グリード神殿	Greed Temple
-u0408	1	7	追跡前	Chase
-u0409	1	15	レンゲ島上空	Above Renge
-u0410	1	11	都会島上空	Above City
-u0411	1	11	なぞのくも	Odd Cloud
-u0412	1	11	どんぶり島	Donburi Is
-u0413	1	39	どちらのメモリーカードをつかいますか？	Which Memory Card will you use?
-u0414	1	35	メモリーカードをチェックしてます	Checking the Memory Card...
-u0415	1	35	メモリーカードを{fd12}かないで下さい	Don't remove the Memory Card.
-u0416	1	35	ロードするファイルをえらんで下さい	Choose a file to load.
-u0417	1	39	デリートするファイルをえらんで下さい	Choose a file to delete.
-u0418	1	35	セーブするファイルをえらんで下さい	Choose a file to save to.
-u0419	1	51	このメモリーカードにはツインビーＲＰＧのデータが	This Memory Card has no TwinBee RPG
-u0420	1	23	セーブされていません	data saved on it.
-u0421	1	51	このメモリーカードにはツインビーＲＰＧのデータを	This Memory Card does not have enough
-u0422	1	43	セーブできるだけの空きブロックがありません	free blocks to save TwinBee RPG data.
-u0423	1	31	セーブしてもよろしいですか？	Is it OK to save?
-u0424	1	31	ロードしてもよろしいですか？	Is it OK to load?
-u0425	1	31	デリートしてもよろしいですか？	Is it OK to delete?
-u0426	1	39	メモリーカードが初期化されていません	This Memory Card is not formatted.
-u0427	1	19	初期化しますか？	Format it?
-u0428	1	31	初期化してもよろしいですか？	Is it OK to format?
-u0429	1	23	　{0202}はい　　{0201}いいえ	  {0202}Yes    {0201}No
-u0430	1	19	セーブしています	Saving...
-u0431	1	35	メモリーカードを{fd12}かないでください	Don't remove the Memory Card.
-u0432	1	19	ロードしています	Loading...
-u0433	1	19	デリートしています\n	Deleting...\n
-u0434	1	19	初期化しています\n	Formatting...\n
-u0435	1	39	メモリーカードがセットされていません	No Memory Card inserted.
-u0436	1	35	メモリーカードをセットしてください	Please insert a Memory Card.
-u0437	1	35	メモリーカードにアクセスできません	Cannot access the Memory Card.
-u0438	1	43	べつのメモリーカードをセットしてください	Please insert another Memory Card.
-u0439	1	31	メモリーカードが{fd12}かれたため	The Memory Card was removed.
-u0440	1	23	アクセスエラーのため	Access error.
-u0441	1	15	セーブしました	Game saved.
-u0442	1	23	セーブに失敗しました	Save failed.
-u0443	1	15	ロードしました	Game loaded.
-u0444	1	23	ロードに失敗しました	Load failed.
-u0445	1	19	デリートしました	Deleted.
-u0446	1	23	デリートに失敗しました	Delete failed.
-u0447	1	15	初期化しました	Formatted.
-u0448	1	23	初期化に失敗しました	Format failed.
-u0449	3	7	き{f03f}	
-u0450	2	7	あ{f03f}	
-u0451	1	11	かかかかか	
-u0452	2	7	{fd06}{f03f}ヘ	
-u0453	4	7	ウ{f03f}	
-u0454	2	7	ダ{f03f}	
-u0455	4	7	アあ	
-u0456	6	7	証赤{10}	
-u0457	2	11	諸諸都忙都	
-u0458	10	7	ベノ	
-u0459	2	7	ベノ{01}	
-u0460	2	11	ベノ{b9}{b8}{be}{bf}{be}{c7}	
-u0461	2	11	ベノ{bd}{c2}{bf}{c4}{c6}{c6}	
-u0462	2	11	ベノ{b6}{b9}{be}{c9}{c9}{c9}	
-u0463	2	11	ベノ{bb}{c2}{bd}{ca}{ca}{ca}	
-u0464	2	11	ベノ{b6}{be}{b7}{c9}{c9}{c9}	
-u0465	2	11	ベノ{bb}{c1}{c2}{ca}{ca}{ca}	
-u0466	2	11	ベノ{bc}{c0}{ba}{cb}{cc}{cb}	
-u0467	2	11	ベノ{b6}{bc}{ba}{cd}{cb}{cb}	
-u0468	2	11	ベノ{bc}{bf}{c0}{cb}{cc}{cc}	
-u0469	2	11	ベノ{c3}{c6}{c4}{ce}{cf}{cf}	
-u0470	1	7	頭赤	
-u0471	1	7	証ア	
-u0472	1	7	笑労	
-u0473	2	7	あア{0202}	
-u0474	1	7	も{f13f}	
-u0475	1	7	欲ア	
-u0476	1	7	笑イ	
-u0477	1	7	認ア	
-u0478	1	7	いイ	
-u0479	1	7	うイ	
-u0480	2	7	刻証	
-u0481	1	6	コナミ	Konami
-u0482	1	6	パワー	Power
-u0483	1	6	ガード	Guard
-u0484	1	10	ミラクル	Miracle
-u0485	1	10	スピード	Speed
-u0486	1	6	ラック	Luck
-u0487	1	6	みかん	Orange
-u0488	1	6	りんご	Apple
-u0489	1	6	ぶどう	Grape
-u0490	1	10	さくらんぼ	Cherry
-u0491	1	6	もも	Peach
-u0492	1	31	フルーツの１つ\n売値は１０エン　	A fruit.\nWorth 10 yen
-u0493	1	31	フルーツの１つ\n売値は２０エン　	A fruit.\nWorth 20 yen
-u0494	1	31	フルーツの１つ\n売値は５０エン　	A fruit.\nWorth 50 yen
-u0495	1	35	フルーツの１つ\n売値は１００エン　	A fruit.\nWorth 100 yen
-u0496	1	31	フルーツの１つ\n売値は５００エン	A fruit.\nWorth 500 yen
-u0497	1	19	の経験値をえた。	 EXP gained.
-u0498	1	15	経験値をえた。	 gained EXP.
-u0499	1	19	オトナになった。	 grew up a bit.
-u0500	1	23	強くなった気がした。	 felt stronger.
-u0501	1	11	レベルが	 is now Lv
-u0502	1	11	になった。	.
-u0503	1	11	にアップ！	!
-u0504	1	15	をあみだした。	 was devised!
-u0505	1	15	をみにつけた。	 was mastered!
-u0506	1	15	をおぼえた。	 was learned!
-u0507	1	23	を使える年{fb23}になった。	 can now be used!
-u0508	1	15	をみつけた。	 found!
-u0509	1	11	を発見。	 found!
-u0510	1	15	が落ちていた。	 lay here.
-u0511	1	15	をひろった。	 picked up!
-u0512	1	31	をみつけたけど持てなかった。	 found, but no room!
-u0513	1	19	エン手にいれた。	 yen obtained!
-u0514	1	35	エン手にいれたけど持ちきれないよ。	 yen, but can't carry more!
-u0515	1	35	パワードスーツはこわれてしまった。	The Powered Suit broke!
-u0516	1	14	みかんジュース	Orange Juice
-u0517	1	31	あまくておいしい\nＨＰが５０回復	Sweet & tasty\nRestores 50 HP
-u0518	1	14	りんごジュース	Apple Juice
-u0519	1	35	すっきりおいしい\nＨＰが２００回復	Fresh & tasty\nRestores 200 HP
-u0520	1	18	さくらんぼジュース	Cherry Juice
-u0521	1	31	めちゃおいしい\nＨＰが５００回復	Super tasty!\nRestores 500 HP
-u0522	1	14	ももジュース	Peach Juice
-u0523	1	31	とろりとウマイ！\nＨＰがフル回復	Thick & yummy!\nRestores all HP
-u0524	1	10	めざまし	Wake-Up
-u0525	1	39	きぜつから回復\nだけどＨＰは\n半分だけ！	Revives from KO\nbut HP is only\nhalf!
-u0526	1	18	きゅうきゅうしゃ	Ambulance
-u0527	1	43	きぜつから回復\nしかもＨＰも\nフル回復する	Revives from KO\nand HP is fully\nrestored
-u0528	1	18	フルーツドロップ	Fruit Drop
-u0529	1	47	みんなのＨＰが\n１００回復する\nナイスなドロップ	Restores 100 HP\nfor everyone.\nA nice drop!
-u0530	1	14	フルーツパック	Fruit Pack
-u0531	1	47	みんなのＨＰが\n２００回復する\nおトクなパック	Restores 200 HP\nfor everyone.\nA thrifty pack
-u0532	1	14	フルーツセット	Fruit Set
-u0533	1	47	みんなのＨＰが\n５００回復する\nべんりなセット	Restores 500 HP\nfor everyone.\nA handy set!
-u0534	1	14	ふしぎのしずく	Mystic Drop
-u0535	1	31	ひとりのＢＰが\n１００回復します	Restores 100 BP\nfor one member
-u0536	1	14	ふしぎのみず	Mystic Water
-u0537	1	31	ひとりのＢＰが\n２００回復します	Restores 200 BP\nfor one member
-u0538	1	31	ひとりのＢＰが\nなんとフル回復	Fully restores\nBP for one!
-u0539	1	14	イエローベル	Yellow Bell
-u0540	1	39	畑にこのベルを\nうえることが\nできます	You can plant\nthis Bell in\na field.
-u0541	1	10	レッドベル	Red Bell
-u0542	1	51	通常攻撃３回まで\n{fb53}えられるバリア\n戦{f946}で使います	Barrier that\nblocks 3 normal\nhits. Battle use
-u0543	1	10	ブルーベル	Blue Bell
-u0544	1	51	一定時間スピード\nがはやくなります\n戦{f946}で使います	Raises speed for\na while.\nBattle use
-u0545	1	14	ホワイトベル	White Bell
-u0546	1	51	通常の攻撃１回で\n２回分のダメージ\n戦{f946}で使います	One normal hit\ndeals 2x damage\nBattle use
-u0547	1	14	グリーンベル	Green Bell
-u0548	1	47	ぶんしん　攻撃が\n当りにくくなる\n戦{f946}で使います	Clones make you\nhard to hit.\nBattle use
-u0549	1	14	パープルベル	Purple Bell
-u0550	1	43	たいていの特殊\n攻撃を３回まで\n{fb12}ぐバリア	Blocks most\nspecial attacks\nup to 3x
-u0551	1	18	すっきりドリンク	Refresh Drink
-u0552	1	47	ステータスの異常\nを、なんでも\nなおしちゃいます\n	Cures every\nstatus problem\nthere is!\n
-u0553	1	10	コーヒー	Coffee
-u0554	1	51	とってもおいしい\nマドカ製コーヒー\nＨＰも１００回復	Truly delicious\nMadoka's coffee\nRestores 100 HP
-u0555	1	14	スイートボム	Sweet Bomb
-u0556	1	43	フルーツから\nつくられたボム\n敵１体に有効	A bomb made\nfrom fruit.\nHits one enemy
-u0557	1	10	クッキー	Cookie
-u0558	1	51	とっても・・・な\nマドカ製クッキー\n効果は・・・？	It's really...\nMadoka's cookie\nEffect is...?
-u0559	1	18	たこチップクッキー	Octo-Chip Cookie
-u0560	1	47	ほのかなたこの\nかおりで　敵も\nびびるクッキー	Faint octopus\nscent: even foes\nget spooked!
-u0561	1	22	いかぎっしりクッキー	Squid-Packed Cookie
-u0562	1	47	ずっしりとした\n重みのクッキー\n敵に使うと・・？	A cookie with\nreal heft.\nUse on a foe...?
-u0563	1	18	ストレンジクッキー	Strange Cookie
-u0564	1	31	食べると大変な\nクッキーらしい	Rumored to be\na risky snack
-u0565	1	18	テリブルクッキー	Terrible Cookie
-u0566	1	31	クッキーの一種\n・・・と思われる	A cookie...\nor so we think
-u0567	1	14	ＤＨＡゴールド	DHA Gold
-u0568	1	51	さかなのエキスで\nＨＰ・ＢＰ全回復\n味方一人に有効	Fish extract:\nfull HP/BP heal\nfor one ally
-u0569	1	10	赤いこやし	Red Poo
-u0570	1	43	畑でつかうと\n赤ベルがたくさん\nとれるらしい	Use in a field\nfor loads of\nRed Bells!
-u0571	1	10	青いこやし	Blue Poo
-u0572	1	43	畑でつかうと\n青ベルがたくさん\nとれるらしい	Use in a field\nfor loads of\nBlue Bells!
-u0573	1	10	白いこやし	White Poo
-u0574	1	43	畑でつかうと\n白ベルがたくさん\nとれるらしい	Use in a field\nfor loads of\nWhite Bells!
-u0575	1	10	緑のこやし	Green Poo
-u0576	1	43	畑でつかうと\n緑ベルがたくさん\nとれるらしい	Use in a field\nfor loads of\nGreen Bells!
-u0577	1	10	{fb01}のこやし	Purple Poo
-u0578	1	43	畑でつかうと\n{fb01}ベルがたくさん\nとれるらしい	Use in a field\nfor loads of\nPurple Bells!
-u0579	1	14	スピードこやし	Speed Poo
-u0580	1	47	畑でつかうと\nベルが早くそだつ\nということです	Use in a field:\nBells grow\nfaster, they say
-u0581	1	14	ボーナスこやし	Bonus Poo
-u0582	1	47	畑でつかうと\nベルがいつもより\nたくさんとれる	Use in a field\nfor a bigger\nBell harvest!
-u0583	1	18	ちびぶんしんのもと	Mini-Clone Mix
-u0584	1	47	フィールドで使用\nたくさんいるザコ\nに効果的です	Use on the map.\nGreat vs. swarms\nof small fry
-u0585	1	14	フェロのくすり	Love Potion
-u0586	1	47	ふしぎなくすり\nあのコの♥を\nゲットできるか？	A strange drug.\nWill it win you\ntheir ♥?
-u0587	1	6	カード	Card
-u0588	1	51	君の{fb54}険の記録を\n残すためのカード\n所定の場所で使う	A card to save\nyour adventure.\nUse at set spots
-u0589	1	10	転送装置	Teleporter
-u0590	1	47	シナモン研究所へ\nひとっとび\nときどき使えない	Zip straight to\nCinnamon Lab!\nMay not work
-u0591	1	6	くさや	Kusaya
-u0592	1	51	においがちょっと\nヤバイ感じの{fb55}味\n好きな人は好き	A risky-smelling\ndelicacy. Some\nfolks love it
-u0593	1	10	とんぶり	Tonburi
-u0594	1	47	畑のキャビアとも\nいわれる{fb55}味\nツブツブしてる	The caviar of\nthe fields! A\ngrainy delicacy
-u0595	1	6	なめこ	Nameko
-u0596	1	43	ぬるぬるした食感\nがたまらない\nキノコの一種	A mushroom.\nIts slimy feel\nis to die for
-u0597	1	10	くつひも	Shoelace
-u0598	1	11	くつのひも	A shoelace
-u0599	1	10	またたび	Catnip
-u0600	1	15	ネコだいすき	Cats love it
-u0601	1	18	ハンマー・チップＡ	Hammer Chip A
-u0602	1	31	ハンマーが\nパワーアップ\nします	Gives the\nhammer a\npower-up!
-u0603	1	18	ハンマー・チップＢ	Hammer Chip B
-u0604	1	18	ハンマー・チップＣ	Hammer Chip C
-u0605	1	14	ガン・パーツＡ	Gun Part A
-u0606	1	35	ツインビーの\nガンが\nパワーアップ	TwinBee's\ngun gets a\npower-up!
-u0607	1	18	リボン・パッチＡ	Ribbon Patch A
-u0608	1	31	リボンが\nパワーアップ\nします	Gives the\nribbon a\npower-up!
-u0609	1	18	リボン・パッチＢ	Ribbon Patch B
-u0610	1	31	ガラガラが\nパワーアップ\nします	Gives the\nrattle a\npower-up!
-u0611	1	51	近場の小物を狙う\n初心者用釣りざお\n系が切れやすい	Beginner's rod\nfor nearby fry.\nFragile line.
-u0612	1	51	少し遠くを狙う\n中{fb86}者用釣りざお\n大物がかかるかも	Mid-level rod\nfor casting out.\nBig ones, maybe!
-u0613	1	51	遠くまで狙える\n上{fb86}者用釣りざお\n大物でもＯＫＯＫ	Advanced rod\nfor long casts.\nBig fish? OKOK!
-u0614	1	51	最も遠くを狙える\nプロ仕様釣りざお\n超大物も逃さない	Pro rod for the\nlongest casts.\nNo giant escapes
-u0615	1	47	水面を{fc13}いで\n上層の小魚を狙う\nどんぐり{fc17}ルアー	Swims up top to\nlure small fry.\nAcorn lure
-u0616	1	47	ゆっくり動いて\n{fc13}ぎながら沈む\n{fc14}ばん{fc17}のルアー	Slowly sinks\nwhile it swims.\nA disc lure
-u0617	1	43	止めると沈んで\n動かすと浮く\nゴムのルアー	Stop: sinks.\nMove: floats.\nRubber lure
-u0618	1	47	止めると浮いて、\n動かすと沈む\nかえる{fc17}のルアー	Stop: floats.\nMove: sinks.\nFrog-shaped lure
-u0619	1	47	浮きも沈みもせず\n水中で止まる\nばくだん{fc17}ルアー	Hangs still in\nthe water.\nBomb-shaped lure
-u0620	1	51	{fc13}ぎながら沈み\n低層の大物を狙う\nペンギン{fc17}ルアー	Swims down low\nfor the big ones.\nPenguin lure
-u0621	1	51	セクシーな動きで\n{fc13}ぎながら沈む\nおねえさんルアー	Sexy moves as it\nswims and sinks.\nThe Lady lure
-u0622	1	51	ゆっくり沈んで\n低層の大物を狙う\n{fc01}水かん{fc17}ルアー	Sinks slowly for\nthe big ones.\nSubmarine lure
-u0623	1	51	より{fb80}く深く沈み\n底の大物を狙う\nメタル合金ルアー	Sinks fast and\ndeep for giants.\nMetal alloy lure
-u0624	1	6	福引券	Raffle
-u0625	1	47	１０枚あつめて\n福引をしよう\n１等１００万エン	Get 10 for a\nraffle! Top prize\n1,000,000 yen
-u0626	1	18	メンバーズカード	Membership Card
-u0627	1	39	ナイトスポット\nＢＥＥの会貝に\nなれます	Join the club\nat nightspot\nBEE!
-u0628	1	10	ミキサーＡ	Blender A
-u0629	1	35	フルーツをいれて\nジュースを作ろう	Add fruit to\nmake juice!
-u0630	1	10	ミキサーＢ	Blender B
-u0631	1	39	ちょっといい\nミキサー\nジュースを作ろう	A pretty good\nblender.\nMake juice!
-u0632	1	10	ミキサーＣ	Blender C
-u0633	1	43	高{fb86}ミキサー\nかなりのジュース\nが作れます	A deluxe\nblender. Makes\ngreat juice
-u0634	1	10	ミキサーＤ	Blender D
-u0635	1	43	これが最高の\nミキサーだ！\nジュースを作ろう	The best\nblender ever!\nMake juice!
-u0636	1	6	碑文	Tablet
-u0637	1	35	古代の文字で\n何やらきざまれて\nいる	Ancient words\nare carved\ninto it
-u0638	1	35	あの名作のＢＧＭ\nが今ここに・・・	Music from that\nclassic, here...
-u0639	1	47	ネオ・コウベを\nぶっとばす超体感\nレースのＢＧＭ	Tunes from the\nwild race that\nrocks Neo Kobe
-u0640	1	14	リストバンド	Wristband
-u0641	1	43	これをつければ\nパワーアップだ\nパワー＋５	Wear this for a\npower-up!\nPower +5
-u0642	1	6	グラブ	Glove
-u0643	1	43	力のみなぎる\nふしぎなグラブ\nパワー＋１０	A mystic glove\nfull of might\nPower +10
-u0644	1	47	ＲＰＧ定番の品\n伝説の力なのか？\nパワー＋１５	An RPG staple.\nLegendary power?\nPower +15
-u0645	1	14	パワーリング	Power Ring
-u0646	1	39	力をあたえて\nくれるリング\nパワー＋２０	A ring that\ngrants might\nPower +20
-u0647	1	10	ヘルメット	Helmet
-u0648	1	43	これをかぶって\nガードをかためろ\nガード＋５	Put it on and\nguard up tight!\nGuard +5
-u0649	1	18	チャンピオンベルト	Champion Belt
-u0650	1	47	これをつけると\nガードアップする\nガード＋１０	Wear it to\nraise your guard\nGuard +10
-u0651	1	43	あやしいマスク\nかぶると安心\nガード＋１５	A shady mask.\nSo comforting!\nGuard +15
-u0652	1	14	ガードリング	Guard Ring
-u0653	1	39	体をまもって\nくれるリング\nガード＋２０	A ring that\nprotects you\nGuard +20
-u0654	1	6	シール	Decal
-u0655	1	47	かしこくなる？\nおまじないシール\nミラクル＋５	Get smart? A\ngood-luck decal\nMiracle +5
-u0656	1	14	ぐるぐるメガネ	Swirly Specs
-u0657	1	51	ビンの底みたいな\n頭よくなるメガネ\nミラクル＋１０	Bottle-bottom\nbrainy glasses\nMiracle +10
-u0658	1	47	見事なハゲかつら\n頭にかぶろう\nミラクル＋１５	A splendid bald\nwig. Wear it!\nMiracle +15
-u0659	1	14	ミラクルリング	Miracle Ring
-u0660	1	51	かしこさをプラス\nしてくれるリング\nミラクル＋２０	A ring that adds\nto your smarts\nMiracle +20
-u0661	1	10	スニーカー	Sneakers
-u0662	1	47	ぴったりフィット\nのナイスシューズ\nスピード＋５	Snug-fitting,\nnifty shoes\nSpeed +5
-u0663	1	14	ウイングブーツ	Wing Boots
-u0664	1	47	はねがはえた様に\n体がかるくなる\nスピード＋１０	Light as if\nyou grew wings\nSpeed +10
-u0665	1	6	長ぐつ	Boots
-u0666	1	47	結構使い込んでる\nはくとなぜだか\nスピード＋１５	Well worn in.\nOddly, they give\nSpeed +15
-u0667	1	14	スピードリング	Speed Ring
-u0668	1	47	スピードを一気に\nあげるリング\nスピード＋２０	A ring for a\nburst of speed\nSpeed +20
-u0669	1	14	アミュレット	Amulet
-u0670	1	35	運のよくなる\nおまじない\nラック＋５	A charm for\ngood luck\nLuck +5
-u0671	1	14	幸運のうでわ	Lucky Bangle
-u0672	1	43	してるといいこと\nがあるらしい\nラック＋１０	Good things\nhappen, they say\nLuck +10
-u0673	1	47	ゆったりサイズ\nはくと幸運を呼ぶ\nラック＋１５	Roomy size.\nWear for luck!\nLuck +15
-u0674	1	14	ラックリング	Luck Ring
-u0675	1	43	あなたに幸運を\nもたらすリング\nラック＋２０	A ring that\nbrings you luck\nLuck +20
-u0676	1	14	ばくはつガード	Blast Guard
-u0677	1	31	ばくはつこうげき\nに対し強くなる	Resists blast\nattacks
-u0678	1	14	天災{fb12}御マント	Disaster Cape
-u0679	1	51	{fd03}や風などの攻撃\nに対して強くなる\nふしぎなマント	Resists fire,\nwind and such.\nA mystic cape
-u0680	1	14	{fb12}弾チョッキ	Flak Vest
-u0681	1	43	ショットこうげき\nに対し強くなる\nチョッキ	Resists shot\nattacks. A\nhandy vest
-u0682	1	10	ゴーグル	Goggles
-u0683	1	43	特殊能力こうげき\nに対し強くなれる\nゴーグル	Resists special\nattacks. Cool\ngoggles!
-u0684	1	10	トゲぼうし	Spiky Hat
-u0685	1	47	つけていると\n直接攻撃してきた\n相手にもダメージ	Foes that hit\nyou directly\ntake damage
-u0686	1	14	トゲトゲぼうし	Spikier Hat
-u0687	1	47	つけていると\n直接攻撃してきた\n相手に大ダメージ	Foes that hit\nyou directly\ntake big damage
-u0688	1	14	しげきバッジ	Jolt Badge
-u0689	1	39	つけていると\n眠りにくい\n便利なバッジ	Wear it to stay\nawake. A handy\nbadge
-u0690	1	14	ころばないくつ	No-Trip Shoes
-u0691	1	43	つまずきにくく\nなる　とても\nべんりなくつ	You'll stumble\nless. Very\nhandy shoes
-u0692	1	14	ベルのおまもり	Bell Charm
-u0693	1	43	もっていると\nベルパワー封じに\nあいにくい	Hold it to ward\noff Bell Power\nsealing
-u0694	1	10	どくガード	Anti-Venom
-u0695	1	35	つけていると\n毒をうけにくく\nなる	Wear it to\nshrug off\npoison
-u0696	1	14	せつやくリング	Thrift Ring
-u0697	1	43	ＢＰ使用量が\n半分になる\nありがたいリング	BP costs are\nhalved. A real\nlifesaver ring
-u0698	1	14	ピコハンマー	Piko Hammer
-u0699	1	43	ベルパワーを\nこめたハンマーだ\n敵単体に有効	A hammer full\nof Bell Power.\nHits one foe
-u0700	1	14	ショットガン	Shot Gun
-u0701	1	47	さいしょに使える\nようになるガン\n敵単体に有効\n	The first gun\nyou can use.\nHits one foe\n
-u0702	1	14	ヘビーハンマー	Heavy Hammer
-u0703	1	47	これをくらったら\nかなりイタいはず\n敵単体に有効	Getting hit by\nthis must hurt!\nHits one foe
-u0704	1	14	チェーンガン	Chain Gun
-u0705	1	47	つらなったタマが\n敵をうちぬく！\n敵単体に有効	A string of\nshots rips in!\nHits one foe
-u0706	1	14	メタルハンマー	Metal Hammer
-u0707	1	47	目から{fd03}{fd04}が出る\nほど強力な攻撃だ\n敵単体に有効	So strong you'll\nsee sparks!\nHits one foe
-u0708	1	18	ゴールデンハンマー	Golden Hammer
-u0709	1	47	目もくらむほど\nまぶしく強い攻撃\n敵単体に有効	A dazzling,\nblinding blow!\nHits one foe
-u0710	1	22	シャインベルショット	Shine Bell Shot
-u0711	1	43	シャインベルの\nパワーで攻撃！\n敵単体に有効	Attack with\nShine Bell power\nHits one foe
-u0712	1	43	ツインビーが\nウィンビーなげる\n敵単体に有効	TwinBee throws\nWinBee!\nHits one foe
-u0713	1	43	ウインビーと\nぶつかってみよう\n敵全体に有効	Try bumping\ninto WinBee!\nHits all foes
-u0714	1	39	グインビーと\n一緒にうて！\n敵単体に有効	Fire along with\nGwinBee!\nHits one foe
-u0715	1	35	どこまで買いますか？（１００エン）\n	Ticket to where? (100 yen)\n
-u0716	1	27	　ニコニコ山乗り□駅　　	  Mt. Niko Niko Stn.
-u0717	1	27	　タンポポタウン駅　　　	  Dandelion Town Stn.
-u0718	1	27	　チルコタウン駅　　　　	  Chirco Town Stn.
-u0719	1	27	　チューリップ村北□駅　	  Tulip Village N. Stn.
-u0720	1	27	　永久の岬駅　　　　　　	  Eternal Cape Stn.
-u0721	1	11	　やめる	  Cancel
-u0722	1	23	　　お金が足りません\n	    Not enough money!\n
-u0723	1	7	所持金	Money
-u0724	1	7	エン	yen
-u0725	1	11	　けっこう	  Fairly
-u0726	1	11	　かなり	  Very
-u0727	1	67	{fd23}直な性格だねぇ。\n　いわゆる普通の人っていうトコロかねぇ・・・。	You're an honest soul, dear.\n  Just a regular person, I'd say...
-u0728	1	67	ひねくれてはおらんか？\n　もうちょっと{fd23}直になってもよいかもねぇ。	Aren't you a bit twisted?\n  Try being more honest, maybe...
-u0729	1	79	用心深い性格かもしれないねぇ。\n　あまり忘れ物とかしない方じゃないかい・・・？	You may be the cautious type.\n  You don't forget things much, do you...?
-u0730	1	51	人を笑わせるのが好きな性格の\n　ようだねぇ・・・。	You love making people laugh,\n  it seems...
-u0731	1	75	スケベ・・・の相がでておるぞ。\n　あんた、なかなかエッチなようだねぇ・・・。	I see the mark of a... lecher!\n  My, you're quite the naughty one...
+u0016	1	35	{19}こんにちは{10}{10}{01}いいてんきですね{10}{18}	
+u0017	1	7	{19}やあ{10}{18}	
+u0018	1	15	認認認認認認{e000}	
+u0019	1	11	ブ{ff3f}{ff9f}{ff39}	
+u0020	1	7	広ヴ{01}	
+u0021	1	7	妹ピ	
+u0022	2	15	証{fc00}赤流あア行	
+u0023	1	11	証証証証証	
+u0024	9	7	{19}{f04b}あ	
+u0025	9	7	労労労	
+u0026	3	11	了南連役紹	
+u0027	2	11	修起身{fd0f}	
+u0028	3	7	{f77e}{fd8e}	
+u0029	3	7	認オ	
+u0030	2	11	{f349}{f729}{ff72}{ff67}	
+u0031	2	7	ぜケ	
+u0032	2	7	認タ	
+u0033	2	23	辺奴利密徐、{fc04}{fd04}おオ	
+u0034	1	11	水水水水	
+u0035	1	7	訳訳	
+u0036	1	7	イ{ff09}	
+u0037	6	111	{19}{6f}{6008}{6140}{6e}{1108=ツインビー}{3005}{701087}「{1418=・・・}あれは緊急用のバリアだビー。\n　あと{142f=ちょっと}で、{1428=オイラ}も霧に\n　とじこめられるところだったんだビー。」{10}{01}{6f}{18}	
+u0038	6	167	{19}{6f}{6008}{6140}{6e}{1108=ツインビー}{3005}{701094}「助けに行くって約東したのはいいんだビが{1418=・・・}。\n　一体ここはどこらへんなんだビか{1418=・・・}？{10}{01}{1108=ツインビー}{7010ae}　さっきの霧のせいで\n　現在{fa91}置も確認できなくなってるビー。」{10}{01}{6f}{18}	
+u0039	6	47	{19}{6f}{6008}{6140}{6e}{1108=ツインビー}{3005}{7010ca}「あっ、あったビ！\n　{1417=シナモン研究所}だビ！」{10}{01}{6f}{18}	
+u0040	6	83	{19}{6f}{6008}{6140}{6e}{1108=ツインビー}{3005}{70108f}「ビッ！？　バリアの中に入れないビ！\n　博士、{140d=シナモン}はかせェーっ！！」{10}{01}{6f}{18}	
+u0041	6	115	{19}{6f}{6008}{6140}{6e}{1108=ツインビー}{3005}{70108d}「{143b=・・・・・・}・・この{fa60}離で\n　通信できないなんて　絶対おかしいビー。\n　いったい何がおこったんだビか{1418=・・・}？」{10}{01}{6f}{18}	
+u0042	6	87	{19}{6f}{6008}{6140}{6e}{1108=ツインビー}{3005}{70109c}「ここでじっとしていても\n　はじまらないビ。\n　こうなったら{1418=・・・}えいっ！」{10}{01}{6f}{18}	
+u0043	6	35	{19}{6f}{6008}{6140}{6e}{1108=ツインビー}{3005}{7010e0}「ええーいっ！！」{10}{01}{6f}{18}	
+u0044	6	31	{19}{6f}{6008}{6140}{6e}{1108=ツインビー}{3005}{7010f1}「えいっ！」{10}{01}{6f}{18}	
+u0045	2	11	ポイント	Points
+u0046	2	111	{19}{6f}{6008}{6140}{6e}{1108=ツインビー}{3005}{701080}「ビ？　{1428=オイラ}はいったいー・・？\n　そうだビそうだビ、えーと　{1417=シナモン研究所}に\n　戻るトコだったんだビか・・？」{10}{01}{6f}{18}	
+u0047	2	79	{19}{6f}{6008}{6140}{6e}{1108=ツインビー}{3005}{70108a}「ん？\n　どうしたビか？\n　歩くのは　えーと　方向キーだビー。」{10}{01}{6f}{18}	
+u0048	2	55	{19}{6f}{6008}{6140}{6e}{1108=ツインビー}{3005}{7010b7}「で、それからジャンプは{0203}ボタン{1418=・・・}」{10}{01}{6f}{18}	
+u0049	2	59	{19}{6f}{6008}{6140}{6e}{1108=ツインビー}{3005}{7010b4}「で、それからハンマーは{0200}ボタンだビー。」{10}{01}{6f}{18}	
+u0050	2	71	{19}{6f}{6008}{6140}{6e}{1108=ツインビー}{3005}{7010a5}「それからぁ{1418=・・・}・\n　モノを持ったりするのはぁ{1418=・・・}{0200}だビ。」{10}{01}{6f}{18}	
+u0051	2	63	{19}{6f}{6008}{6140}{6e}{1108=ツインビー}{3005}{7010af}「そのまま、もう一度{0200}を押すと{1418=・・・}投げるビ。」{10}{01}{6f}{18}	
+u0052	2	211	{19}{6f}{6008}{6140}{6e}{1108=ツインビー}{3005}{701089}「ああ{1418=・・・}なんかクラクラー{1418=・・・}っとくるビ。\n　なんかまだ１００{fb07}じゃないって感じだビー。{10}{01}{1108=ツインビー}{7010c0}　えっと{1418=・・・}{1428=オイラ}なんで急いでたんだビか・・{10}{01}{1108=ツインビー}{70109e}　あ！　思いだしたビ！　\n　ラ{1418=・・・}{140c=ライト}が{1429=黒い霧}でたた大変なんだビ！」{10}{01}{6f}{18}	
+u0053	2	35	{19}{3000}\n　方向キーを入れてください{10}{18}	
+u0054	2	35	{19}{3000}\n　{0203}ボタンを押してください{10}{18}	
+u0055	4	35	{19}{3000}\n　{0200}ボタンを押してください{10}{18}	
+u0056	2	47	{19}{3000}\n　ハコにむかって{0200}ボタンを押してください{10}{18}	
+u0057	1	7	ううう	
+u0058	1	7	うう	
+u0059	1	6	{f09a}ア	
+u0060	1	7	回あ	
+u0061	2	11	{fe6f}{fd5a}ぽ肥	
+u0062	1	7	パ{ff4e}	
+u0063	6	7	アア	
+u0064	1	27	{19}メローラ\n{fa93}プロローグ{fa94}{10}{18}	
+u0065	1	7	ヤ{f36f}{fe4d}	
+u0066	1	11	ベアＺ主ベ{bf}	
+u0067	1	7	Ｚ主ベ{bf}	
+u0068	1	11	{ee01}用{fb01}{0202}	
+u0069	1	11	流畑{ea02}あ流{bc}	
+u0070	1	7	流ああ{bc}	
+u0071	1	7	鉄法	
+u0072	2	7	する	On
+u0073	2	7	しない	Off
+u0074	2	7	ふかん	Above
+u0075	2	7	ついび	Follow
+u0076	2	11	ダッシュ	Dash
+u0077	2	11	ゆっくり	Walk
+u0078	2	11	デフォルト	Default
+u0079	2	11	カスタム	Custom
+u0080	2	11	♥{f993}動対応	♥Vibration
+u0081	2	19	♥カメラ切り{fb63}え	♥Camera
+u0082	2	15	♥マップ表示	♥Map Display
+u0083	2	15	♥マップ{fa91}置	♥Map Position
+u0084	2	19	♥{0201}ボタン切り{fb63}え	♥{0201} Button
+u0085	2	107	{19}{3000}{2303}アイテムショップ　ウパ\n{2300}{3006}{fa93}道具なら当店におまかせ！\n　さらにエッチなお客様には割引サービス！！{fa94}{10}{18}	
+u0086	2	119	{19}{3000}{2303}{142a=アクセサリー}ショップ　メモリアル\n{2300}{3006}{fa93}真面目な人とか几帳面な\n　人にはそれなりに。　ひねくれは\n　{142f=ちょっと}{1418=・・・}エッチ？　ＯＫ！{fa94}{10}{18}	
+u0087	2	127	{19}{3000}{2303}ＰＩＴ　ＩＮＮ　都会島\n{2300}{3006}{fa93}面白いお客様にはサービス中。\n　助平なお客様は他をあたったほうが\n　よいかもしれません。{fa94}{10}{18}	
+u0088	2	131	{19}{3000}{2303}ＰＩＴ　ＩＮＮ　都会島シティホテル\n{2300}{3006}{fa93}ゴージャスなひとときをおすごし下さい。\n　♥♥♥なお客様♥にはサービスしますよん♥{fa94}{10}{18}	
+u0089	2	131	{19}{3000}{2303}都会島デパート\n{2300}{3006}{fa93}{1424=どんぶり島}１のしなぞろえ！\n　面白いお客さんには割引サービス中！\n　{3000}　　　　　　　　　{3006}エッチはきらいな店主{fa94}{10}{18}	
+u0090	2	15	シナモン研究所	Cinnamon Lab
+u0091	2	19	ニコニコ山乗り□駅	Mt. Niko Niko Stn
+u0092	2	19	タンポポタウン駅	Dandelion Stn
+u0093	1	15	デザート中学	DessertJrHigh
+u0094	1	19	リース{f996}スタジオ	Wreath Studio
+u0095	1	15	ファンタジアン	Fantasian
+u0096	2	15	チルコタウン駅	Chirco Stn
+u0097	2	15	ビガロホール	Bigaro Hall
+u0098	2	15	マドラーランド	Madler Land
+u0099	2	23	チューリップ村北□駅	Tulip Village N. Stn
+u0100	1	15	占いのやかた	Fortune House
+u0101	1	11	夕陽の公園	Sunset Pk.
+u0102	2	7	流星村	Meteor
+u0103	3	11	永久の岬駅	Cape Stn
+u0104	1	15	都会島中{fd02}広場	City Is. Plaza
+u0105	1	15	レンゲ島の村	Renge Village
+u0106	1	7	？雲	
+u0107	1	7	ア{f31e}	
+u0108	1	11	{f5a2}{0218}校隣	
+u0109	1	11	診{f5c6}正堂	
+u0110	1	7	{ff1f}ア	
+u0111	1	7	あばば	
+u0112	1	31	もじれつを\nひょうじするてすと	String\ndisplay test
+u0113	1	15	ひょうじょう	Expression
+u0114	1	11	いでぽん	
+u0115	7	10	パステル	Pastel
+u0116	4	6	ミント	Mint
+u0117	4	6	シーズ	Shiizu
+u0118	5	10	サリュート	Salute
+u0119	4	6	モルテ	Morte
+u0120	4	10	フィーレン	Fieren
+u0121	6	6	マドカ	Madoka
+u0122	6	10	ツインビー	TwinBee
+u0123	6	10	ウィンビー	WinBee
+u0124	6	10	グインビー	GwinBee
+u0125	2	11	メローラ	Melora
+u0126	3	7	ライト	Light
+u0127	4	11	シナモン	Cinnamon
+u0128	4	11	ザコビー	Zakobee
+u0129	6	11	ワルモン	Warumon
+u0130	2	11	アップル	Apple
+u0131	2	7	ピーチ	Peach
+u0132	2	11	ホワイト	White
+u0133	2	11	マスタード	Mustard
+u0134	2	7	ラピス	Lapis
+u0135	2	7	リトル	Little
+u0136	1	15	うらないババア	Fortune Hag
+u0137	1	11	ぶらっく１	Black 1
+u0138	1	11	ぶらっく２	Black 2
+u0139	1	15	ふろパステル	Bath Pastel
+u0140	1	11	ふろミント	Bath Mint
+u0141	1	15	おまけパステル	Bonus Pastel
+u0142	1	15	おまけマドカ	Bonus Madoka
+u0143	1	19	おまけサリュート	Bonus Salute
+u0144	1	15	おまけモルテ	Bonus Morte
+u0145	1	19	おまけフィーレン	Bonus Fieren
+u0146	1	15	おまけシナモン	Bonus Cinnamon
+u0147	1	15	おまけワルモン	Bonus Warumon
+u0148	3	26	つかえるものがありません	Nothing to use.
+u0149	1	15	{ff8c}証{e013}{0280}{e813}{0280}	
+u0150	1	7	？？？	???
+u0151	1	14	まだ作れません	Can't make yet
+u0152	1	7	攻撃力	Attack
+u0153	1	7	経験値	EXP
+u0154	1	19	つぎのレベルまで	To next level
+u0155	1	7	あと	Left
+u0156	1	11	ベルパワー	Bell Power
+u0157	1	11	協力攻撃	Team Atk
+u0158	1	15	アクセサリー	Accessory
+u0159	1	26	アクセサリーがありません	No accessories.
+u0160	1	6	はずす	Remove
+u0161	1	6	なし	None
+u0162	1	23	♥サウンドはどうする？	♥Sound mode?
+u0163	1	27	♥メッセージスピードは？	♥Message speed?
+u0164	1	27	♥せんとうのスピードは？	♥Battle speed?
+u0165	1	23	♥ウインドウのわくは？	♥Window frame?
+u0166	1	27	♥ウインドウのもようは？	♥Window pattern?
+u0167	2	11	ステレオ	Stereo
+u0168	2	11	モノラル	Mono
+u0169	2	7	はやい	Fast
+u0170	2	7	ふつう	Normal
+u0171	2	7	おそい	Slow
+u0172	1	7	一気に	Turbo
+u0173	1	14	おどった記録	Dance Record
+u0174	1	18	ぬいぐるみの記録	Plushie Record
+u0175	1	22	シューティングの記録	Shooting Record
+u0176	1	14	たたいた記録	Hammer Record
+u0177	1	14	思い出の写真	Memory Photos
+u0178	1	10	ひとりで	Alone
+u0179	1	10	パステルと	w/ Pastel
+u0180	1	10	ミントと	w/ Mint
+u0181	1	10	シーズと	w/ Shiizu
+u0182	1	14	サリュートと	w/ Salute
+u0183	1	7	枚目	Photo
+u0184	1	15	この写真の数：	Photo count:
+u0185	1	15	遊んだ回数：	Times played:
+u0186	1	14	とびおりた記録	Jump Record
+u0187	1	10	つりの記録	Fishing
+u0188	2	11	？？？？	????
+u0189	1	11	自己ベスト	My Best
+u0190	1	15	挑戦した回数：	Attempts:
+u0191	1	7	合計	Total
+u0192	1	7	たこ	Octo
+u0193	2	15	ジェニファー	Jennifer
+u0194	2	7	{fe84}り	Puri
+u0195	2	11	ジェリー	Jerry
+u0196	2	7	美味男	Yummo
+u0197	2	11	ねりもの	Fishcake
+u0198	2	11	トゲダラケ	Spikeball
+u0199	2	15	おめん好き♥	Mask Lover♥
+u0200	2	11	ドカンねこ	Boom Cat
+u0201	2	7	シーラ	Sheila
+u0202	2	7	さめ	Shark
+u0203	2	19	コバルトグローブ	Cobalt Glove
+u0204	2	11	{fe84}る{fe84}る	Wobbly
+u0205	2	15	キングかきち	King Kakichi
+u0206	2	11	ハワード{fc05}	Sir Howard
+u0207	3	6	{ff72}ラ	Wig
+u0208	2	15	大{fc02}ロマンチカ	Big Romantica
+u0209	2	11	ながぐつ	Rain Boot
+u0210	2	19	ミッドナイト{fb95}事	Midnight Affair
+u0211	3	14	かぶってポン	Pop-On Hat
+u0212	2	7	はにき	Haniki
+u0213	3	14	ブルマ（ＸＬ）	Bloomers XL
+u0214	2	19	シッポまであんこ	Stuffed to Tail
+u0215	3	14	伝説の{fc00}っぽい	Legendary-ish
+u0216	1	23	しばらくおまちください	Please wait...
+u0217	1	19	♥本日のお題目♥	♥Today's Topic♥
+u0218	1	39	もしＲＰＧの\n中に入れると\nしたら・・・	If you could\njump into an\nRPG...
+u0219	1	11	{0200}で聞く	{0200} Ask
+u0220	1	11	{0201}で戻る	{0201} Back
+u0221	1	14	キュアタッチ	Cure Touch
+u0222	1	51	投げキッスみたい\nなやさしい回復♥\n味方一人に有効	A gentle heal,\nlike a kiss♥\nOne ally
+u0223	1	14	リボンアタック	Ribbon Attack
+u0224	1	43	リボンのエッジで\n切りきざむ！\n敵単体に有効	Slices with the\nribbon's edge!\nOne enemy
+u0225	1	18	キューティテント	Cutie Tent
+u0226	1	43	ピンクのテントで\nみんな回復\n味方全貝に有効	A pink tent\nheals everyone\nAll allies
+u0227	1	22	プリティ・アラモード	Pretty a la Mode
+u0228	1	47	大気中の電子を\nまきこんで攻撃！\n敵全体に有効	Draws in the\nair's electrons!\nAll enemies
+u0229	1	18	ハートフルシフォン	Heartful Chiffon
+u0230	1	51	リボンで相手を\nつつみこんで攻撃\n同時に味方は回復	Wraps foes in\nribbons, and\nheals the party
+u0231	2	10	ぶんなげ	Big Toss
+u0232	1	43	ウィンビーが\nツインビーなげる\n敵単体に有効	WinBee throws\nTwinBee!\nOne enemy
+u0233	2	10	ガッチンコ	Ka-Bonk
+u0234	1	43	ツインビーと\nぶつかってみよう\n敵全体に有効	Try crashing\ninto TwinBee!\nAll enemies
+u0235	1	14	カーブレーザー	Curve Laser
+u0236	1	43	グインビーと\nくっついて攻撃\n敵全体に有効	Team up with\nGwinBee!\nAll enemies
+u0237	3	14	Ｓグインビー	S-GwinBee
+u0238	3	43	グインビーの\nスペシャル攻撃だ\n敵全体に有効	GwinBee's\nspecial attack!\nAll enemies
+u0239	1	18	イダテンカプセル	Speed Capsule
+u0240	1	43	スピードが{fb80}く\nなるカプセル\n味方一人に有効	A capsule that\nboosts speed\nOne ally
+u0241	1	18	ガラ・グレネード	Rattle Grenade
+u0242	1	39	ガラガラに\n見せかけた爆弾\n敵単体に有効	A bomb posing\nas a rattle\nOne enemy
+u0243	1	14	ミラクルボイス	Miracle Voice
+u0244	1	43	ミントの強力な\n泣き声で攻撃！\n敵全体に有効	Mint's mighty\nwail attacks!\nAll enemies
+u0245	1	14	ハードカプセル	Hard Capsule
+u0246	1	47	{fb12}御力アップの\nとくせいカプセル\n味方一人に有効	A special\ndefense capsule\nOne ally
+u0247	1	18	カミサマカプセル	Divine Capsule
+u0248	1	43	きぜつはこれで\n回復できる\n味方一人に有効	Fainting is\ncured by this\nOne ally
+u0249	2	14	ビッグショット	Big Shot
+u0250	1	39	ツインビーと\n一緒にうて！\n敵単体に有効	Fire along\nwith TwinBee!\nOne enemy
+u0251	2	14	デルタショット	Delta Shot
+u0252	2	43	するどいショット\nが敵を攻撃\n敵単体に有効	A sharp shot\nhits the foe\nOne enemy
+u0253	1	47	みじかいレーザー\nを連射して攻撃\n敵単体に有効	Rapid-fires\nshort lasers\nOne enemy
+u0254	1	10	ボンバー	Bomber
+u0255	1	43	パンチ連{fb81}で\n敵をノックアウト\n敵単体に有効	A punch flurry\nto KO the foe\nOne enemy
+u0256	2	10	合体ビーム	Combo Beam
+u0257	2	47	ブラックツインビ\nー最強の攻撃だ\n敵全体に有効	Black TwinBee's\nultimate attack\nAll enemies
+u0258	1	6	バリア	Shield
+u0259	1	47	直接攻撃なら３回\nたえるバリア\n味方一人に有効	Withstands 3\ndirect attacks\nOne ally
+u0260	1	10	レストア	Restore
+u0261	1	31	ＨＰ３００回復\n味方一人に有効	Heals 300 HP\nOne ally
+u0262	1	10	ヒーリング	Healing
+u0263	1	31	ＨＰが１００回復\n味方一人に有効	Heals 100 HP\nOne ally
+u0264	1	18	リフレクトオーラ	Reflect Aura
+u0265	1	43	一部の攻撃を\n反射するバリア\n味方一人に有効	Bounces back\nsome attacks\nOne ally
+u0266	1	22	リインカーネーション	Reincarnation
+u0267	1	47	きぜつした仲間を\nおこしてあげる\n味方一人に有効	Wakes up an\nally who fainted\nOne ally
+u0268	2	14	パワーフレア	Power Flare
+u0269	2	43	モルテとフィー\nレンの強力攻撃\n敵全体に有効	Morte & Fieren\nteam attack!\nAll enemies
+u0270	2	18	オールヒーリング	All Healing
+u0271	2	31	ＨＰ回復の超能力\n味方全貝に有効	Psychic healing\nAll allies
+u0272	1	14	サイコカッター	Psycho Cutter
+u0273	1	39	風をおこして\n敵を切り{fb77}く\n敵全体に有効	Wind that\nslices foes\nAll enemies
+u0274	1	10	ダウジング	Dowsing
+u0275	1	47	地中エネルギーを\nあつめて攻撃！\n敵単体に有効	Draws on the\nearth's energy!\nOne enemy
+u0276	1	22	ファイナルストライク	Final Strike
+u0277	1	47	くらったら最後\nあの世いき決定！\n敵全体に有効	One hit and\nit's lights out!\nAll enemies
+u0278	1	18	ギャラクティカボム	Galactica Bomb
+u0279	1	43	地{fd05}も{fd06}{fd07}も\nくずれるパワー\n敵全体に有効	Power to break\nearth and sky\nAll enemies
+u0280	1	18	ファイアオブデス	Fire of Death
+u0281	1	39	何もかもつつむ\n悪魔の{fd03}{fd10}\n敵全体に有効	Devil's flames\nengulf all\nAll enemies
+u0282	1	18	ラストアポカリプス	Last Apocalypse
+u0283	1	43	あとはほろびさる\nのみ・・・！\n敵全体に有効	All that's left\nis ruin...!\nAll enemies
+u0284	1	22	グレートデスペラード	Great Desperado
+u0285	1	43	ハチのすに\nしてやるぜ・・・\n敵全体に有効	Swiss cheese\ntime, punk...\nAll enemies
+u0286	1	22	ステューピドウィンド	Stupid Wind
+u0287	1	43	風のやいばで\n切りさきまくれ！\n敵全体に有効	Blades of wind\nshred 'em all!\nAll enemies
+u0288	1	27	{19}{3000}\n　かう\n　やめる\n{5062}{01}{3080}{18}	
+u0289	1	35	{19}{3000}\n　フルーツ換金\n　やめる\n{5062}{01}{3080}{18}	
+u0290	1	26	売るアイテムがありません	Nothing to sell.
+u0291	1	22	フルーツがありません	You have no fruit.
+u0292	1	7	おかね	Money
+u0293	1	11	ごうけい	Total
+u0294	1	7	装備中	Worn
+u0295	2	11	ブブブブ	Bubububu
+u0296	2	135	{19}{7111b4}{1113=マスタード}{6013}{6140}{6200}{6e}{72}{fa93}レディースッ・エーンド・ジェントルメン！\n　本日は当ビガロホール、\n　『どんぶり島ダンスコンテスト』へよーうこそ！{fa94}{10}{6f}{18}	
+u0297	2	123	{19}{7111b3}{1113=マスタード}{6013}{6140}{6200}{6e}{72}{fa93}さあさあさあさあ！\n　５人勝ち{fd12}き形{fd13}のダンスコンテスト！\n　現在のトップ５は・・・{311d}{4100}こうなってます！{fa94}{10}{6f}{18}	
+u0298	2	123	{19}{7111b2}{1113=マスタード}{6013}{6140}{6200}{6e}{72}{fa93}さあ、この強者たちをうち破り、\n　新チャンピオン{fd14}生なるかぁー！？\n　さっそく次の挑戦者、どうぞーっ！！{fa94}{10}{6f}{18}	
+u0299	2	71	{19}{7111c9}{1113=マスタード}{6013}{6140}{6202}{6e}{72}{fa93}おっめでとう！！\n　新チャンピオンの{fd14}生だーっ！！{fa94}{10}{6f}{18}	
+u0300	2	83	{19}{7111c6}{1113=マスタード}{6013}{6140}{6201}{6e}{72}{fa93}おしいっ！！　おしかった！！\n　またチャレンジしてくれーっ！！{fa94}{10}{6f}{18}	
+u0301	2	43	{19}{3000}　第１戦\n　　　　　　{c2}　　{fc66}Ｓ　　{1400=主人公}{10}{18}	
+u0302	2	43	{19}{3000}　第２戦\n　　　　　　{c2}　　{fc66}Ｓ　　{1400=主人公}{10}{18}	
+u0303	2	43	{19}{3000}　第３戦\n　　　　　　{c2}　　{fc66}Ｓ　　{1400=主人公}{10}{18}	
+u0304	2	43	{19}{3000}　準決勝\n　　　　　　{c2}　　{fc66}Ｓ　　{1400=主人公}{10}{18}	
+u0305	2	35	{19}{3000}　決勝\n　　　　{c2}　　{fc66}Ｓ　　{1400=主人公}{10}{18}	
+u0306	2	7	ダン	Dan
+u0307	2	7	カフス	Cuffs
+u0308	2	15	ミスターダンス	Mister Dance
+u0309	2	7	エイダ	Ada
+u0310	2	7	ポニー	Pony
+u0311	2	11	コギャル	Kogal
+u0312	2	7	エディ	Eddie
+u0313	1	39	たすけて・・・たすけてください・・・	Help... please help me...
+u0314	1	7	主人公	Hero
+u0315	1	19	今回の{fb54}険の主役。	This quest's star.
+u0316	1	19	現実世界からきた	Came from reality,
+u0317	1	15	キミの分身だ。	It's YOU!
+u0318	1	19	本来ツインビーを	TwinBee's usual
+u0319	1	19	動かすパイロット。	pilot. But this
+u0320	1	15	だけど今回は？	time...?
+u0321	1	15	どんぶり島の	The idol of
+u0322	1	19	アイドル的存在♥	Donburi Island♥
+u0323	1	19	キミをサポート♥	Here to help you♥
+u0324	1	19	ばぶばぶと言って	Says goo-goo,
+u0325	1	19	いるけどホントは	but really he's
+u0326	1	19	天才の赤ちゃん。	a genius baby.
+u0327	1	15	今回キミが乗る	The mech you
+u0328	1	19	メカだ。ハンマー	ride. Swing his
+u0329	1	15	をふりまわせ！	hammer!
+u0330	1	19	ツインビーを元に	A mech based on
+u0331	1	15	作られたメカ。	TwinBee.
+u0332	1	15	女の子っぽい♥	Very girly♥
+u0333	1	19	ミントのお世話も	Mech who also
+u0334	1	19	かねているメカ。	babysits Mint.
+u0335	1	15	ややおっとり。	A bit dreamy.
+u0336	1	19	シナモン研究所の	The Cinnamon Lab's
+u0337	1	19	所長である博士。	head scientist.
+u0338	1	19	ちょっとエッチ？	A bit naughty?
+u0339	1	19	自称天才科学者。	Self-styled genius
+u0340	1	15	シナモン博士の	Dr. Cinnamon's
+u0341	1	19	永遠のライバル？	eternal rival?
+u0342	1	15	アンドロイド。	An android.
+u0343	1	19	ライトのライバル。	Light's rival.
+u0344	1	19	ワルモンが作った。	Built by Warumon.
+u0345	1	15	シーズの姉に	Shiizu's big
+u0346	1	19	あたる。ワルモン	sister. Built by
+u0347	1	15	に作られた。	Warumon.
+u0348	1	15	パステルたちの	Pastel & co.'s
+u0349	1	15	クラスメイトで	classmate, and
+u0350	1	15	喫茶店の店長。	a cafe owner.
+u0351	1	11	テンション	Tension
+u0352	1	31	{fa93}ターゲットを釣り上げた！{fa94}	{fa93}Reeled in the target!{fa94}
+u0353	1	19	{fa93}大物ゲーット！{fa94}	{fa93}Big catch!{fa94}
+u0354	1	35	{fa93}やった、超大物ゲーーーット！{fa94}	{fa93}Yes! A monster catch!{fa94}
+u0355	1	31	{fa93}ゴミを釣っちゃった・・・。{fa94}	{fa93}Fished up junk...{fa94}
+u0356	1	27	{fa93}ターゲットに逃げられた！	{fa93}The target got away!
+u0357	1	47	　　　　　　が低すぎるとターゲットに逃げられ、	            too low, and the target flees;
+u0358	1	43	　高すぎるとルアーを取られてしまいます。{fa94}	  too high, and you lose your lure.{fa94}
+u0359	1	19	{fa93}ルアーを失った！	{fa93}Lost the lure!
+u0360	1	23	ルアーを選んでください	Choose a lure.
+u0361	2	10	どんぐり隣	Acorny
+u0362	1	43	{fa93}水面近くの小物を狙う、どんぐり{fc17}ルアー。	{fa93}Acorn lure for small fry near the top.
+u0363	1	47	　うでをバタバタさせて、魚をおびきよせます。{fa94}	  Flaps its arms to lure fish in.{fa94}
+u0364	1	39	{fa93}中層の小物を狙う、{fc14}ばん{fc17}のルアー。	{fa93}Disc lure for small fry mid-depth.
+u0365	1	51	　止めると静かに浮き、動かすと回って沈みます。{fa94}	  Still: floats gently. Moved: spins, sinks.{fa94}
+u0366	2	6	ジーグ	Jig
+u0367	1	43	{fa93}低層の小物を狙う、ゴムでできたルアー。	{fa93}Rubber lure for small fry down deep.
+u0368	1	51	　止めるとゆっくり沈み、動かすとゆっくり浮く。{fa94}	  Still: sinks slowly. Moved: rises slowly.{fa94}
+u0369	2	10	ぴょんた	Hoppy
+u0370	1	39	{fa93}上層の小物を狙う、かえる{fc17}のルアー。	{fa93}Frog lure for small fry at the top.
+u0371	1	47	　止めるとすぐに浮き、動かすと少しだけ沈む。{fa94}	  Still: floats fast. Moved: sinks a bit.{fa94}
+u0372	2	10	ギョライ	Torpedo
+u0373	1	51	{fa93}小物から大物までを狙える、ばくだん{fc17}のルアー。	{fa93}Bomb lure for small fry to big fish.
+u0374	1	47	　水中では止まり、動かすとゆっくり浮きます。{fa94}	  Still: hovers. Moved: rises slowly.{fa94}
+u0375	2	10	ペンタロウ	Pentaro
+u0376	1	39	{fa93}低層の大物を狙う、ペンギン{fc17}ルアー。	{fa93}Penguin lure for big fish down deep.
+u0377	1	43	　止めると浮き上がり、動かすと沈みます。{fa94}	  Still: floats up. Moved: sinks.{fa94}
+u0378	2	14	まるんまるん	Marun Marun
+u0379	1	51	{fa93}上層から中層の大物を狙う、おねえさん{fc17}ルアー。	{fa93}Lady lure for big fish, top to middle.
+u0380	1	47	　止めると浮き上がり、動かすと沈んでいく。{fa94}	  Still: floats up. Moved: sinks down.{fa94}
+u0381	2	6	ねこ{fc01}	CatSub
+u0382	1	47	{fa93}低層の大物を狙う、ねこ{fc01}水かん{fc17}のルアー。	{fa93}Cat-sub lure for big fish down deep.
+u0383	1	47	　水中で止まり、動かすとゆっくり沈んでいく。{fa94}	  Still: hovers. Moved: sinks slowly.{fa94}
+u0384	2	14	ペンタロウＸ	Pentaro X
+u0385	1	51	{fa93}どこでも狙え、超大物も釣り上げる万能{fc17}ルアー。	{fa93}Works anywhere, lands even monsters!
+u0386	1	47	　重いのですぐ沈み、動かすとすぐ浮き上がる。{fa94}	  Heavy, sinks fast. Moved: rises fast.{fa94}
+u0387	1	23	{fa93}ルアーがありません。	{fa93}You don't have it.
+u0388	1	35	　別のルアーを選んでください。{fa94}	  Please choose another lure.{fa94}
+u0389	2	22	チャレンジャー（竹）	Challenger (Bamboo)
+u0390	1	39	{fa93}近場の小物を狙う、初心者用のさお。	{fa93}Beginner rod for small fry nearby.
+u0391	1	43	　無理に引くと、すぐに系が切れてしまう。{fa94}	  Pull too hard and the line snaps!{fa94}
+u0392	2	18	ショットキングＳＰ	Shot King SP
+u0393	1	35	{fa93}少し遠くを狙う、中{fb86}者用のさお。	{fa93}Intermediate rod, casts farther.
+u0394	1	51	　強度は弱いが、時には思わぬ大物が釣れるかも？{fa94}	  Flimsy, but it may land a surprise whopper?{fa94}
+u0395	2	18	フォースマスターズ	Force Masters
+u0396	1	35	{fa93}遠くまで狙える、上{fb86}者用のさお。	{fa93}Expert rod, casts a long way.
+u0397	1	35	　強度も{fa11}分、大物でもＯＫＯＫ！{fa94}	  Tough, too. Big fish? OK OK!{fa94}
+u0398	2	22	ゴールデンマグナム{fc72}	Golden Magnum
+u0399	1	39	{fa93}最も遠くを狙える、プロ仕様のさお。	{fa93}Pro rod, casts the farthest.
+u0400	1	47	　強度はクラス最高！　超大物もにがさない。{fa94}	  Top-class strength! No monster escapes.{fa94}
+u0401	1	23	{fa93}さおがありません。	{fa93}You don't have it.
+u0402	1	31	　別のさおを選んでください。{fa94}	  Please choose another rod.{fa94}
+u0403	1	47	{fa93}メニューから、ルアーとさおを選んでください。	{fa93}Pick a lure and a rod from the menu.
+u0404	1	35	　　　　　　で釣りをはじめます。	            to start fishing.
+u0405	1	47	　　　　　で釣りをやめてマップに戻ります。{fa94}	          to quit and return to the map.{fa94}
+u0406	1	43	{fa93}{0200}ボタンを押してパワーをため、はなすと	{fa93}{0200} button to build power, then release
+u0407	1	43	　キャスティング（ルアーを投げる）します。	  to cast (throw the lure).
+u0408	1	39	　また、{0202}ボタンでメニューが出ます。{fa94}	  {0202} button also opens the menu.{fa94}
+u0409	2	39	{fa93}{0200}ボタンを押すと、リールを{fc15}きます。	{fa93}{0200} button to reel in the line.
+u0410	1	47	　リズミカルに{fc15}いて、魚をおびきよせましょう。	  Reel in rhythm to lure the fish.
+u0411	1	51	　{0201}ボタンを押すと、キャスティングをやめます。{fa94}	  {0201} button cancels the cast.{fa94}
+u0412	1	51	{fa93}ヒットしたら　　　　　ゲージに注意してください。	{fa93}On a hit, watch the          gauge.
+u0413	1	51	　ゲージが右側にいきすぎるとルアーを取られます。	  Gauge too far right: you lose the lure.
+u0414	1	47	　{fc16}に左側すぎると魚に逃げられてしまいます。{fa94}	  Too far left and the fish gets away.{fa94}
+u0415	1	43	　リールを{fc15}くと　　　　　が上がります。	  Reel in and the          rises.
+u0416	1	47	　方向キーの左で、　　　　　が下がります。{fa94}	  Press Left and the          drops.{fa94}
+u0417	1	47	{fa93}　　　　　のゲージの動きに注意してください。	{fa93}          gauge: watch it closely.
+u0418	1	39	　{0200}ボタンまたは方向キーの左を押して、	  {0200} button or Left so
+u0419	1	51	　ゲージがなるべく中{fd02}にくるようにしましょう。{fa94}	  the gauge stays near the center.{fa94}
+u0420	1	35	{fa93}ルアーを全て失ってしまいました。	{fa93}You've lost all your lures.
+u0421	1	51	　ルアーを手に入れ、再度チャレンジして下さい。{fa94}	  Get more lures and try again!{fa94}
+u0422	1	11	グリード	Greed
+u0423	1	27	この名前でよろしいですか？	Is this name OK?
+u0424	1	7	はい	Yes
+u0425	1	7	いいえ	No
+u0426	1	91	{19}{6f}{600d}{6140}{6e}{110d=シナモン}{701610}「{6304}んん？　ツインビーや、ちょっと感じが\n　変わったような気がするが・・・？」{10}{6f}{18}	
+u0427	1	155	{19}{6f}{6008}{6140}{6e}{1108=ツインビー}{70161a}「{6304}ビ？　そっかな・・・{10}{01}{1108=ツインビー}{6304}{70161b}　オイラはいたって普通だビー！」{10}{01}{6f}{600d}{6140}{6e}{110d=シナモン}{70160c}「{6304}そうかの・・・。前よりもちょっと\n　真面目になっとらんか？」{10}{01}{6f}{18}	
+u0428	1	191	{19}{6f}{6008}{6140}{6e}{1108=ツインビー}{70161a}「{6304}ビ？　そっかな・・・{10}{01}{1108=ツインビー}{6304}{701611}　シナモン博士こそ、ちょっとボケてきたんじゃ\n　ないのかビ。」{10}{01}{6f}{600d}{6140}{6e}{110d=シナモン}{70160a}「{6304}そうかの・・・。前よりもちょっと\n　ひねくれた性格になっとらんか？」{10}{01}{6f}{18}	
+u0429	1	203	{19}{6f}{6008}{6140}{6e}{1108=ツインビー}{70161a}「{6304}ビ？　そっかな・・・{10}{01}{1108=ツインビー}{6304}{70160e}　オオオ、オイラ、何も、なーんにも、\n　おかしなところなんてありませんですビ！」{10}{01}{6f}{600d}{6140}{6e}{110d=シナモン}{70160b}「{6304}そうかの・・・。前よりもちょっと\n　神経質になっとらんか？」{10}{01}{6f}{18}	
+u0430	1	215	{19}{6f}{6008}{6140}{6e}{1108=ツインビー}{70161a}「{6304}ビ？　そっかな・・・{10}{01}{1108=ツインビー}{6304}{70160f}　いまやギャグのひとつも言えないメカの時代は\n　終わりなんだビー！　なんちってだビー！」{10}{01}{6f}{600d}{6140}{6e}{110d=シナモン}{701609}「{6304}そうかの・・・。前よりもちょっと\n　くだけた性格になっとらんか？」{10}{01}{6f}{18}	
+u0431	1	215	{19}{6f}{6008}{6140}{6e}{1108=ツインビー}{70161a}「{6304}ビ？　そっかな・・・{10}{01}{1108=ツインビー}{6304}{701607}　はぁはぁ・・・可愛い女のコはいないビか・・・\n　いやいや、何でもないビ！　はぁはぁ。」{10}{01}{6f}{600d}{6140}{6e}{110d=シナモン}{701608}「{6304}そうかの・・・。前よりもちょっと\n　エッチな性格になっとらんか？」{10}{01}{6f}{18}	
+u0432	1	179	{19}{6f}{600d}{6140}{6e}{110d=シナモン}{70160d}「{6304}おまえさんはパイロットの性格がそのまま\n　あらわれてしまう仕組みになっとるからのう。」{10}{01}{6f}{6008}{6140}{6e}{1108=ツインビー}{701612}「{6304}ビッ・・・だ、大丈夫だビー！\n　{1400=主人公}とはうまくやれてるビー！」{10}{01}{6f}{18}	
+u0433	1	35	{19}{6f}{6012}{6140}{6e}{1112=ホワイト}{7011f0}「{6304}ん？　何だい？」{10}{6f}{18}	
+u0434	1	95	{19}{6f}{6012}{6140}{6201}{6e}{1112=ホワイト}{7011ba}「{6304}{8400020004}そうだなあ・・・以前に比べて、\n　頭よさそう{6202}{6304}になったかな{8400020000}？」{10}{6f}{18}	
+u0435	1	95	{19}{6f}{6012}{6140}{6201}{6e}{1112=ホワイト}{7011bc}「{6304}{8400020004}そうだなあ・・・以前に比べて、\n　力つよそう{6202}{6304}になったかな{8400020000}？」{10}{6f}{18}	
+u0436	1	99	{19}{6f}{6012}{6140}{6201}{6e}{1112=ホワイト}{7011c1}「{6304}{8400020004}そうだなあ・・・以前に比べて、\n　すばしっこそう{6202}{6304}になったかな{8400020000}？」{10}{6f}{18}	
+u0437	1	95	{19}{6f}{6012}{6140}{6201}{6e}{1112=ホワイト}{7011bf}「{6304}{8400020004}そうだなあ・・・以前に比べて、\n　運が強そう{6202}{6304}になったかな{8400020000}？」{10}{6f}{18}	
+u0438	1	99	{19}{6f}{6012}{6140}{6201}{6e}{1112=ホワイト}{7011be}「{6304}{8400020004}そうだなあ・・・以前に比べて、\n　ガッチリした感じ{6202}{6304}になったかな{8400020000}？」{10}{6f}{18}	
+u0439	1	107	{19}{6f}{6012}{6140}{6201}{6e}{1112=ホワイト}{7011c5}「{6304}{8400020004}んー・・・{1400=主人公}は\n　以前に比べて、{8400020000}どこか変わったっていう\n　感じはしないなあ。」{10}{6f}{18}	
+u0440	1	159	{19}{6f}{6012}{6140}{6202}{6e}{1112=ホワイト}{7011d9}「{6304}{1400=主人公}っていうんだろ。\n　もうチルコタウンじゃ\n　ちょっとしたヒーローみたいだぜ。{10}{01}{1112=ホワイト}{6304}{7011dc}　ツインビーにのってるから\n　最初ライトかと思ったよ。」{10}{6f}{18}	
+u0441	1	95	{19}{6f}{6012}{6140}{6201}{6e}{1112=ホワイト}{7011ed}「{6304}{8400020004}まぁ{1400=主人公}は　ライトより・・・{10}{01}{1112=ホワイト}{6304}{7011e3}{8400020000}　頭よさそう{6202}{6304}だけど、な。」{10}{6f}{18}	
+u0442	1	95	{19}{6f}{6012}{6140}{6201}{6e}{1112=ホワイト}{7011ed}「{6304}{8400020004}まぁ{1400=主人公}は　ライトより・・・{10}{01}{1112=ホワイト}{6304}{7011ea}{8400020000}　力つよそう{6202}{6304}だけど、な。」{10}{6f}{18}	
+u0443	1	99	{19}{6f}{6012}{6140}{6201}{6e}{1112=ホワイト}{7011ed}「{6304}{8400020004}まぁ{1400=主人公}は　ライトより・・・{10}{01}{1112=ホワイト}{6304}{7011e9}{8400020000}　すばしっこそう{6202}{6304}だけど、な。」{10}{6f}{18}	
+u0444	1	95	{19}{6f}{6012}{6140}{6201}{6e}{1112=ホワイト}{7011ed}「{6304}{8400020004}まぁ{1400=主人公}は　ライトより・・・{10}{01}{1112=ホワイト}{6304}{7011e5}{8400020000}　運が強そう{6202}{6304}だけど、な。」{10}{6f}{18}	
+u0445	1	103	{19}{6f}{6012}{6140}{6201}{6e}{1112=ホワイト}{7011ed}「{6304}{8400020004}まぁ{1400=主人公}は　ライトより・・・{10}{01}{1112=ホワイト}{6304}{7011e2}{8400020000}　ガッチリした感じ{6202}{6304}だけど、な。」{10}{6f}{18}	
+u0446	1	75	{19}{6f}{6001}{6140}{6201}{6e}{1101=パステル}{70137d}「{6304}{1400=主人公}ってば\n　すっごく頼りになるんだもん・・・えへへ。」{10}{6f}{18}	
+u0447	1	183	{19}{6f}{6001}{6140}{6201}{6e}{1101=パステル}{70137d}「{6304}{1400=主人公}ってば\n　すっごく頼りになるんだもん・・・えへへ。{10}{01}{1101=パステル}{6304}{6206}{701309}{6304}　お兄ちゃんより　こう・・・\n　あたまきれるって感じだし・・。\n　あ、ちょっとだけよちょっとだけ。」{10}{6f}{18}	
+u0448	1	175	{19}{6f}{6001}{6140}{6201}{6e}{1101=パステル}{70137d}「{6304}{1400=主人公}ってば\n　すっごく頼りになるんだもん・・・えへへ。{10}{01}{1101=パステル}{6304}{6206}{701314}{6304}　お兄ちゃんより　こう・・・\n　強いって感じだし・・。\n　あ、ちょっとだけよちょっとだけ。」{10}{6f}{18}	
+u0449	1	179	{19}{6f}{6001}{6140}{6201}{6e}{1101=パステル}{70137d}「{6304}{1400=主人公}ってば\n　すっごく頼りになるんだもん・・・えへへ。{10}{01}{1101=パステル}{6304}{6206}{701312}{6304}　お兄ちゃんより　こう・・・\n　たくましーって感じだし・・。\n　あ、ちょっとだけよちょっとだけ。」{10}{6f}{18}	
+u0450	1	43	{19}\n「ストレンジクッキーを{c2}個手に入れた！」{10}{18}	
+u0451	1	39	{19}\n「テリブルクッキーを{c3}個手に入れた！」{10}{18}	
+u0452	1	75	{19}{12}・・・あきらめてしまうのですか？{13}{3000}{fa93}あきらめない{fa94}\n{fa93}あきらめる{fa94}\n{506f}{6f}{18}	
+u0453	1	35	{19}\n「『赤いこやし』をまきました。」{10}{18}	
+u0454	1	35	{19}\n「『青いこやし』をまきました。」{10}{18}	
+u0455	1	35	{19}\n「『白いこやし』をまきました。」{10}{18}	
+u0456	1	35	{19}\n「『緑のこやし』をまきました。」{10}{18}	
+u0457	1	35	{19}\n「『{fb01}のこやし』をまきました。」{10}{18}	
+u0458	1	39	{19}\n「『スピードこやし』をまきました。」{10}{18}	
+u0459	1	39	{19}\n「『ボーナスこやし』をまきました。」{10}{18}	
+u0460	1	219	{19}{601b}{6180}{6e}{1101=パステル}{7015c4}「おつかれさま。\n　ずっと一緒にいたけど、あなたってとっても\n　まじめな人・・・って感じがしたなぁ。ふふっ。{10}{01}{1101=パステル}{6200}{7015dd}　でも、とっても楽しい{fb54}険だったね。\n　また一緒に{fb54}険できるといいなぁ。\n　じゃあねーっ。{6401}」{10}{6f}{18}	
+u0461	1	219	{19}{601b}{6180}{6e}{1101=パステル}{7015c0}「おつかれさま。\n　ずっと一緒にいたけど、あなたってとっても\n　几帳面な人・・・って感じがしたなぁ。ふふっ。{10}{01}{1101=パステル}{6200}{7015dd}　でも、とっても楽しい{fb54}険だったね。\n　また一緒に{fb54}険できるといいなぁ。\n　じゃあねーっ。{6401}」{10}{6f}{18}	
+u0462	1	219	{19}{601b}{6180}{6e}{1101=パステル}{7015c3}「おつかれさま。\n　ずっと一緒にいたけど、あなたってとっても\n　えっちな人・・・って感じがしたなぁ。ふふっ。{10}{01}{1101=パステル}{6200}{7015dd}　でも、とっても楽しい{fb54}険だったね。\n　また一緒に{fb54}険できるといいなぁ。\n　じゃあねーっ。{6401}」{10}{6f}{18}	
+u0463	1	227	{19}{601b}{6180}{6e}{1101=パステル}{7015c2}「おつかれさま。\n　ずっと一緒にいたけど、あなたってとっても\n{6401}　おもしろい人・・・{6402}って感じがしたなぁ。ふふっ。{10}{01}{1101=パステル}{6200}{7015dd}　でも、とっても楽しい{fb54}険だったね。\n　また一緒に{fb54}険できるといいなぁ。\n　じゃあねーっ。{6401}」{10}{6f}{18}	
+u0464	1	223	{19}{601b}{6180}{6e}{1101=パステル}{7015c1}「おつかれさま。\n　ずっと一緒にいたけど、あなたってとっても\n{6201}　ひねくれた人・・・って感じがしたなぁ。ふふっ。{10}{01}{1101=パステル}{6200}{7015dd}　でも、とっても楽しい{fb54}険だったね。\n　また一緒に{fb54}険できるといいなぁ。\n　じゃあねーっ。{6401}」{10}{6f}{18}	
+u0465	1	283	{19}{601c}{6180}{6e}{1107=マドカ}{7015be}「あ～あ、もとの世界に帰っちゃったんだね・・・。\n　ちょっとさみしいなあ。私からみると、\n　あなたって{10}{01}{1107=マドカ}{6200}{701600}　まじめな人・・・って感じだったなあ。{10}{01}{1107=マドカ}{6200}{7015cf}　またどんぶり島に遊びにきてね。\n　そしたらもっとうーんとおいしいコーヒーと\n　クッキー焼いてまってるから、ね。{6401}」{10}{6f}{18}	
+u0466	1	283	{19}{601c}{6180}{6e}{1107=マドカ}{7015be}「あ～あ、もとの世界に帰っちゃったんだね・・・。\n　ちょっとさみしいなあ。私からみると、\n　あなたって{10}{01}{1107=マドカ}{6200}{7015ff}　几帳面な人・・・って感じだったなあ。{10}{01}{1107=マドカ}{6200}{7015cf}　またどんぶり島に遊びにきてね。\n　そしたらもっとうーんとおいしいコーヒーと\n　クッキー焼いてまってるから、ね。{6401}」{10}{6f}{18}	
+u0467	1	283	{19}{601c}{6180}{6e}{1107=マドカ}{7015be}「あ～あ、もとの世界に帰っちゃったんだね・・・。\n　ちょっとさみしいなあ。私からみると、\n　あなたって{10}{01}{1107=マドカ}{6201}{7015fe}　えっちな人・・・って感じだったなあ。{10}{01}{1107=マドカ}{6200}{7015cf}　またどんぶり島に遊びにきてね。\n　そしたらもっとうーんとおいしいコーヒーと\n　クッキー焼いてまってるから、ね。{6401}」{10}{6f}{18}	
+u0468	1	287	{19}{601c}{6180}{6e}{1107=マドカ}{7015be}「あ～あ、もとの世界に帰っちゃったんだね・・・。\n　ちょっとさみしいなあ。私からみると、\n　あなたって{10}{01}{1107=マドカ}{6201}{7015fd}　おもしろい人・・・って感じだったなあ。{10}{01}{1107=マドカ}{6200}{7015cf}　またどんぶり島に遊びにきてね。\n　そしたらもっとうーんとおいしいコーヒーと\n　クッキー焼いてまってるから、ね。{6401}」{10}{6f}{18}	
+u0469	1	287	{19}{601c}{6180}{6e}{1107=マドカ}{7015be}「あ～あ、もとの世界に帰っちゃったんだね・・・。\n　ちょっとさみしいなあ。私からみると、\n　あなたって{10}{01}{1107=マドカ}{6200}{7015fc}　ひねくれた人・・・って感じだったなあ。{10}{01}{1107=マドカ}{6200}{7015cf}　またどんぶり島に遊びにきてね。\n　そしたらもっとうーんとおいしいコーヒーと\n　クッキー焼いてまってるから、ね。{6401}」{10}{6f}{18}	
+u0470	1	311	{19}{601d}{6180}{6e}{1104=サリュート}{7015b9}「もう・・・あえないのかしら？　\n　いや・・・ね、なんていうか・・・・・・うん・・・\n　楽しかったの。あなたといるのが・・・。{10}{01}{6201}{1104=サリュート}{7015ec}　あなたってちょっと\n　まじめな人かもしれないって思ってたけど{10}{01}{1104=サリュート}{7015bf}　・・・それもいい思い出ね。\n{6201}　じゃあまた・・・っていうことになるのかしら？\n　・・・またね。」{10}{6f}{18}	
+u0471	1	311	{19}{601d}{6180}{6e}{1104=サリュート}{7015b9}「もう・・・あえないのかしら？　\n　いや・・・ね、なんていうか・・・・・・うん・・・\n　楽しかったの。あなたといるのが・・・。{10}{01}{6200}{1104=サリュート}{7015ef}　あなたってちょっと\n　几帳面な人かもしれないって思ってたけど{10}{01}{1104=サリュート}{7015bf}　・・・それもいい思い出ね。\n{6201}　じゃあまた・・・っていうことになるのかしら？\n　・・・またね。」{10}{6f}{18}	
+u0472	1	311	{19}{601d}{6180}{6e}{1104=サリュート}{7015b9}「もう・・・あえないのかしら？　\n　いや・・・ね、なんていうか・・・・・・うん・・・\n　楽しかったの。あなたといるのが・・・。{10}{01}{6200}{1104=サリュート}{7015ee}　あなたってちょっと\n　えっちな人かもしれないって思ってたけど{10}{01}{1104=サリュート}{7015bf}　・・・それもいい思い出ね。\n{6201}　じゃあまた・・・っていうことになるのかしら？\n　・・・またね。」{10}{6f}{18}	
+u0473	1	311	{19}{601d}{6180}{6e}{1104=サリュート}{7015b9}「もう・・・あえないのかしら？　\n　いや・・・ね、なんていうか・・・・・・うん・・・\n　楽しかったの。あなたといるのが・・・。{10}{01}{6201}{1104=サリュート}{7015ed}　あなたってちょっと\n　おもしろい人かもしれないって思ってたけど{10}{01}{1104=サリュート}{7015bf}　・・・それもいい思い出ね。\n{6201}　じゃあまた・・・っていうことになるのかしら？\n　・・・またね。」{10}{6f}{18}	
+u0474	1	311	{19}{601d}{6180}{6e}{1104=サリュート}{7015b9}「もう・・・あえないのかしら？　\n　いや・・・ね、なんていうか・・・・・・うん・・・\n　楽しかったの。あなたといるのが・・・。{10}{01}{6201}{1104=サリュート}{7015ea}　あなたってちょっと\n　ひねくれた人かもしれないって思ってたけど{10}{01}{1104=サリュート}{7015bf}　・・・それもいい思い出ね。\n{6201}　じゃあまた・・・っていうことになるのかしら？\n　・・・またね。」{10}{6f}{18}	
+u0475	1	207	{19}{601e}{6180}{6201}{6e}{1105=モルテ}{7015ce}「どんぶり島のこと、救ってくれて本当にありがとう。\n　ちょっとまじめな勇者さんだったかも\n　しれないけど・・ふふふ。{10}{01}{1105=モルテ}{6200}{7015e2}　またどんぶり島の危機ってときには呼ぶかもよ。\n　うふふ。じゃあね。」{10}{6f}{18}	
+u0476	1	207	{19}{601e}{6180}{6201}{6e}{1105=モルテ}{7015cd}「どんぶり島のこと、救ってくれて本当にありがとう。\n　ちょっと几帳面な勇者さんだったかも\n　しれないけど・・ふふふ。{10}{01}{1105=モルテ}{6200}{7015e2}　またどんぶり島の危機ってときには呼ぶかもよ。\n　うふふ。じゃあね。」{10}{6f}{18}	
+u0477	1	207	{19}{601e}{6180}{6201}{6e}{1105=モルテ}{7015d1}「どんぶり島のこと、救ってくれて本当にありがとう。\n　ちょっとえっちな勇者さんだったかも\n　しれないけど・・ふふふ。{10}{01}{1105=モルテ}{6200}{7015e2}　またどんぶり島の危機ってときには呼ぶかもよ。\n　うふふ。じゃあね。」{10}{6f}{18}	
+u0478	1	211	{19}{601e}{6180}{6201}{6e}{1105=モルテ}{7015d0}「どんぶり島のこと、救ってくれて本当にありがとう。\n　ちょっと{6200}おもしろい勇者さんだったかも\n　しれないけど・・ふふふ。{10}{01}{1105=モルテ}{7015e2}　またどんぶり島の危機ってときには呼ぶかもよ。\n　うふふ。じゃあね。」{10}{6f}{18}	
+u0479	1	211	{19}{601e}{6180}{6201}{6e}{1105=モルテ}{7015ca}「どんぶり島のこと、救ってくれて本当にありがとう。\n　ちょっとひねくれた勇者さんだったかも\n　しれないけど・・ふふふ。{10}{01}{1105=モルテ}{6200}{7015e2}　またどんぶり島の危機ってときには呼ぶかもよ。\n　うふふ。じゃあね。」{10}{6f}{18}	
+u0480	1	263	{19}{601f}{6180}{6e}{1106=フィーレン}{7015d9}「おつかれさま。おにいちゃん・・・。\n　おにいちゃんってちょっぴり\n　まじめな感じだったね。{10}{01}{1106=フィーレン}{6201}{7015fa}　いつか、どんぶり島にまたきてね。{10}{01}{1106=フィーレン}{6200}{7015cc}　その時には私ももうちょっと大きくなって、\n　モルテおねえちゃんみたいに、\n　きれいになってるかなあ・・・？」{10}{6f}{18}	
+u0481	1	263	{19}{601f}{6180}{6e}{1106=フィーレン}{7015d2}「おつかれさま。おにいちゃん・・・。\n　おにいちゃんってちょっぴり\n　几帳面な感じだったね。{10}{01}{1106=フィーレン}{6201}{7015fa}　いつか、どんぶり島にまたきてね。{10}{01}{1106=フィーレン}{6200}{7015cc}　その時には私ももうちょっと大きくなって、\n　モルテおねえちゃんみたいに、\n　きれいになってるかなあ・・・？」{10}{6f}{18}	
+u0482	1	263	{19}{601f}{6180}{6e}{1106=フィーレン}{7015d8}「おつかれさま。おにいちゃん・・・。\n　おにいちゃんってちょっぴり\n　えっちな感じだったね。{10}{01}{1106=フィーレン}{6201}{7015fa}　いつか、どんぶり島にまたきてね。{10}{01}{1106=フィーレン}{6200}{7015cc}　その時には私ももうちょっと大きくなって、\n　モルテおねえちゃんみたいに、\n　きれいになってるかなあ・・・？」{10}{6f}{18}	
+u0483	1	267	{19}{601f}{6180}{6e}{1106=フィーレン}{7015d7}「おつかれさま。おにいちゃん・・・。\n　おにいちゃんってちょっぴり\n{6201}　おもしろい感じだったね。{10}{01}{1106=フィーレン}{7015fa}　いつか、どんぶり島にまたきてね。{10}{01}{1106=フィーレン}{6200}{7015cc}　その時には私ももうちょっと大きくなって、\n　モルテおねえちゃんみたいに、\n　きれいになってるかなあ・・・？」{10}{6f}{18}	
+u0484	1	267	{19}{601f}{6180}{6e}{1106=フィーレン}{7015d6}「おつかれさま。おにいちゃん・・・。\n　おにいちゃんってちょっぴり\n　ひねくれた感じだったね。{10}{01}{1106=フィーレン}{6201}{7015fa}　いつか、どんぶり島にまたきてね。{10}{01}{1106=フィーレン}{6200}{7015cc}　その時には私ももうちょっと大きくなって、\n　モルテおねえちゃんみたいに、\n　きれいになってるかなあ・・・？」{10}{6f}{18}	
+u0485	1	251	{19}{6021}{6180}{6e}{110f=ワルモン}{7015c6}「おうっ？　やはりまだ我輩に末練があるのだな？　\n　お主はちょっと\n　まじめな感じがする奴だったが・・・{10}{01}{110f=ワルモン}{6201}{7015bb}　も、もしや我輩のことが・・・好きっ！？　\n　いいいいいかん！！　いかんぞ！！　それだけは！！　\n　いっかーーーーーーーーんっ！」{10}{6f}{18}	
+u0486	1	251	{19}{6021}{6180}{6e}{110f=ワルモン}{7015c5}「おうっ？　やはりまだ我輩に末練があるのだな？　\n　お主はちょっと\n　几帳面な感じがする奴だったが・・・{10}{01}{110f=ワルモン}{6201}{7015bb}　も、もしや我輩のことが・・・好きっ！？　\n　いいいいいかん！！　いかんぞ！！　それだけは！！　\n　いっかーーーーーーーーんっ！」{10}{6f}{18}	
+u0487	1	251	{19}{6021}{6180}{6e}{110f=ワルモン}{7015c9}「おうっ？　やはりまだ我輩に末練があるのだな？　\n　お主はちょっと\n　えっちな感じがする奴だったが・・・{10}{01}{110f=ワルモン}{6201}{7015bb}　も、もしや我輩のことが・・・好きっ！？　\n　いいいいいかん！！　いかんぞ！！　それだけは！！　\n　いっかーーーーーーーーんっ！」{10}{6f}{18}	
+u0488	1	255	{19}{6021}{6180}{6e}{110f=ワルモン}{7015c8}「おうっ？　やはりまだ我輩に末練があるのだな？　\n　お主はちょっと\n　おもしろい感じがする奴だったが・・・{10}{01}{110f=ワルモン}{6201}{7015bb}　も、もしや我輩のことが・・・好きっ！？　\n　いいいいいかん！！　いかんぞ！！　それだけは！！　\n　いっかーーーーーーーーんっ！」{10}{6f}{18}	
+u0489	1	255	{19}{6021}{6180}{6e}{110f=ワルモン}{7015c7}「おうっ？　やはりまだ我輩に末練があるのだな？　\n　お主はちょっと\n　ひねくれた感じがする奴だったが・・・{10}{01}{110f=ワルモン}{6201}{7015bb}　も、もしや我輩のことが・・・好きっ！？　\n　いいいいいかん！！　いかんぞ！！　それだけは！！　\n　いっかーーーーーーーーんっ！」{10}{6f}{18}	
+u0490	1	379	{19}{6020}{6180}{6e}{110d=シナモン}{7015d5}「おお、この度は遠いところから、\n　どんぶり島を助けていただいて\n　本当にありがとうございました。{10}{01}{110d=シナモン}{7015e8}　あなたは　なかなか\n　まじめな感じの方でしたなぁ・・・。{10}{01}{110d=シナモン}{6201}{7015d3}　ふむ・・・ちなみに今ここに出てくるのは、\n　あなたが好意のある者だとばかり思っておったの\n　ですが・・・{10}{01}{110d=シナモン}{7015ba}　やはり女の子より、私などのほうが・・・\n　いいのでしょうか・・・。うーむむ・・・{fb06}{6401}」{10}{6f}{18}	
+u0491	1	379	{19}{6020}{6180}{6e}{110d=シナモン}{7015d5}「おお、この度は遠いところから、\n　どんぶり島を助けていただいて\n　本当にありがとうございました。{10}{01}{110d=シナモン}{7015e5}　あなたは　なかなか\n　几帳面な感じの方でしたなぁ・・・。{10}{01}{110d=シナモン}{6201}{7015d3}　ふむ・・・ちなみに今ここに出てくるのは、\n　あなたが好意のある者だとばかり思っておったの\n　ですが・・・{10}{01}{110d=シナモン}{7015ba}　やはり女の子より、私などのほうが・・・\n　いいのでしょうか・・・。うーむむ・・・{fb06}{6401}」{10}{6f}{18}	
+u0492	1	379	{19}{6020}{6180}{6e}{110d=シナモン}{7015d5}「おお、この度は遠いところから、\n　どんぶり島を助けていただいて\n　本当にありがとうございました。{10}{01}{110d=シナモン}{7015e4}　あなたは　なかなか\n　えっちな感じの方でしたなぁ・・・。{10}{01}{110d=シナモン}{6201}{7015d3}　ふむ・・・ちなみに今ここに出てくるのは、\n　あなたが好意のある者だとばかり思っておったの\n　ですが・・・{10}{01}{110d=シナモン}{7015ba}　やはり女の子より、私などのほうが・・・\n　いいのでしょうか・・・。うーむむ・・・{fb06}{6401}」{10}{6f}{18}	
+u0493	1	383	{19}{6020}{6180}{6e}{110d=シナモン}{7015d5}「おお、この度は遠いところから、\n　どんぶり島を助けていただいて\n　本当にありがとうございました。{10}{01}{110d=シナモン}{7015e7}　あなたは　なかなか\n　おもしろい感じの方でしたなぁ・・・。{10}{01}{110d=シナモン}{6201}{7015d3}　ふむ・・・ちなみに今ここに出てくるのは、\n　あなたが好意のある者だとばかり思っておったの\n　ですが・・・{10}{01}{110d=シナモン}{7015ba}　やはり女の子より、私などのほうが・・・\n　いいのでしょうか・・・。うーむむ・・・{fb06}{6401}」{10}{6f}{18}	
+u0494	1	383	{19}{6020}{6180}{6e}{110d=シナモン}{7015d5}「おお、この度は遠いところから、\n　どんぶり島を助けていただいて\n　本当にありがとうございました。{10}{01}{110d=シナモン}{7015e3}　あなたは　なかなか\n　ひねくれた感じの方でしたなぁ・・・。{10}{01}{110d=シナモン}{6201}{7015d3}　ふむ・・・ちなみに今ここに出てくるのは、\n　あなたが好意のある者だとばかり思っておったの\n　ですが・・・{10}{01}{110d=シナモン}{7015ba}　やはり女の子より、私などのほうが・・・\n　いいのでしょうか・・・。うーむむ・・・{fb06}{6401}」{10}{6f}{18}	
+u0495	1	35	{19}\n「ハンマーのパワーが上がった。」{10}{18}	
+u0496	1	43	{19}\n「ハンマーのパワーは変わらなかった。」{10}{18}	
+u0497	1	31	{19}\n「ガンのパワーが上がった。」{10}{18}	
+u0498	1	39	{19}\n「ガンのパワーは変わらなかった。」{10}{18}	
+u0499	1	35	{19}\n「リボンのパワーが上がった。」{10}{18}	
+u0500	1	39	{19}\n「リボンのパワーは変わらなかった。」{10}{18}	
+u0501	1	35	{19}\n「ガラガラのパワーが上がった。」{10}{18}	
+u0502	1	43	{19}\n「ガラガラのパワーは変わらなかった。」{10}{18}	
+u0503	1	51	{19}\n「パワーアップできるものがありませんでした。」{10}{18}	
+u0504	1	51	{19}{2304}もう１度プレイしますか？{2300}\n{b7}{b7}はい\n{b7}{b7}いいえ\n{5062}{01}{18}	
+u0505	1	43	{19}\n　{2301}{c2}{2300}のぬいぐるみを\n　ゲットした。{10}{18}	
+u0506	1	91	{19}これまでの成果は\n　ワルモン　　　　　{c3}個\n　パステル　　　　　{c4}個\n　ツインビー　　　　{c5}個{10}{01}	
+u0507	1	19	{19}お金が足りない。{10}{18}	
+u0508	1	67	{19}{2304}プレイしますか？{2300}\n{b7}{b7}はい\n{b7}{b7}いいえ\n{b7}{b7}これまでの成果を見る\n{50e2}{01}{18}	
+u0509	1	11	　　　　{f000}	
+u0510	1	95	{19}\n「キュートなパステルちゃんのかわいい弟は？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}ライト{fa94}\n{fa93}シナモン{fa94}\n{fa93}ミント{fa94}\n{50ef}{6f}{18}	
+u0511	1	87	{19}\n「シナモン研究所の所長は？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}シナモン{fa94}\n{fa93}ワルモン{fa94}\n{fa93}アンナモン{fa94}\n{50ef}{6f}{18}	
+u0512	1	91	{19}\n「さて、パステルとミント、どっちが年上？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}パステル{fa94}\n{fa93}ミント{fa94}\n{fa93}同じ{fa94}\n{50ef}{6f}{18}	
+u0513	1	127	{19}\n「ボディカラーの問題。ツインビーは青、\n　グインビーは緑。ではウィンビーは？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}赤{fa94}\n{fa93}オレンジ{fa94}\n{fa93}ピンク{fa94}\n{50ef}{6f}{18}	
+u0514	1	115	{19}\n「ワルモン博士のそばにいつもいる\n　メカの名前は？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}ツインビー{fa94}\n{fa93}ザコビー{fa94}\n{fa93}ワルモン２号{fa94}\n{50ef}{6f}{18}	
+u0515	1	95	{19}\n「ツインビーチームのパイロットでないのは？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}ミント{fa94}\n{fa93}マドカ{fa94}\n{fa93}パステル{fa94}\n{50ef}{6f}{18}	
+u0516	1	123	{19}\n「マドカのパワードスーツを\n　つくったのは誰？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}マドカのおじいちゃん{fa94}\n{fa93}シナモン博士{fa94}\n{fa93}ワルモン博士{fa94}\n{50ef}{6f}{18}	
+u0517	1	115	{19}\n「ライトやパステルたちが\n　通う中学校は？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}フルーツ中学{fa94}\n{fa93}シャーベット中学{fa94}\n{fa93}デザート中学{fa94}\n{50ef}{6f}{18}	
+u0518	1	91	{19}\n「ダンスコンテストの{fb82}会はだれ？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}ホワイト{fa94}\n{fa93}マスタード{fa94}\n{fa93}リトル{fa94}\n{50ef}{6f}{18}	
+u0519	1	111	{19}\n「ツインビーのベルパワーの名前はどれ？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}ピコピコハンマー{fa94}\n{fa93}ヒコハンマー{fa94}\n{fa93}ピコハンマー{fa94}\n{50ef}{6f}{18}	
+u0520	1	95	{19}\n「{1400=主人公}にカニ電のキップをくれたのは？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}モルテ{fa94}\n{fa93}フィーレン{fa94}\n{fa93}メローラ姫{fa94}\n{50ef}{6f}{18}	
+u0521	1	127	{19}\n「ファンタジアンの店長、マドカの得意なものは？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}おいしいクッキー{fa94}\n{fa93}おいしいコーヒー{fa94}\n{fa93}おいしい味{fb83}{fb84}{fa94}\n{50ef}{6f}{18}	
+u0522	1	135	{19}\n「ツインビー、ウィンビー、グインビー。\n　キャノピーの色が違うのはだれ？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}ツインビー{fa94}\n{fa93}ウィンビー{fa94}\n{fa93}グインビー{fa94}\n{50ef}{6f}{18}	
+u0523	1	71	{19}\n「ずばりミントはパステルの何？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}姉{fa94}\n{fa93}恋人{fa94}\n{fa93}弟{fa94}\n{50ef}{6f}{18}	
+u0524	1	79	{19}\n「さあどんぶり島、今日の天気は？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}はれ{fa94}\n{fa93}くもり{fa94}\n{fa93}ゆき{fa94}\n{50ef}{6f}{18}	
+u0525	1	83	{19}\n「みかん１個、売るといくら？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}５０エン{fa94}\n{fa93}１０エン{fa94}\n{fa93}５エン{fa94}\n{50ef}{6f}{18}	
+u0526	1	115	{19}\n「パステルを助けたのはどこだったかな？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}ファンタジアン{fa94}\n{fa93}デザート中学{fa94}\n{fa93}リース{f996}スタジオ{fa94}\n{50ef}{6f}{18}	
+u0527	1	91	{19}\n「レンゲ島のラピス、彼のとくいなものは？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}釣り{fa94}\n{fa93}おどり{fa94}\n{fa93}ナンパ{fa94}\n{50ef}{6f}{18}	
+u0528	1	75	{19}\n「カニ電の足って何本かな？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}１２本{fa94}\n{fa93}４本{fa94}\n{fa93}８本{fa94}\n{50ef}{6f}{18}	
+u0529	1	135	{19}\n「さて、このクイズの正しい名前は？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}ＲＩＮＧ・ＲＩＮＧクイズ{fa94}\n{fa93}ＲＩＮ・ＲＩＮクイズ{fa94}\n{fa93}ＰＩＮＧ・ＰＩＮＧクイズ{fa94}\n{50ef}{6f}{18}	
+u0530	1	71	{19}\n「さて、リトルくんっていくつ？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}６{fa94}\n{fa93}３{fa94}\n{fa93}２５{fa94}\n{50ef}{6f}{18}	
+u0531	1	147	{19}\n「占いの館で『気になる異性』を\n　みてもらうときに\n　はらうものは？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}もも１個{fa94}\n{fa93}りんご１０個{fa94}\n{fa93}さくらんぼ２個とぶどう１個{fa94}\n{50ef}{6f}{18}	
+u0532	1	99	{19}\n「ファンタジアンでコーヒー買うといくら？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}５０エン{fa94}\n{fa93}７０エン{fa94}\n{fa93}６８エン{fa94}\n{50ef}{6f}{18}	
+u0533	1	99	{19}\n「マドラーランドの名物\n　『ビッグバン・シェイカー』は何両？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}５{fa94}\n{fa93}４{fa94}\n{fa93}３{fa94}\n{50ef}{6f}{18}	
+u0534	1	111	{19}\n「よーく思い出してみよう。\n　{1400=主人公}が最初に戦った敵ってどれ？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}キャロ{fa94}\n{fa93}ラディ{fa94}\n{fa93}アポくん{fa94}\n{50ef}{6f}{18}	
+u0535	1	123	{19}\n「マドカはパワードスーツの下に\n　何をきてたでしょう？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}エプロンドレス{fa94}\n{fa93}何もきてない{fa94}\n{fa93}ブルマー{fa94}\n{50ef}{6f}{18}	
+u0536	1	115	{19}\n「テリブルクッキーの材料は\n　『なめこ』『くつひも』あと何？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}またたび{fa94}\n{fa93}くさや{fa94}\n{fa93}とんぶり{fa94}\n{50ef}{6f}{18}	
+u0537	1	135	{19}\n「はい、『ＲＩＮＧ・ＲＩＮＧクイズ』の\n　電話番号は？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}○○×{fc73}○♥×○{fa94}\n{fa93}○○×{fc73}×♥○♥{fa94}\n{fa93}♥×♥{fc73}○×○○{fa94}\n{50ef}{6f}{18}	
+u0538	1	111	{19}\n「次のうち、ワルモン博士がつくった\n　ものではないのは？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}シーズ{fa94}\n{fa93}ライト{fa94}\n{fa93}ザコビー{fa94}\n{50ef}{6f}{18}	
+u0539	1	115	{19}\n「マドラーランドで、マドカが苦手な\n　乗り物は？」{10}{01}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}ベンチ{fa94}\n{fa93}ビッグバン・シェイカー{fa94}\n{fa93}観覧車{fa94}\n{50ef}{6f}{18}	
+u0540	1	47	{19}{12}ＲＩＮＧ・ＲＩＮＧクイズスタジオ{13}「正解！」{10}{18}	
+u0541	1	163	{19}{12}ＲＩＮＧ・ＲＩＮＧクイズスタジオ{13}「んっ！　はずれだ！{10}{01}{12}ＲＩＮＧ・ＲＩＮＧクイズスタジオ{13}　残念！　またチャレンジしてね！\n　じゃ、次の人にいくから、またね！」{10}{18}	
+u0542	1	123	{19}{12}ＲＩＮＧ・ＲＩＮＧクイズスタジオ{13}「やった！\n　全問正解だ！　君にはプレゼントがあるから\n　スタジオまで取りにきてくれ！！」{10}{18}	
+u0543	1	227	{19}\n「今回の{fd33}{fd34}　イエローベル・・・{c2}個\n　　　　　　　　レッドベル・・・{c3}個\n　　　　　　　　ブルーベル・・・{c4}個{10}{01}\n　　　　　　　　ホワイトベル・・・{c5}個\n　　　　　　　　グリーンベル・・・{c6}個\n　　　　　　　　パープルベル・・・{c7}個」{10}{18}	
+u0544	1	7	め{fc00}{10}{01}	
+u0545	1	7	{021e}{f12f}イ	
+u0546	1	7	さす	
+u0547	1	7	オ{f20d}{01}	
+u0548	2	6	{f23e}ハ	
+u0549	1	7	{fd10}て{10}	
+u0550	1	7	イ{fd13}{01}	
+u0551	1	11	{0200}で決定	{0200} OK
+u0552	1	15	{0201}でキャンセル	{0201} Cancel
+u0553	1	23	メモリーカード差込□１	Memory Card Slot 1
+u0554	1	23	メモリーカード差込□２	Memory Card Slot 2
+u0555	1	19	ＮＯ　　ＤＡＴＡ	NO DATA
+u0556	1	31	セーブデータがこわれています	Save data is corrupted
+u0557	1	15	タンポポタウン	Dandelion Town
+u0558	1	15	チルコタウン	Chirco Town
+u0559	1	11	ニコニコ山	Niko Niko
+u0560	1	15	チューリップ村	Tulip Village
+u0561	1	11	レンゲ島	Renge Isle
+u0562	1	7	都会島	City
+u0563	1	7	魂の村	Spirit
+u0564	1	15	グリード神殿	Greed Temple
+u0565	1	7	追跡前	Chase
+u0566	1	15	レンゲ島上空	Above Renge
+u0567	1	11	都会島上空	Above City
+u0568	1	11	なぞのくも	Odd Cloud
+u0569	1	11	どんぶり島	Donburi Is
+u0570	1	39	どちらのメモリーカードをつかいますか？	Which Memory Card will you use?
+u0571	1	35	メモリーカードをチェックしてます	Checking the Memory Card...
+u0572	1	35	メモリーカードを{fd12}かないで下さい	Don't remove the Memory Card.
+u0573	1	35	ロードするファイルをえらんで下さい	Choose a file to load.
+u0574	1	39	デリートするファイルをえらんで下さい	Choose a file to delete.
+u0575	1	35	セーブするファイルをえらんで下さい	Choose a file to save to.
+u0576	1	51	このメモリーカードにはツインビーＲＰＧのデータが	This Memory Card has no TwinBee RPG
+u0577	1	23	セーブされていません	data saved on it.
+u0578	1	51	このメモリーカードにはツインビーＲＰＧのデータを	This Memory Card does not have enough
+u0579	1	43	セーブできるだけの空きブロックがありません	free blocks to save TwinBee RPG data.
+u0580	1	31	セーブしてもよろしいですか？	Is it OK to save?
+u0581	1	31	ロードしてもよろしいですか？	Is it OK to load?
+u0582	1	31	デリートしてもよろしいですか？	Is it OK to delete?
+u0583	1	39	メモリーカードが初期化されていません	This Memory Card is not formatted.
+u0584	1	19	初期化しますか？	Format it?
+u0585	1	31	初期化してもよろしいですか？	Is it OK to format?
+u0586	1	23	　{0202}はい　　{0201}いいえ	  {0202}Yes    {0201}No
+u0587	1	19	セーブしています	Saving...
+u0588	1	35	メモリーカードを{fd12}かないでください	Don't remove the Memory Card.
+u0589	1	19	ロードしています	Loading...
+u0590	1	19	デリートしています\n	Deleting...\n
+u0591	1	19	初期化しています\n	Formatting...\n
+u0592	1	39	メモリーカードがセットされていません	No Memory Card inserted.
+u0593	1	35	メモリーカードをセットしてください	Please insert a Memory Card.
+u0594	1	35	メモリーカードにアクセスできません	Cannot access the Memory Card.
+u0595	1	43	べつのメモリーカードをセットしてください	Please insert another Memory Card.
+u0596	1	31	メモリーカードが{fd12}かれたため	The Memory Card was removed.
+u0597	1	23	アクセスエラーのため	Access error.
+u0598	1	15	セーブしました	Game saved.
+u0599	1	23	セーブに失敗しました	Save failed.
+u0600	1	15	ロードしました	Game loaded.
+u0601	1	23	ロードに失敗しました	Load failed.
+u0602	1	19	デリートしました	Deleted.
+u0603	1	23	デリートに失敗しました	Delete failed.
+u0604	1	15	初期化しました	Formatted.
+u0605	1	23	初期化に失敗しました	Format failed.
+u0606	3	7	き{f03f}	
+u0607	2	7	あ{f03f}	
+u0608	1	11	かかかかか	
+u0609	2	7	{fd06}{f03f}ヘ	
+u0610	4	7	ウ{f03f}	
+u0611	2	7	ダ{f03f}	
+u0612	4	7	アあ	
+u0613	6	7	証赤{10}	
+u0614	2	11	諸諸都忙都	
+u0615	10	7	ベノ	
+u0616	2	7	ベノ{01}	
+u0617	2	11	ベノ{b9}{b8}{be}{bf}{be}{c7}	
+u0618	2	11	ベノ{bd}{c2}{bf}{c4}{c6}{c6}	
+u0619	2	11	ベノ{b6}{b9}{be}{c9}{c9}{c9}	
+u0620	2	11	ベノ{bb}{c2}{bd}{ca}{ca}{ca}	
+u0621	2	11	ベノ{b6}{be}{b7}{c9}{c9}{c9}	
+u0622	2	11	ベノ{bb}{c1}{c2}{ca}{ca}{ca}	
+u0623	2	11	ベノ{bc}{c0}{ba}{cb}{cc}{cb}	
+u0624	2	11	ベノ{b6}{bc}{ba}{cd}{cb}{cb}	
+u0625	2	11	ベノ{bc}{bf}{c0}{cb}{cc}{cc}	
+u0626	2	11	ベノ{c3}{c6}{c4}{ce}{cf}{cf}	
+u0627	1	7	頭赤	
+u0628	1	7	証ア	
+u0629	1	7	笑労	
+u0630	2	7	あア{0202}	
+u0631	1	7	も{f13f}	
+u0632	1	7	欲ア	
+u0633	1	7	笑イ	
+u0634	1	7	認ア	
+u0635	1	7	いイ	
+u0636	1	7	うイ	
+u0637	2	7	刻証	
+u0638	1	35	{19}{3000}\n{fa93}カギがかかっています。{fa94}{10}{18}	
+u0639	1	6	コナミ	Konami
+u0640	1	6	パワー	Power
+u0641	1	6	ガード	Guard
+u0642	1	10	ミラクル	Miracle
+u0643	1	10	スピード	Speed
+u0644	1	6	ラック	Luck
+u0645	1	6	みかん	Orange
+u0646	1	6	りんご	Apple
+u0647	1	6	ぶどう	Grape
+u0648	1	10	さくらんぼ	Cherry
+u0649	1	6	もも	Peach
+u0650	1	31	フルーツの１つ\n売値は１０エン　	A fruit.\nWorth 10 yen
+u0651	1	31	フルーツの１つ\n売値は２０エン　	A fruit.\nWorth 20 yen
+u0652	1	31	フルーツの１つ\n売値は５０エン　	A fruit.\nWorth 50 yen
+u0653	1	35	フルーツの１つ\n売値は１００エン　	A fruit.\nWorth 100 yen
+u0654	1	31	フルーツの１つ\n売値は５００エン	A fruit.\nWorth 500 yen
+u0655	1	19	の経験値をえた。	 EXP gained.
+u0656	1	15	経験値をえた。	 gained EXP.
+u0657	1	19	オトナになった。	 grew up a bit.
+u0658	1	23	強くなった気がした。	 felt stronger.
+u0659	1	11	レベルが	 is now Lv
+u0660	1	11	になった。	.
+u0661	1	11	にアップ！	!
+u0662	1	15	をあみだした。	 was devised!
+u0663	1	15	をみにつけた。	 was mastered!
+u0664	1	15	をおぼえた。	 was learned!
+u0665	1	23	を使える年{fb23}になった。	 can now be used!
+u0666	1	15	をみつけた。	 found!
+u0667	1	11	を発見。	 found!
+u0668	1	15	が落ちていた。	 lay here.
+u0669	1	15	をひろった。	 picked up!
+u0670	1	31	をみつけたけど持てなかった。	 found, but no room!
+u0671	1	19	エン手にいれた。	 yen obtained!
+u0672	1	35	エン手にいれたけど持ちきれないよ。	 yen, but can't carry more!
+u0673	1	35	パワードスーツはこわれてしまった。	The Powered Suit broke!
+u0674	1	271	{19}{6140}{1104=サリュート}{6004}{6401}{6e}{701068}「あっつ・・・！」{10}{01}{6f}{1103=シーズ}{6003}{6202}{6e}{701060}「姉貞、どうした？」{10}{01}{6f}{1104=サリュート}{6004}{6e}{701012}「ちょっとね・・・さっきので\n　{fa51}のジョイントパーツが　やられちゃったみたい。\n　左手が　思うように動かなくなったわ。」{10}{01}{6f}{1103=シーズ}{6003}{6203}{6e}{70105f}「大丈夫なのか？」{10}{01}{6f}{1104=サリュート}{6004}{6e}{701038}「ええ。　操縦には影響ないわ。　大丈夫。」{10}{01}{6f}{18}	
+u0675	1	14	みかんジュース	Orange Juice
+u0676	1	31	あまくておいしい\nＨＰが５０回復	Sweet & tasty\nRestores 50 HP
+u0677	1	14	りんごジュース	Apple Juice
+u0678	1	35	すっきりおいしい\nＨＰが２００回復	Fresh & tasty\nRestores 200 HP
+u0679	1	18	さくらんぼジュース	Cherry Juice
+u0680	1	31	めちゃおいしい\nＨＰが５００回復	Super tasty!\nRestores 500 HP
+u0681	1	14	ももジュース	Peach Juice
+u0682	1	31	とろりとウマイ！\nＨＰがフル回復	Thick & yummy!\nRestores all HP
+u0683	1	10	めざまし	Wake-Up
+u0684	1	39	きぜつから回復\nだけどＨＰは\n半分だけ！	Revives from KO\nbut HP is only\nhalf!
+u0685	1	18	きゅうきゅうしゃ	Ambulance
+u0686	1	43	きぜつから回復\nしかもＨＰも\nフル回復する	Revives from KO\nand HP is fully\nrestored
+u0687	1	18	フルーツドロップ	Fruit Drop
+u0688	1	47	みんなのＨＰが\n１００回復する\nナイスなドロップ	Restores 100 HP\nfor everyone.\nA nice drop!
+u0689	1	14	フルーツパック	Fruit Pack
+u0690	1	47	みんなのＨＰが\n２００回復する\nおトクなパック	Restores 200 HP\nfor everyone.\nA thrifty pack
+u0691	1	14	フルーツセット	Fruit Set
+u0692	1	47	みんなのＨＰが\n５００回復する\nべんりなセット	Restores 500 HP\nfor everyone.\nA handy set!
+u0693	1	14	ふしぎのしずく	Mystic Drop
+u0694	1	31	ひとりのＢＰが\n１００回復します	Restores 100 BP\nfor one member
+u0695	1	14	ふしぎのみず	Mystic Water
+u0696	1	31	ひとりのＢＰが\n２００回復します	Restores 200 BP\nfor one member
+u0697	1	31	ひとりのＢＰが\nなんとフル回復	Fully restores\nBP for one!
+u0698	1	14	イエローベル	Yellow Bell
+u0699	1	39	畑にこのベルを\nうえることが\nできます	You can plant\nthis Bell in\na field.
+u0700	1	10	レッドベル	Red Bell
+u0701	1	51	通常攻撃３回まで\n{fb53}えられるバリア\n戦{f946}で使います	Barrier that\nblocks 3 normal\nhits. Battle use
+u0702	1	10	ブルーベル	Blue Bell
+u0703	1	51	一定時間スピード\nがはやくなります\n戦{f946}で使います	Raises speed for\na while.\nBattle use
+u0704	1	14	ホワイトベル	White Bell
+u0705	1	51	通常の攻撃１回で\n２回分のダメージ\n戦{f946}で使います	One normal hit\ndeals 2x damage\nBattle use
+u0706	1	14	グリーンベル	Green Bell
+u0707	1	47	ぶんしん　攻撃が\n当りにくくなる\n戦{f946}で使います	Clones make you\nhard to hit.\nBattle use
+u0708	1	14	パープルベル	Purple Bell
+u0709	1	43	たいていの特殊\n攻撃を３回まで\n{fb12}ぐバリア	Blocks most\nspecial attacks\nup to 3x
+u0710	1	18	すっきりドリンク	Refresh Drink
+u0711	1	47	ステータスの異常\nを、なんでも\nなおしちゃいます\n	Cures every\nstatus problem\nthere is!\n
+u0712	1	10	コーヒー	Coffee
+u0713	1	51	とってもおいしい\nマドカ製コーヒー\nＨＰも１００回復	Truly delicious\nMadoka's coffee\nRestores 100 HP
+u0714	1	14	スイートボム	Sweet Bomb
+u0715	1	43	フルーツから\nつくられたボム\n敵１体に有効	A bomb made\nfrom fruit.\nHits one enemy
+u0716	1	10	クッキー	Cookie
+u0717	1	51	とっても・・・な\nマドカ製クッキー\n効果は・・・？	It's really...\nMadoka's cookie\nEffect is...?
+u0718	1	18	たこチップクッキー	Octo-Chip Cookie
+u0719	1	47	ほのかなたこの\nかおりで　敵も\nびびるクッキー	Faint octopus\nscent: even foes\nget spooked!
+u0720	1	22	いかぎっしりクッキー	Squid-Packed Cookie
+u0721	1	47	ずっしりとした\n重みのクッキー\n敵に使うと・・？	A cookie with\nreal heft.\nUse on a foe...?
+u0722	1	18	ストレンジクッキー	Strange Cookie
+u0723	1	31	食べると大変な\nクッキーらしい	Rumored to be\na risky snack
+u0724	1	18	テリブルクッキー	Terrible Cookie
+u0725	1	31	クッキーの一種\n・・・と思われる	A cookie...\nor so we think
+u0726	1	14	ＤＨＡゴールド	DHA Gold
+u0727	1	51	さかなのエキスで\nＨＰ・ＢＰ全回復\n味方一人に有効	Fish extract:\nfull HP/BP heal\nfor one ally
+u0728	1	10	赤いこやし	Red Poo
+u0729	1	43	畑でつかうと\n赤ベルがたくさん\nとれるらしい	Use in a field\nfor loads of\nRed Bells!
+u0730	1	10	青いこやし	Blue Poo
+u0731	1	43	畑でつかうと\n青ベルがたくさん\nとれるらしい	Use in a field\nfor loads of\nBlue Bells!
+u0732	1	10	白いこやし	White Poo
+u0733	1	43	畑でつかうと\n白ベルがたくさん\nとれるらしい	Use in a field\nfor loads of\nWhite Bells!
+u0734	1	10	緑のこやし	Green Poo
+u0735	1	43	畑でつかうと\n緑ベルがたくさん\nとれるらしい	Use in a field\nfor loads of\nGreen Bells!
+u0736	1	10	{fb01}のこやし	Purple Poo
+u0737	1	43	畑でつかうと\n{fb01}ベルがたくさん\nとれるらしい	Use in a field\nfor loads of\nPurple Bells!
+u0738	1	14	スピードこやし	Speed Poo
+u0739	1	47	畑でつかうと\nベルが早くそだつ\nということです	Use in a field:\nBells grow\nfaster, they say
+u0740	1	14	ボーナスこやし	Bonus Poo
+u0741	1	47	畑でつかうと\nベルがいつもより\nたくさんとれる	Use in a field\nfor a bigger\nBell harvest!
+u0742	1	18	ちびぶんしんのもと	Mini-Clone Mix
+u0743	1	47	フィールドで使用\nたくさんいるザコ\nに効果的です	Use on the map.\nGreat vs. swarms\nof small fry
+u0744	1	14	フェロのくすり	Love Potion
+u0745	1	47	ふしぎなくすり\nあのコの♥を\nゲットできるか？	A strange drug.\nWill it win you\ntheir ♥?
+u0746	1	6	カード	Card
+u0747	1	51	君の{fb54}険の記録を\n残すためのカード\n所定の場所で使う	A card to save\nyour adventure.\nUse at set spots
+u0748	1	10	転送装置	Teleporter
+u0749	1	47	シナモン研究所へ\nひとっとび\nときどき使えない	Zip straight to\nCinnamon Lab!\nMay not work
+u0750	1	6	くさや	Kusaya
+u0751	1	51	においがちょっと\nヤバイ感じの{fb55}味\n好きな人は好き	A risky-smelling\ndelicacy. Some\nfolks love it
+u0752	1	10	とんぶり	Tonburi
+u0753	1	47	畑のキャビアとも\nいわれる{fb55}味\nツブツブしてる	The caviar of\nthe fields! A\ngrainy delicacy
+u0754	1	6	なめこ	Nameko
+u0755	1	43	ぬるぬるした食感\nがたまらない\nキノコの一種	A mushroom.\nIts slimy feel\nis to die for
+u0756	1	10	くつひも	Shoelace
+u0757	1	11	くつのひも	A shoelace
+u0758	1	10	またたび	Catnip
+u0759	1	15	ネコだいすき	Cats love it
+u0760	1	18	ハンマー・チップＡ	Hammer Chip A
+u0761	1	31	ハンマーが\nパワーアップ\nします	Gives the\nhammer a\npower-up!
+u0762	1	18	ハンマー・チップＢ	Hammer Chip B
+u0763	1	18	ハンマー・チップＣ	Hammer Chip C
+u0764	1	14	ガン・パーツＡ	Gun Part A
+u0765	1	35	ツインビーの\nガンが\nパワーアップ	TwinBee's\ngun gets a\npower-up!
+u0766	1	18	リボン・パッチＡ	Ribbon Patch A
+u0767	1	31	リボンが\nパワーアップ\nします	Gives the\nribbon a\npower-up!
+u0768	1	18	リボン・パッチＢ	Ribbon Patch B
+u0769	1	31	ガラガラが\nパワーアップ\nします	Gives the\nrattle a\npower-up!
+u0770	1	51	近場の小物を狙う\n初心者用釣りざお\n系が切れやすい	Beginner's rod\nfor nearby fry.\nFragile line.
+u0771	1	51	少し遠くを狙う\n中{fb86}者用釣りざお\n大物がかかるかも	Mid-level rod\nfor casting out.\nBig ones, maybe!
+u0772	1	51	遠くまで狙える\n上{fb86}者用釣りざお\n大物でもＯＫＯＫ	Advanced rod\nfor long casts.\nBig fish? OKOK!
+u0773	1	51	最も遠くを狙える\nプロ仕様釣りざお\n超大物も逃さない	Pro rod for the\nlongest casts.\nNo giant escapes
+u0774	1	47	水面を{fc13}いで\n上層の小魚を狙う\nどんぐり{fc17}ルアー	Swims up top to\nlure small fry.\nAcorn lure
+u0775	1	47	ゆっくり動いて\n{fc13}ぎながら沈む\n{fc14}ばん{fc17}のルアー	Slowly sinks\nwhile it swims.\nA disc lure
+u0776	1	43	止めると沈んで\n動かすと浮く\nゴムのルアー	Stop: sinks.\nMove: floats.\nRubber lure
+u0777	1	47	止めると浮いて、\n動かすと沈む\nかえる{fc17}のルアー	Stop: floats.\nMove: sinks.\nFrog-shaped lure
+u0778	1	47	浮きも沈みもせず\n水中で止まる\nばくだん{fc17}ルアー	Hangs still in\nthe water.\nBomb-shaped lure
+u0779	1	51	{fc13}ぎながら沈み\n低層の大物を狙う\nペンギン{fc17}ルアー	Swims down low\nfor the big ones.\nPenguin lure
+u0780	1	51	セクシーな動きで\n{fc13}ぎながら沈む\nおねえさんルアー	Sexy moves as it\nswims and sinks.\nThe Lady lure
+u0781	1	51	ゆっくり沈んで\n低層の大物を狙う\n{fc01}水かん{fc17}ルアー	Sinks slowly for\nthe big ones.\nSubmarine lure
+u0782	1	51	より{fb80}く深く沈み\n底の大物を狙う\nメタル合金ルアー	Sinks fast and\ndeep for giants.\nMetal alloy lure
+u0783	1	6	福引券	Raffle
+u0784	1	47	１０枚あつめて\n福引をしよう\n１等１００万エン	Get 10 for a\nraffle! Top prize\n1,000,000 yen
+u0785	1	18	メンバーズカード	Membership Card
+u0786	1	39	ナイトスポット\nＢＥＥの会貝に\nなれます	Join the club\nat nightspot\nBEE!
+u0787	1	10	ミキサーＡ	Blender A
+u0788	1	35	フルーツをいれて\nジュースを作ろう	Add fruit to\nmake juice!
+u0789	1	10	ミキサーＢ	Blender B
+u0790	1	39	ちょっといい\nミキサー\nジュースを作ろう	A pretty good\nblender.\nMake juice!
+u0791	1	10	ミキサーＣ	Blender C
+u0792	1	43	高{fb86}ミキサー\nかなりのジュース\nが作れます	A deluxe\nblender. Makes\ngreat juice
+u0793	1	10	ミキサーＤ	Blender D
+u0794	1	43	これが最高の\nミキサーだ！\nジュースを作ろう	The best\nblender ever!\nMake juice!
+u0795	1	6	碑文	Tablet
+u0796	1	35	古代の文字で\n何やらきざまれて\nいる	Ancient words\nare carved\ninto it
+u0797	1	35	あの名作のＢＧＭ\nが今ここに・・・	Music from that\nclassic, here...
+u0798	1	47	ネオ・コウベを\nぶっとばす超体感\nレースのＢＧＭ	Tunes from the\nwild race that\nrocks Neo Kobe
+u0799	1	14	リストバンド	Wristband
+u0800	1	43	これをつければ\nパワーアップだ\nパワー＋５	Wear this for a\npower-up!\nPower +5
+u0801	1	6	グラブ	Glove
+u0802	1	43	力のみなぎる\nふしぎなグラブ\nパワー＋１０	A mystic glove\nfull of might\nPower +10
+u0803	1	47	ＲＰＧ定番の品\n伝説の力なのか？\nパワー＋１５	An RPG staple.\nLegendary power?\nPower +15
+u0804	1	14	パワーリング	Power Ring
+u0805	1	39	力をあたえて\nくれるリング\nパワー＋２０	A ring that\ngrants might\nPower +20
+u0806	1	10	ヘルメット	Helmet
+u0807	1	43	これをかぶって\nガードをかためろ\nガード＋５	Put it on and\nguard up tight!\nGuard +5
+u0808	1	18	チャンピオンベルト	Champion Belt
+u0809	1	47	これをつけると\nガードアップする\nガード＋１０	Wear it to\nraise your guard\nGuard +10
+u0810	1	43	あやしいマスク\nかぶると安心\nガード＋１５	A shady mask.\nSo comforting!\nGuard +15
+u0811	1	14	ガードリング	Guard Ring
+u0812	1	39	体をまもって\nくれるリング\nガード＋２０	A ring that\nprotects you\nGuard +20
+u0813	1	6	シール	Decal
+u0814	1	47	かしこくなる？\nおまじないシール\nミラクル＋５	Get smart? A\ngood-luck decal\nMiracle +5
+u0815	1	14	ぐるぐるメガネ	Swirly Specs
+u0816	1	51	ビンの底みたいな\n頭よくなるメガネ\nミラクル＋１０	Bottle-bottom\nbrainy glasses\nMiracle +10
+u0817	1	47	見事なハゲかつら\n頭にかぶろう\nミラクル＋１５	A splendid bald\nwig. Wear it!\nMiracle +15
+u0818	1	14	ミラクルリング	Miracle Ring
+u0819	1	51	かしこさをプラス\nしてくれるリング\nミラクル＋２０	A ring that adds\nto your smarts\nMiracle +20
+u0820	1	10	スニーカー	Sneakers
+u0821	1	47	ぴったりフィット\nのナイスシューズ\nスピード＋５	Snug-fitting,\nnifty shoes\nSpeed +5
+u0822	1	14	ウイングブーツ	Wing Boots
+u0823	1	47	はねがはえた様に\n体がかるくなる\nスピード＋１０	Light as if\nyou grew wings\nSpeed +10
+u0824	1	6	長ぐつ	Boots
+u0825	1	47	結構使い込んでる\nはくとなぜだか\nスピード＋１５	Well worn in.\nOddly, they give\nSpeed +15
+u0826	1	14	スピードリング	Speed Ring
+u0827	1	47	スピードを一気に\nあげるリング\nスピード＋２０	A ring for a\nburst of speed\nSpeed +20
+u0828	1	14	アミュレット	Amulet
+u0829	1	35	運のよくなる\nおまじない\nラック＋５	A charm for\ngood luck\nLuck +5
+u0830	1	14	幸運のうでわ	Lucky Bangle
+u0831	1	43	してるといいこと\nがあるらしい\nラック＋１０	Good things\nhappen, they say\nLuck +10
+u0832	1	47	ゆったりサイズ\nはくと幸運を呼ぶ\nラック＋１５	Roomy size.\nWear for luck!\nLuck +15
+u0833	1	14	ラックリング	Luck Ring
+u0834	1	43	あなたに幸運を\nもたらすリング\nラック＋２０	A ring that\nbrings you luck\nLuck +20
+u0835	1	14	ばくはつガード	Blast Guard
+u0836	1	31	ばくはつこうげき\nに対し強くなる	Resists blast\nattacks
+u0837	1	14	天災{fb12}御マント	Disaster Cape
+u0838	1	51	{fd03}や風などの攻撃\nに対して強くなる\nふしぎなマント	Resists fire,\nwind and such.\nA mystic cape
+u0839	1	14	{fb12}弾チョッキ	Flak Vest
+u0840	1	43	ショットこうげき\nに対し強くなる\nチョッキ	Resists shot\nattacks. A\nhandy vest
+u0841	1	10	ゴーグル	Goggles
+u0842	1	43	特殊能力こうげき\nに対し強くなれる\nゴーグル	Resists special\nattacks. Cool\ngoggles!
+u0843	1	10	トゲぼうし	Spiky Hat
+u0844	1	47	つけていると\n直接攻撃してきた\n相手にもダメージ	Foes that hit\nyou directly\ntake damage
+u0845	1	14	トゲトゲぼうし	Spikier Hat
+u0846	1	47	つけていると\n直接攻撃してきた\n相手に大ダメージ	Foes that hit\nyou directly\ntake big damage
+u0847	1	14	しげきバッジ	Jolt Badge
+u0848	1	39	つけていると\n眠りにくい\n便利なバッジ	Wear it to stay\nawake. A handy\nbadge
+u0849	1	14	ころばないくつ	No-Trip Shoes
+u0850	1	43	つまずきにくく\nなる　とても\nべんりなくつ	You'll stumble\nless. Very\nhandy shoes
+u0851	1	14	ベルのおまもり	Bell Charm
+u0852	1	43	もっていると\nベルパワー封じに\nあいにくい	Hold it to ward\noff Bell Power\nsealing
+u0853	1	10	どくガード	Anti-Venom
+u0854	1	35	つけていると\n毒をうけにくく\nなる	Wear it to\nshrug off\npoison
+u0855	1	14	せつやくリング	Thrift Ring
+u0856	1	43	ＢＰ使用量が\n半分になる\nありがたいリング	BP costs are\nhalved. A real\nlifesaver ring
+u0857	1	14	ピコハンマー	Piko Hammer
+u0858	1	43	ベルパワーを\nこめたハンマーだ\n敵単体に有効	A hammer full\nof Bell Power.\nHits one foe
+u0859	1	14	ショットガン	Shot Gun
+u0860	1	47	さいしょに使える\nようになるガン\n敵単体に有効\n	The first gun\nyou can use.\nHits one foe\n
+u0861	1	14	ヘビーハンマー	Heavy Hammer
+u0862	1	47	これをくらったら\nかなりイタいはず\n敵単体に有効	Getting hit by\nthis must hurt!\nHits one foe
+u0863	1	14	チェーンガン	Chain Gun
+u0864	1	47	つらなったタマが\n敵をうちぬく！\n敵単体に有効	A string of\nshots rips in!\nHits one foe
+u0865	1	14	メタルハンマー	Metal Hammer
+u0866	1	47	目から{fd03}{fd04}が出る\nほど強力な攻撃だ\n敵単体に有効	So strong you'll\nsee sparks!\nHits one foe
+u0867	1	18	ゴールデンハンマー	Golden Hammer
+u0868	1	47	目もくらむほど\nまぶしく強い攻撃\n敵単体に有効	A dazzling,\nblinding blow!\nHits one foe
+u0869	1	22	シャインベルショット	Shine Bell Shot
+u0870	1	43	シャインベルの\nパワーで攻撃！\n敵単体に有効	Attack with\nShine Bell power\nHits one foe
+u0871	1	43	ツインビーが\nウィンビーなげる\n敵単体に有効	TwinBee throws\nWinBee!\nHits one foe
+u0872	1	43	ウインビーと\nぶつかってみよう\n敵全体に有効	Try bumping\ninto WinBee!\nHits all foes
+u0873	1	39	グインビーと\n一緒にうて！\n敵単体に有効	Fire along with\nGwinBee!\nHits one foe
+u0874	1	35	どこまで買いますか？（１００エン）\n	Ticket to where? (100 yen)\n
+u0875	1	27	　ニコニコ山乗り□駅　　	  Mt. Niko Niko Stn.
+u0876	1	27	　タンポポタウン駅　　　	  Dandelion Town Stn.
+u0877	1	27	　チルコタウン駅　　　　	  Chirco Town Stn.
+u0878	1	27	　チューリップ村北□駅　	  Tulip Village N. Stn.
+u0879	1	27	　永久の岬駅　　　　　　	  Eternal Cape Stn.
+u0880	1	11	　やめる	  Cancel
+u0881	1	23	　　お金が足りません\n	    Not enough money!\n
+u0882	1	7	所持金	Money
+u0883	1	7	エン	yen
+u0884	1	43	{19}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}記録する{fa94}\n{fa93}記録しない{fa94}\n{5062}{6f}{18}	
+u0885	1	43	{19}{12}セーブスロット{13}「カードをさしてください」{10}{18}	
+u0886	1	179	{19}{6f}{6016}{6140}{6e}{1116=占い師}{7012ef}{fa93}ふぅ・・・いらっしゃい。\n　占いかい？\n　いひひひひ・・・。{10}{01}{1116=占い師}{701389}　『性格{f991}断』　　・・・　もも　１個\n　『気になる異性』・・・りんご１０個\n　どっちを占うかい？{fa94}{10}{01}{6f}{18}	
+u0887	1	123	{19}{6f}{6000}{6140}{6e}{1100=主人公}{3000}{fa93}それでは『性格{f991}断』を・・・。{fa94}\n{fa93}『気になる異性』！　おねがいします。{fa94}\n{fa93}やっぱりいいです・・・。{fa94}\n{50ef}{01}{6f}{18}	
+u0888	1	187	{19}{6f}{6016}{6140}{6e}{1116=占い師}{7012ce}{fa93}おぅ、『性格{f991}断』かい。\n　やっぱり{fb22}み多き年{fb23}ってやつかねぇ・・・。\n　ふぅ、どれどれ・・・{1400=主人公}は・・・{10}{01}{1116=占い師}{c4}{c2}・・・{c3}{10}{01}{1116=占い師}{701334}　どうだい、当たってるかい？　ひひひ・・・。{fa94}{10}{01}{6f}{18}	
+u0889	1	203	{19}{6f}{6016}{6140}{6e}{1116=占い師}{7012cd}{fa93}おおおぉ『気になる異性』かい？\n　よいねぇよいねぇ、うん。　じゃ、占うよ・・・\n　ひひひひ・・・{1400=主人公}は・・・{10}{01}{1116=占い師}{c3}　むむ・・・{c2}・・・\n　{c2}のことが、お互いに\n　気になっておるようじゃぞ・・・。{fa94}{10}{01}	
+u0890	1	63	{19}{6f}{6016}{6140}{6e}{1116=占い師}{701333}{fa93}おやまあ・・・でもお代がないとねぇ・・・{fa94}{10}{01}{6f}{18}	
+u0891	1	43	{19}{6f}{6016}{6140}{6e}{1116=占い師}{701377}{fa93}おやまあ、いいのかい？{fa94}{10}{01}{6f}{18}	
+u0892	1	11	　けっこう	  Fairly
+u0893	1	11	　かなり	  Very
+u0894	1	67	{fd23}直な性格だねぇ。\n　いわゆる普通の人っていうトコロかねぇ・・・。	You're an honest soul, dear.\n  Just a regular person, I'd say...
+u0895	1	67	ひねくれてはおらんか？\n　もうちょっと{fd23}直になってもよいかもねぇ。	Aren't you a bit twisted?\n  Try being more honest, maybe...
+u0896	1	79	用心深い性格かもしれないねぇ。\n　あまり忘れ物とかしない方じゃないかい・・・？	You may be the cautious type.\n  You don't forget things much, do you...?
+u0897	1	51	人を笑わせるのが好きな性格の\n　ようだねぇ・・・。	You love making people laugh,\n  it seems...
+u0898	1	75	スケベ・・・の相がでておるぞ。\n　あんた、なかなかエッチなようだねぇ・・・。	I see the mark of a... lecher!\n  My, you're quite the naughty one...

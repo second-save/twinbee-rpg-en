@@ -55,6 +55,14 @@ Same Japanese string = one row: consistent with glossary.md (items/skills/places
 Alphabet (nothing else renders): ` A–Z a–z 0–9 .,!?'-:;()…&/%+“”‘é~♥★♪*=#>`.
 Check: `.venv/bin/python -X utf8 tools/fixed.py fxcheck work/fx/bN.tsv` must report 0 problems.
 
+## Embedded messages (rows whose Japanese starts with `{19}`): work/fx/vN.tsv
+Same columns as above. These are dialogue boxes (battle, item use, minigames) written in the dialogue
+format of the scene script: follow "What you replace", "Fitting" and "Style" above (keep every command
+token in order, `{01}` new page, `\n` new line, ≤ 25 cells = 50 letters per line, ≤ 3 lines per page under
+the speaker header). Here `\n` may change freely (wrap as you need), but the total must also fit `max` bytes
+(about 1 byte per letter). If a message doesn't fit, shorten it. Leave garbage rows (random kanji) empty.
+Check: `.venv/bin/python -X utf8 tools/fixed.py fxcheck work/fx/vN.tsv` (box rules included) → 0 problems.
+
 ## Check before you finish
 `.venv/bin/python -X utf8 tools/lint.py sNNN sNNN ...` (your files) must end with `0 errors`. Fix and re-run.
 Report: files done, any line you were unsure of (with its `mMMM` id) and any new name you had to invent.

@@ -35,7 +35,10 @@ def parse(d, s):
     try: toks, end = script.tokens(d, s, limit=512)
     except script.BadOp: return None
     nch = sum(k == 'ch' for k, _ in toks)
-    if not nch or any(k == 'cmd' and v[0] not in MENU_OK for k, v in toks): return None
+    if not nch: return None
+    if any(k == 'cmd' and v[0] not in MENU_OK for k, v in toks):     # VM message embedded in overlay code
+        if toks[0] == ('cmd', b'\x19') and s % 4 == 0 and d[s - 1] == 0: return 'v', toks, end
+        return None
     if s % 4 == 0 and d[s - 1] == 0: return 'z', toks, end
     if s % 4 == 1 and d[s - 1] == nch and d[s - 2] == 0: return 'n', toks, end
     return None
@@ -49,7 +52,13 @@ def strings(name, d, skip=lambda o: False):
         s = start_of(d, o)
         if s in seen: continue
         p = parse(d, s)
-        if not p: continue
+        if not p:                                   # VM message: aligned {19} after a 00, up to 96 bytes back
+            for t in range(o & ~3, max(0, o - 96), -4):
+                if d[t] == 0x19 and d[t - 1] == 0:
+                    q = parse(d, t)
+                    if q and q[0] == 'v' and q[2] > o: s, p = t, q
+                    break
+            if not p or s in seen: continue
         seen.add(s)
         kind, toks, end = p
         txt = msg_text(toks)
@@ -104,7 +113,7 @@ def edits(bufs, cache):
         b = bufs[name]
         orig = text_bytes(ja.replace('\\n', '\n'), ja_enc)
         assert b[off:off + len(orig)] == orig, (name, hex(off), ja)
-        if row[6:7] == ['d']: new = insert.en_bytes(en.replace('\\n', '\n'))
+        if kind == 'v' or row[6:7] == ['d']: new = insert.en_bytes(en.replace('\\n', '\n'))
         else: new = script.from_text(en.replace('\\n', '\n'), cache.encode)
         assert len(new) <= cap, f'{name} {off:#x}: "{en}" needs {len(new)} bytes, room {cap}'
         if kind == 'n':                                   # count byte = cells drawn
@@ -189,8 +198,10 @@ def check():
         if len(r) < 6 or not r[5].strip(): continue
         try:
             t = r[5].replace('\\n', '\n')
-            n = len(insert.en_bytes(t) if r[6:7] == ['d'] else script.from_text(t, cache.Cache().encode))
+            n = len(insert.en_bytes(t) if r[2] == 'v' or r[6:7] == ['d'] else script.from_text(t, cache.Cache().encode))
             if n > int(r[3]): bad += 1; print(f'{r[0]} {r[1]}: {n} bytes > {r[3]}: {r[5]}')
+            if r[2] == 'v':
+                for e in vm_errors(r[4], r[5]): bad += 1; print(f'{r[0]} {r[1]}: {e}')
         except (AssertionError, KeyError, ValueError) as e:
             bad += 1; print(f'{r[0]} {r[1]}: {e}')
     print('fixed check:', bad, 'problems')
@@ -229,15 +240,31 @@ def hazards():
     return out
 
 
+def vm_errors(ja, en):
+    """Box rules of tools/lint.py for an embedded VM message (ja/en as in the TSV)."""
+    import lint
+    ja, en = ja.replace('\\n', '\n'), en.replace('\\n', '\n')
+    pages, st, badc = lint.parse(en, True)
+    errs = lint.page_errors(pages)
+    if badc: errs.append(f'not in the font: {"".join(sorted(badc))}')
+    jst = lint.parse(ja, False)[1]
+    if st != jst: errs.append(f'commands differ: {st} vs {jst}')
+    return errs
+
+
 def fxcheck(path):
     """Check a translator batch (id, copies, max, ja, en): English fits max bytes and uses the alphabet."""
     bad = 0
     for r in csv.reader(open(path, encoding='utf-8'), delimiter='\t'):
         if len(r) < 5 or not r[4].strip(): continue
         try:
-            n = len(script.from_text(r[4].replace('\\n', '\n'), cache.Cache().encode)) - 1
+            if r[3].startswith('{19}'):                       # VM message: dialogue writer, box rules
+                for e in vm_errors(r[3], r[4]): bad += 1; print(f'{r[0]}: {e}')
+                n = len(insert.en_bytes(r[4].replace('\\n', '\n'))) - 1
+            else:
+                n = len(script.from_text(r[4].replace('\\n', '\n'), cache.Cache().encode)) - 1
+                if r[3].count('\\n') != r[4].count('\\n'): bad += 1; print(f'{r[0]}: line count differs: {r[4]}')
             if n > int(r[2]): bad += 1; print(f'{r[0]}: {n} bytes > max {r[2]}: {r[4]}')
-            if r[3].count('\\n') != r[4].count('\\n'): bad += 1; print(f'{r[0]}: line count differs: {r[4]}')
         except (AssertionError, KeyError, ValueError) as e:
             bad += 1; print(f'{r[0]}: {e}')
     print(path, bad, 'problems')
