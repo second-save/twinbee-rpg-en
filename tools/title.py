@@ -1,0 +1,104 @@
+"""Title-menu buttons (8bpp LZ blobs, 128x128, uploaded to VRAM (512,0)/(576,0); CLUT at VRAM (512,224)).
+apply(dat): in each button, the Japanese label is cleared to the button's own row colours and the English
+label is drawn with tools/font/latin12.txt in bold (fill = the original text's darkest colour, 1-px outline =
+its lightest), then the blob is re-packed in place (asserts it fits its room).
+  title.py sheet OUT.png   -> before/after of every blob (needs work/run/ti/clut.npy, from a title VRAM dump)"""
+import os, sys, collections
+import numpy as np
+sys.path.insert(0, os.path.dirname(__file__))
+import lz, blobs, eng
+
+# blob offset -> labels of its buttons, top to bottom
+BLOBS = {0x11E0F44: ['Continue', 'New Game', 'Continue', 'New Game'],
+         0x129E810: ['Continue', 'New Game', 'Continue', 'New Game'],
+         0x11E5838: ['Extras', 'Extras', 'Vibration', 'Vibration'],
+         0x12A264C: ['Extras', 'Extras']}
+X0, X1 = 14, 106                       # interior columns that may hold the label (pill ends excluded)
+# 15-bit CLUT colours are not on disc in a form we read here: luminance comes from the index's colour,
+# so the CLUT dumped from VRAM is cached in the repo (tools/title_clut.bin, 256 x u16).
+CLUT = os.path.join(os.path.dirname(__file__), 'title_clut.bin')
+
+
+def lum(cl, i):
+    c = int(cl[i]); return (c & 31) * 3 + ((c >> 5) & 31) * 6 + ((c >> 10) & 31)
+
+
+def buttons(a):
+    """[(y0, y1)] row spans of the pills (column 60 nonzero), at least 16 rows tall."""
+    out, y = [], 0
+    while y < 128:
+        if a[y, 60] and a[y, 4:8].any() is not None:
+            s = y
+            while y < 128 and a[y, 60]: y += 1
+            if y - s >= 16 and a[s:y, 2].any(): out.append((s, y))
+        y += 1
+    return out
+
+
+def text_mask(label):
+    """bold label (np bool, 12 rows)."""
+    g = {name: (adv, rows) for name, adv, rows in eng.GLYPHS}
+    cols = []
+    for ch in label:
+        adv, rows = g[ch]
+        bm = np.zeros((12, adv), bool)
+        for r, pat in rows.items(): bm[r, :len(pat[:adv])] = [c == '#' for c in pat[:adv]]
+        cols.append(bm)
+    m = np.hstack(cols)
+    m = m[1:10]                                                   # caps/x-height rows 1-9 (no descenders here)
+    m = np.pad(m, ((0, 0), (0, 1)))
+    m[:, 1:] |= m[:, :-1]                                       # bold: smear one column right
+    return m
+
+
+def redraw(a, cl, labels):
+    a = a.copy()
+    spans = buttons(a)
+    assert len(spans) == len(labels), (spans, labels)
+    for (y0, y1), label in zip(spans, labels):
+        inner = a[y0 + 3:y1 - 3, X0:X1]
+        bg = [collections.Counter(r).most_common(1)[0][0] for r in inner]
+        diff = np.array([r != b for r, b in zip(inner, bg)])
+        ys, xs = np.nonzero(diff)
+        t0, t1 = ys.min(), ys.max() + 1
+        ink = collections.Counter(inner[diff].tolist()).most_common(6)
+        fill = min((i for i, _ in ink), key=lambda i: lum(cl, i))
+        edge = max((i for i, _ in ink), key=lambda i: lum(cl, i))
+        bx0, bx1 = X0 + xs.min() - 1, X0 + xs.max() + 2
+        for r in range(y0 + 3, y1 - 3):                     # clear: tile the 2 clean pixels left of the text
+            tile = a[r, bx0 - 2:bx0].copy()                  # (period 2 keeps the dither of the grey pills)
+            for x in range(bx0, bx1): a[r, x] = tile[(x - bx0) % 2]
+        m = text_mask(label)
+        h, w = m.shape
+        ty = y0 + 3 + (t0 + t1) // 2 - h // 2                # centre on the old text
+        tx = (X0 + X1) // 2 - w // 2
+        assert tx >= X0 and tx + w + 1 <= X1, label
+        a[ty + 1:ty + h + 1, tx + 1:tx + w + 1][m] = edge     # drop shadow, as the original
+        a[ty:ty + h, tx:tx + w][m] = fill
+    return a
+
+
+def unpack(d, o, room):
+    us, cs = int.from_bytes(d[o + 8:o + 12], 'little'), int.from_bytes(d[o + 12:o + 16], 'little')
+    return np.frombuffer(lz.decompress(bytes(d[o:o + 16 + cs + 4]))[0], np.uint8).reshape(128, 128)
+
+
+def apply(dat):
+    cl = np.frombuffer(open(CLUT, 'rb').read(), '<u2')
+    room = {o: r for o, us, cs, r in blobs.find(dat)}
+    for o, labels in BLOBS.items():
+        a = redraw(unpack(dat, o, room[o]), cl, labels)
+        p = lz.compress(a.tobytes())
+        assert len(p) <= room[o], (hex(o), len(p), room[o])
+        dat[o:o + room[o]] = p + b'\0' * (room[o] - len(p))
+    print(f'title buttons: {len(BLOBS)} blobs redrawn')
+
+
+if __name__ == '__main__' and sys.argv[1:2] == ['sheet']:
+    from PIL import Image
+    d = open(os.path.join(os.path.dirname(CLUT), '../work/orig/DATA.DAT'), 'rb').read()
+    cl = np.frombuffer(open(CLUT, 'rb').read(), '<u2')
+    rgb = lambda a: np.stack([(cl[a] & 31) << 3, ((cl[a] >> 5) & 31) << 3, ((cl[a] >> 10) & 31) << 3], -1).astype(np.uint8)
+    room = {o: r for o, us, cs, r in blobs.find(d)}
+    rows = [np.hstack([rgb(a := unpack(d, o, room[o])), rgb(redraw(a, cl, l))]) for o, l in BLOBS.items()]
+    Image.fromarray(np.vstack(rows)).resize((512, 1024), 0).save(sys.argv[2])
