@@ -29,6 +29,10 @@
 ## Next
 1. Reviewer pass (fresh agents, read-only, per ~5 files: meaning vs Japanese, tone, glossary) — optional
    before release; QA moved groups in-game once the debug tool exists.
+1b. Route past the intro: from work/run/en3/s008000.sstate (English build; rebuild invalidates nothing in
+   DATA for this scene) alternate "4 down;10 -;4 circle;30 -" → Melora choice "Lend a hand" → **name entry
+   screen** (kana grid, ~+1200 frames; must become an English grid producing pair-encoded names, else every
+   {1400} shows garbage) → KCET logo → **memory card select screen** (Japanese UI, ~+6000) (work/run/en5).
 2. Non-scene text (textscan clusters): EXE battle messages 0x8017F200, items/skills 0x8017FA00–0x80182200,
    stations 0x80186200, fortune teller 0x80187A00–0x80188200; DATA sectors 3475–3525 (dialogue not reached by
    message tables: find the pointer form), 6375/6500 shops/places, 9000–9050 skills, 9250 dance contest,
