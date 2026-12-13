@@ -4,3 +4,4 @@ references/emulator-qa.md: emu.py --emu needs an absolute path (relative tools/r
 references/setup.md: pyghidra under Python 3.15 fails (jpype); use 3.14. A helper named ghidra.py shadows the ghidra package.
 references/emulator-qa.md: pcsx_lib on_write: returning false from the hook did not remove the breakpoint; cap logging in the hook.
 references/emulator-qa.md: PS1 savestate + patched overlay/EXE cave = hang: the state keeps the old EXE in RAM while overlays load new code from disc that jumps into the (empty in RAM) cave. Re-make states with each engine build.
+references/emulator-qa.md: emu.py without --sav uses the memory card beside the (shared, -portable) PCSX-Redux exe: a game that auto-prompts saves (TwinBee RPG after the intro) wrote to the shared card. Always pass --sav work/blank.mcd (a formatted empty card) for PS1 runs.
