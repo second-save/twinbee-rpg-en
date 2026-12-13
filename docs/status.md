@@ -47,8 +47,9 @@
 - Fixed strings merged (732 unique translated, glossary §Menus); memory card screens verified English
   (work/run/f2: “○ OK  × Cancel”). `fixed.py hazards` lists untranslated text using reused cache cells
   (71 left, all noise). Kind `v` rows = VM messages embedded in overlays (`{19}`…, 243 rows, 167 unique,
-  dialogue encoding + box rules): 3 translator agents on work/fx/v0..v2.tsv (2026-12-14) → copy their
-  English into script/en/fixed_unique.tsv by id, `fixed.py merge`, `check`, build.
+  dialogue encoding + box rules): translated and merged (166 unique; u0024 garbage left empty); build
+  packs 1027 strings in place, boots and loads the field (work/run/f3). Not yet seen in-game: battle,
+  item-use and minigame boxes need a route to a battle (walking near the start gave none, work/run/w1).
 
 ## Next
 1. Decide renderer per non-v row: column 7 `d` = shown by the dialogue writer (pair codes) — battle
