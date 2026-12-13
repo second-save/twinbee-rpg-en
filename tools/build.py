@@ -40,6 +40,8 @@ def main():
     if '--spike' in sys.argv: spike(dat)
     else:
         from insert import insert
+        import fixed
+        if '--marker' not in sys.argv: fixed.apply(dat, exe)       # before insert: chain copies carry them
         insert(dat, exe, marker='--marker' in sys.argv)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     d.patch(OUT, {'/SLPM_860.77': bytes(exe), '/DATA.DAT': bytes(dat)})

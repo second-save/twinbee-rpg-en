@@ -1,0 +1,15 @@
+# cold boot -> title Continue -> load slot 1 of work/field.mcd (saved after the intro) -> field (~frame 2800)
+# emu.py build/twinbee.cue --sav work/field.mcd --route tools/routes/load_field.txt
+2050 -
+4 down
+30 -
+4 circle
+120 -
+4 circle
+120 -
+4 circle
+120 -
+4 circle
+120 -
+4 circle
+400 -

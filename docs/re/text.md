@@ -91,6 +91,26 @@ Glyph `Fx yy`: plane = x&3, u = (yy&15)*16 + (x&8)*16, v = 8 + (yy>>4)*12 + (x&4
 Order is game-specific (common kanji, then digits/Latin, kana interleaved by row): needs a code→char table
 (`tools/font.py VRAM sheet` renders all codes). An 8-px ASCII set sits in plane 0, top-left (rows v=8..44).
 
+## Other text renderers (menus, items, overlays)
+- FUN_801153BC: menu strings, one 16×12 SPRT + shadow per `Fx yy` (same cell formula, u is a byte so `Fx yy`
+  and `F(x^8) yy^8` alias), `02 xx` icon, `Bx` = x+1 px space, `A0` newline. Used by the options menu.
+- FUN_80114B9C: StoreImage/LoadImage blit of font cells into a texture (`F` 16×12, `E` small 12×8 font at
+  VRAM (0x1C0,0x180) 2bpp, `9x` digits). No EXE caller: overlays call it via the runtime jump table at
+  0x800E0000 (built at boot, below the EXE; overlays use `lui at,0x800e; lw at,X(at); jr at` stubs).
+- FUN_80114FA0 / FUN_801150E8: `E` small-font sprites (12×8).
+- **English for these = glyph cache** (`tools/cache.py`): each two-letter pair used by a fixed string is drawn
+  at build time into a font cell that only held Japanese (849 cells; left strip rows 0–47/128–143 are
+  rewritten at runtime and avoided). Rows of `script/en/fixed.tsv` encode with the cache unless column 7 = `d`
+  (dialogue writer: pair codes).
+- Font page on disc: u < 128 → DATA 0x11BA868, u ≥ 128 → DATA 0x11B6868 (64 bytes/row, 256 rows).
+
+## Compressed overlays (LZ, FUN_8010E9B0)
+Some overlays live LZ-compressed inside a VRAM rect: e.g. the field options menu, DATA 0xC75800 (sector 6379),
+uploaded with the field to VRAM (848,224) 48×32; on START FUN_800FC8AC StoreImages it to 0x801C0004, copies it to
+0x801C6000 and unpacks to 0x801C0004. Blob = [8 zero bytes][u32 unpacked][u32 packed] + stream (format in
+`tools/lz.py`). 5450 blobs in DATA (mostly textures), ~600 with Japanese text (many duplicates); raw copies of
+the same strings elsewhere (e.g. 0xC767FC) may be unused. `tools/blobs.py` finds them and their room.
+
 ## Window (FUN_8011629c draws, FUN_80116164 writes cells)
 Grid at 0x801A5354: 4 rows × 25 cells × 6 bytes (u, v, CLUT, CLUT2); each cell drawn as two SPRT (shadow at +1 px),
 fixed 16-px pitch, 15-px line pitch. English needs a renderer change (8-px cells or 2 letters per cell).
