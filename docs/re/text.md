@@ -32,6 +32,23 @@ Operand lengths (handlers FUN_80116a24/bac/d14/fb4/80117184): `20`,`21`,`23` +1;
 Disc reads: CdControl = FUN_80160724 (`tools/lua/cdlog.lua` logs every seek); loaders call it from 0x8010E4A8
 and 0x8015EE7C.
 
+## Scenes, groups and messages (Melora scene worked example)
+- **Groups**: EXE 12-byte entries `[u16 a, u16 b][size][LBA]` (e.g. 0x80187A4C = [0x1000, LBA 7370]); the group
+  loader FUN_800F1FF8 reads a chain of pieces into 0x8005C000 one at a time (FUN_8010E0C8 posts async reads;
+  request struct 0x80198C14 = [bytes, LBA]). Piece header: s16[0] = own sectors, u32[1] = bytes,
+  s16[4] = next piece sectors (negative = last piece, raw, -n sectors), s16[5] = type. LBA advances by the
+  sector counts, so a group's pieces are contiguous on disc. Group 7370: 2 + 7 + 2(raw scene piece) sectors.
+  A 7-sector piece is also loaded at 0x8005C000, so that buffer holds ≥ 0x3800 bytes.
+- **Scene file** (inside the raw piece, here at +0x170 = base B): `u32 4` then header at B+4 =
+  [0, B-rel, 0, B-rel event table, …]. Relocation FUN_8014D84C / FUN_8014D79C adds B to every listed offset.
+  Event table: 12-byte entries [script, ?, message table], zero entry ends. Message table: u32 B-relative
+  offsets, 0-terminated (Melora: B+0x230, 21 messages, first at B+0x2F4). Messages are 4-byte aligned, end with
+  `00`, run to the end of the file. Melora: text B+0x2F4..0xEF7 of the 0x1000 piece; only 265 bytes free.
+- **Message start**: FUN_80153B4C → FUN_801166C8(msgtable[idx]) (idx from the event script).
+- **Growing text**: in-place won't fit (English ≈ 1.25× bytes). Plan: grow the raw scene piece (more sectors,
+  update the previous piece's s16[4]) and move the whole group to free disc space (after the last file),
+  updating the EXE group entry's LBA. Check the 0x8005C000 buffer limit per group.
+
 ## English plan (pair cells)
 `Fx yy` = 12 bits = two 6-bit letters (64-symbol set). Hook FUN_80116164 to store two u,v in the cell and
 FUN_8011629c to draw two 8-px sprites per cell (shadow CLUT = face CLUT + 0x100, to verify). Same cell count
