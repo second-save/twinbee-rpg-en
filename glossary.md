@@ -1,0 +1,53 @@
+# Glossary
+
+Konami's official English names where they exist (Pop'n TwinBee, Detana!! TwinBee, TwinBee Paradise
+releases and Konami's English material); plain romanization for TwinBee RPG-only names. No honorifics
+(user decision 2026-12-14). The insert-string ids (`{11xx}` / `{14xx}`) come from `script/ja/names.tsv`.
+
+| id | Japanese | English | notes |
+|---|---|---|---|
+| 01 | パステル | Pastel | WinBee's pilot |
+| 02 | ミント | Mint | |
+| 03 | シーズ | Shiizu | RPG-only |
+| 04 | サリュート | Salute | RPG-only |
+| 05 | モルテ | Morte | RPG-only |
+| 06 | フィーレン | Fieren | RPG-only |
+| 07 | マドカ | Madoka | |
+| 08 | ツインビー | TwinBee | |
+| 09 | ウィンビー | WinBee | |
+| 0a | グインビー | GwinBee | |
+| 0b | メローラ | Melora | Princess Melora |
+| 0c | ライト | Light | TwinBee's pilot |
+| 0d | シナモン | Cinnamon | "Dr. Cinnamon" when 博士 follows |
+| 0e | ザコビー | Zakobee | Warumon's minions |
+| 0f | ワルモン | Warumon | "Dr. Warumon" when 博士 follows |
+| 10 | アップル | Apple | |
+| 11 | ピーチ | Peach | |
+| 12 | ホワイト | White | |
+| 13 | マスタード | Mustard | |
+| 14 | ラピス | Lapis | |
+| 15 | リトル | Little | |
+| 16 | 占い師 | Fortune Teller | |
+| 17 | シナモン研究所 | Cinnamon Lab | |
+| 24 | どんぶり島 | Donburi Island | official |
+| 26 | カニ電 | Crab Train | |
+| 29 | 黒い霧 | Black Fog | |
+| 2a | アクセサリー | Accessory | |
+| 2b | グリード | Greed | |
+| 2c | ブラック | Black | |
+| 2d | マドラーランド | Madler Land | |
+| 31 | リース城スタジオ | Wreath Castle Studio | |
+| 32 | リース城 | Wreath Castle | |
+| 34/35 | タンポポタウン | Dandelion Town | |
+| 36 | チルコタウン | Chirco Town | |
+| 39 | レンゲ島 | Renge Island | |
+| — | 博士 | Dr. (before a name) / the Doctor | |
+| — | ベル | Bell | power-up bells |
+| — | 〜ビ (TwinBee's verbal tic) | keep a light "-bee"/"bee!" flavour only where it reads naturally | |
+| — | オイラ (TwinBee's "I") | I | |
+
+## Generic speaker labels / forms of address (inline `{14xx}`)
+19 お兄ちゃん "big brother" (a kid to the hero) · 1a お姉ちゃん "big sis" · 1b あたし "me" · 1c おじさん "Man"
+(as a speaker label) / "mister" · 1d おばさん "Woman" / "ma'am" · 1e おじいさん "Old Man" · 1f おばあさん
+"Old Woman" · 20 おにいさん "Young Man" · 21 おねえさん "Young Woman" · 22 オヤジ "Old Guy" · 25 ご主人様
+"Master" · 30 こども "Kid" · 18 / 3b ・・・ "..." / "......"

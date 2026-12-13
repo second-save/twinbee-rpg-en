@@ -1,6 +1,6 @@
 """Build build/twinbee.bin: patched EXE (tools/engine.py), English font (tools/eng.py), text (tools/insert.py when
 present, else the engine spike line). Checks the source disc hash first.
-usage: build.py [--spike]"""
+usage: build.py [--spike | --marker]   (--marker: every scene message shows its #sNNNmMMM id)"""
 import os, sys, hashlib, shutil
 sys.path.insert(0, os.path.dirname(__file__))
 from psxdisc import Disc
@@ -33,15 +33,15 @@ def spike(dat):
 def main():
     check_rom()
     d = Disc(SRC)
-    exe = patch_exe(d.read('/SLPM_860.77'))
+    exe = bytearray(patch_exe(d.read('/SLPM_860.77')))
     dat = bytearray(d.read('/DATA.DAT'))
     pack_font(dat)
     if '--spike' in sys.argv: spike(dat)
     else:
         from insert import insert
-        insert(dat)
+        insert(dat, exe, marker='--marker' in sys.argv)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    d.patch(OUT, {'/SLPM_860.77': exe, '/DATA.DAT': bytes(dat)})
+    d.patch(OUT, {'/SLPM_860.77': bytes(exe), '/DATA.DAT': bytes(dat)})
     shutil.copyfile(os.path.join(ROOT, 'rom/twinbee.cue'), os.path.join(ROOT, 'build/twinbee.cue'))
     print('built', OUT)
 

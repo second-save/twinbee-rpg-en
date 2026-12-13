@@ -5,7 +5,8 @@ Scene file at B: hdr = B + u32[B]. All pointers are B-relative u32 on disc.
              sub+4, sub+8 pointers; sub+8 -> message table (u32 list, 0-term, <= 255)
   hdr+0x8 -> list of structs (0-term); s+8, s+0xC pointers
   hdr+0xC -> event table: 12-byte [a, b, msgtab] until a == 0; msgtab -> message table
-parse(d, B) -> dict(base=B, ptrs=[file offsets of every pointer field], msgtabs={table off: [msg offs]}) or None
+parse(d, B) -> dict(base=B, ptrs=[file offsets of every pointer field], msgtabs={table off: [msg offs]},
+                    slots=[(file offset of a message-table entry, B-relative message offset)]) or None
 find_scenes(d) scans every 4-aligned B.  usage: scenes.py [--list]"""
 import os, struct, sys, re, bisect
 
@@ -21,7 +22,7 @@ def parse(d, B):
     def u(o):
         if o < B or o + 4 > n: raise Bad
         return struct.unpack_from('<I', d, o)[0]
-    ptrs, msgtabs = [], {}
+    ptrs, msgtabs, slots = [], {}, []
     def ptr(o):                       # a pointer field at file offset o; returns target file offset or None
         v = u(o)
         if v == 0: return None
@@ -43,7 +44,7 @@ def parse(d, B):
             v = u(t + 4 * i)
             if v == 0: break
             if v >= LIMIT or v & 3: raise Bad
-            ptrs.append(t + 4 * i); offs.append(v)
+            ptrs.append(t + 4 * i); offs.append(v); slots.append((t + 4 * i, v))
         else: raise Bad
         msgtabs[t - B] = offs
     h0 = u(B)
@@ -72,7 +73,7 @@ def parse(d, B):
     except Bad:
         return None
     if not msgtabs: return None
-    return {'base': B, 'ptrs': ptrs, 'msgtabs': msgtabs}
+    return {'base': B, 'ptrs': ptrs, 'msgtabs': msgtabs, 'slots': slots}   # slots: (file offset, B-rel msg)
 
 
 def find_scenes(d):

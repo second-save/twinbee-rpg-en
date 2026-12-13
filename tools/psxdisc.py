@@ -79,12 +79,19 @@ class Disc:
         with open(out, 'r+b') as g:
             for p, data in repl.items():
                 lba, ln = self.files[p]
-                n = -(-ln // 2048)
-                assert len(data) <= n * 2048, f'{p}: {len(data)} > {n * 2048} (no relocation)'
+                n0 = -(-ln // 2048)
+                n = max(n0, -(-len(data) // 2048))   # growing: only into blank Form 2 padding sectors
                 data = data + b'\0' * (n * 2048 - len(data))
                 for i in range(n):
                     g.seek((lba + i) * SEC); sec = bytearray(g.read(SEC))
-                    assert not is_form2(sec), f'{p}: form 2 sector'
+                    if i >= n0:
+                        assert sec[16:24] == bytes.fromhex('0000200000002000') and not any(sec[24:SEC - 4]), \
+                            f'{p}: sector {lba + i} is not blank padding, cannot grow'
+                    else:
+                        assert not is_form2(sec), f'{p}: form 2 sector'
+                    if n != n0:   # submode: data, EOR|EOF on the (new) last sector only
+                        sm = 0x89 if i == n - 1 else 0x08
+                        sec[16:24] = bytes((0, 0, sm, 0, 0, 0, sm, 0))
                     sec[24:24 + 2048] = data[i * 2048:(i + 1) * 2048]; fix_form1(sec)
                     g.seek((lba + i) * SEC); g.write(sec)
                 if len(data.rstrip(b'\0')) != ln and len(repl[p]) != ln:   # update the size in the dir record

@@ -1,0 +1,168 @@
+"""Insert English scene messages (script/en/sNNN.txt, same blocks as script/ja) into DATA.DAT, in place.
+Per raw piece (tools/groups.py): every message span of its scenes is freed, new messages are placed first-fit in
+those spans, then in the piece tail; message-table slots are repointed (B-relative). A piece that outgrows its
+sectors (cap 52 = the 0x1A000 load buffer) gets its whole group chain copied to the end of DATA.DAT (blank
+padding after it, psxdisc grows the file), with the previous piece's s16[4] and every EXE entry of that LBA updated.
+English text: {hex} commands as in script/ja, '\\n' = A0, plain text via eng.encode; {1400=Name} keeps the insert.
+A message with no English keeps its Japanese bytes.
+insert(dat, exe, marker=False) edits both bytearrays; marker=True replaces every message by its [sNNN mMMM] id.
+usage: insert.py [--marker]   -> dry run: placement stats, growth, overflows"""
+import os, sys, re, glob, struct
+sys.path.insert(0, os.path.dirname(__file__))
+import scenes, script, groups, eng
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+EXE_BASE = 0x800E1200 - 0x800
+CAP_SECTORS = 52
+HDR = re.compile(r'### (s\d{3}) (m\d{3}) @([0-9a-f]+)\+([0-9a-f]+)\n')
+
+
+def a4(x): return (x + 3) & ~3
+
+
+def load_blocks(lang):
+    out = {}
+    for f in sorted(glob.glob(os.path.join(ROOT, f'script/{lang}/s*.txt'))):
+        parts = HDR.split(open(f, encoding='utf-8').read())
+        for i in range(1, len(parts), 5):
+            sid, mid, base, off, text = parts[i:i + 5]
+            out[(int(base, 16), int(off, 16))] = (f'{sid} {mid}', text[:-1] if text.endswith('\n') else text)
+    return out
+
+
+def en_bytes(text):
+    return script.from_text(re.sub(r'\{([0-9a-f]+)=[^}]*\}', r'{\1}', text), eng.encode)
+
+
+def tag(label): return '#' + label.replace(' ', '')     # 's050 m003' -> '#s050m003'
+
+
+def marker_bytes(label, toks):
+    """Original commands, text runs dropped, the id written where the first text run was."""
+    out, done = bytearray(), False
+    for k, v in toks:
+        if k == 'end': break
+        if k == 'ch' or v in (b'\xd8', b'\xd9'):
+            if not done: out += eng.encode(tag(label)); done = True
+            continue
+        out += v
+    if not done: out = eng.encode(tag(label)) + out
+    return bytes(out) + b'\0'
+
+
+NAME_TAB, NAME_AREA = 0x8017E280, (0x8017DFBC, 0x8017E280)   # insert strings 01..3b and their area
+
+
+def insert_names(exe, log=print):
+    """script/en/names.tsv -> pair-encoded strings packed into the original string area, table repointed."""
+    p = os.path.join(ROOT, 'script/en/names.tsv')
+    if not os.path.exists(p): return
+    rows = [l.rstrip('\n').split('\t') for l in open(p, encoding='utf-8') if l.strip()]
+    pos, end = NAME_AREA
+    exe[pos - EXE_BASE:end - EXE_BASE] = b'\0' * (end - pos)
+    for k, text in rows:
+        b = eng.encode(text) + b'\0'
+        assert pos + len(b) <= end, f'insert strings overflow the area at {k}'
+        exe[pos - EXE_BASE:pos - EXE_BASE + len(b)] = b
+        struct.pack_into('<I', exe, NAME_TAB + int(k, 16) * 4 - EXE_BASE, pos)
+        pos = a4(pos + len(b))
+    log(f'insert strings: {len(rows)}, {pos - NAME_AREA[0]} of {end - NAME_AREA[0]} bytes')
+
+
+def insert(dat, exe, marker=False, log=print):
+    insert_names(exe, log)
+    orig = bytes(dat)
+    sc = scenes.find_scenes(orig)
+    gs = groups.groups(bytes(exe), orig)
+    ja, en = load_blocks('ja'), ({} if marker else load_blocks('en'))
+    raw = {}                                          # raw piece offset -> (sectors, [group indices])
+    for gi, g in enumerate(gs):
+        for o, n, r in g['pieces']:
+            if r: raw.setdefault(o, [n, []])[1].append(gi)
+    stats = {'en': 0, 'ja': 0, 'moved': 0, 'grown_sectors': 0}
+    appended = len(orig) // 2048                     # next free DATA sector
+    for s in sc:                                      # scenes outside any known raw piece: fixed size
+        if not any(o <= s['base'] < o + n * 2048 for o, (n, _) in raw.items()):
+            rp = groups.raw_piece_covering(orig, s['base'])
+            assert rp, f"scene {s['base']:#x}: no raw piece found"
+            raw.setdefault(rp[0], [rp[1], []])
+    for P, (n, gis) in sorted(raw.items()):
+        inside = [s for s in sc if P <= s['base'] < P + n * 2048]
+        msgs, lo = {}, {}                             # abs offset -> (end, new bytes); lowest allowed address
+        for s in inside:
+            B = s['base']
+            for v in {v for _, v in s['slots']}:
+                a = B + v
+                lo[a] = max(lo.get(a, 0), B)          # B-relative offsets must stay positive
+                if a in msgs: continue
+                try: toks, end = script.tokens(orig, a)
+                except script.BadOp: continue     # not text after all (1 case): leave it alone
+                label, _ = ja.get((B, v), ('?', None))
+                if marker: new = marker_bytes(label, toks); stats['en'] += 1
+                elif (B, v) in en: new = en_bytes(en[(B, v)][1]); stats['en'] += 1
+                else: new = orig[a:end]; stats['ja'] += 1
+                msgs[a] = (end, new)
+        if not msgs: continue
+        spans = []
+        for a in sorted(msgs):
+            e = a4(msgs[a][0])
+            if spans and spans[-1][1] >= a: spans[-1][1] = max(spans[-1][1], e)
+            else: spans.append([a, e])
+        piece_end = P + n * 2048
+        last_nz = len(orig[P:piece_end].rstrip(b'\0'))
+        tail = a4(P + last_nz) + 16
+        if tail <= spans[-1][1]: tail = spans[-1][1]
+        cap = P + (CAP_SECTORS * 2048 if gis else n * 2048)
+        buf = bytearray(orig[P:P + CAP_SECTORS * 2048] if gis else orig[P:piece_end])
+        buf += b'\0' * (cap - P - len(buf))
+        buf[piece_end - P:] = b'\0' * (cap - piece_end)       # past the piece: not ours on disc
+        for a, e in spans: buf[a - P:e - P] = b'\0' * (e - a)
+        free = [list(x) for x in spans] + [[tail, cap]]
+        newabs = {}
+        for a in sorted(msgs, key=lambda a: -len(msgs[a][1])):  # biggest first packs better
+            need = a4(len(msgs[a][1]))
+            for f in free:
+                if f[1] - f[0] >= need and f[0] >= lo[a]:
+                    newabs[a] = f[0]; buf[f[0] - P:f[0] - P + len(msgs[a][1])] = msgs[a][1]; f[0] += need; break
+            else:
+                raise SystemExit(f'piece {P:#x}: text does not fit (cap {(cap - P) // 2048} sectors)')
+        for s in inside:
+            for slot, v in s['slots']:
+                if s['base'] + v in newabs:
+                    struct.pack_into('<I', buf, slot - P, newabs[s['base'] + v] - s['base'])
+        used = max([P + n * 2048] + [newabs[a] + len(msgs[a][1]) for a in newabs]) - P
+        n2 = -(-used // 2048)
+        if n2 <= n:
+            dat[P:piece_end] = buf[:n * 2048]
+            continue
+        stats['moved'] += 1; stats['grown_sectors'] += n2 - n
+        assert gis, f'piece {P:#x} must grow {n}->{n2} sectors but no group loads it'
+        log(f'  piece {P:#x}: {n} -> {n2} sectors, groups {[hex(gs[g]["lba"]) for g in gis]}')
+        for gi in gis:                                 # copy the chain, raw piece grown, to the end of DATA.DAT
+            g = gs[gi]; new_lba = 502 + appended
+            for k, (o, pn, r) in enumerate(g['pieces']):
+                if r: chunk = bytes(buf[:n2 * 2048])
+                else:
+                    chunk = bytearray(orig[o:o + pn * 2048])
+                    if k + 1 < len(g['pieces']) and g['pieces'][k + 1][2]:
+                        struct.pack_into('<h', chunk, 8, -n2)
+                dat[appended * 2048:appended * 2048] = b''  # no-op, keeps intent obvious
+                if len(dat) < appended * 2048: dat += b'\0' * (appended * 2048 - len(dat))
+                dat[appended * 2048:appended * 2048 + len(chunk)] = chunk
+                appended += len(chunk) // 2048
+            for o in range(0, len(exe) - 12, 4):     # every EXE entry pointing at the old chain
+                size, lba = struct.unpack_from('<II', exe, o)
+                if lba == g['lba'] and size == g['pieces'][0][1] * 2048:
+                    struct.pack_into('<I', exe, o + 4, new_lba)
+    stats['data_sectors'] = len(dat) // 2048
+    log(f"messages: {stats['en']} new, {stats['ja']} kept Japanese; pieces moved {stats['moved']} "
+        f"(+{stats['grown_sectors']} sectors), DATA.DAT {stats['data_sectors']} sectors "
+        f"(+{stats['data_sectors'] - len(orig) // 2048} of 2271 free)")
+    assert stats['data_sectors'] - len(orig) // 2048 <= 2271, 'DATA.DAT outgrew the blank padding'
+    return stats
+
+
+if __name__ == '__main__':
+    from psxdisc import Disc
+    d = Disc(os.path.join(ROOT, 'rom/twinbee.bin'))
+    insert(bytearray(d.read('/DATA.DAT')), bytearray(d.read('/SLPM_860.77')), marker='--marker' in sys.argv)

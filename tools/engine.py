@@ -2,7 +2,8 @@
 - Ex/Fx yy = 13-bit code = c1*90 + c2: two letters of the 90-symbol alphabet (tools/eng.py), one 16-px cell.
 - Cell writer FUN_80116164 rewritten: cell = [uv1][face CLUT][uv2]; glyphs in plane 3 at u=(c&15)*8, v=56+(c>>4)*12.
 - Renderer inner loop (FUN_8011629c) draws 4 sprites per cell: 2 letters x (face, shadow +1 px, CLUT+0x100), 8x12.
-- Interpreter: Ex yy goes down the character path with x+16; opcode 02 (old 1-byte glyph) becomes a no-op.
+- Interpreter: Ex yy goes down the character path with x+16; opcode 02 xx (button icons) goes to I, which
+  writes the original icon cell (u = xx*16, v = 32, CLUT 0x39BA) as two 8-px halves.
 patch_exe(exe_bytes) -> bytes, asserting the original bytes at every site."""
 import os, sys, struct
 sys.path.insert(0, os.path.dirname(__file__))
@@ -15,8 +16,7 @@ PLANE = 3
 WRITER = f"""
 W:    lui   a3, 0x801a
       lw    v0, 0x55c4(a3)
-      lui   v1, 0x801a
-      addiu v1, v1, 0x55ac
+      addiu v1, a3, 0x55ac
       sltu  v1, v0, v1
       beqz  v1, Wret
       andi  a0, a0, 31
@@ -36,27 +36,35 @@ W:    lui   a3, 0x801a
       addiu t4, t4, {FONT_V0}
       sll   t4, t4, 8
       or    t3, t3, t4
-      sh    t3, 0(v0)
-      andi  t3, t2, 15
-      sll   t3, t3, 3
+      andi  t7, t2, 15
+      sll   t7, t7, 3
       srl   t4, t2, 4
       sll   t5, t4, 3
       sll   t4, t4, 2
       addu  t4, t4, t5
       addiu t4, t4, {FONT_V0}
       sll   t4, t4, 8
-      or    t3, t3, t4
-      sh    t3, 4(v0)
-      lui   t6, 0x801a
-      lw    t6, 0x5344(t6)
+      or    t7, t7, t4
+      lw    t6, 0x5344(a3)
       nop
       lhu   t6, {PLANE * 2}(t6)
-      nop
+T:    sh    t3, 0(v0)
       sh    t6, 2(v0)
+      sh    t7, 4(v0)
       addiu v0, v0, 6
-      sw    v0, 0x55c4(a3)
 Wret: jr    ra
-      nop
+      sw    v0, 0x55c4(a3)
+I:    lui   a3, 0x801a
+      lw    v0, 0x55c4(a3)
+      addiu v1, a3, 0x55ac
+      sltu  v1, v0, v1
+      beqz  v1, Wret
+      sll   a0, a0, 4
+      andi  a0, a0, 0xff
+      ori   t3, a0, 0x2000
+      addiu t7, t3, 8
+      j     T
+      ori   t6, zero, 0x39ba
 H:    andi  t1, s0, 1
       srl   t2, s0, 1
       sll   t3, t1, 8
@@ -132,7 +140,7 @@ L_ORG, L_END = 0x8011635C, 0x80116408
 
 # (address, original word) checks for the small patches
 SMALL = [
-    (0x80117468, 0x0C04588E),   # jal 0x80116238 (opcode 02) -> jal Wret
+    (0x80117468, 0x0C04588E),   # jal 0x80116238 (opcode 02) -> jal I
     (0x80117CD4, None),         # Ex path: j 0x80117cf8 / addiu s2, s2, 16
 ]
 
@@ -153,7 +161,7 @@ def patch_exe(exe):
     put(b, L_ORG, lc + b'\0' * (L_END - L_ORG - len(lc)))
     o = 0x80117468 - BASE
     assert struct.unpack_from('<I', exe, o)[0] == 0x0C04588E, hex(struct.unpack_from('<I', exe, o)[0])
-    put(b, 0x80117468, asm(f"jal {lab['Wret']:#x}", 0x80117468))
+    put(b, 0x80117468, asm(f"jal {lab['I']:#x}", 0x80117468))
     o = 0x80117CD4 - BASE
     assert exe[o:o + 8] == asm('sll v1, s4, 2\naddu v1, v1, s3', 0x80117CD4), exe[o:o + 8].hex()
     put(b, 0x80117CD4, asm('j 0x80117cf8\naddiu s2, s2, 16', 0x80117CD4))
