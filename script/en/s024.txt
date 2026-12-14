@@ -143,12 +143,12 @@ to come along. Please, bee!”{10}{6f}{18}
 ### s024 m033 @01a3ad0+1244
 {19}{6008}{6140}{6201}{6e}{1108=TwinBee}{7010fc}“Then let's go, bee! ...Well, actually,
 there's a barrier up in the sky now...
-so we'll take the Crab Train!{84ff020007} Tickets, bee!”{10}{6f}{18}
+so we'll take the Crab Train!{84ff020007}Tickets, bee!”{10}{6f}{18}
 
 ### s024 m034 @01a3ad0+12c0
 {19}{6008}{6140}{6201}{6e}{1108=TwinBee}{7010f8}“That helps, bee. Let's go... Well, actually,
 there's a barrier up in the sky now...
-so we'll take the Crab Train.{84ff020007} Tickets, bee!”{10}{6f}{18}
+so we'll take the Crab Train.{84ff020007}Tickets, bee!”{10}{6f}{18}
 
 ### s024 m035 @01a3ad0+1340
 {19}{6008}{6140}{6204}{6e}{1108=TwinBee}{70117f}“I'm begging you, bee. Please, bee.”{10}{6f}{18}

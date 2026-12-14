@@ -263,6 +263,7 @@ DATA.DAT	0xff53fc	z	16	{ff8c}証{e013}{0280}{e813}{0280}
 DATA.DAT	0xff561c	z	8	？？？
 DATA.DAT	0xff5625	n	15	まだ作れません
 DATA.DAT	0xff578c	z	8	攻撃力
+DATA.DAT	0xff5794	z	8	{fb12}{fb13}力
 DATA.DAT	0xff579c	z	8	経験値
 DATA.DAT	0xff57a4	z	20	つぎのレベルまで
 DATA.DAT	0xff57b8	z	8	あと
@@ -946,6 +947,8 @@ SLPM_860.77	0x9db54	z	32	フルーツの１つ\n売値は２０エン　
 SLPM_860.77	0x9db74	z	32	フルーツの１つ\n売値は５０エン　
 SLPM_860.77	0x9db94	z	36	フルーツの１つ\n売値は１００エン　
 SLPM_860.77	0x9dbb8	z	32	フルーツの１つ\n売値は５００エン
+SLPM_860.77	0x9ebc4	z	4	×
+SLPM_860.77	0x9ebc8	z	4	は
 SLPM_860.77	0x9ebcc	z	20	の経験値をえた。
 SLPM_860.77	0x9ebe0	z	16	経験値をえた。
 SLPM_860.77	0x9ebf0	z	20	オトナになった。
