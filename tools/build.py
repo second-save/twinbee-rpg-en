@@ -38,6 +38,7 @@ def main():
     pack_font(dat)
     patch_name_overlay(dat, ''.join(ALPHA))
     import title, small; title.apply(dat); small.apply(dat); small.apply_exe(exe)
+    import menu_gfx; menu_gfx.apply(dat, exe)
     if '--spike' in sys.argv: spike(dat)
     else:
         from insert import insert
