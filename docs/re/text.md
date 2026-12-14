@@ -126,6 +126,10 @@ uploaded with the field to VRAM (848,224) 48×32; on START FUN_800FC8AC StoreIma
 0x801C6000 and unpacks to 0x801C0004. Blob = [8 zero bytes][u32 unpacked][u32 packed] + stream (format in
 `tools/lz.py`). 5450 blobs in DATA (mostly textures), ~600 with Japanese text (many duplicates); raw copies of
 the same strings elsewhere (e.g. 0xC767FC) may be unused. `tools/blobs.py` finds them and their room.
+The EXE holds ~20 more LZ overlays (`fixed.exe_blobs`), most with a raw copy in DATA that is never loaded: field
+menu EXE 0x53F4C (DATA 0x1009000, menu_gfx.py owns it), shop EXE 0x55768 (DATA 0x11B3000, RAM 0x801C0000),
+"Please wait" EXE 0x5E394 (DATA 0x1150800)... fixed.tsv/small.tsv rows translate the raw copies; the build
+(`fixed.mirror`) then re-packs each changed copy into its EXE blob. The 5 EXE blobs without a copy hold no text.
 
 ## Window (FUN_8011629c draws, FUN_80116164 writes cells)
 Grid at 0x801A5354: 4 rows × 25 cells × 6 bytes (u, v, CLUT, CLUT2); each cell drawn as two SPRT (shadow at +1 px),

@@ -48,6 +48,7 @@ def main():
             menu_gfx.money(exe, c.encode('Money'))
             assert len(c.cells) == n, 'Money pairs must already be drawn (fixed.tsv has a "Money" row)'
         insert(dat, exe, marker='--marker' in sys.argv)
+        fixed.mirror(dat, exe, skip=(menu_gfx.BLOB,))                # menu_gfx writes the field-menu blob itself
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     import fmv   # English staff roll in the ending movie (cached render, same size; XA sectors untouched)
     end = open(fmv.render(), 'rb').read()

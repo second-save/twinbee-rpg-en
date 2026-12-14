@@ -4,7 +4,7 @@
 A string starts after a 00 terminator and is parsed with the text VM tokenizer; its capacity runs to the next
 4-byte boundary after its terminator (the pools are word-aligned), so English must fit in place.
 Newline A0 is written '\\n' in the TSV."""
-import os, sys, csv, re, hashlib
+import os, sys, csv, re, hashlib, struct
 sys.path.insert(0, os.path.dirname(__file__))
 import script, textscan, insert, cache, blobs, lz
 from extract import msg_text, text_bytes, ja_enc
@@ -119,7 +119,7 @@ def edits(bufs, cache):
         if kind == 'n':                                   # count byte = cells drawn
             toks, _ = script.tokens(new, 0)
             lead = bytes((sum(k == 'ch' for k, _ in toks),))
-        else: lead = b'\0'
+        else: lead = bytes(b[off - 1:off])                # 00, or the tail of a pointer right before a 'v' menu
         out.append((name, off - 1, lead + new + b'\0' * (cap - len(new))))
     return out
 
@@ -151,6 +151,36 @@ def apply(dat, exe, log=print):
     c.pack(dat)
     log(f'fixed strings: {len(es)} in place, {nblob} LZ blobs re-packed; glyph cache {len(c.cells)} of {len(c.free)} cells')
     return c
+
+
+def exe_blobs(exe):
+    """-> [(EXE offset, room, unpacked)] for the LZ overlays in the EXE (room: up to the next nonzero byte)."""
+    out = []
+    for o in range(0, len(exe) - 16, 4):
+        if exe[o:o + 8] != b'\0' * 8: continue
+        us, cs = struct.unpack_from('<II', exe, o + 8)
+        if not (64 <= us <= 0x40000 and 32 <= cs < us and o + 16 + cs <= len(exe)): continue
+        try: u, end = lz.decompress(bytes(exe[o:o + 16 + cs + 4]))
+        except (IndexError, struct.error): continue
+        if len(u) != us: continue
+        e = o + 16 + cs
+        while e < len(exe) and exe[e] == 0: e += 1
+        out.append((o, (e & ~3) - o, u))
+    return out
+
+
+def mirror(dat, exe, skip=()):
+    """EXE LZ overlays (shop 0x55768, ...) have raw copies in DATA.DAT that the game never loads but fixed.tsv /
+    small.tsv rows translate: re-pack each changed raw copy into its EXE blob. skip = blobs another step owns."""
+    orig = open(os.path.join(ROOT, FILES['DATA.DAT']), 'rb').read()
+    n = 0
+    for o, room, u in exe_blobs(exe):
+        r = orig.find(u)
+        if o in skip or r < 0 or dat[r:r + len(u)] == u: continue
+        p = lz.compress(bytes(dat[r:r + len(u)]))
+        assert len(p) <= room, f'EXE blob {o:#x} (DATA copy {r:#x}): packed {len(p)} > room {room}'
+        exe[o:o + room] = p + b'\0' * (room - len(p)); n += 1
+    print(f'EXE overlays re-packed from their DATA copies: {n}')
 
 
 def swapfile(path):
