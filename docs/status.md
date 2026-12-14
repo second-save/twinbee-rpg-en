@@ -55,8 +55,15 @@
 0. DONE 2026-12-14: story pass ch01-07 (verdicts work/qa/story/verdicts, all Important fixed) and polish
    pass (docs/polish.md all ticked). p2 got out of the dig site (exit: south along the right side; route in
    work/play/p2-report.md) to Cinnamon's Lab flashback (p2/0062.sstate); "TwinBe" first-page tag fixed
-   (odd names padded). Running: playtest p3 from p2/0062 → first battle, party menu, shop (work/play/p3).
-   Build 9ce48ba2d067 smoke ok.
+   (odd names padded). p3 (work/play/p3-report.md): battles + field menu reached from a cold boot
+   (p3c: card work/play/p3/card.mcd slot 2; route `play.py work/play/p3c --route`, battles are real-time so
+   replays drift after battle 1). Fixed + cold-boot checked: battle result line ("TwinBee : 292 EXP, feels
+   stronger.": は/× one-cell rows at SLPM 0x9ebc4/c8, built by FUN_80130e68 + random tails FUN_80131568),
+   Jump stat row (cache-cell JP strings like {fb12}{fb13}力 are dropped by the extract filter; scan found
+   no other real one). Open (docs/bugs.md): small-font battle menus/lists/status name/Mixer "レベル0";
+   field-menu tab texture (ベルパワー..ならびかえ, bold blue graphic like MENU); money label (SLPM 0xa5ee8
+   "Money" draws as "BPbIB": other renderer); defeat prompt (DATA 0x135cda0, row flag `c` = glyph cache
+   now, still fragments from a stale savestate: needs a cold-boot defeat).
 1. Decide renderer per non-v row: column 7 `d` = shown by the dialogue writer (pair codes) — battle
    messages (EXE 0x8017F5CC..) are suspects; check in-game.
 2. Small-font (`E` lead, 12×8, VRAM (0x1C0,0x180) 2bpp) strings are NOT extracted (textscan sees only `F`):
