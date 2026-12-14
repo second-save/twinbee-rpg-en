@@ -9,6 +9,7 @@ Read `docs/status.md` first (state, next step), then `docs/decisions.md` before 
 - Emulator: `ln -s ~/develop/tools/pcsx-redux tools/redux` (shared build, in .git/info/exclude).
 - Ghidra: `.venv/bin/python tools/gh.py setup` (Homebrew Ghidra; project in work/ghidra).
 - Extract: `.venv/bin/python tools/psxdisc.py x rom/twinbee.bin work/orig/`.
+- jPSXdec (ending credits, docs/fmv.md): `ln -s ~/develop/tools/jpsxdec tools/jpsxdec` (shared v2.1-beta, Java).
 
 ## Commands
 - Boot/smoke: `S=~/.claude/skills/translate-retro-game/scripts; R=$PWD/tools/redux;`

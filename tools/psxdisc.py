@@ -87,8 +87,9 @@ class Disc:
                     if i >= n0:
                         assert sec[16:24] == bytes.fromhex('0000200000002000') and not any(sec[24:SEC - 4]), \
                             f'{p}: sector {lba + i} is not blank padding, cannot grow'
-                    else:
-                        assert not is_form2(sec), f'{p}: form 2 sector'
+                    elif is_form2(sec):   # XA audio interleaved in an STR: 2048-byte copies can only leave it alone
+                        assert data[i * 2048:(i + 1) * 2048] == sec[24:24 + 2048], f'{p}: form 2 sector {lba + i} changed'
+                        continue
                     if n != n0:   # submode: data, EOR|EOF on the (new) last sector only
                         sm = 0x89 if i == n - 1 else 0x08
                         sec[16:24] = bytes((0, 0, sm, 0, 0, 0, sm, 0))

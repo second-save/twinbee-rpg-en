@@ -49,7 +49,9 @@ def main():
             assert len(c.cells) == n, 'Money pairs must already be drawn (fixed.tsv has a "Money" row)'
         insert(dat, exe, marker='--marker' in sys.argv)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    d.patch(OUT, {'/SLPM_860.77': bytes(exe), '/DATA.DAT': bytes(dat)})
+    import fmv   # English staff roll in the ending movie (cached render, same size; XA sectors untouched)
+    end = open(fmv.render(), 'rb').read()
+    d.patch(OUT, {'/SLPM_860.77': bytes(exe), '/DATA.DAT': bytes(dat), '/STR/END_WS.STR': end})
     shutil.copyfile(os.path.join(ROOT, 'rom/twinbee.cue'), os.path.join(ROOT, 'build/twinbee.cue'))
     print('built', OUT)
 

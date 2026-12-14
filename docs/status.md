@@ -50,6 +50,10 @@
   dialogue encoding + box rules): translated and merged (166 unique; u0024 garbage left empty); build
   packs 1027 strings in place, boots and loads the field (work/run/f3). Not yet seen in-game: battle,
   item-use and minigame boxes need a route to a battle (walking near the start gave none, work/run/w1).
+- 2026-12-15 FMV (docs/fmv.md): 4 STR movies surveyed; only END_WS.STR has Japanese (burned-in staff roll, 23
+  cards) → English staff roll via tools/fmv.py (jPSXdec whole-frame replace, cached, build.py patches it; psxdisc
+  now skips unchanged Form 2 XA sectors). Songs (OP/ED themes) not subtitled; no spoken dialogue in any movie.
+  Seen in engine via tools/lua/movie.lua (first 11 s only); the full roll still needs the real ending.
 
 ## Next
 000. 2026-12-15 debug warp (tools/debug/README.md): warp.lua = cold boot + card slot 2 + MAP/X/Z/CHAPTER/FLAGS
