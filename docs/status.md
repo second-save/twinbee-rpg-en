@@ -52,6 +52,9 @@
   item-use and minigame boxes need a route to a battle (walking near the start gave none, work/run/w1).
 
 ## Next
+000. 2026-12-15 debug warp (tools/debug/README.md): warp.lua = cold boot + card slot 2 + MAP/X/Z/CHAPTER/FLAGS
+   written at the field init (loc 0x801BEF54, pos 0x801BEF4C, flags 0x801BEF60); scenes.tsv = scene file -> map loc +
+   event triggers (flags, walk-in box). Proven: L-1 hall, Dandelion Town s027 Neptune event. s092 box spawn = void (open).
 00. 2026-12-14 late (build 887bc20c27df): small-font menus, field tabs, money label, defeat prompt, minimap
    font clash (letters now plane 3 u128 v184), hero-name spacing, stale PEND all fixed. Playtests p4/p5
    (work/playtest/p4, p5, p5b): Crab Train → Dandelion Town Stn. → Wreath Castle Studio (p5b/0028.sstate,
