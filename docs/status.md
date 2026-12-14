@@ -52,6 +52,11 @@
   item-use and minigame boxes need a route to a battle (walking near the start gave none, work/run/w1).
 
 ## Next
+00. 2026-12-14 late (build 887bc20c27df): small-font menus, field tabs, money label, defeat prompt, minimap
+   font clash (letters now plane 3 u128 v184), hero-name spacing, stale PEND all fixed. Playtests p4/p5
+   (work/playtest/p4, p5, p5b): Crab Train → Dandelion Town Stn. → Wreath Castle Studio (p5b/0028.sstate,
+   party of 3; p5b/0019 plaza). The 3-Heavy road encounter is unwinnable solo (p5b used work/play/hpin.lua).
+   Not reached yet: Dandelion Town shop/inn, later chapters. No card save past the lab yet (savestates only).
 0. DONE 2026-12-14: story pass ch01-07 (verdicts work/qa/story/verdicts, all Important fixed) and polish
    pass (docs/polish.md all ticked). p2 got out of the dig site (exit: south along the right side; route in
    work/play/p2-report.md) to Cinnamon's Lab flashback (p2/0062.sstate); "TwinBe" first-page tag fixed
