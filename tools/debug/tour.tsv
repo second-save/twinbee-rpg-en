@@ -76,10 +76,6 @@ s115c	6000	--var CHAPTER=5 --var MAP=3530 --var X=1035 --var Z=315 --var FLAGS=0
 s118b	7000	--var CHAPTER=5 --var MAP=1250 --var X=3300 --var Z=3200 --var FLAGS=0x7c --var DOWN=1 --var CIRCLE=90 --var WAIT=300
 s118c	7000	--var CHAPTER=5 --var MAP=1250 --var X=3300 --var Z=3200 --var FLAGS=0x7c --var DOWN=2 --var CIRCLE=90 --var WAIT=300
 s130b	6000	--var CHAPTER=6 --var MAP=3430 --var X=495 --var Z=405 --var FLAGS=0x97 --script tools/debug/talk.lua --var TALKF=3300 --var TALK=0x801a87f8 --var DOWN=1 --var CIRCLE=90 --var WAIT=300
-s130c	6000	--var CHAPTER=6 --var MAP=3430 --var X=495 --var Z=405 --var FLAGS=0x97 --script tools/debug/talk.lua --var TALKF=3300 --var TALK=0x801a87f8 --var DOWN=2 --var CIRCLE=90 --var WAIT=300
-s122e2	9000	--var MAP=1060 --var "FLAGS='0-0x3c'" --var "CLEAR='0x3d'" --var CIRCLE=90 --var WAIT=300
-s122k2	7000	--var MAP=1060 --var "FLAGS='0-0x9d'" --var "CLEAR='0x9e,0x1fa'" --var CIRCLE=90 --var WAIT=300
-s122l2	7000	--var MAP=1060 --var "FLAGS='0-0xd1,0x1f9'" --var "CLEAR='0xd2'" --var CIRCLE=90 --var WAIT=300
 s134e	6000	--var CHAPTER=6 --var MAP=304 --var "FLAGS='0x9b,0x9c'" --script tools/debug/talk.lua --var TALKF=3300 --var TALK=0x801a87f8 --var CIRCLE=90 --var WAIT=300
 s134f	6000	--var CHAPTER=6 --var MAP=304 --var FLAGS=0x9c --script tools/debug/talk.lua --var TALKF=3300 --var TALK=0x801a87f8 --var CIRCLE=90 --var WAIT=300
 s134g	6000	--var CHAPTER=6 --var MAP=304 --var "FLAGS='0x96,0x1b8'" --var CIRCLE=90 --var WAIT=300
