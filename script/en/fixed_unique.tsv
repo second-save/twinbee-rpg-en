@@ -170,7 +170,7 @@ u0168	2	11	モノラル	Mono
 u0169	2	7	はやい	Fast
 u0170	2	7	ふつう	Normal
 u0171	2	7	おそい	Slow
-u0172	1	7	一気に	Turbo
+u0172	1	7	一気に	Max
 u0173	1	14	おどった記録	Dance Record
 u0174	1	18	ぬいぐるみの記録	Plushie Record
 u0175	1	22	シューティングの記録	Shooting Record
@@ -655,7 +655,7 @@ u0653	1	35	フルーツの１つ\n売値は１００エン　	A fruit.\nWorth 10
 u0654	1	31	フルーツの１つ\n売値は５００エン	A fruit.\nWorth 500 yen
 u0655	1	19	の経験値をえた。	 EXP gained.
 u0656	1	15	経験値をえた。	 EXP earned.
-u0657	1	19	オトナになった。	 EXP more mature.
+u0657	1	19	オトナになった。	 EXP, grew up!
 u0658	1	23	強くなった気がした。	 EXP, feels stronger.
 u0659	1	11	レベルが	 Level 
 u0660	1	11	になった。	 reached.

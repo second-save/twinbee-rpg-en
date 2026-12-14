@@ -285,7 +285,7 @@ DATA.DAT	0xff5960	z	12	モノラル	Mono
 DATA.DAT	0xff596c	z	8	はやい	Fast
 DATA.DAT	0xff5974	z	8	ふつう	Normal
 DATA.DAT	0xff597c	z	8	おそい	Slow
-DATA.DAT	0xff5984	z	8	一気に	Turbo
+DATA.DAT	0xff5984	z	8	一気に	Max
 DATA.DAT	0xff5a5d	n	15	おどった記録	Dance Record
 DATA.DAT	0xff5a6d	n	19	ぬいぐるみの記録	Plushie Record
 DATA.DAT	0xff5a81	n	23	シューティングの記録	Shooting Record
@@ -951,7 +951,7 @@ SLPM_860.77	0x9ebc4	z	4	×	x
 SLPM_860.77	0x9ebc8	z	4	は	:
 SLPM_860.77	0x9ebcc	z	20	の経験値をえた。	 EXP gained.
 SLPM_860.77	0x9ebe0	z	16	経験値をえた。	 EXP earned.
-SLPM_860.77	0x9ebf0	z	20	オトナになった。	 EXP more mature.
+SLPM_860.77	0x9ebf0	z	20	オトナになった。	 EXP, grew up!
 SLPM_860.77	0x9ec04	z	24	強くなった気がした。	 EXP, feels stronger.
 SLPM_860.77	0x9ec1c	z	12	レベルが	 Level 
 SLPM_860.77	0x9ec28	z	12	になった。	 reached.
