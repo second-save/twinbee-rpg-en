@@ -36,7 +36,7 @@ spawn usually means the box is in another room id of the same map: scan ids (`--
 ## scenes.tsv (`.venv/bin/python tools/debug/scenes.py`)
 One row per event of each scene file: the map that loads it (`?` = map not found yet) and its trigger, decoded
 from the scene's event table: `F24` flag set, `!F24` clear, `x/z` ranges or `box` = walk-in area (hero x/z as
-`POS` prints), `talk` = button, `partyN`, `lv(..)`. "sets flags" = what the event's script sets, so the next
+`POS` prints), `entry` = runs once when the room loads (op 0xD; was mislabelled `talk`), `partyN`, `lv(..)`. "sets flags" = what the event's script sets, so the next
 event's `F..` requirement tells which scene came before. To fire an event: `MAP` = its location, `FLAGS` = its
 `F` flags plus the story flags so far (and none of its `!F`), `X/Z` = a point inside its area on the floor.
 
@@ -64,5 +64,20 @@ debug label): 3260 3280 3290 3300 3310 3320 3330 (inn) 3350. 270: 3110 3120 3150
 - CHAPTER=n starts (loc, scenes in RAM): 1,2,8,10,11 -> 30; 3 -> 150 (s013 s025); 4 -> 3630 (s042 s044);
   5 -> 340 (s114-s117); 6 -> 303; 7 -> 305 (loc reads 0: loading); 9 -> 240 (s028).
 - CHAPTER=6 spawns over the sea (303 is a flying map): s131's box needs flying north, not done.
-- Shops: not found. No counter/shopkeeper in the interiors above reacted to circle; s032 (Old Guy "Welcome!" /
-  "Just looking, huh") is the shop text, in 3120/3140/3160 (parent 270), NPC not located.
+- Shop (3120, parent 270, s032): the talk object is an invisible spot behind the counter (896,1792) that the
+  hero cannot reach; with flag 0x30 clear it only runs op 4 (no shop). Shot with
+  `--script tools/debug/talk.lua --var TALK=0x801a87f8 --var TALKF=3400 --var FLAGS=0x30 --var MAP=3120 --var X=1305
+  --var Z=450 --var WAIT=600` + `AFTER` from work/debug/shop_route.txt: buy list (work/debug/shop1), Buy/Sell/Cash
+  in fruit/Quit menu + fruit list (shop2A), Sell (shop2D), "Just looking" (shop2B); JP references shop1jp, shop2Ajp
+  (same command on rom/twinbee.cue). Buying above your money gives no message.
+- Dandelion Town inn (3070): `MAP=3070 X=817 Z=495 AFTER='30 right;10 -;180 up;10 -;16 right;10 -;80 up;10 -'` +
+  circle every 90 frames (work/debug/inn80s: Stay/Don't stay/Save, card screens; the green "Save Slot" NPC on the
+  way says "Insert a memory card.", work/debug/inn80_30). `TALK=0x801a87f8` (talk.lua) opens it from the door.
+- s093 (control room 1124, Man): `MAP=1124 X=1964 Z=405 FLAGS=<p6>,0x26` + talk.lua `TALK=0x801a87f8 TALKF=3200`
+  (work/debug/s093b). Without 0x26 the same object starts a battle (work/debug/s093).
+
+## Talk objects (`tools/debug/objects.py work/debug/X/ram.bin`, `tools/debug/talk.lua`)
+A scene's NPCs/objects are its header+4 table; objects.py prints each with the live object (address, x/z) whose
++0x70 holds its talk list and the conditions of each talk event (`op:arg`, 1 = flag set, 2 = clear). talk.lua
+`TALK=<obj> TALKF=<frame>` makes the game talk to it once (slot 0x801ACE18, checked at 0x800e8d2c), wherever the
+hero stands. Object addresses repeat between runs of the same warp (first object of a room = 0x801a87f8).

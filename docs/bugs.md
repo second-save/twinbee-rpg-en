@@ -82,3 +82,9 @@ string in RAM is the old build's (fixed.tsv already has "Level"); recheck from a
 
 ## 2026-12-15 debug warp (cold boot, build 4bec8c04574a)
 - [ ] s092 Puppeton battle result (work/debug/s092/text2.png, f006000) - text - item found line has two spaces before "found" - "Hammer Chip A  found!"
+
+## 2026-12-15 warp QA (cold boot, build fbedf60e0317; routes in tools/debug/README.md; JP references from rom/twinbee.cue with the same warp)
+- [ ] shop 3120 (s032), menu after "Welcome!" (work/debug/shop2A/z1.png f003660; JP work/debug/shop2Ajp/z1.png) - text - the 4-option menu かう/うる/フルーツ換金/やめる is garbage; fixed.tsv only has the 2-option variants (DATA 0x11b60d8, 0x11b60f4) - "h%"m%" / "h%m%n," / "h%qUqxixqCf Ru" / "h%nynwn,"
+- [ ] shop 3120 buy/sell screens (work/debug/shop1/z1.png f003890 f004090; JP work/debug/shop1jp/z1.png; sell work/debug/shop2D/z1.png) - text - labels garbled although fixed.tsv/small.tsv translate them (DATA 0x11b6164 おかね Money, 0x11b616c ごうけい Total, small 0x11b615d いくつ AMOUNT): the shop renderer draws other cells - "blocC" (Money), "Fusnfu" (Total), "QLIGS"-like (AMOUNT)
+- [ ] shop 3120 fruit cash-in list (work/debug/shop2A/z1.png f004020; JP -ぜんぶ-) - text - last row (sell all) shows Japanese + garbage - "c ぜw!ぶc"
+- checked, no bug: shop buy list names/prices/descriptions (shop1), sell (shop2D), "Thank you very much." / "...Just looking, huh..." (shop1/z2.png, shop2B/z1.png); Dandelion inn choices + card screens (work/debug/inn80s/z1.png, z2.png); s093 Man + choice (work/debug/s093b/z1.png, z2.png)

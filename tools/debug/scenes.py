@@ -3,7 +3,8 @@ trigger conditions, decoded from the original DATA.DAT (docs: tools/debug/README
 Event table entry (scene hdr+0xC) = [cond, script, msgtab]. cond = u16 ops, AND-ed, 0 ends (FUN_80152e08, handler
 table 0x80186D60): 1 F = flag F set, 2 F = flag F clear, 3 lo hi = hero x in range, 4 lo hi = hero z in range,
 5 x0 x1 z0 z1 = box, 8/9 N = party member N in/out (FUN_8014c4e4),
-0xA N L = member N level >= L, 0xD first = talk/button trigger (else walk-in), others printed raw. Script = event VM bytes
+0xA N L = member N level >= L, 0xD first = room-entry event (run once when the room loads, FUN_8014de04; else checked every frame).
+NPC talk is not here: it is the scene's object table (hdr+4), listed by objects.py, others printed raw. Script = event VM bytes
 (handler table 0x80186DFC + 8*op, operand count byte 0x80186E00 + 8*op): op 1 = message (ignored, idx), 5 = set
 flag (u16), 6 = clear flag, 0x13 = room change. usage: scenes.py  (rewrites tools/debug/scenes.tsv)"""
 import os, re, struct, glob
@@ -31,9 +32,9 @@ LOCS = {
     3630: ('ch3 start', 's042 s044'),
     # 2026-12-15 RAM scan (warp.lua DUMP + ramscenes.py, work/debug/scan/<loc>); 30xx-35xx = interiors, parent map
     # from exits.py: 3030/3060/3070 of 80 (Dandelion Town), 3110-3160 of 270, 3260-3350 of 230 (Tulip Village)
-    1123: ('L-1 stage', 's090 s092 s093'), 3000: ('in', 's008 s009 s010'), 3030: ('in 80', 's054 s055'),
+    1123: ('L-1 stage', 's090 s092 s093'), 1124: ('L-1 control room', 's090 s092 s093'), 3000: ('in', 's008 s009 s010'), 3030: ('in 80', 's054 s055'),
     3060: ('in 80', 's052 s053'), 3070: ('in 80 inn', 's000 s001 s023'), 3110: ('in 270', 's001 s021 s022 s023'),
-    3120: ('in 270', 's032 s033 s034'), 3180: ('in', 's004 s005 s006 s007'), 3190: ('in', 's048 s049 s050 s051'),
+    3120: ('in 270 shop', 's032 s033 s034'), 3180: ('in', 's004 s005 s006 s007'), 3190: ('in', 's048 s049 s050 s051'),
     3260: ('in 230', 's016 s017 s018 s019'), 3330: ('in 230 inn', 's001 s023'), 3370: ('in', 's134 s135 s136'),
     3380: ('in', 's123 s124 s125 s126 s127 s128'), 3390: ('in', 's123 s128 s129 s130'),
     3490: ('in', 's110 s111 s112'), 3510: ('in', 's116 s117'), 3530: ('in', 's114 s115'), 3570: ('in', 's087'),
@@ -56,7 +57,7 @@ def cond(o):
         out.append({1: lambda: f'F{a[0]:x}', 2: lambda: f'!F{a[0]:x}', 3: lambda: f'x{a[0]}..{a[1]}',
                      4: lambda: f'z{a[0]}..{a[1]}', 5: lambda: f'box x{a[0]}..{a[1]} z{a[2]}..{a[3]}',
                      8: lambda: f'party{a[0]}', 9: lambda: f'!party{a[0]}', 0xA: lambda: f'lv(member{a[0]})>={a[1]}',
-                     0xD: lambda: 'talk', 0x1D: lambda: 'op1d'}[op]())
+                     0xD: lambda: 'entry', 0x1D: lambda: 'op1d'}[op]())
         i += 1 + NARGS[op]
     return ' '.join(out)
 
