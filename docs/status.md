@@ -56,6 +56,13 @@
   Seen in engine via tools/lua/movie.lua (first 11 s only); the full roll still needs the real ending.
 
 ## Next
+0000. 2026-12-15 end (build 9c76334ce550, smoke ok, lint/fixed check 0): shops fixed (EXE LZ overlay copies
+   mirrored: fixed.mirror), END_WS.STR staff roll in English (tools/fmv.py, docs/fmv.md; 9 name readings marked ?),
+   scene tour (tools/debug/tour.sh, 89+ rows; `tools/debug/tour.sh` re-runs it) read: all found bugs fixed
+   (red-word junk, name/dot gaps, quote gaps, icon gaps, nested quotes, s097 save prompt). Header/body colours now
+   match JP (green/blue). Unreached: s094, s120, s131 (flying), s100a, s102, s103, s109, s123/s128 events,
+   s122e/k/l/n, fortune-teller EXE messages (translated, unseen), the real ending (credits only checked decoded).
+   Release (xdelta + README) only on the user's go-ahead.
 000. 2026-12-15 debug warp (tools/debug/README.md): warp.lua = cold boot + card slot 2 + MAP/X/Z/CHAPTER/FLAGS
    written at the field init (loc 0x801BEF54, pos 0x801BEF4C, flags 0x801BEF60); scenes.tsv = scene file -> map loc +
    event triggers (flags, walk-in box). Proven: L-1 hall, Tulip Village (loc 230, not Dandelion) s027 Neptune event.
