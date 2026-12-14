@@ -34,13 +34,18 @@ def en_bytes(text):
     """Dialogue text -> bytes. An odd run leaves a blank half cell; when the next run on the same row follows
     only colour commands ({23xx}), it starts with a single-letter code that fills that half (the writer's S
     path), or drops its leading space (the blank half is the space): no double gap around highlighted names."""
-    out, half = bytearray(), False
+    out, half, var = bytearray(), False, False
     for part in re.split(r'(\{[0-9a-f]+\}|\n)', re.sub(r'\{([0-9a-f]+)=[^}]*\}', r'{\1}', text)):
         if not part: continue
-        if part == '\n': out += b'\xa0'; half = False
+        if part == '\n': out += b'\xa0'; half = var = False
         elif part.startswith('{'):
             out += bytes.fromhex(part[1:-1])
-            if not part.startswith('{23'): half = False
+            if part in ('{c1}', '{1400}'): var = True      # hero name: its length (cell parity) is only known at runtime
+            elif not part.startswith('{23'): half = var = False
+        elif var:   # after the hero name: single letters (adapt to any parity) up to the first space, which absorbs a gap
+            n = part.find(' ') + 1 or len(part)
+            out += b''.join(eng.encode(c) for c in part[:n]); half = var = False
+            if part[n:]: out += eng.encode(part[n:]); half = len(part[n:]) % 2 == 1
         else:
             if half and part[0] == ' ': part = part[1:]
             elif half: out += eng.encode(part[0]); part = part[1:]          # 1 letter -> single code

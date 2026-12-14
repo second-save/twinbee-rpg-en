@@ -63,7 +63,7 @@ written all over your face.”{10}{01}{6f}{18}
 {19}{6008}{6140}{6202}{6e}{1108=TwinBee}{701181}“H... how can you tell, bee?!”{10}{01}{6005}{6140}{6e}{1105=Morte}{7011a4}“.....”{10}{01}{6006}{6140}{6e}{1106=Fieren}{701114}“...Now... you'll save... {2301}Pastel{2300}...
 ...and meet... {2301}Madoka{2300}...”{10}{01}{6008}{6140}{6204}{6e}{1108=TwinBee}{7010fe}“{2301}Madoka{2300}?! Oh right, is {2301}Madoka{2300} OK, bee...
 {1400=主人公}, was it? When we get off at
-{2302}Dandelion Town{2300} station, let's visit Madoka's shop!{10}{01}{1108=TwinBee}{701124}{2301}Madoka{2300} is our friend, bee.
+{2302}Dandelion Town{2300}, let's visit Madoka's shop!{10}{01}{1108=TwinBee}{701124}{2301}Madoka{2300} is our friend, bee.
 She always looks after {2301}Light{2300} and {2301}Pastel{2300}.{10}{01}{1108=TwinBee}{701151}That fog just now might have
 knocked her out, bee...{10}{01}{1108=TwinBee}{70112c}But if we go, we might learn something, bee.
 What do you say, bee?”{10}{01}{6005}{6140}{6e}{1105=Morte}{701146}“If you're heading to {2302}Dandelion Town{2300},

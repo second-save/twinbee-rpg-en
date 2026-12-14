@@ -207,7 +207,7 @@ def apply(dat):
 
 
 # Renderer advance: 'j CAVE' replaces 'addiu s0, s0, PITCH' (the delay slot then advances t2 to the next pair).
-CAVE_ORG, CAVE_END = 0x801940D0, 0x80194174          # tail of engine.py's code cave (its code ends at 0x801940c4)
+CAVE_ORG, CAVE_END = 0x801940D4, 0x80194174          # tail of engine.py's code cave (its code ends at 0x801940d4; 0 bytes spare)
 HOOKS = [(0x801150A0, 10, 0x801150A8), (0x801151E8, 12, 0x801151F0)]   # FUN_80114FA0, FUN_801150E8
 
 

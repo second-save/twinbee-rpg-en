@@ -94,6 +94,10 @@ S:    addiu t1, a0, -{SINGLE0}
       addiu t2, v0, -6
       bne   t9, t2, SN
       nop
+      lhu   t5, 4(t9)
+      ori   t7, zero, {FONT_UV}
+      bne   t5, t7, SN                  ; stale PEND: a pair has since filled that cell (dropped "t" in "differen.")
+      nop
       sh    t3, 4(t9)
       jr    ra
       sw    zero, 0x3f78(t8)
@@ -120,7 +124,6 @@ G:    andi  t0, s2, 0xff
       jr    ra
       ori   a3, a3, 8
 GO:   andi  s2, s2, 0xf
-      andi  s2, s2, 0xff
       srl   a1, s2, 3
       sll   a1, a1, 7
       andi  v0, s1, 0xf

@@ -46,3 +46,21 @@ Evidence: `work/playtest/p4/NNNN.png|.sheetK.png|.<state>`, presses in `log.tsv`
 - [ ] step 0033 - wording - Settings, Message speed - 一気に (whole page at once) shown as "Turbo", which reads as just faster than Fast; "Instant" says what it does - "Fast  Normal  Slow  Turbo"
 - [ ] step 0086-0088 - text - Mt. Niko Niko station hall - the fare/route board on the wall and the ticket-machine labels are Japanese textures (ニコニコ山駅 ... タンポポタウン) - (graphic)
 - [ ] step 0051-0086 - wording - Cinnamon Lab area - the station (hexagonal building on the cliff, east of the lab) is hard to reach: its ramp starts from the sand below the canyon, south-east side; no sign or NPC points to it after TwinBee says "we'll take the Crab Train" (route: p4 log 0085-0086)
+
+## 2026-12-14 playtest p5 (cold boot, Continue slot 2 of a copy of work/play/p3/card.mcd, Map Display On) - twinbee.bin sha1 f8fdd4e47ecc
+Evidence: `work/playtest/p5/NNNN.png|.sheetK.png|.<state>`, presses in `log.tsv` (session work/play/p5).
+Font move re-check: dialogue readable with the minimap on through the whole Crab Train scene (0012-0020), Dandelion
+Town Stn. arrival (0021-0026) and the defeat prompt after the 3-Heavy battle (`defeat-0045.png|.sheet1.png`; that
+step was undone, so the shot is kept under this name).
+
+- [x] (fixed: text after {c1}/{1400} starts with single letters up to the first space (insert.en_bytes); "I'm Pap0." checked) step 0014-0015, 0025 - text - hero name inserted in dialogue (s088 m001/m002 Crab Train; town arrival) - a space follows the 4-letter hero name "Pap0" before punctuation (even length, so not the odd-pair pad); also p5b step 0017 "Pap0 , let's go together." - "That's right. I'm Pap0 ." / "......Pap0 ...?" / "Let's go, Pap0 , bee!"
+- [x] (fixed: "Dandelion Town, let's visit...") step 0018 - text - Crab Train, TwinBee (s088, line ending "Madoka's shop!") - the full third line runs into the page-advance icon: the "!" sits under it - "Dandelion Town station, let's visit Madoka's shop!"
+
+## 2026-12-14 playtest p5b (from p5/0044.sstate, card = p5's, HP-pin cheat work/play/hpin.lua) - twinbee.bin sha1 f8fdd4e47ecc
+Evidence: `work/playtest/p5b/NNNN.png|.sheetK.png|.<state>`, presses in `log.tsv` (session work/play/p5b).
+Text through Wreath Castle Studio (s090) readable with the minimap on.
+
+- [x] (fixed: stale PEND - S now also requires the pending cell's 2nd half blank (engine.py); cold-boot regression ok, s090 itself not re-seen) step 0025 - text - Wreath Castle Studio, Morte after Fieren faints (s090 m003, 2nd page) - last letter dropped: the script has "no different." but the box shows - "That's all. Otherwise we're no differen."
+- [x] (waived: odd names are padded to a full cell (needed by the writer); minor) step 0028 - text - battle result lines - spacing before the colon depends on the name length - "Morte : 194 EXP earned." / "Fieren: 299 EXP, grew up!"
+- [x] (waived: "X lay here." is grammatical and the slot is 16 bytes) step 0004 - wording - item found after a battle (fixed.tsv SLPM 0x9eca4 が落ちていた) - reads oddly; e.g. "Found Orange Juice." / "Orange Juice was lying here." - "Orange Juice lay here."
+- [ ] step 0005-0020 - wording - Dandelion Town Stn. -> Wreath Castle Studio - the route is hard to find: road east from the station junction (3-Heavy fixed encounter, ~unwinnable solo at Lv2: p4 and p5 lost it), long road south, east to the sisters (they join), north to a white plaza; the studio entrance is a stone arch left of the road just below the plaza (from p5b 0019: down 40, left 60, up+left 120); the stairs/terrace and palms around the plaza are dead ends, and the stairs down from the first plaza junction end at boulders

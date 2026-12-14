@@ -107,7 +107,7 @@ Order is game-specific (common kanji, then digits/Latin, kana interleaved by row
   0x9e289.., item records (ptr0 E name, ptr1 F name, ptr2 description) 0x9f0a5.., party names 0x9d9b9..
   (table 0x8017e8ac); DATA overlays: enemy names, skills, field item menu, Mixer "レベル" (00-preceded).
   **English** (`tools/small.py`, script/*/small.tsv, 246 rows): E0 90–C5 redrawn as a narrow 5×7 font (one
-  letter, 6 px), unused kana cells redrawn as two-letter cells; a cave (0x801940D0) makes both renderers advance
+  letter, 6 px), unused kana cells redrawn as two-letter cells; a cave (0x801940D4, right after engine.py's cave code; 0 bytes spare) makes both renderers advance
   6 px after a narrow letter, 12 px after kana/two-letter cells, as before after digits/B spaces. The field-menu
   tabs (ベルパワー..ならびかえ, Mixer tag) are sprites pointing straight at kana cells: those kana are never reused.
 - **English for these = glyph cache** (`tools/cache.py`): each two-letter pair used by a fixed string is drawn
