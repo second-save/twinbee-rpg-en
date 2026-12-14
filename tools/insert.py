@@ -31,7 +31,26 @@ def load_blocks(lang):
 
 
 def en_bytes(text):
-    return script.from_text(re.sub(r'\{([0-9a-f]+)=[^}]*\}', r'{\1}', text), eng.encode)
+    """Dialogue text -> bytes. An odd run leaves a blank half cell; when the next run on the same row follows
+    only colour commands ({23xx}), it starts with a single-letter code that fills that half (the writer's S
+    path), or drops its leading space (the blank half is the space): no double gap around highlighted names."""
+    out, half = bytearray(), False
+    for part in re.split(r'(\{[0-9a-f]+\}|\n)', re.sub(r'\{([0-9a-f]+)=[^}]*\}', r'{\1}', text)):
+        if not part: continue
+        if part == '\n': out += b'\xa0'; half = False
+        elif part.startswith('{'):
+            out += bytes.fromhex(part[1:-1])
+            if not part.startswith('{23'): half = False
+        else:
+            if half and part[0] == ' ': part = part[1:]
+            elif half: out += eng.encode(part[0]); part = part[1:]          # 1 letter -> single code
+            if part: out += eng.encode(part); half = len(part) % 2 == 1
+            else: half = False
+    return bytes(out) + b'\x00'
+
+
+assert en_bytes('ab{2301}cd') == script.from_text('ab{2301}cd', eng.encode)
+assert en_bytes('abc{2301} d') == script.from_text('abc{2301}d', eng.encode)
 
 
 def tag(label): return '#' + label.replace(' ', '')     # 's050 m003' -> '#s050m003'
