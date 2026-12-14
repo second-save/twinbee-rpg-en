@@ -8,8 +8,8 @@
 Looks like the phone works.”{10}{18}
 
 ### s026 m002 @01ee630+0618
-{19}{6000}{6140}{6e}{1100=主人公}{3000}“Dial **#~*♥#*”
-“Dial **#~#♥*♥”
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Dial OOX-O♥XO”
+“Dial OOX-X♥O♥”
 “Do nothing”
 {50ef}{6f}{18}
 
@@ -24,8 +24,8 @@ Here we go! Let the quiz begin!!”{10}{6f}{18}
 is not in service.”{10}{18}
 
 ### s026 m005 @01ee630+072c
-{19}{6000}{6140}{6e}{1100=主人公}{3000}“Dial **#~*♥#*”
-“Dial **#~#♥*♥”
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Dial OOX-O♥XO”
+“Dial OOX-X♥O♥”
 “Do nothing”
 {50ef}{6f}{18}
 
@@ -40,8 +40,8 @@ Here we go! Let the quiz begin!!”{10}{6f}{18}
 is not in service.”{10}{18}
 
 ### s026 m008 @01ee630+0840
-{19}{6000}{6140}{6e}{1100=主人公}{3000}“Dial **#~*♥#*”
-“Dial **#~#♥*♥”
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Dial OOX-O♥XO”
+“Dial OOX-X♥O♥”
 “Do nothing”
 {50ef}{6f}{18}
 
@@ -56,8 +56,8 @@ Please try again later.”{10}{6f}{18}
 is not in service.”{10}{18}
 
 ### s026 m011 @01ee630+0940
-{19}{6000}{6140}{6e}{1100=主人公}{3000}“Dial **#~*♥#*”
-“Dial **#~#♥*♥”
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Dial OOX-O♥XO”
+“Dial OOX-X♥O♥”
 “Do nothing”
 {50ef}{6f}{18}
 
@@ -121,5 +121,5 @@ by a person... with a dark, evil heart...”{10}{6f}{18}
 {19}{6005}{6140}{6202}{6e}{1105=Morte}{7011f4}“......”{10}{6f}{18}
 
 ### s026 m027 @01ee630+0d74
-{19}{6005}{6140}{6202}{6e}{1105=Morte}{7014c8}“And then... we couldn't let go anymore...
-No matter how much I begged, it was no use...”{10}{6f}{18}
+{19}{6005}{6140}{6202}{6e}{1105=Morte}{7014c8}“And then... she just couldn't let go anymore...
+No matter how much I begged her, it was no use...”{10}{6f}{18}

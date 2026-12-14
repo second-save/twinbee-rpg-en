@@ -66,7 +66,7 @@ written all over your face.”{10}{01}{6f}{18}
 {2302}Dandelion Town{2300} station, let's visit Madoka's shop!{10}{01}{1108=TwinBee}{701124}{2301}Madoka{2300} is our friend, bee.
 She always looks after {2301}Light{2300} and {2301}Pastel{2300}.{10}{01}{1108=TwinBee}{701151}That fog just now might have
 knocked her out, bee...{10}{01}{1108=TwinBee}{70112c}But if we go, we might learn something, bee.
-What do you say, bee?{10}{01}{6005}{6140}{6e}{1105=Morte}{701146}“If you're heading to {2302}Dandelion Town{2300},
+What do you say, bee?”{10}{01}{6005}{6140}{6e}{1105=Morte}{701146}“If you're heading to {2302}Dandelion Town{2300},
 want to come... with us?”{10}{01}{6f}{18}
 
 ### s088 m017 @0960db0+0a64

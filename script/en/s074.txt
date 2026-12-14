@@ -216,7 +216,7 @@ Why is it smiling, anyway?”{10}{6f}{18}
 
 ### s074 m045 @072ebb0+2120
 {19}{6007}{6140}{6e}{1107=Madoka}{70106f}“Hey, hey, you're going to the dig site
-by ‘Cape Eternity’ Station?
+by ‘Eternal Cape’ Station?
 Is there something there?”{10}{6f}{18}
 
 ### s074 m046 @072ebb0+2198

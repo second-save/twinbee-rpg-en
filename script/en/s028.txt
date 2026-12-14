@@ -1,6 +1,6 @@
 ### s028 m000 @0263e10+0edc
 {19}
-“Ahead: toward Cape Eternity.
+“Ahead: toward the Eternal Cape.
 To use the station, please enter
 from the Tulip Coast side.”{10}{18}
 

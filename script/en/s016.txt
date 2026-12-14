@@ -57,7 +57,7 @@ Sorry.”{10}{01}{6008}{6140}{6201}{6e}{1108=TwinBee}{70138f}“I know, bee. Pas
 
 ### s016 m012 @01384c0+0a1c
 {19}{12}Conductor{13}{70136e}“We sincerely apologize to all passengers
-for the delay.{10}{01}{12}Conductor{13}{70135f}The train bound for Cape Eternity
+for the delay.{10}{01}{12}Conductor{13}{70135f}The train bound for the Eternal Cape
 will be departing shortly.”{10}{6f}{18}
 
 ### s016 m013 @01384c0+0aa4
@@ -87,7 +87,8 @@ I can't... see the future anymore lately.”{10}{6f}{18}
 
 ### s016 m019 @01384c0+0c30
 {19}{6006}{6140}{6e}{1106=Fieren}{70133b}“No!
-I read what you're thinking... Morte, sis.{10}{01}{1106=Fieren}{70132f}But... I don't want that.
+I read your mind, sis...
+I know what you're thinking.{10}{01}{1106=Fieren}{70132f}But... I don't want that.
 I'm... I'm fine...”{10}{6f}{18}
 
 ### s016 m020 @01384c0+0ca0

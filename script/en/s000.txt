@@ -19,7 +19,7 @@ It's 50 yen a night.”{10}{6f}{18}
 {50ef}{6f}{18}
 
 ### s000 m004 @003bca0+035c
-{19}{12}Woman{13}“If I were the one collapsing, maybe...
+{19}{12}Woman{13}“Back when I was out cold, maybe...
 But if you're short on money,
 I can't let you stay, dear.”{10}{6f}{18}
 

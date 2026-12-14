@@ -56,7 +56,7 @@ Maybe you only look like the good guys
 'cause you happen to have the “{2302}Shine Bell{2300}”...”{10}{6f}{18}
 
 ### s081 m012 @0897140+11e8
-{19}{12}Greed{13}{701530}“...Am I wrong, O “Hero of Justice”...?
+{19}{12}Greed{13}{701530}“...Am I wrong, Mr. ‘Hero of Justice’...?
 Heh heh heh!”{10}{6f}{18}
 
 ### s081 m013 @0897140+1224
@@ -78,7 +78,7 @@ Heh heh heh!”{10}{6f}{18}
 
 ### s081 m018 @0897140+1320
 {19}{600a}{6140}{6202}{6e}{110a=GwinBee}{701541}“There's no need to listen to a guy
-like this! That's what she says, bee!”{10}{6f}{18}
+like this! That's what he says, bee!”{10}{6f}{18}
 
 ### s081 m019 @0897140+1364
 {19}{12}Greed{13}{701556}“Quit your babu-babbling.”{10}{6f}{18}

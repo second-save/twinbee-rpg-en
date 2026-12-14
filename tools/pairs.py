@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import insert
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CMD = re.compile(r'\{(?!1[14][0-9a-f]{2}=)[0-9a-f]+\}')      # drop engine commands, keep {14xx=Name} inserts
+CMD = re.compile(r'\{(?!1[14][0-9a-f]{2}[=}])[0-9a-f]+\}')   # drop engine commands, keep {11xx}/{14xx} inserts
 
 
 def clean(t): return CMD.sub('', t.replace('{12}', '[').replace('{13}', '] ')).replace('\n', ' / ')

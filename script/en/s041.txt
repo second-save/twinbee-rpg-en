@@ -78,7 +78,7 @@ for a bit? Right, WinBee?”{10}{01}{6f}{18}
 
 ### s041 m019 @0302110+10c4
 {19}{6002}{6140}{6e}{1102=Mint}{701344}“Baabu, buu!
-Babu baabu.”{10}{01}{600a}{6140}{6201}{6e}{110a=GwinBee}{701308}“She says light is leaking out,
+Babu baabu.”{10}{01}{600a}{6140}{6201}{6e}{110a=GwinBee}{701308}“He says light is leaking out,
 so maybe that's the entrance.
 Want to take a look, bee?”{10}{01}{6f}{18}
 
@@ -100,7 +100,7 @@ What was that...?”{10}{6f}{18}
 TwinBee, you as well, please...”{10}{18}
 
 ### s041 m024 @0302110+1204
-{19}{6002}{6140}{6202}{6e}{1102=Mint}{70137b}“Baabu! Babuu baabu.”{10}{01}{600a}{6140}{6202}{6e}{110a=GwinBee}{701366}“She says maybe only the chosen
+{19}{6002}{6140}{6202}{6e}{1102=Mint}{70137b}“Baabu! Babuu baabu.”{10}{01}{600a}{6140}{6202}{6e}{110a=GwinBee}{701366}“He says maybe only the chosen
 can get in, bee.”{10}{01}{6f}{18}
 
 ### s041 m025 @0302110+1274
