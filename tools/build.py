@@ -43,7 +43,10 @@ def main():
     else:
         from insert import insert
         import fixed
-        if '--marker' not in sys.argv: fixed.apply(dat, exe)       # before insert: chain copies carry them
+        if '--marker' not in sys.argv:                             # before insert: chain copies carry them
+            c = fixed.apply(dat, exe); n = len(c.cells)
+            menu_gfx.money(exe, c.encode('Money'))
+            assert len(c.cells) == n, 'Money pairs must already be drawn (fixed.tsv has a "Money" row)'
         insert(dat, exe, marker='--marker' in sys.argv)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     d.patch(OUT, {'/SLPM_860.77': bytes(exe), '/DATA.DAT': bytes(dat)})

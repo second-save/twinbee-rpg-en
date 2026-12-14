@@ -61,9 +61,12 @@
    stronger.": は/× one-cell rows at SLPM 0x9ebc4/c8, built by FUN_80130e68 + random tails FUN_80131568),
    Jump stat row (cache-cell JP strings like {fb12}{fb13}力 are dropped by the extract filter; scan found
    no other real one). Open (docs/bugs.md): small-font battle menus/lists/status name/Mixer "レベル0";
-   field-menu tab texture (ベルパワー..ならびかえ, bold blue graphic like MENU); money label (SLPM 0xa5ee8
-   "Money" draws as "BPbIB": other renderer); defeat prompt (DATA 0x135cda0, row flag `c` = glyph cache
-   now, still fragments from a stale savestate: needs a cold-boot defeat).
+   field-menu tab texture (ベルパワー..ならびかえ, bold blue graphic like MENU). Fixed + cold-boot checked
+   2026-12-14: money label = F-code おかね inside the EXE menu blob (overlay 0x356C, RAM 0x801C556C; its kana
+   cells are glyph-cache cells), written by menu_gfx.money with the cache's "Money" codes (work/run/mn3; SLPM
+   0xa5ee8 所持金 is the train-ticket window's, FUN_8014fb5c); defeat prompt = dialogue writer, pair codes
+   (the `c` flag is gone), {fa93}/{fa94} → “ ” (work/run/df3: cold boot, p3c route 0-11 then idle ~7000
+   frames in battle 1 until defeat at ~10800).
 1. Decide renderer per non-v row: column 7 `d` = shown by the dialogue writer (pair codes) — battle
    messages (EXE 0x8017F5CC..) are suspects; check in-game.
 2. DONE 2026-12-14: small-font (`E` lead) strings: `tools/small.py extract` → script/ja/small.tsv (246:

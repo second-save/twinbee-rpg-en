@@ -104,8 +104,7 @@ def load(lang):
 
 def edits(bufs, cache):
     """-> [(file, start, new bytes)] for every English row, from count byte (or the 00 before) to the slot end.
-    Column 7 'd' = drawn by the dialogue writer (pair codes); 'c' = a VM message drawn by the glyph-cache renderer
-    (defeat prompt); default = pair codes for 'v', glyph cache otherwise.
+    Column 7 'd' = drawn by the dialogue writer (pair codes); default = pair codes for 'v', glyph cache otherwise.
     Raises if a string doesn't fit or the Japanese bytes moved."""
     out = []
     for row in load('en'):
@@ -114,7 +113,7 @@ def edits(bufs, cache):
         b = bufs[name]
         orig = text_bytes(ja.replace('\\n', '\n'), ja_enc)
         assert b[off:off + len(orig)] == orig, (name, hex(off), ja)
-        if kind == 'v' and row[6:7] != ['c'] or row[6:7] == ['d']: new = insert.en_bytes(en.replace('\\n', '\n'))
+        if kind == 'v' or row[6:7] == ['d']: new = insert.en_bytes(en.replace('\\n', '\n'))
         else: new = script.from_text(en.replace('\\n', '\n'), cache.encode)
         assert len(new) <= cap, f'{name} {off:#x}: "{en}" needs {len(new)} bytes, room {cap}'
         if kind == 'n':                                   # count byte = cells drawn
@@ -151,6 +150,7 @@ def apply(dat, exe, log=print):
             nblob += 1
     c.pack(dat)
     log(f'fixed strings: {len(es)} in place, {nblob} LZ blobs re-packed; glyph cache {len(c.cells)} of {len(c.free)} cells')
+    return c
 
 
 def swapfile(path):
@@ -199,7 +199,7 @@ def check():
         if len(r) < 6 or not r[5].strip(): continue
         try:
             t = r[5].replace('\\n', '\n')
-            n = len(insert.en_bytes(t) if r[2] == 'v' and r[6:7] != ['c'] or r[6:7] == ['d'] else script.from_text(t, cache.Cache().encode))
+            n = len(insert.en_bytes(t) if r[2] == 'v' or r[6:7] == ['d'] else script.from_text(t, cache.Cache().encode))
             if n > int(r[3]): bad += 1; print(f'{r[0]} {r[1]}: {n} bytes > {r[3]}: {r[5]}')
             if r[2] == 'v':
                 for e in vm_errors(r[4], r[5]): bad += 1; print(f'{r[0]} {r[1]}: {e}')

@@ -104,4 +104,17 @@ def apply(dat, exe):
     print(f'menu tabs: {len(TABS)} labels in {len(used)} font cells')
 
 
+MONEY = 0x356C     # money-panel label おかね (F codes, RAM 0x801C556C): its kana cells are reused by the glyph cache
+
+
+def money(exe, codes):
+    """Write the glyph-cache codes of the money label (from fixed.apply's cache) into the overlay blob."""
+    ovl = bytearray(lz.decompress(bytes(exe[BLOB:BLOB_END]))[0])
+    assert ovl[MONEY:MONEY + 8] == bytes.fromhex('fe04fe05fe270000') and len(codes) < 8, 'money label moved'
+    ovl[MONEY:MONEY + 8] = codes + b'\0' * (8 - len(codes))
+    p = lz.compress(bytes(ovl))
+    assert len(p) <= BLOB_END - BLOB, (len(p), BLOB_END - BLOB)
+    exe[BLOB:BLOB_END] = p + b'\0' * (BLOB_END - BLOB - len(p))
+
+
 assert label('I').shape == (7, 4) and len(cells(label('SORT'))) == 2
