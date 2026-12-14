@@ -79,3 +79,6 @@ Evidence/route: `work/playtest/p7/report.md`, states 0055 (hall west ramp), 0057
 Studio room), 0075 (marble dead end, tan floor plate). No new text issues; s092 trigger still not found, no save
 point reached, no card save. The p6 "Level  4" double spaces still show from this savestate only because the EXE
 string in RAM is the old build's (fixed.tsv already has "Level"); recheck from a cold boot.
+
+## 2026-12-15 debug warp (cold boot, build 4bec8c04574a)
+- [ ] s092 Puppeton battle result (work/debug/s092/text2.png, f006000) - text - item found line has two spaces before "found" - "Hammer Chip A  found!"

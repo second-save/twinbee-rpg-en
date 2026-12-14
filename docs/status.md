@@ -54,7 +54,12 @@
 ## Next
 000. 2026-12-15 debug warp (tools/debug/README.md): warp.lua = cold boot + card slot 2 + MAP/X/Z/CHAPTER/FLAGS
    written at the field init (loc 0x801BEF54, pos 0x801BEF4C, flags 0x801BEF60); scenes.tsv = scene file -> map loc +
-   event triggers (flags, walk-in box). Proven: L-1 hall, Dandelion Town s027 Neptune event. s092 box spawn = void (open).
+   event triggers (flags, walk-in box). Proven: L-1 hall, Tulip Village (loc 230, not Dandelion) s027 Neptune event.
+   Later 2026-12-15: rooms are separate loc ids (s092 = MAP=1123, shot whole incl. battle + WinBee); exits.py reads a
+   map's door records (interiors 3000-3630); ramscenes.py maps scenes per loc (scenes.tsv '?' rows 181 -> 116);
+   Tulip inn shot + saved: work/debug/tulip-inn.mcd slot 1; s105 shot. Open: shops (s032 NPC not found), s093/s094,
+   s096-s104, s120, flying-map events (s131), ending/credits (not text: no credits strings in the script; likely
+   graphics or a movie).
 00. 2026-12-14 late (build 887bc20c27df): small-font menus, field tabs, money label, defeat prompt, minimap
    font clash (letters now plane 3 u128 v184), hero-name spacing, stale PEND all fixed. Playtests p4/p5
    (work/playtest/p4, p5, p5b): Crab Train → Dandelion Town Stn. → Wreath Castle Studio (p5b/0028.sstate,

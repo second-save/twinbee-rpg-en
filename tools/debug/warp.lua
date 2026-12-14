@@ -65,13 +65,27 @@ end)
 -- POS=n: log loc and hero x/z (the event-condition coordinates, hero obj +0xC/+0x10) every n frames
 local function r32(a) a = a & 0x1fffff; return m[a] + m[a + 1] * 0x100 + m[a + 2] * 0x10000 + m[a + 3] * 0x1000000 end
 local function s16(v) return v >= 0x8000 and v - 0x10000 or v end
-if POS then L.on_frame(function(f)
+local function hero()
   local cc = r32(0x801966cc)
-  if f % POS ~= 0 or cc < 0x80000000 then return end
+  if cc < 0x80000000 then return end
   local o = r32(cc + 0xc14)
-  if o < 0x80000000 then return end
+  if o >= 0x80000000 then return o end
+end
+if POS then L.on_frame(function(f)
+  local o = f % POS == 0 and hero()
+  if not o then return end
   L.log(string.format("f=%d loc=%d x=%d z=%d", f, r16(r32(o + 0x5c) + 0x6c), s16(r16(o + 0xc)), s16(r16(o + 0x10))))
 end) end
+
+-- DUMP=n: n frames after the warp write main RAM to <out>/ram.bin (tools/debug/ramscenes.py lists the scenes in it)
+if DUMP then
+  local t0
+  L.on_frame(function(f)
+    if not warped then return end
+    t0 = t0 or f
+    if f == t0 + DUMP then L.dump_ram("ram.bin"); L.log(string.format("f=%d ram.bin", f)) end
+  end)
+end
 
 -- cold boot -> title Continue -> card 1 -> slot SLOT_ -> field
 local route = { {900, "-"}, {1150, "-"}, {6, "down"}, {30, "-"}, {6, "circle"}, {120, "-"}, {6, "circle"}, {150, "-"} }
