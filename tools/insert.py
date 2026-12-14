@@ -80,7 +80,8 @@ def insert_names(exe, log=print):
     pos, end = NAME_AREA
     exe[pos - EXE_BASE:end - EXE_BASE] = b'\0' * (end - pos)
     for k, text in rows:
-        b = eng.encode(text) + b'\0'
+        # odd names: pad to a full pair; a trailing single-letter code is dropped on a fresh page ("TwinBe")
+        b = eng.encode(text + ' ' * (len(text) % 2)) + b'\0'
         assert pos + len(b) <= end, f'insert strings overflow the area at {k}'
         exe[pos - EXE_BASE:pos - EXE_BASE + len(b)] = b
         struct.pack_into('<I', exe, NAME_TAB + int(k, 16) * 4 - EXE_BASE, pos)
