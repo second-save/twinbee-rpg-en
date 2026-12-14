@@ -57,6 +57,10 @@
    (work/playtest/p4, p5, p5b): Crab Train → Dandelion Town Stn. → Wreath Castle Studio (p5b/0028.sstate,
    party of 3; p5b/0019 plaza). The 3-Heavy road encounter is unwinnable solo (p5b used work/play/hpin.lua).
    Not reached yet: Dandelion Town shop/inn, later chapters. No card save past the lab yet (savestates only).
+   Later: empty dialogue boxes fixed (insert_names zeroed the CLUT pairs + text-speed table at 0x8017E268;
+   d047e5e). Level-up line spacing fixed. p6 (work/play/p6/0033.sstate, inside Wreath Castle Studio after the
+   2nd robot fight): the story sends the party back into the studio (s092 robot in the fog, Puppeton) — next
+   scene not found yet. Cosmetic: body text dark grey vs JP dark blue (plane-3 CLUT).
 0. DONE 2026-12-14: story pass ch01-07 (verdicts work/qa/story/verdicts, all Important fixed) and polish
    pass (docs/polish.md all ticked). p2 got out of the dig site (exit: south along the right side; route in
    work/play/p2-report.md) to Cinnamon's Lab flashback (p2/0062.sstate); "TwinBe" first-page tag fixed
