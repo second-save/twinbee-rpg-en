@@ -76,6 +76,8 @@ def en_fit(text, cap):
 
 assert en_bytes('ab{2301}cd') == script.from_text('ab{2301}cd', eng.encode)
 assert en_bytes('abc{2301} d') == script.from_text('abc{2301}d', eng.encode)
+assert en_bytes('ab {0200}') == en_bytes('ab{0200}')
+assert en_bytes('“{03}ab') == eng.encode('“') + b'\3' + eng.encode('a') + eng.encode('b') + b'\0'   # 'a' fills the half
 
 
 def tag(label): return '#' + label.replace(' ', '')     # 's050 m003' -> '#s050m003'
