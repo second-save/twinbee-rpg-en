@@ -74,7 +74,8 @@ def marker_bytes(label, toks):
     return bytes(out) + b'\0'
 
 
-NAME_TAB, NAME_AREA = 0x8017E280, (0x8017DFBC, 0x8017E280)   # insert strings 01..3b and their area
+# insert strings 01..3c and their area; 0x8017E268..7F = window CLUT pairs + text-speed table (zeroed = no typing)
+NAME_TAB, NAME_AREA = 0x8017E280, (0x8017DFBC, 0x8017E268)
 
 
 def insert_names(exe, log=print):

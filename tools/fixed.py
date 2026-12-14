@@ -13,7 +13,7 @@ from textscan import JP, TBL
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FILES = {'DATA.DAT': 'work/orig/DATA.DAT', 'SLPM_860.77': 'work/orig/SLPM_860.77'}
 EXE_BASE = 0x800E1200 - 0x800
-NAMES = (0x8017DFBC - EXE_BASE, 0x8017E280 - EXE_BASE)     # insert-name pool: tools/insert.py insert_names
+NAMES = (0x8017DFBC - EXE_BASE, 0x8017E268 - EXE_BASE)     # insert-name pool: tools/insert.py insert_names
 MENU_OK = {0x01, 0x02, 0x10, 0xA0} | set(range(0xB0, 0xD0))  # commands seen in menu strings
 
 

@@ -130,6 +130,12 @@ the same strings elsewhere (e.g. 0xC767FC) may be unused. `tools/blobs.py` finds
 ## Window (FUN_8011629c draws, FUN_80116164 writes cells)
 Grid at 0x801A5354: 4 rows × 25 cells × 6 bytes (u, v, CLUT, CLUT2); each cell drawn as two SPRT (shadow at +1 px),
 fixed 16-px pitch, 15-px line pitch. English needs a renderer change (8-px cells or 2 letters per cell).
+- **Typewriter** FUN_80116954 (before every glyph/icon): nibble counter 0x801A55D0 reloaded from the text-speed
+  table u16 0x8017E278[FUN_8011B0DC()] (5, 3, 1; option 3 = instant), per-char delay 0x801A5331/5332. Right
+  before it, 0x8017E268..0x8017E277 hold the window CLUT pairs (name/body). Both sit just past the insert strings
+  (last one, {143c}, ends 0x8017E266): `insert_names` used to clear up to 0x8017E280, zeroing the speed table, so
+  the counter reloaded 0 forever and the body stayed blank until circle (skip path) – the "empty box" bug.
+  The pool now ends at 0x8017E268.
 
 ## Tools
 - `tools/gh.py` pyghidra: `setup`, `decomp ADDR..`, `xrefs ADDR` (project in work/ghidra; stderr is jpype noise).
