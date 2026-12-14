@@ -2,8 +2,9 @@
 original font cells (menu sprites FUN_801153BC, VRAM blit FUN_80114B9C, ...). A cell code Fx yy draws
 plane x&3 at u = (yy&15)*16 + (x&8)*16, v = 8 + (yy>>4)*12 + (x&4)*32 (docs/re/text.md §Font).
 On disc: u < 128 -> strip DATA 0x11BA868, u >= 128 -> strip 0x11B6868 (64 bytes per row, 256 rows).
-Left-strip rows 0..47 and 128..143 are rewritten at runtime (VRAM diff), and plane 3 of the left top
-quadrant from v=56 holds the dialogue letters (tools/eng.py): those cells are never used."""
+Left-strip rows 0..47 and 128..143 are rewritten at runtime (VRAM diff; 48..127 is the field minimap but holds
+no Japanese cells), and plane 3 of the right strip from v=184 holds the dialogue letters (tools/eng.py): those
+cells are never used."""
 import os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 import script, eng
@@ -28,7 +29,7 @@ def free_cells():
     for (plane, u, v), codes in sorted(by_cell.items(), key=lambda kv: kv[1][0]):
         if not all(c in tbl and JP.match(tbl[c]) for c in codes): continue
         if u < 128 and (v < 48 or 128 <= v < 144): continue                 # runtime-written rows
-        if u < 128 and 56 <= v < 128 and plane == eng.PLANE: continue        # dialogue letters
+        if u >= eng.U0 and v >= eng.V0 and plane == eng.PLANE: continue      # dialogue letters
         out.append(codes[0])
     return out
 

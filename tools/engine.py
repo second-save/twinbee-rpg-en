@@ -1,6 +1,6 @@
 """English text engine patches for SLPM_860.77 (see docs/re/text.md, 'English plan').
 - Ex/Fx yy = 13-bit code = c1*90 + c2: two letters of the 90-symbol alphabet (tools/eng.py), one 16-px cell.
-- Cell writer FUN_80116164 rewritten: cell = [uv1][face CLUT][uv2]; glyphs in plane 3 at u=(c&15)*8, v=56+(c>>4)*12.
+- Cell writer FUN_80116164 rewritten: cell = [uv1][face CLUT][uv2]; glyphs in plane 3 at u=128+(c&15)*8, v=184+(c>>4)*12.
 - Renderer inner loop (FUN_8011629c) draws 4 sprites per cell: 2 letters x (face, shadow +1 px, CLUT+0x100), 8x12.
 - Interpreter: Ex yy goes down the character path with x+16; opcode 02 xx (button icons) goes to I, which
   writes the original icon cell (u = xx*16, v = 32, CLUT 0x39BA) as two 8-px halves.
@@ -10,7 +10,8 @@ sys.path.insert(0, os.path.dirname(__file__))
 from mips import asm
 
 BASE = 0x800E1200 - 0x800          # file offset = address - BASE
-FONT_V0 = 56                         # first glyph row (plane 3, upper-left quadrant: empty in the original font)
+FONT_U0, FONT_V0 = 128, 184         # glyph block (plane 3, kanji cells; not u<128 v48..127 = runtime minimap)
+FONT_UV = FONT_V0 << 8 | FONT_U0     # uv of glyph 0; added to (row*12)<<8, only the low 16 bits are stored
 PLANE = 3
 SINGLE0 = 8100                       # codes 8100 + c: one letter (c = alphabet index); 0..8099 = letter pairs
 
@@ -39,8 +40,8 @@ P:
       sll   t5, t4, 3
       sll   t4, t4, 2
       addu  t4, t4, t5
-      addiu t4, t4, {FONT_V0}
       sll   t4, t4, 8
+      addiu t4, t4, {FONT_UV}
       or    t3, t3, t4
       andi  t7, t2, 15
       sll   t7, t7, 3
@@ -48,8 +49,8 @@ P:
       sll   t5, t4, 3
       sll   t4, t4, 2
       addu  t4, t4, t5
-      addiu t4, t4, {FONT_V0}
       sll   t4, t4, 8
+      addiu t4, t4, {FONT_UV}
       or    t7, t7, t4
       lw    t6, 0x5344(a3)
       nop
@@ -85,8 +86,8 @@ S:    addiu t1, a0, -{SINGLE0}
       sll   t5, t4, 3
       sll   t4, t4, 2
       addu  t4, t4, t5
-      addiu t4, t4, {FONT_V0}
       sll   t4, t4, 8
+      addiu t4, t4, {FONT_UV}
       or    t3, t3, t4
       lui   t8, 0x8019
       lw    t9, 0x3f78(t8)
@@ -96,7 +97,7 @@ S:    addiu t1, a0, -{SINGLE0}
       sh    t3, 4(t9)
       jr    ra
       sw    zero, 0x3f78(t8)
-SN:   ori   t7, zero, {FONT_V0 << 8}
+SN:   ori   t7, zero, {FONT_UV}
       lw    t6, 0x5344(a3)
       sw    v0, 0x3f78(t8)
       lhu   t6, {PLANE * 2}(t6)
@@ -109,6 +110,7 @@ G:    andi  t0, s2, 0xff
       addiu t2, t2, -{SINGLE0 & 0xff}
       andi  a1, t2, 15
       sll   a1, a1, 3
+      addiu a1, a1, {FONT_U0}
       srl   t3, t2, 4
       sll   v1, t3, 3
       sll   t3, t3, 2

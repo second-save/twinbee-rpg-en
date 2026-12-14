@@ -81,7 +81,7 @@ FUN_8011629c to draw two 8-px sprites per cell (shadow CLUT = face CLUT + 0x100,
 - **Code cave**: EXE 0x80193F74..0x80194176 (514 zero bytes, unreferenced, still zero in RAM in two runs) —
   room for ~127 words (single-letter writer logic, overlay glyph hook).
 - Plan: (1) writer: codes 8100+c = single letter (half-cell fill); (2) overlay 0x801C02C4: lead 0xEF →
-  u = (c&15)*8, v = 56 + (c>>4)*12, w 8, plane 3; (3) overlay page 0: lead 0xEF, yy 0xA4+i for the 90
+  u = 128 + (c&15)*8, v = 184 + (c>>4)*12 (was 0 / 56, see §Field minimap), w 8, plane 3; (3) overlay page 0: lead 0xEF, yy 0xA4+i for the 90
   positions (English grid = the alphabet), tighter x step for the name line; (4) encoder: odd runs end with a
   single letter.
 
@@ -115,6 +115,10 @@ Order is game-specific (common kanji, then digits/Latin, kana interleaved by row
   rewritten at runtime and avoided). Rows of `script/en/fixed.tsv` encode with the cache unless column 7 = `d`
   (dialogue writer: pair codes).
 - Font page on disc: u < 128 → DATA 0x11BA868, u ≥ 128 → DATA 0x11B6868 (64 bytes/row, 256 rows).
+- **Field minimap** (Map Display On) is drawn at runtime into u < 128, v ≈ 48..127 of all 4 planes (not empty space,
+  as first assumed): the dialogue letters first lived there (plane 3, v 56) and broke in maps that load one (Crab
+  Train, Dandelion Town). They now sit in plane 3 at u = 128 + (c&15)*8, v = 184 + (c>>4)*12 (kanji cells, excluded
+  from the glyph cache); the right strip was unchanged at runtime in the train VRAM dumps.
 
 ## Compressed overlays (LZ, FUN_8010E9B0)
 Some overlays live LZ-compressed inside a VRAM rect: e.g. the field options menu, DATA 0xC75800 (sector 6379),

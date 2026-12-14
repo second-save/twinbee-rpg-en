@@ -2,13 +2,14 @@
 Alphabet: the glyphs of tools/font/latin12.txt in file order (<sp> = index 0), minus <pad> and the straight '"'
 (use “ ”): exactly 90 symbols. Two letters per code: code = c1*90 + c2, bytes (0xE0 + ((code>>8) ^ 0x10), code & 0xFF)
 (the engine sends Fx yy as code x<<8|yy and Ex yy as (x+16)<<8|yy).
-encode(text) pads odd-length runs with a space. Font: plane 3, u = (c&15)*8, v = 56 + (c>>4)*12 in the VRAM
-font page; on disc that is the left strip at DATA.DAT 0x11BA868 (32 words x 256 rows, 64 bytes per row)."""
+encode(text) pads odd-length runs with a space. Font: plane 3, u = 128 + (c&15)*8, v = 184 + (c>>4)*12 in the
+VRAM font page; on disc that is the right strip at DATA.DAT 0x11B6868 (32 words x 256 rows, 64 bytes per row).
+Not the left strip: the field minimap is drawn into u < 128, v 48..127 of every plane at runtime."""
 import os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONT_TXT = os.path.join(ROOT, 'tools/font/latin12.txt')
-STRIP_LEFT = 0x11BA868
-V0, PLANE = 56, 3
+STRIP_RIGHT = 0x11B6868              # u 128..255
+U0, V0, PLANE = 128, 184, 3          # 6 glyph rows of 12 px: v 184..255 (kanji cells, unused in English)
 
 
 def load_font():
@@ -54,16 +55,16 @@ def decode_pair(b0, b1):
 
 
 def pack_font(dat):
-    """Write the 90 glyphs into plane 3 of the left font strip (bytearray DATA.DAT, in place)."""
+    """Write the 90 glyphs into plane 3 of the right font strip (bytearray DATA.DAT, in place)."""
     for c, (name, adv, rows) in enumerate(GLYPHS):
-        u0, v0 = (c & 15) * 8, V0 + (c >> 4) * 12
+        u0, v0 = (c & 15) * 8, V0 + (c >> 4) * 12          # u relative to the strip (U0)
         x0 = max(0, (8 - adv) // 2)              # centre the advance in the 8-px cell
         for r in range(12):
             pat = rows.get(r, '')
             for dx in range(8):
                 ink = dx - x0 < len(pat) and dx >= x0 and pat[dx - x0] == '#'
                 u, v = u0 + dx, v0 + r
-                o = STRIP_LEFT + v * 64 + (u // 4) * 2
+                o = STRIP_RIGHT + v * 64 + (u // 4) * 2
                 w = dat[o] | (dat[o + 1] << 8)
                 bit = 1 << ((u % 4) * 4 + PLANE)
                 w = (w | bit) if ink else (w & ~bit)
