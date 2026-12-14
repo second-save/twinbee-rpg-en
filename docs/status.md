@@ -52,8 +52,11 @@
   item-use and minigame boxes need a route to a battle (walking near the start gave none, work/run/w1).
 
 ## Next
-0. Running 2026-12-14: playtest p2 (work/play/p2, from p1/0044, map display hint) and story pass ch01-04
-   (work/qa/story, tools/pairs.py; ch05-07 still to dispatch). Save verdicts per references/translation.md.
+0. DONE 2026-12-14: story pass ch01-07 (verdicts work/qa/story/verdicts, all Important fixed) and polish
+   pass (docs/polish.md all ticked). p2 got out of the dig site (exit: south along the right side; route in
+   work/play/p2-report.md) to Cinnamon's Lab flashback (p2/0062.sstate); "TwinBe" first-page tag fixed
+   (odd names padded). Running: playtest p3 from p2/0062 → first battle, party menu, shop (work/play/p3).
+   Build 9ce48ba2d067 smoke ok.
 1. Decide renderer per non-v row: column 7 `d` = shown by the dialogue writer (pair codes) — battle
    messages (EXE 0x8017F5CC..) are suspects; check in-game.
 2. Small-font (`E` lead, 12×8, VRAM (0x1C0,0x180) 2bpp) strings are NOT extracted (textscan sees only `F`):
