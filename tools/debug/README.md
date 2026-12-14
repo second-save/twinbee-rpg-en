@@ -89,6 +89,19 @@ work/debug/tour/NAME/. `CIRCLE=90` (warp.lua) mashes circle after the route and 
 press; `tools/debug/boxsheet.py DIR OUT.png` crops the magenta-bordered text box of each shot and keeps one crop per
 page of text (12 per sheet: NAME.png, NAME_2.png..; frame list in NAME.txt). Re-run the whole tour on a new build.
 - Flag-only events (no box/entry, e.g. s108 `Ff3`) run as soon as the room loads with those flags.
+- `DOWN=n` (warp.lua): press down n times before each circle, so menus take option n+1 (choice-branch rows
+  `NAMEb`/`NAMEc` = DOWN=1/2).
+- **The scene runs per room, not per location group** (FUN_800e8788): the hero object (*0x801ACE04) word 0x17
+  = current room object, whose +0x34 = the scene base handed to the scene loader on entering. A map's rooms are
+  sub-ids chained by +0x48/+0x4C (3350 NAK000 = 3350 s105, 3351 s106, 3354 s107, others no events) and each
+  sub-id works as `MAP`. `tools/debug/rooms.py work/debug/X/ram.bin` (warp DUMP) lists them with their scene
+  (matched by the first event's cond+script bytes of the original DATA; twins print `s132/s135/s136`).
+  Found: 1040 s097 (1050 has no events), 1280 s098, 1290 s099, 1300 s100, 1310 s101, 1320 s102, 1330 none
+  (s103 elsewhere), 1090 s109, 1060 s122, 3560 s117 (3510/3520 none), 301 s123, 302 s128, 303 s131 + 3420
+  s132(/s135/s136 twin) + 3470 s133, 304 s134 + 3370/3450 (s135/s136 twins), 3390 none, 3410 s125/s129,
+  3430 s124/s130, 3460 s127.
+- Event text lives in few events: many scenes (s123-s136) are mostly NPC talk (objects.py + talk.lua TALKS);
+  s098 ev0 (`F2f`) runs without text.
 - A location loads a scene group (several sNNN in RAM); the room's own scene is the one objects.py finds live
   objects for. Rooms found 2026-12-15 (scan: warp DUMP + ramscenes/objects): M-1 sub-rooms 1290 s099, 1300 s100,
   1310 s101, 1320 s102, 1330 s103, 1340 s104; 1260 (R-1 room 2) s118 s119; 310 s110-s112 group; 3490 s110,
@@ -97,5 +110,5 @@ page of text (12 per sheet: NAME.png, NAME_2.png..; frame list in NAME.txt). Re-
   Interior spawns (exits.py on 340/301/302): 3490 1125,315; 3510 1035,315; 3540 1170,450; 3550 1170,360;
   3560 484,1755; 3380 495,405; 3390 495,450; 3400 1856,450; 3370 506,315.
 - Not located yet: s094 (WinBee after the fog), s096 (Pastel's bath, flags 135-139 of s084/s042), s120 (Dragon
-  Heads), s132, s133; scanned without a hit: 30-410 step 10, 1000-1600 step 10, 3000-3720 step 10, 1161-1169,
+  Heads), s103 (not 1330; check rooms.py on more maps); scanned without a hit: 30-410 step 10, 1000-1600 step 10, 3000-3720 step 10, 1161-1169,
   1181-1189, 1351-1359, 3631-3639.

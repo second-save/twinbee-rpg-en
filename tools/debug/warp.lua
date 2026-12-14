@@ -97,8 +97,13 @@ for f, k in tostring(AFTER or ""):gmatch("(%d+)%s+([%w+%-]+)") do route[#route +
 if CIRCLE then
   local t0 = 0
   for _, s in ipairs(route) do t0 = t0 + s[1] end
-  for _ = 1, math.floor((FRAMES or 6000) / CIRCLE) do route[#route + 1] = {6, "circle"}; route[#route + 1] = {CIRCLE - 6, "-"} end
-  L.on_frame(function(f) local k = (f - t0) % CIRCLE
+  -- DOWN=n: press down n times before each circle (menus: take option n+1; harmless on plain text pages)
+  local d = tonumber(DOWN or 0)
+  for _ = 1, math.floor((FRAMES or 6000) / CIRCLE) do
+    for _ = 1, d do route[#route + 1] = {4, "down"}; route[#route + 1] = {6, "-"} end
+    route[#route + 1] = {6, "circle"}; route[#route + 1] = {CIRCLE - 6 - 10 * d, "-"}
+  end
+  L.on_frame(function(f) local k = (f - t0) % CIRCLE - 10 * d
     if f > t0 and (k == 25 or k == 55) then L.shot(string.format("f%06d.png", f)) end end)
 end
 if not NOROUTE then for _, s in ipairs(route) do L.press(s[2], s[1]) end end

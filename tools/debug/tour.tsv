@@ -1,8 +1,8 @@
 # Scene tour (tools/debug/tour.sh): NAME <tab> FRAMES <tab> warp.sh args. Run on each new build; sheets in work/debug/tour/NAME.png
-s106	6000	--var MAP=3350 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x146'" --var CIRCLE=90 --var WAIT=300
-s107	6000	--var MAP=3350 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x148'" --var CIRCLE=90 --var WAIT=300
+s106	6000	--var MAP=3351 --var X=1534 --var Z=591 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x146'" --var CIRCLE=90 --var WAIT=300
+s107	6000	--var MAP=3354 --var X=1534 --var Z=591 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x148'" --var CIRCLE=90 --var WAIT=300
 s108	5000	--var MAP=3480 --var X=673 --var Z=791 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0xf3'" --var CIRCLE=90 --var WAIT=300
-s109	6000	--var MAP=1090 --var X=9400 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de'" --var CIRCLE=90 --var WAIT=300
+s109	6000	--var MAP=1090 --var X=9400 --var Z=2000 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x1e8,0x1e9,0x2de'" --var CIRCLE=90 --var WAIT=300
 s110	6000	--var CHAPTER=5 --var MAP=3490 --var X=1125 --var Z=315 --var FLAGS=0x79 --script tools/debug/talk.lua --var TALK=0x801a87f8 --var TALKF=3300 --var CIRCLE=90 --var WAIT=300
 s113	6000	--var CHAPTER=5 --var MAP=320 --var X=7000 --var Z=2430 --var "FLAGS='0x7a,0x7b'" --var CIRCLE=90 --var WAIT=300
 s114a	9000	--var CHAPTER=5 --var MAP=330 --var FLAGS=0x78 --var CIRCLE=90 --var WAIT=300
@@ -11,41 +11,41 @@ s114c	7000	--var CHAPTER=5 --var MAP=330 --var FLAGS=0x83 --var CIRCLE=90 --var 
 s114d	7000	--var CHAPTER=5 --var MAP=330 --var FLAGS=0x81 --var CIRCLE=90 --var WAIT=300
 s115	6000	--var CHAPTER=5 --var MAP=3530 --var X=1035 --var Z=315 --var FLAGS=0x7f --script tools/debug/talk.lua --var TALK=0x801a87f8 --var TALKF=3300 --var CIRCLE=90 --var WAIT=300
 s116	7000	--var CHAPTER=5 --var FLAGS=0x69 --var CIRCLE=90 --var WAIT=300
-s117a	7000	--var CHAPTER=5 --var MAP=3510 --var X=1035 --var Z=315 --var FLAGS=0x20e --var CIRCLE=90 --var WAIT=300
-s117b	7000	--var CHAPTER=5 --var MAP=3510 --var X=1035 --var Z=315 --var "FLAGS='0x80,0x82,0x20e'" --var CIRCLE=90 --var WAIT=300
+s117a	7000	--var CHAPTER=5 --var MAP=3560 --var X=484 --var Z=1755 --var FLAGS=0x20f --var CIRCLE=90 --var WAIT=300
+s117b	7000	--var CHAPTER=5 --var MAP=3560 --var X=484 --var Z=1755 --var "FLAGS='0x80,0x82,0x20e'" --var CIRCLE=90 --var WAIT=300
 s118	7000	--var CHAPTER=5 --var MAP=1250 --var X=3300 --var Z=3200 --var FLAGS=0x7c --var CIRCLE=90 --var WAIT=300
 s119	6000	--var CHAPTER=5 --var MAP=1260 --var X=15800 --var Z=11900 --var "FLAGS='0x7a,0x7d'" --var CIRCLE=90 --var WAIT=300
 s121	6000	--var MAP=1490 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x37,0x38,0x113'" --var CIRCLE=90 --var WAIT=300
 s097a	9000	--var MAP=1040 --var X=3500 --var Z=500 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x37,0x38,0x64'" --var CIRCLE=90 --var WAIT=300
 s097b	7000	--var MAP=1040 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x37,0x38,0x64-0x68,0x15b'" --var CIRCLE=90 --var WAIT=300
-s097c	6000	--var MAP=1050 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x37,0x38,0x10f'" --var CIRCLE=90 --var WAIT=300
-s098	7000	--var MAP=1280 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x37,0x38,0x2f'" --var CIRCLE=90 --var WAIT=300
+s097c	6000	--var MAP=1040 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x37,0x38,0x10f'" --var CIRCLE=90 --var WAIT=300
+s098	7000	--var MAP=1280 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x37,0x38,0x3e'" --var CIRCLE=90 --var WAIT=300
 s102	6000	--var MAP=1320 --var X=900 --var Z=1500 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x37,0x38,0x12c'" --var CIRCLE=90 --var WAIT=300
 s103	8000	--var MAP=1330 --var X=925 --var Z=1300 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x37,0x38,0x1a4'" --var CIRCLE=90 --var WAIT=300
 s104	6000	--var MAP=1340 --var X=300 --var Z=600 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x37,0x38,0x12d'" --var CIRCLE=90 --var WAIT=300
-s099a	6000	--var MAP=1290 --var X=9300 --var Z=256 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x37,0x38,0x25f'" --var CIRCLE=90 --var WAIT=300
+s099a	6000	--var MAP=1290 --var X=4100 --var Z=2700 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x37,0x38,0x1fd'" --var CIRCLE=90 --var WAIT=300
 s099b	6000	--var MAP=1290 --var X=4700 --var Z=800 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x37,0x38,0x25d'" --var CIRCLE=90 --var WAIT=300
-s100a	6000	--var MAP=1300 --var X=7400 --var Z=15000 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x37,0x38,0x25a'" --var CIRCLE=90 --var WAIT=300
+s100a	6000	--var MAP=1300 --var X=7400 --var Z=5300 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x37,0x38,0x12c'" --var CIRCLE=90 --var WAIT=300
 s100b	6000	--var MAP=1300 --var X=7400 --var Z=5300 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x37,0x38,0x12c,0x31'" --var CIRCLE=90 --var WAIT=300
-s101	6000	--var MAP=1310 --var X=13000 --var Z=500 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x37,0x38,0x259'" --var CIRCLE=90 --var WAIT=300
+s101	6000	--var MAP=1310 --var X=13500 --var Z=3450 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x37,0x38,0x1fe'" --var CIRCLE=90 --var WAIT=300
 s111	6000	--var CHAPTER=5 --var MAP=3540 --var X=1170 --var Z=450 --script tools/debug/talk.lua --var TALKF=3300 --var "TALKS='0x801a87f8,0x801a88d8'" --var CIRCLE=90 --var WAIT=300
 s112	6000	--var CHAPTER=5 --var MAP=3550 --var X=1170 --var Z=360 --script tools/debug/talk.lua --var TALKF=3300 --var "TALKS='0x801a87f8,0x801a88d8'" --var CIRCLE=90 --var WAIT=300
 s117c	7000	--var CHAPTER=5 --var MAP=3560 --var X=484 --var Z=1755 --script tools/debug/talk.lua --var TALKF=3300 --var "TALKS='0x801a87f8,0x801a88d8,0x801a89b8'" --var CIRCLE=90 --var WAIT=300
-s123	6000	--var CHAPTER=6 --var MAP=3390 --var X=495 --var Z=450 --var FLAGS=0x97 --var CIRCLE=90 --var WAIT=300
+s123	6000	--var CHAPTER=6 --var MAP=301 --var "FLAGS='0x97,0x98,0x9c'" --var CIRCLE=90 --var WAIT=300
 s124	6000	--var CHAPTER=6 --var MAP=3380 --var X=495 --var Z=405 --script tools/debug/talk.lua --var TALKF=3300 --var TALK=0x801a87f8 --var CIRCLE=90 --var WAIT=300
 s125	7000	--var CHAPTER=6 --var MAP=3400 --var X=1856 --var Z=450 --script tools/debug/talk.lua --var TALKF=3300 --var "TALKS='0x801a87f8,0x801a88d8'" --var CIRCLE=90 --var WAIT=300
 s126	6000	--var CHAPTER=6 --var MAP=3440 --var X=495 --var Z=450 --script tools/debug/talk.lua --var TALKF=3300 --var TALK=0x801a87f8 --var CIRCLE=90 --var WAIT=300
 s127	6000	--var CHAPTER=6 --var MAP=3460 --var X=2560 --var Z=3600 --script tools/debug/talk.lua --var TALKF=3300 --var "TALKS='0x801a87f8,0x801a88d8'" --var CIRCLE=90 --var WAIT=300
-s128	7000	--var CHAPTER=6 --var MAP=301 --var "FLAGS='0x97,0x98,0x9c'" --var CIRCLE=90 --var WAIT=300
+s128	7000	--var CHAPTER=6 --var MAP=302 --var X=29750 --var Z=7328 --var "FLAGS='0x97,0x98,0x9c'" --var CIRCLE=90 --var WAIT=300
 s129	6000	--var CHAPTER=6 --var MAP=3410 --var X=400 --var Z=600 --script tools/debug/talk.lua --var TALKF=3300 --var "TALKS='0x801a87f8,0x801a88d8'" --var CIRCLE=90 --var WAIT=300
 s130	6000	--var CHAPTER=6 --var MAP=3430 --var X=495 --var Z=405 --var FLAGS=0x97 --script tools/debug/talk.lua --var TALKF=3300 --var TALK=0x801a87f8 --var CIRCLE=90 --var WAIT=300
-s131	8000	--var CHAPTER=6 --var X=27000 --var Z=23000 --var CIRCLE=90 --var WAIT=300
-s134a	8000	--var CHAPTER=6 --var MAP=304 --var FLAGS=0x1fb --var CIRCLE=90 --var WAIT=300
-s134b	7000	--var CHAPTER=6 --var MAP=304 --var FLAGS=0x97 --var CIRCLE=90 --var WAIT=300
-s134c	7000	--var CHAPTER=6 --var MAP=304 --var "FLAGS='0x97,0x9c'" --var CIRCLE=90 --var WAIT=300
-s134d	7000	--var CHAPTER=6 --var MAP=304 --var "FLAGS='0x97,0x9c,0x9f'" --var CIRCLE=90 --var WAIT=300
+s131	8000	--var CHAPTER=6 --var FLAGS=0x97 --var CIRCLE=90 --var WAIT=300
+s134a	8000	--var CHAPTER=6 --var MAP=304 --var FLAGS=0x97 --script tools/debug/talk.lua --var TALKF=3300 --var "TALKS='0x801a87f8,0x801a88d8,0x801a8a98,0x801a8b78'" --var CIRCLE=90 --var WAIT=300
+s134b	6000	--var CHAPTER=6 --var MAP=304 --var "FLAGS='0x97,0x99'" --script tools/debug/talk.lua --var TALKF=3300 --var TALK=0x801a87f8 --var CIRCLE=90 --var WAIT=300
+s134c	6000	--var CHAPTER=6 --var MAP=304 --var "FLAGS='0x99,0x9a'" --script tools/debug/talk.lua --var TALKF=3300 --var TALK=0x801a87f8 --var CIRCLE=90 --var WAIT=300
+s134d	6000	--var CHAPTER=6 --var MAP=304 --var "FLAGS='0x9a,0x9b'" --script tools/debug/talk.lua --var TALKF=3300 --var TALK=0x801a87f8 --var CIRCLE=90 --var WAIT=300
 s135	6000	--var CHAPTER=6 --var MAP=3370 --var X=506 --var Z=315 --var FLAGS=0x97 --script tools/debug/talk.lua --var TALKF=3300 --var "TALKS='0x801a87f8,0x801a88d8'" --var CIRCLE=90 --var WAIT=300
-s136	6000	--var CHAPTER=6 --var MAP=3450 --var X=1000 --var Z=2400 --script tools/debug/talk.lua --var TALKF=3300 --var "TALKS='0x801a87f8,0x801a88d8'" --var CIRCLE=90 --var WAIT=300
+s136	6000	--var CHAPTER=6 --var MAP=3450 --var "FLAGS='0x224,0x225'" --var CIRCLE=90 --var WAIT=300
 s122a	7000	--var MAP=1060 --var CLEAR=0x8 --var CIRCLE=90 --var WAIT=300
 s122b	7000	--var MAP=1060 --var CLEAR=0xa --var CIRCLE=90 --var WAIT=300
 s122c	7000	--var MAP=1060 --var CLEAR=0xf --var CIRCLE=90 --var WAIT=300
@@ -60,5 +60,34 @@ s122k	7000	--var MAP=1060 --var FLAGS=0x9d --var CIRCLE=90 --var WAIT=300
 s122l	7000	--var MAP=1060 --var FLAGS=0x1f9 --var CIRCLE=90 --var WAIT=300
 s122m	7000	--var MAP=1060 --var FLAGS=0xb6 --var CIRCLE=90 --var WAIT=300
 s122n	7000	--var MAP=1060 --var FLAGS=0x201 --var CIRCLE=90 --var WAIT=300
-s106b	6000	--var MAP=3350 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x145,0x146'" --var CIRCLE=90 --var WAIT=300
-s107b	6000	--var MAP=3350 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x146,0x148'" --var CIRCLE=90 --var WAIT=300
+s098b	7000	--var MAP=1280 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x37,0x38,0x3e,0x12d'" --var CIRCLE=90 --var WAIT=300
+s098c	7000	--var MAP=1280 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x37,0x38,0x15c'" --var CIRCLE=90 --var WAIT=300
+s098d	7000	--var MAP=1280 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x37,0x38,0x12d,0x131'" --var CIRCLE=90 --var WAIT=300
+s100c	6000	--var MAP=1300 --var X=7400 --var Z=5300 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x37,0x38,0x12c,0x30,0x31'" --var CIRCLE=90 --var WAIT=300
+s109b	6000	--var MAP=1090 --var X=9000 --var Z=2550 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x34'" --var CIRCLE=90 --var WAIT=300
+s123b	6000	--var CHAPTER=6 --var MAP=301 --var "FLAGS='0x97,0x9d'" --var CIRCLE=90 --var WAIT=300
+s104b	6000	--var MAP=1340 --var X=300 --var Z=600 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x37,0x38,0x12d'" --var DOWN=1 --var CIRCLE=90 --var WAIT=300
+s114ab	9000	--var CHAPTER=5 --var MAP=330 --var FLAGS=0x78 --var DOWN=1 --var CIRCLE=90 --var WAIT=300
+s114ac	9000	--var CHAPTER=5 --var MAP=330 --var FLAGS=0x78 --var DOWN=2 --var CIRCLE=90 --var WAIT=300
+s114cb	7000	--var CHAPTER=5 --var MAP=330 --var FLAGS=0x83 --var DOWN=1 --var CIRCLE=90 --var WAIT=300
+s114cc	7000	--var CHAPTER=5 --var MAP=330 --var FLAGS=0x83 --var DOWN=2 --var CIRCLE=90 --var WAIT=300
+s115b	6000	--var CHAPTER=5 --var MAP=3530 --var X=1035 --var Z=315 --var FLAGS=0x7f --script tools/debug/talk.lua --var TALK=0x801a87f8 --var TALKF=3300 --var DOWN=1 --var CIRCLE=90 --var WAIT=300
+s115c	6000	--var CHAPTER=5 --var MAP=3530 --var X=1035 --var Z=315 --var FLAGS=0x7f --script tools/debug/talk.lua --var TALK=0x801a87f8 --var TALKF=3300 --var DOWN=2 --var CIRCLE=90 --var WAIT=300
+s118b	7000	--var CHAPTER=5 --var MAP=1250 --var X=3300 --var Z=3200 --var FLAGS=0x7c --var DOWN=1 --var CIRCLE=90 --var WAIT=300
+s118c	7000	--var CHAPTER=5 --var MAP=1250 --var X=3300 --var Z=3200 --var FLAGS=0x7c --var DOWN=2 --var CIRCLE=90 --var WAIT=300
+s130b	6000	--var CHAPTER=6 --var MAP=3430 --var X=495 --var Z=405 --var FLAGS=0x97 --script tools/debug/talk.lua --var TALKF=3300 --var TALK=0x801a87f8 --var DOWN=1 --var CIRCLE=90 --var WAIT=300
+s130c	6000	--var CHAPTER=6 --var MAP=3430 --var X=495 --var Z=405 --var FLAGS=0x97 --script tools/debug/talk.lua --var TALKF=3300 --var TALK=0x801a87f8 --var DOWN=2 --var CIRCLE=90 --var WAIT=300
+s122e2	9000	--var MAP=1060 --var "FLAGS='0-0x3c'" --var "CLEAR='0x3d'" --var CIRCLE=90 --var WAIT=300
+s122k2	7000	--var MAP=1060 --var "FLAGS='0-0x9d'" --var "CLEAR='0x9e,0x1fa'" --var CIRCLE=90 --var WAIT=300
+s122l2	7000	--var MAP=1060 --var "FLAGS='0-0xd1,0x1f9'" --var "CLEAR='0xd2'" --var CIRCLE=90 --var WAIT=300
+s134e	6000	--var CHAPTER=6 --var MAP=304 --var "FLAGS='0x9b,0x9c'" --script tools/debug/talk.lua --var TALKF=3300 --var TALK=0x801a87f8 --var CIRCLE=90 --var WAIT=300
+s134f	6000	--var CHAPTER=6 --var MAP=304 --var FLAGS=0x9c --script tools/debug/talk.lua --var TALKF=3300 --var TALK=0x801a87f8 --var CIRCLE=90 --var WAIT=300
+s134g	6000	--var CHAPTER=6 --var MAP=304 --var "FLAGS='0x96,0x1b8'" --var CIRCLE=90 --var WAIT=300
+s136b	6000	--var CHAPTER=6 --var MAP=3450 --var FLAGS=0x225 --var CIRCLE=90 --var WAIT=300
+s132	6000	--var CHAPTER=6 --var MAP=3420 --var "FLAGS='0x224,0x225'" --var CIRCLE=90 --var WAIT=300
+s132b	6000	--var CHAPTER=6 --var MAP=3420 --var FLAGS=0x225 --var CIRCLE=90 --var WAIT=300
+s133	6000	--var CHAPTER=6 --var MAP=3470 --var "FLAGS='0x224,0x225'" --var CIRCLE=90 --var WAIT=300
+s133b	6000	--var CHAPTER=6 --var MAP=3470 --var FLAGS=0x225 --var CIRCLE=90 --var WAIT=300
+s135b	6000	--var CHAPTER=6 --var MAP=3370 --var "FLAGS='0x224,0x225'" --var CIRCLE=90 --var WAIT=300
+s107b	6000	--var MAP=3354 --var X=1534 --var Z=591 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x148'" --var CIRCLE=90 --var WAIT=300 --var DOWN=1
+s107c	6000	--var MAP=3354 --var X=1534 --var Z=591 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x148'" --var CIRCLE=90 --var WAIT=300 --var DOWN=2
