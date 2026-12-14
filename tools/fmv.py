@@ -77,7 +77,8 @@ COLS = {
 
 
 def jpsxdec(*args):
-    r = subprocess.run(['java', '-jar', JAR, *args], capture_output=True, text=True)
+    os.makedirs(W, exist_ok=True)
+    r = subprocess.run(['java', '-jar', JAR, *args], capture_output=True, text=True, cwd=W)   # its *.log files
     if r.returncode:
         raise SystemExit(f'jpsxdec {" ".join(args)}: {r.stdout[-500:]}{r.stderr[-500:]}')
 
