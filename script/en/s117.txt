@@ -1,5 +1,5 @@
 ### s117 m000 @0c0a06c+06a8
-{19}{6003}{6140}{6e}{1103=Shiizu}{701617}“There's a guestbook. You staying?”{10}{6f}{18}
+{19}{6003}{6140}{6e}{1103=Shiizu}{701617}“There's a guest book. You staying?”{10}{6f}{18}
 
 ### s117 m001 @0c0a06c+06dc
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
@@ -9,7 +9,7 @@
 
 ### s117 m002 @0c0a06c+0714
 {19}
-“There is a guestbook. Will you stay?”{10}{18}
+“There is a guest book. Will you stay?”{10}{18}
 
 ### s117 m003 @0c0a06c+073c
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”

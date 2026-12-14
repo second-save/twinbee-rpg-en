@@ -24,4 +24,4 @@ We came to get you...
 Let's go home...”{10}{6f}{18}
 
 ### s006 m005 @0088518+04ec
-{19}{6008}{6140}{6203}{6e}{1108=TwinBee}{701299}“Bee, let's put him on GwinBee.”{10}{6f}{18}
+{19}{6008}{6140}{6203}{6e}{1108=TwinBee}{701299}“Bee... let's put him on GwinBee.”{10}{6f}{18}

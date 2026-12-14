@@ -138,8 +138,8 @@ to practice today too...
 But nobody's here!”{10}{6f}{18}
 
 ### s070 m032 @06c99d0+1130
-{19}{6f}{6000}{6140}{6e}{1100=主人公}{3000}“Practice is off today, surely.”
-“So carefree, while everyone suffers!”
+{19}{6f}{6000}{6140}{6e}{1100=主人公}{3000}“Pretty sure practice is off today.”
+“Everyone's in trouble and you're so carefree?”
 “I guess so.”
 {5e}{6f}{18}
 

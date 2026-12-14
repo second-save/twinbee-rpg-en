@@ -3,7 +3,7 @@
 
 ### s135 m001 @0d6200c+0174
 {19}
-“Got a raffle ticket.”{10}{18}
+“Got a Raffle Ticket.”{10}{18}
 
 ### s135 m002 @0d6200c+0190
 {19}{12}Woman{13}“Thanks, come again.”{10}{6f}{18}

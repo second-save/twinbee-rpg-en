@@ -61,7 +61,7 @@ and then... ♥♥♥’{10}{01}{12}Kid{13}...Wouldn't that be nice.”{10}{6f}{
 {19}{12}Kid{13}“{1400=主人公}, you're awesome!”{10}{6f}{18}
 
 ### s029 m015 @02ac380+0900
-{19}{12}Orange Item Shop{13}“Meticulous customers
+{19}{12}Orange-do Item Shop{13}“Meticulous customers
 can enjoy shopping
 at special prices.”{10}{6f}{18}
 

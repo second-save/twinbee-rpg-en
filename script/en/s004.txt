@@ -1,5 +1,5 @@
 ### s004 m000 @0088080+0114
-{19}{12}Shooting Star Tool Shop{13}“Today only: rock-bottom prices!
+{19}{12}Meteor Item Shop{13}“Today only: rock-bottom prices!
 Serious customers and funny customers
 get special deals!”{10}{6f}{18}
 

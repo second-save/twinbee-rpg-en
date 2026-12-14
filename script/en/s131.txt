@@ -85,11 +85,11 @@ see it, but somehow I remember it.”{10}{6f}{18}
 
 ### s131 m018 @0d337a0+0d08
 {19}
-“Got a raffle ticket.”{10}{18}
+“Got a Raffle Ticket.”{10}{18}
 
 ### s131 m019 @0d337a0+0d24
 {19}
-“Got a raffle ticket.”{10}{18}
+“Got a Raffle Ticket.”{10}{18}
 
 ### s131 m020 @0d337a0+0d40
 {19}{12}Python{13}{70104f}“{03}Think you can beat us...?”{10}{6f}{18}
@@ -100,7 +100,7 @@ and the souls of all the pals
 you lot have beaten up so far.{10}{01}{12}Natasha{13}{701054}...We're not as soft as you think.”{10}{6f}{18}
 
 ### s131 m022 @0d337a0+0e34
-{19}{12}Python{13}{701037}“{03}That's enough chitchat, Natasha.”{10}{01}{12}Natasha{13}{70103b}“{03}Right. Let's tidy them up, then.”{10}{01}{6f}{18}
+{19}{12}Python{13}{701037}“{03}That's enough chitchat, Natasha.”{10}{01}{12}Natasha{13}{70103b}“{03}Right. Let's finish them off, then.”{10}{01}{6f}{18}
 
 ### s131 m023 @0d337a0+0ea8
 {19}{12}Python & Natasha{13}“Why...? This can't be...

@@ -4,22 +4,22 @@
 
 ### s124 m001 @0cdd50c+0134
 {19}{12}Man{13}“Phew...
-I'm feeling kind of sick......”{10}{6f}{18}
+I'm feeling kind of sick...”{10}{6f}{18}
 
 ### s124 m002 @0cdd50c+0160
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Huh. Is that so.”
 “Are you okay?”
-“So the Black Fog got here too......”
+“So the Black Fog got here too...”
 {50ef}{6f}{18}
 
 ### s124 m003 @0cdd50c+01b0
-{19}{12}Man{13}“Maybe that fish I just ate was bad......
-Ow, ow......”{10}{6f}{18}
+{19}{12}Man{13}“Maybe that fish I just ate was bad...
+Ow, ow...”{10}{6f}{18}
 
 ### s124 m004 @0cdd50c+01e8
 {19}{12}Man{13}“My tummy really hurts, you know.
-Ugh......
-What did I eat again......?”{10}{6f}{18}
+Ugh...
+What did I eat again...?”{10}{6f}{18}
 
 ### s124 m005 @0cdd50c+0230
 {19}{12}Man{13}“See ya.”{10}{6f}{18}

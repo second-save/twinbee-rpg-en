@@ -1,6 +1,6 @@
 ### s057 m000 @0406d64+02d8
 {19}TwinBee
-“Doctooor!{bf}This is bad, bee!!”{10}{18}
+“Doctooor!{bf} This is bad, bee!!”{10}{18}
 
 ### s057 m001 @0406d64+0308
 {19}“This stands in for Crab Mecha Station”{10}{18}
@@ -26,10 +26,10 @@
 
 ### s057 m006 @0406d64+03dc
 {19}TwinBee
-“Huh?{bf}What have I been
+“Huh?{bf} What have I been
 doing all this time, bee...?{10}{01}
 Oh yeah, who's piloting me right now...?
-Who are you, bee?{bf}Tell me your name, bee!”{10}{18}
+Who are you, bee?{bf} Tell me your name, bee!”{10}{18}
 
 ### s057 m007 @0406d64+0468
 {19}Hero
@@ -39,11 +39,11 @@ Who are you, bee?{bf}Tell me your name, bee!”{10}{18}
 
 ### s057 m008 @0406d64+04a4
 {19}TwinBee
-“I'm TwinBee, bee!{bf}Nice to meet you, bee!”{10}{18}
+“I'm TwinBee, bee!{bf} Nice to meet you, bee!”{10}{18}
 
 ### s057 m009 @0406d64+04dc
 {19}TwinBee
-“....Nooo, bee~ Not MY name~
+“Nooo, bee~ Not MY name~
 YOUR name, the one inside me, bee!”{10}{18}
 
 ### s057 m010 @0406d64+053c
@@ -63,26 +63,26 @@ Sorry to ask, but I'm off to rescue WinBee,
 my buddy, and her pilot,
 a girl named Pastel, bee!{10}{01}
 With skills like yours, please come along
-with me!{bf}Pretty please, bee!”{10}{18}
+with me!{bf} Pretty please, bee!”{10}{18}
 
 ### s057 m013 @0406d64+069c
 {19}Hero
 “Must be fate! Let's go!”
 “Sure, I've got nothing else to do.”
-“Sorry, but....”
+“Sorry, but...”
 {5e}{18}
 
 ### s057 m014 @0406d64+070c
 {19}TwinBee
 “Then let's go, bee!... Is what I'd say, but
 there's a barrier up in the sky now...
-We'll ride the Crab Train!{bf}Buy a ticket, bee!”{10}{18}
+We'll ride the Crab Train!{bf} Buy a ticket, bee!”{10}{18}
 
 ### s057 m015 @0406d64+078c
 {19}TwinBee
 “Thanks, bee! Let's go... is what I'd say, but
 there's a barrier up in the sky now...
-We'll ride the Crab Train!{bf}Buy a ticket, bee!”{10}{18}
+We'll ride the Crab Train!{bf} Buy a ticket, bee!”{10}{18}
 
 ### s057 m016 @0406d64+080c
 {19}TwinBee

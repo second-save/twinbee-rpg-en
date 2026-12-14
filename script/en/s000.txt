@@ -1,5 +1,5 @@
 ### s000 m000 @003bca0+0274
-{19}{6005}{6140}{6e}{1105=Morte}{701614}“Oh, a guestbook. Want to rest a bit?”{10}{6f}{18}
+{19}{6005}{6140}{6e}{1105=Morte}{701614}“Oh, a guest book. Want to rest a bit?”{10}{6f}{18}
 
 ### s000 m001 @003bca0+02a0
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”

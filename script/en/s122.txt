@@ -58,10 +58,10 @@ having a big sibling, bee...”{10}{6f}{18}
 having a big sibling, bee...”{10}{6f}{18}
 
 ### s122 m016 @0cad410+31cc
-{19}{6008}{6140}{6e}{1108=TwinBee}{701601}“Bee, want to ride me one more time?”{10}{6f}{18}
+{19}{6008}{6140}{6e}{1108=TwinBee}{701601}“Bee... want to ride me?”{10}{6f}{18}
 
 ### s122 m017 @0cad410+31f8
-{19}{6008}{6140}{6e}{1108=TwinBee}{701601}“Bee, want to ride me one more time?”{10}{6f}{18}
+{19}{6008}{6140}{6e}{1108=TwinBee}{701601}“Bee... want to ride me?”{10}{6f}{18}
 
 ### s122 m018 @0cad410+3224
 {19}{6003}{6140}{6e}{1103=Shiizu}{701605}“...See ya.”{10}{6f}{18}
@@ -776,13 +776,13 @@ I'll go and check it out!
 Right, {1400=主人公}?”{10}{6f}{18}
 
 ### s122 m178 @0cad410+6b08
-{19}{6003}{6140}{6200}{6e}{1103=Shiizu}{701493}“Aren't you two close...”{10}{6f}{18}
+{19}{6003}{6140}{6200}{6e}{1103=Shiizu}{701493}“You two sure are close...”{10}{6f}{18}
 
 ### s122 m179 @0cad410+6b30
 {19}{6001}{6140}{6203}{6e}{1101=Pastel}{701485}“I-it's not like that!”{10}{6f}{18}
 
 ### s122 m180 @0cad410+6b60
-{19}{6003}{6140}{6201}{6e}{1103=Shiizu}{701461}“Oh my, getting all worked up like that
+{19}{6003}{6140}{6201}{6e}{1103=Shiizu}{701461}“Heh, getting all worked up like that
 just makes it more suspicious.
 Haha!”{10}{6f}{18}
 
@@ -813,9 +813,9 @@ that I can't fully repair it here.”{10}{6f}{18}
 {19}{600d}{6140}{6e}{110d=Cinnamon}{701478}“I believe Salute, at least, is fixed up...”{10}{6f}{18}
 
 ### s122 m188 @0cad410+6d68
-{19}{600d}{6140}{6e}{110d=Cinnamon}{70144d}“That's a machine built by Dr. Warumon
-for you. I'm sorry I couldn't
-be of more help.”{10}{6f}{18}
+{19}{600d}{6140}{6e}{110d=Cinnamon}{70144d}“As you'd expect from a machine
+Dr. Warumon built. I'm sorry
+I couldn't be of more help.”{10}{6f}{18}
 
 ### s122 m189 @0cad410+6dc4
 {19}{6004}{6140}{6201}{6e}{1104=Salute}{701457}“No, please...
@@ -870,7 +870,7 @@ he suddenly started writhing in pain...”{10}{6f}{18}
 Could it be...”{10}{6f}{18}
 
 ### s122 m202 @0cad410+7120
-{19}{6001}{6140}{6202}{6e}{1101=Pastel}{70154e}“Is that ‘{2302}Dark Bell{2300}’ from before the cause?!”{10}{6f}{18}
+{19}{6001}{6140}{6202}{6e}{1101=Pastel}{70154e}“Could it be that ‘{2302}Dark Bell{2300}’ from before?!”{10}{6f}{18}
 
 ### s122 m203 @0cad410+715c
 {19}{600c}{6140}{6202}{6401}{6e}{110c=Light}{701554}“Waaaaaagh!!”{10}{6f}{18}

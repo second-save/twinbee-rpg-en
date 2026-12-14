@@ -66,7 +66,7 @@ makes me happy too, so
 I don't mind.”{10}{6f}{18}
 
 ### s099 m016 @0a4cd80+0a3c
-{19}{12}Woman{13}“Riding?”{10}{6f}{18}
+{19}{12}Woman{13}“Want to ride?”{10}{6f}{18}
 
 ### s099 m017 @0a4cd80+0a50
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Ride”

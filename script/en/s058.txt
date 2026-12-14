@@ -28,9 +28,9 @@ so let's go somewhere safe for a bit.”{10}{01}{6015}{6140}{6e}{1115=Little}{70
 {19}{6001}{6140}{6203}{6e}{1101=Pastel}{70127e}“Huh? How do you know my name?”{10}{6f}{18}
 
 ### s058 m007 @042dfa0+112c
-{19}{6015}{6140}{6e}{1115=Little}{701245}“Not know someone as wonderful as you?
-Anyone who doesn't know Pastel
-is a phony Donburi Island native!!”{10}{6f}{18}
+{19}{6015}{6140}{6e}{1115=Little}{701245}“Not know someone as wonderful as Pastel?
+Anyone who doesn't must be a phony
+Donburi Island native!!”{10}{6f}{18}
 
 ### s058 m008 @042dfa0+1190
 {19}{6001}{6140}{6201}{6e}{1101=Pastel}{70129b}“My, aren't you a smooth talker, Little.”{10}{01}{6015}{6140}{6201}{6e}{1115=Little}{7012bd}“I'm being serious.”{10}{01}{6f}{18}
@@ -46,7 +46,7 @@ Looks like a tough rival just showed up, bee!”{10}{6f}{18}
 ### s058 m011 @042dfa0+126c
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“He's just a kid. Not interested.”
 “Maybe those two kind of like each other.”
-“I-I've lost...”
+“I-I've been beaten...”
 {50ef}{6f}{18}
 
 ### s058 m012 @042dfa0+12e8
@@ -84,7 +84,7 @@ S-s-so what did you tell him,
 Pastel, bee?!”{10}{01}{6001}{6140}{6204}{6e}{1101=Pastel}{70129a}“Geez!
 TwinBee, what are you thinking?!{10}{01}{1101=Pastel}{6200}{701213}Anyway, right now, saving everyone
 on Donburi Island comes first.
-So I told Little “sorry” for now..{10}{01}{1101=Pastel}{620b}{70128a}!! Ah!
+So I told Little ‘sorry’ for now...{10}{01}{1101=Pastel}{620b}{70128a}!! Ah!
 Here he comes! It's Dr. Warumon!!”{10}{01}{6f}{18}
 
 ### s058 m016 @042dfa0+181c
@@ -102,7 +102,7 @@ All that matters is the result: ‘I won’!
 Yes, that's all there is to it.”{10}{01}{6f}{18}
 
 ### s058 m018 @042dfa0+199c
-{19}{6004}{6140}{6204}{6e}{1104=Salute}{7012c6}“...Oh my....”{10}{01}{6003}{6140}{6e}{1103=Shiizu}{7012c2}“......Hmph.”{10}{01}{6f}{18}
+{19}{6004}{6140}{6204}{6e}{1104=Salute}{7012c6}“...Oh my...”{10}{01}{6003}{6140}{6e}{1103=Shiizu}{7012c2}“......Hmph.”{10}{01}{6f}{18}
 
 ### s058 m019 @042dfa0+19d4
 {19}{600f}{6140}{6202}{6e}{110f=Warumon}{701277}“Hold it! Hey, you!
@@ -113,12 +113,12 @@ Like maybe lending a hand a bit, or...{10}{01}{110f=Warumon}{6202}{701276}You un
 Sorry, but right now we've got
 bigger things to worry about.{10}{01}{1103=Shiizu}{70123f}Tch, how are we supposed to get
 off Donburi Island?
-Are we stuck, unable to go back to {2302}Renge Island{2300}?”{10}{01}{6004}{6140}{6e}{1104=Salute}{70122a}“Looks like our only option is
+Are we stuck here, cut off from {2302}Renge Island{2300}?”{10}{01}{6004}{6140}{6e}{1104=Salute}{70122a}“Looks like our only option is
 to find a way through the emergency
-barrier covering this island....{10}{01}{1104=Salute}{6202}{7012c1}Let's hurry, Shiizu.”{10}{01}{6003}{6140}{6202}{6e}{1103=Shiizu}{70126e}“...So yeah, we're busy.
+barrier covering this island...{10}{01}{1104=Salute}{6202}{7012c1}Let's hurry, Shiizu.”{10}{01}{6003}{6140}{6202}{6e}{1103=Shiizu}{70126e}“...So yeah, we're busy.
 You guys do your own thing.{10}{01}{1103=Shiizu}{6203}{70125d}Oh, right... a minute ago
 I saw some guy who looked like
-that headband dude....”{10}{01}{6f}{18}
+that headband dude...”{10}{01}{6f}{18}
 
 ### s058 m020 @042dfa0+1ca4
 {19}{6001}{6140}{620b}{6e}{1101=Pastel}{70126d}“What! You saw Light?!
@@ -128,7 +128,7 @@ That's all I know.{10}{01}{1103=Shiizu}{70123c}It's close by, if you want to go.
 The {2302}village past this park{2300}... Later.”{10}{01}{6001}{6140}{620b}{6e}{1101=Pastel}{7012a4}“Wa...wait a second, Shiizu!”{10}{01}{6f}{18}
 
 ### s058 m021 @042dfa0+1dd8
-{19}{600e}{6140}{6202}{6e}{110e=Zakobee}{7012ae}“...Master....”{10}{6f}{18}
+{19}{600e}{6140}{6202}{6e}{110e=Zakobee}{7012ae}“...Master...”{10}{6f}{18}
 
 ### s058 m022 @042dfa0+1df4
 {19}{600f}{6140}{6206}{6e}{110f=Warumon}{701239}“Grrr....
@@ -171,12 +171,12 @@ you'll have to beat me in battle!”{10}{6f}{18}
 {19}{600f}{6140}{6201}{6e}{110f=Warumon}{701268}“No more talk! Commence the attaaack!!”{10}{01}{600e}{6140}{6202}{6e}{110e=Zakobee}{7012a1}“Waru waruuu!”{10}{01}{6f}{18}
 
 ### s058 m031 @042dfa0+2128
-{19}{600f}{6140}{6206}{6e}{110f=Warumon}{70127b}“Wh-why... how can this beee...?”{10}{6f}{18}
+{19}{600f}{6140}{6206}{6e}{110f=Warumon}{70127b}“Wh-why... HOW...?!”{10}{6f}{18}
 
 ### s058 m032 @042dfa0+2154
 {19}{600e}{6140}{6e}{110e=Zakobee}{701222}“Master... that TwinBee's
-pilot.....
-is pretty good, waru....”{10}{6f}{18}
+pilot...
+is pretty good, waru...”{10}{6f}{18}
 
 ### s058 m033 @042dfa0+21a0
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“What a pushover.”
@@ -352,13 +352,13 @@ Cut it ouuut!!”{10}{6f}{18}
 {502f}{6f}{18}
 
 ### s058 m071 @042dfa0+2ddc
-{19}{600f}{6140}{6203}{6e}{110f=Warumon}{701262}“Hmph....
+{19}{600f}{6140}{6203}{6e}{110f=Warumon}{701262}“Hmph...
 A promise is a promise. I'll tell you.{10}{01}{110f=Warumon}{701218}A little while ago, I was thinking it was
 about time I moved house... and I was
 looking for a nice spot somewhere...”{10}{01}{6001}{6140}{6206}{6e}{1101=Pastel}{70125b}“Um, we don't really need to hear
-your life story....”{10}{01}{600f}{6140}{6202}{6e}{110f=Warumon}{701201}“I'm not done yet! So...
+your life story...”{10}{01}{600f}{6140}{6202}{6e}{110f=Warumon}{701201}“I'm not done yet! So...
 as I was looking around from the sky,
-I spotted a suspicious pair.{10}{01}{110f=Warumon}{6203}{7011fe}Near the “{2302}Mt. Niko Niko Ruins{2300}”!
+I spotted a suspicious pair.{10}{01}{110f=Warumon}{6203}{7011fe}Near the ‘{2302}Mt. Niko Niko Ruins{2300}’!
 Even on Donburi Island, that area
 is still shrouded in mystery.{10}{01}{110f=Warumon}{6207}{70120a}And two kids were wandering around
 there. How suspicious is that?!

@@ -53,7 +53,7 @@ trade you something good~.”{10}{6f}{18}
 ### s045 m011 @0366030+0868
 {19}
 “Traded a Peach for
-Gun Parts A.”{10}{18}
+Gun Part A.”{10}{18}
 
 ### s045 m012 @0366030+08a0
 {19}{12}Kid{13}“Hey! Got a Peach?”{10}{6f}{18}
@@ -97,7 +97,7 @@ trade you something good~.”{10}{6f}{18}
 ### s045 m021 @0366030+0a44
 {19}
 “Traded a Peach for
-Gun Parts A.”{10}{18}
+Gun Part A.”{10}{18}
 
 ### s045 m022 @0366030+0a7c
 {19}{12}Kid{13}“Give me a Peach and I'll
@@ -134,7 +134,7 @@ When he gets back, he's gonna get it.”{10}{6f}{18}
 ### s045 m029 @0366030+0c0c
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“What's wrong?”
 “What a scary old hag.”
-“Gonna get what, exactly?”
+“Get what, exactly?”
 {50ef}{6f}{18}
 
 ### s045 m030 @0366030+0c64

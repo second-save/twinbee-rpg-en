@@ -12,7 +12,7 @@ I'm saved...”{10}{6f}{18}
 ### s105 m003 @0ad2430+0440
 {19}{6001}{6140}{6208}{6e}{1101=Pastel}{701301}“Phew... Thanks, {1400=主人公}.
 You know, I just had a feeling that
-you'd come for me, {1400=主人公}...”{10}{6f}{18}
+you'd come for me...”{10}{6f}{18}
 
 ### s105 m004 @0ad2430+04b8
 {19}{6001}{6140}{6e}{1101=Pastel}{7012fa}“Whew... Upsy-daisy.

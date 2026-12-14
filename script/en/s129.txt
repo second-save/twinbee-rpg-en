@@ -9,7 +9,7 @@
 
 ### s129 m002 @0d01bbc+03ec
 {19}{12}Man{13}“Yes, yes! Welcome, welcome!
-Oh? Well now...... hmm......{10}{01}{12}Man{13}Aren't you a precocious little thing......{10}{01}{12}Man{13}It's 360 yen a night. What'll it be?”{10}{6f}{18}
+Oh? Well now... hmm...{10}{01}{12}Man{13}Aren't you a precocious little thing...{10}{01}{12}Man{13}It's 360 yen a night. What'll it be?”{10}{6f}{18}
 
 ### s129 m003 @0d01bbc+0484
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
@@ -38,10 +38,10 @@ with you around.”{10}{6f}{18}
 
 ### s129 m008 @0d01bbc+061c
 {19}{12}Man{13}“Yes, yes! Welcome, welcome!
-Oh? Well now...... hmm......
-I can tell just by looking. P-E-R-V-Y ♥{10}{01}{12}Man{13}Bet it's tough, huh. I know how it is......{10}{01}{12}Man{13}For a customer like you, a special deal!!
+Oh? Well now... hmm...
+I can tell just by looking. P-E-R-V-Y ♥{10}{01}{12}Man{13}Bet it's tough, huh. I know how it is...{10}{01}{12}Man{13}For a customer like you, a special deal!!
 Half off the usual 300, just 150 yen a night!
-So? Let's have a nice long talk, you and me......”{10}{6f}{18}
+So? Let's have a nice long talk, you and me...”{10}{6f}{18}
 
 ### s129 m009 @0d01bbc+073c
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Stay”
@@ -54,7 +54,7 @@ So? Let's have a nice long talk, you and me......”{10}{6f}{18}
 
 ### s129 m011 @0d01bbc+07a4
 {19}{12}Man{13}“Yes, yes! Welcome, welcome!
-Oh? Well now...... hmm......
+Oh? Well now... hmm...
 It's 300 yen a night. Staying?”{10}{6f}{18}
 
 ### s129 m012 @0d01bbc+0814
@@ -89,7 +89,7 @@ It's 300 yen a night. Staying?”{10}{6f}{18}
 {19}{12}Man{13}“Come back any time!”{10}{6f}{18}
 
 ### s129 m020 @0d01bbc+0970
-{19}{6003}{6140}{6e}{1103=Shiizu}{701619}“How long you gonna sleep? Let's go.”{10}{6f}{18}
+{19}{6003}{6140}{6e}{1103=Shiizu}{701619}“How long you gonna sleep? Let's move.”{10}{6f}{18}
 
 ### s129 m021 @0d01bbc+09a0
 {19}{6001}{6140}{6e}{1101=Pastel}{70161d}“Come on, let's go!”{10}{6f}{18}

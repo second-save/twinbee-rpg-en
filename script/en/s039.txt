@@ -85,13 +85,13 @@ maybe it was kinda... like... a date...?
 Oh, stop it!! Let's just go!!!”{10}{6f}{18}
 
 ### s039 m019 @02e59dc+0bc8
-{19}{6001}{6140}{6e}{1101=Pastel}{701616}“All right! Let's give it our all today!”{10}{6f}{18}
+{19}{6001}{6140}{6e}{1101=Pastel}{701616}“All right! Let's give it our all today too!”{10}{6f}{18}
 
 ### s039 m020 @02e59dc+0c00
-{19}{6001}{6140}{6e}{1101=Pastel}{70161d}“Okay, let's go!”{10}{6f}{18}
+{19}{6001}{6140}{6e}{1101=Pastel}{70161d}“Come on, let's go!”{10}{6f}{18}
 
 ### s039 m021 @02e59dc+0c24
-{19}{6003}{6140}{6e}{1103=Shiizu}{701619}“How long are you gonna sleep? Let's go.”{10}{6f}{18}
+{19}{6003}{6140}{6e}{1103=Shiizu}{701619}“How long you gonna sleep? Let's move.”{10}{6f}{18}
 
 ### s039 m022 @02e59dc+0c54
 {19}{6001}{6140}{6e}{1101=Pastel}{701615}“Looks like we can save here too. Well?”{10}{6f}{18}

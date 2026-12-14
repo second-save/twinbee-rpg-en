@@ -5,19 +5,19 @@ To use the station, please enter
 from the Tulip Coast side.”{10}{18}
 
 ### s028 m001 @0263e10+0f34
-{19}{6005}{6140}{6e}{1105=Morte}{7010d6}“{2301}Fieren{2300}, is it really this person?”{10}{01}{6006}{6140}{6e}{1106=Fieren}{701081}“...I'm... not really sure...
+{19}{6005}{6140}{6e}{1105=Morte}{7010d6}“{2301}Fieren{2300}, is this really the one?”{10}{01}{6006}{6140}{6e}{1106=Fieren}{701081}“...I'm... not really sure...
 But this person hasn't collapsed
-like everyone else...”{10}{01}{6005}{6140}{6e}{1105=Morte}{7010e4}“You can feel it... that it's them?”{10}{01}{6f}{18}
+like everyone else...”{10}{01}{6005}{6140}{6e}{1105=Morte}{7010e4}“You can sense it... that this is the one?”{10}{01}{6f}{18}
 
 ### s028 m002 @0263e10+0fe0
-{19}{6006}{6140}{6e}{1106=Fieren}{7010de}“Mm-hm. I'm sure, {2301}Morte{2300}, sis.”{10}{01}{6005}{6140}{6e}{1105=Morte}{7010f3}“All right.”{10}{01}{6f}{18}
+{19}{6006}{6140}{6e}{1106=Fieren}{7010de}“Mm-hm. I'm sure, {2301}Big sis{2300}.”{10}{01}{6005}{6140}{6e}{1105=Morte}{7010f3}“All right.”{10}{01}{6f}{18}
 
 ### s028 m003 @0263e10+101c
 {19}{6005}{6140}{6e}{1105=Morte}{7010bb}“This ticket will take you to
-“{2302}Cinnamon Lab{2300}”... Here, it's yours.”{10}{6f}{18}
+the {2302}Cinnamon Lab{2300}... Here, it's yours.”{10}{6f}{18}
 
 ### s028 m004 @0263e10+1060
-{19}{6006}{6140}{6e}{1106=Fieren}{7010b1}“Morte, sis...
+{19}{6006}{6140}{6e}{1106=Fieren}{7010b1}“Big sis...
 Let's hurry... over there...”{10}{6f}{18}
 
 ### s028 m005 @0263e10+1094
@@ -155,7 +155,7 @@ Right, Fieren...?”{10}{6f}{18}
 {19}{6006}{6140}{6206}{6e}{1106=Fieren}{7015b7}“Mm-hm.”{10}{6f}{18}
 
 ### s028 m040 @0263e10+1a28
-{19}{6001}{6140}{6211}{6e}{1101=Pastel}{7015a0}“...I see... You're right.”{10}{01}{6009}{6140}{6e}{1109=WinBee}{7015a7}“And they all lived happily ever after, bee.”{10}{01}{600a}{6140}{6203}{6e}{110a=GwinBee}{70159b}“Bee, so it would seem, bee.”{10}{01}{600c}{6140}{6204}{6e}{110c=Light}{7015a3}“All right, everyone, let's go home!”{10}{01}{6f}{18}
+{19}{6001}{6140}{6211}{6e}{1101=Pastel}{7015a0}“...I see... You're right.”{10}{01}{6009}{6140}{6e}{1109=WinBee}{7015a7}“And they all lived happily ever after, bee.”{10}{01}{600a}{6140}{6203}{6e}{110a=GwinBee}{70159b}“Bee... so it would seem.”{10}{01}{600c}{6140}{6204}{6e}{110c=Light}{7015a3}“All right, everyone, let's go home!”{10}{01}{6f}{18}
 
 ### s028 m041 @0263e10+1ac8
 {19}{6005}{6140}{6202}{6e}{1105=Morte}{7014bd}“We took this “Dark Bell” to the

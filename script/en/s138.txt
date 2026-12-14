@@ -18,7 +18,7 @@ if anything happens, bee!”{10}{01}{600c}{6140}{6205}{6e}{110c=Light}{7010e3}�
 
 ### s138 m003 @0d89ce0+0a48
 {19}{600f}{6140}{6202}{6e}{110f=Warumon}{7010a7}“Ah! Hold it right there, you lot!
-Hey! Wait! I said wait! Oiii!”{10}{01}{6f}{18}
+Hey! Wait! I said wait! Heeey!”{10}{01}{6f}{18}
 
 ### s138 m004 @0d89ce0+0a90
 {19}{600f}{6140}{6e}{110f=Warumon}{70107d}“Mwahahaha! You brats are as full of beans

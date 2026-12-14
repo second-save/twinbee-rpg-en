@@ -15,12 +15,12 @@ At times like that, sleep's the answer.”{10}{6f}{18}
 ### s130 m003 @0d02588+025c
 {19}{12}Man{13}“When there's nothing left to do,
 a nap's not a bad idea.
-Me, I'm always sleeping...... zzz......”{10}{6f}{18}
+Me, I'm always sleeping... zzz...”{10}{6f}{18}
 
 ### s130 m004 @0d02588+02c4
 {19}{12}Man{13}“When there's nothing left to do,
 a nap's not a bad idea.
-Me, I'm always sleeping...... zzz......”{10}{6f}{18}
+Me, I'm always sleeping... zzz...”{10}{6f}{18}
 
 ### s130 m005 @0d02588+032c
 {19}{12}Man{13}“My kid said just now that
@@ -36,12 +36,12 @@ There was a barrier up there?”{10}{6f}{18}
 ### s130 m007 @0d02588+03f8
 {19}{12}Man{13}“If Dr. Cinnamon's emergency barrier
 was up, something really bad must have
-happened...... while I wasn't looking.”{10}{6f}{18}
+happened... while I wasn't looking.”{10}{6f}{18}
 
 ### s130 m008 @0d02588+0474
 {19}{12}Man{13}“If Dr. Cinnamon's emergency barrier
 was up, something really bad must have
-happened...... while I wasn't looking.”{10}{6f}{18}
+happened... while I wasn't looking.”{10}{6f}{18}
 
 ### s130 m009 @0d02588+04f0
 {19}{12}Man{13}“Peace sure is nice.”{10}{6f}{18}

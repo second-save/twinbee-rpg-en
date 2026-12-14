@@ -5,7 +5,7 @@
 ### s110 m001 @0b9abb0+013c
 {19}{12}Woman{13}“The fish caught in the seas around here
 are so good for you. Look at me: I'm
-seventy already, and see? ♥ Fresh as ever!”{10}{6f}{18}
+seventy already, and see? ♥ Fresh as a fish!”{10}{6f}{18}
 
 ### s110 m002 @0b9abb0+01ac
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Wow, it's true. Amazing.”

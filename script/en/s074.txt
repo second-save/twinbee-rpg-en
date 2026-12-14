@@ -12,15 +12,15 @@ Care to try one?”{10}{6f}{18}
 {19}{6008}{6140}{6201}{6e}{1108=TwinBee}{701169}“Phew. Madoka is safe, bee.”{10}{6f}{18}
 
 ### s074 m003 @072ebb0+0d7c
-{19}{6007}{6140}{6208}{6e}{1107=Madoka}{701133}“Haaah?...
-Why aren't any customers coming today?...{10}{01}{1107=Madoka}{6204}{701120}{6304}Is there some kind of event today?
-Or a TV show nobody wants to miss?...{10}{01}{1107=Madoka}{6204}{70114b}{6304}Or, or... is it the release day
+{19}{6007}{6140}{6208}{6e}{1107=Madoka}{701133}“Haaah...
+Why aren't any customers coming today...?{10}{01}{1107=Madoka}{6204}{701120}{6304}Is there some kind of event today?
+Or a TV show nobody wants to miss...?{10}{01}{1107=Madoka}{6204}{70114b}{6304}Or, or... is it the release day
 of some super fun video game?{10}{01}{1107=Madoka}{701145}Aaah, what could it be?
-Now I really, really want to know...{10}{01}{1107=Madoka}{6205}{70112f}{6304}What if me... maybe I've been
+Now I really, really want to know...{10}{01}{1107=Madoka}{6205}{70112f}{6304}Wait... what if I've been
 left all alone while Donburi Island
 is having some huge crisis...{10}{01}{1107=Madoka}{6205}{701171}{6304}Mmmm, I have to know...{10}{01}{1107=Madoka}{6204}{701135}{6304}Maybe I should close the shop
 and go take a look outside...
-{6204}No, no, I mustn't do that.{10}{01}{1107=Madoka}{701193}Ugh, but...{10}{01}{1107=Madoka}{6205}{70116c}{6304}Aaah {840001067d}itchy itchy itchy...!{10}{01}{1107=Madoka}{6201}{7011b1}{840001058c}Oh?”{10}{01}{6f}{18}
+{6204}No, no, I mustn't do that.{10}{01}{1107=Madoka}{701193}Ugh, but...{10}{01}{1107=Madoka}{6205}{70116c}{6304}Aaah {840001067d}I'm itching to go...!{10}{01}{1107=Madoka}{6201}{7011b1}{840001058c}Oh?”{10}{01}{6f}{18}
 
 ### s074 m004 @072ebb0+0fe0
 {19}{6008}{6140}{6e}{1108=TwinBee}{70119b}“You only just noticed, bee?”{10}{6f}{18}
@@ -106,7 +106,7 @@ by my grandpa! I'll be fine!”{10}{6f}{18}
 
 ### s074 m024 @072ebb0+1680
 {19}{6007}{6140}{6203}{6e}{1107=Madoka}{70122b}“Wow! You came so quickly...
-I'm kinda a bit touched...♥”{10}{6f}{18}
+I'm kinda touched...♥”{10}{6f}{18}
 
 ### s074 m025 @072ebb0+16d4
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“No, I just happened by.”
@@ -122,7 +122,7 @@ Sorry, Pastel, mind the shop with Mint♥
 Come on!! Go, go!!!”{10}{6f}{18}
 
 ### s074 m027 @072ebb0+1814
-{19}{6001}{6140}{620e}{6e}{1101=Pastel}{7012b5}“Wh-wh-wait a bit!!”{10}{6f}{18}
+{19}{6001}{6140}{620e}{6e}{1101=Pastel}{7012b5}“Wh-wh-whoa, hold on!!”{10}{6f}{18}
 
 ### s074 m028 @072ebb0+183c
 {19}{6007}{6140}{6203}{6e}{1107=Madoka}{701211}“Eek, {1400=主人公}, you!!
@@ -133,7 +133,7 @@ I know♥ Let's go on a date! A date!!{10}{01}{1107=Madoka}{6203}{70124b}Sorry, 
 Come on!! Go, go!!!”{10}{6f}{18}
 
 ### s074 m029 @072ebb0+1980
-{19}{6001}{6140}{620e}{6e}{1101=Pastel}{7012b5}“Wh-wh-wait a bit!!”{10}{6f}{18}
+{19}{6001}{6140}{620e}{6e}{1101=Pastel}{7012b5}“Wh-wh-whoa, hold on!!”{10}{6f}{18}
 
 ### s074 m030 @072ebb0+19a8
 {19}{6007}{6140}{6202}{6e}{1107=Madoka}{701255}“...Hmm......Ha ha ha...

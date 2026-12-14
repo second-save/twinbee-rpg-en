@@ -175,7 +175,7 @@ Fieren's heart all over again...
 We can't let that happen. ...Oh, I know!”{10}{6f}{18}
 
 ### s076 m043 @07885d0+2220
-{19}{6001}{6140}{6200}{6e}{1101=Pastel}{70150c}“{1400=主人公}, what about you, {1400=主人公}? {10}{01}{1101=Pastel}{7014f6}You can hold the ‘Shine Bell’
+{19}{6001}{6140}{6200}{6e}{1101=Pastel}{70150c}“{1400=主人公}... What about you? {10}{01}{1101=Pastel}{7014f6}You can hold the ‘Shine Bell’
 just fine, after all...”{10}{6f}{18}
 
 ### s076 m044 @07885d0+2280
@@ -259,7 +259,7 @@ J-Just come back here for now, will you?”{10}{6f}{18}
 {19}{6008}{6140}{6204}{6e}{1108=TwinBee}{701508}“Light?”{10}{01}{6001}{6140}{620b}{6e}{1101=Pastel}{7014fc}“What's wrong with Light, Doctor?!”{10}{01}{6f}{18}
 
 ### s076 m062 @07885d0+2938
-{19}{6000}{6140}{6203}{6e}{1100=主人公}{3000}“OK, back to Cinnamon Lab.”
+{19}{6000}{6140}{6203}{6e}{1100=主人公}{3000}“OK, back to the Cinnamon Lab.”
 “The Dark Bell worries me. Onward!”
 {506f}{6f}{18}
 

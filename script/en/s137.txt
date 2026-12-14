@@ -1,7 +1,7 @@
 ### s137 m000 @0d6e970+02f4
-{19}{600b}{6140}{6202}{6e}{110b=Melora}{701076}“TwinBee.. TwinBee, can you hear me?
-I am Melora.. TwinBee... Donburi Island
-is in grave danger.{10}{01}{110b=Melora}{701098}If this goes on, something terrible..
+{19}{600b}{6140}{6202}{6e}{110b=Melora}{701076}“TwinBee... TwinBee, can you hear me?
+I am Melora... TwinBee... Donburi Island
+is in grave danger.{10}{01}{110b=Melora}{701098}If this goes on, something terrible...
 Can my voice reach you...?”{10}{6f}{18}
 
 ### s137 m001 @0d6e970+0394
@@ -100,7 +100,7 @@ I know that someone like you
 will surely overcome them.”{10}{6f}{18}
 
 ### s137 m019 @0d6e970+0cd4
-{19}{600b}{6140}{6e}{110b=Melora}{7015dc}“You must have realized it by now..
+{19}{600b}{6140}{6e}{110b=Melora}{7015dc}“You must have realized it by now...
 that you had a strong heart all along...{10}{01}{110b=Melora}{7015f3}{6304}Never forget that...”{10}{6f}{18}
 
 ### s137 m020 @0d6e970+0d4c

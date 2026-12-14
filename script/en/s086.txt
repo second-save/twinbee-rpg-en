@@ -1,6 +1,6 @@
 ### s086 m000 @09449a0+0400
 {19}{6001}{6140}{6e}{1101=Pastel}{70124c}“What on earth... is this?
-Some kind of tool?..{10}{01}{1101=Pastel}{70129d}Well, let's take it with us anyway...”{10}{6f}{18}
+Some kind of tool...?{10}{01}{1101=Pastel}{70129d}Well, let's take it with us anyway...”{10}{6f}{18}
 
 ### s086 m001 @09449a0+0470
 {19}{6001}{6140}{6e}{1101=Pastel}{70125f}“Whoa. What is this... it's kinda heavy.”{10}{6f}{18}
@@ -17,7 +17,7 @@ take it, I wonder?”{10}{6f}{18}
 
 ### s086 m004 @09449a0+0598
 {19}{6001}{6140}{6202}{6e}{1101=Pastel}{70124c}“What on earth... is this?
-Some kind of tool?..{10}{01}{1101=Pastel}{6200}{70129d}Well, let's take it with us anyway...”{10}{6f}{18}
+Some kind of tool...?{10}{01}{1101=Pastel}{6200}{70129d}Well, let's take it with us anyway...”{10}{6f}{18}
 
 ### s086 m005 @09449a0+060c
 {19}{6001}{6140}{6203}{6e}{1101=Pastel}{70125f}“Whoa. What is this... it's kinda heavy.”{10}{6f}{18}
@@ -34,6 +34,6 @@ take it, I wonder?”{10}{6f}{18}
 
 ### s086 m008 @09449a0+0740
 {19}{6005}{6140}{6202}{6e}{1105=Morte}{7014e4}“Right after we first...
-met you, {1400=主人公}...{10}{01}{1105=Morte}{7014b2}But maybe because she held the “Dark Bell”
+met you, {1400=主人公}...{10}{01}{1105=Morte}{7014b2}But maybe because she held the ‘Dark Bell’
 for so long... Fieren's heart drew
-closer and closer to the “Darkness”.”{10}{6f}{18}
+closer and closer to the ‘Darkness’.”{10}{6f}{18}

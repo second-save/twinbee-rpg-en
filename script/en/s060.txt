@@ -9,7 +9,7 @@
 And... is Mint
 there with you, bee?”{10}{01}{600a}{6140}{6204}{6e}{110a=GwinBee}{7011b9}“I'm... OK... bee...
 Mint is right... here... Bee?!{10}{01}{110a=GwinBee}{6201}{7011c8}He's gone, bee! Mint's gone, bee!
-Does anybody know where Mint went?!”{10}{01}{6f}{18}
+Does anybody know where Mint went, bee?!”{10}{01}{6f}{18}
 
 ### s060 m003 @05df260+0398
 {19}{6001}{6140}{620b}{6e}{1101=Pastel}{7011d0}“Oh, look... right around here,

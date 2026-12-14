@@ -271,15 +271,15 @@ anytime.”{10}{6f}{18}
 
 ### s134 m065 @0d5f890+2218
 {19}
-“Got a raffle ticket.”{10}{18}
+“Got a Raffle Ticket.”{10}{18}
 
 ### s134 m066 @0d5f890+2234
 {19}
-“Got a raffle ticket.”{10}{18}
+“Got a Raffle Ticket.”{10}{18}
 
 ### s134 m067 @0d5f890+2250
 {19}
-“Got a raffle ticket.”{10}{18}
+“Got a Raffle Ticket.”{10}{18}
 
 ### s134 m068 @0d5f890+226c
 {19}{12}Raffle Man{13}“OK, OK, OK, give it a spin...

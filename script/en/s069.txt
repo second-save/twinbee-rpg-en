@@ -155,8 +155,8 @@ to practice today too...
 But nobody's here!”{10}{6f}{18}
 
 ### s069 m036 @06b2f1c+10b4
-{19}{6000}{6140}{6e}{1100=主人公}{3000}“Practice is off today, surely.”
-“Everyone's in trouble. Lucky you.”
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Pretty sure practice is off today.”
+“Everyone's in trouble and you're so carefree?”
 “I guess so.”
 {50ef}{6f}{18}
 

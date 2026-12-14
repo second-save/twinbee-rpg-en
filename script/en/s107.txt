@@ -1,6 +1,6 @@
 ### s107 m000 @0ad2d70+01a8
 {19}{6001}{6140}{620e}{6e}{1101=Pastel}{7012e4}“Huh? Oh, it was just the door...
-Ahahahaha, hah... That's bad for my heart...”{10}{6f}{18}
+Ahahahaha, hah... My heart can't take this...”{10}{6f}{18}
 
 ### s107 m001 @0ad2d70+0208
 {19}{6001}{6140}{620d}{6e}{1101=Pastel}{701373}“Sorry, {1400=主人公}.

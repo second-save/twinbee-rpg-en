@@ -30,11 +30,11 @@ Uhh... I already got that...”{10}{6f}{18}
 
 ### s132 m007 @0d347a8+043c
 {19}
-“Got a raffle ticket.”{10}{18}
+“Got a Raffle Ticket.”{10}{18}
 
 ### s132 m008 @0d347a8+0458
 {19}
-“Got a raffle ticket.”{10}{18}
+“Got a Raffle Ticket.”{10}{18}
 
 ### s132 m009 @0d347a8+0474
 {19}{12}Young Woman{13}“Thank you very much.”{10}{6f}{18}

@@ -3,7 +3,7 @@
 
 ### s136 m001 @0d621d4+0180
 {19}
-“You got a raffle ticket.”{10}{18}
+“Got a Raffle Ticket.”{10}{18}
 
 ### s136 m002 @0d621d4+019c
 {19}{12}Old Guy{13}“Thaaank you very much!”{10}{6f}{18}

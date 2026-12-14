@@ -3,7 +3,7 @@
 How nice of you... to come all this way to die.”{10}{6f}{18}
 
 ### s081 m001 @0897140+0ca4
-{19}{6008}{6140}{6e}{1108=TwinBee}{70153e}“So this... is “{2301}Greed{2300}”... bee?”{10}{6f}{18}
+{19}{6008}{6140}{6e}{1108=TwinBee}{70153e}“So this... is ‘{2301}Greed{2300}’... bee?”{10}{6f}{18}
 
 ### s081 m002 @0897140+0cd4
 {19}{12}Greed{13}{70155d}“That's right, TwinBee.{10}{01}{12}Greed{13}{701516}My minions told me all about you lot.
@@ -23,7 +23,7 @@ you and I are probably from the same world.”{10}{6f}{18}
 Everyone made fun of me, called me
 slow, called me gloomy...{10}{01}{12}Greed{13}{701525}So I wanted to rule the world,
 and do whatever I liked, however I liked...{10}{01}{12}Greed{13}{701512}I wished for it so hard that...
-something called the “{2302}Dark Bell{2300}” summoned me.
+something called the ‘{2302}Dark Bell{2300}’ summoned me.
 As ruler of this world, no less...”{10}{6f}{18}
 
 ### s081 m006 @0897140+0f48
@@ -43,7 +43,7 @@ the truth, huh...?”{10}{6f}{18}
 Because...”{10}{6f}{18}
 
 ### s081 m009 @0897140+10e0
-{19}{12}Greed{13}{70154a}“Because you've got the “{2302}Shine Bell{2300}”...?”{10}{6f}{18}
+{19}{12}Greed{13}{70154a}“Because you've got the ‘{2302}Shine Bell{2300}’...?”{10}{6f}{18}
 
 ### s081 m010 @0897140+111c
 {19}{6001}{6140}{620c}{6e}{1101=Pastel}{70152d}“Y... yes, exactly!
@@ -53,7 +53,7 @@ without a strong, just heart!”{10}{6f}{18}
 ### s081 m011 @0897140+1170
 {19}{12}Greed{13}{70151a}“Is that so...
 Maybe you only look like the good guys
-'cause you happen to have the “{2302}Shine Bell{2300}”...”{10}{6f}{18}
+'cause you happen to have the ‘{2302}Shine Bell{2300}’...”{10}{6f}{18}
 
 ### s081 m012 @0897140+11e8
 {19}{12}Greed{13}{701530}“...Am I wrong, Mr. ‘Hero of Justice’...?
@@ -133,8 +133,8 @@ so how about you hurry up and die?”{10}{6f}{18}
 
 ### s081 m030 @0897140+1754
 {19}{12}Greed{13}{701511}“Ahahaha... Doesn't work, doesn't work.
-The “{2302}Dark Bell{2300}” really is something.
-It was such a pain to get my hands on...{10}{01}{12}Greed{13}{70152c}Even with your “{2302}Shine Bell{2300}”,
+The ‘{2302}Dark Bell{2300}’ really is something.
+It was such a pain to get my hands on...{10}{01}{12}Greed{13}{70152c}Even with your ‘{2302}Shine Bell{2300}’,
 what good is it if your attacks can't reach me?”{10}{6f}{18}
 
 ### s081 m031 @0897140+1834
@@ -149,7 +149,7 @@ what good is it if your attacks can't reach me?”{10}{6f}{18}
 ### s081 m034 @0897140+1888
 {19}{6001}{6140}{620b}{6e}{1101=Pastel}{70156f}“Shiizu!”{10}{01}{6003}{6140}{6204}{6e}{1103=Shiizu}{70153b}“Guess the repairs still weren't
 quite perfect...”{10}{01}{6001}{6140}{6202}{6e}{1101=Pastel}{701537}“Shiizu... you knew that machine
-couldn't handle this...”{10}{01}{6003}{6140}{6202}{6e}{1103=Shiizu}{70154d}“In for a penny, in for a pound...{10}{01}{1103=Shiizu}{701517}You lot can't touch this Dark Bell,
+couldn't handle this...”{10}{01}{6003}{6140}{6202}{6e}{1103=Shiizu}{70154d}“Couldn't exactly bail halfway...{10}{01}{1103=Shiizu}{701517}You lot can't touch this Dark Bell,
 can you?
 Being... human and all.”{10}{01}{6f}{18}
 
@@ -157,7 +157,7 @@ Being... human and all.”{10}{01}{6f}{18}
 {19}{12}Greed{13}{701551}“Raaagh...”{10}{6f}{18}
 
 ### s081 m036 @0897140+19bc
-{19}{12}Greed{13}{701563}“...I wonder...{10}{01}{12}Greed{13}{70154c}Are you really... “in the right”...?”{10}{6f}{18}
+{19}{12}Greed{13}{701563}“...I wonder...{10}{01}{12}Greed{13}{70154c}Are you really... ‘in the right’...?”{10}{6f}{18}
 
 ### s081 m037 @0897140+1a0c
 {19}{6000}{6140}{6203}{6e}{1100=主人公}{3000}“Yeah, I'm not wrong!”

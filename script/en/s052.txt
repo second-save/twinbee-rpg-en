@@ -1,6 +1,6 @@
 ### s052 m000 @03afc40+088c
 {19}
-“{143c=?}...”{10}{18}
+“{143c}”{10}{18}
 
 ### s052 m001 @03afc40+089c
 {19}{12}Man{13}“That Black Fog just went *poof* out of
@@ -44,7 +44,7 @@ been through a lot. Good work!”{10}{6f}{18}
 
 ### s052 m010 @03afc40+0b54
 {19}
-“{143c=?}...”{10}{18}
+“{143c}”{10}{18}
 
 ### s052 m011 @03afc40+0b64
 {19}{12}Man{13}“Hey there, youngster!
@@ -97,7 +97,7 @@ A lovely café with a view of the sea”{10}{6f}{18}
 
 ### s052 m023 @03afc40+0f24
 {19}
-“{143c=?}...”{10}{18}
+“{143c}”{10}{18}
 
 ### s052 m024 @03afc40+0f34
 {19}{12}Young Woman{13}“Do you know a shop called Fantasian?”{10}{6f}{18}
@@ -123,7 +123,7 @@ maybe I'll eat those at home...”{10}{6f}{18}
 
 ### s052 m029 @03afc40+1094
 {19}
-“{143c=?}...”{10}{18}
+“{143c}”{10}{18}
 
 ### s052 m030 @03afc40+10a4
 {19}{12}Young Man{13}“I just don't get it...

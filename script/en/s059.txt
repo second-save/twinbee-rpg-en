@@ -45,9 +45,9 @@ right hand, both hands, for bonus points.”{10}{01}{70050a}
 ### s059 m010 @05cd5f0+0a64
 {19}{12}Receptionist{13}“Too bad.{10}{01}{12}Receptionist{13}Quickly press Down, then Up + both hands,
 for a high-scoring back flip.”{10}{01}{70050a}
-“Received ‘Wonder Drop’ as a prize.”{10}{01}{12}Receptionist{13}“Please come again.”{10}{01}{6f}{18}
+“Received ‘Mystic Drop’ as a prize.”{10}{01}{12}Receptionist{13}“Please come again.”{10}{01}{6f}{18}
 
 ### s059 m011 @05cd5f0+0b18
 {19}{12}Receptionist{13}“Too bad.{10}{01}{12}Receptionist{13}Getting this far means you were close.
 Let's do our best next time.”{10}{01}{70050a}
-“Received ‘Fruit Drops’ as a prize.”{10}{01}{12}Receptionist{13}“Please come again.”{10}{01}{6f}{18}
+“Received ‘Fruit Drop’ as a prize.”{10}{01}{12}Receptionist{13}“Please come again.”{10}{01}{6f}{18}

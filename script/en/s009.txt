@@ -67,7 +67,7 @@ Umm...”{10}{6f}{18}
 for dinner tonight?”{10}{6f}{18}
 
 ### s009 m016 @00a4544+07cc
-{19}{6000}{6140}{6e}{1100=主人公}{3000}“Isn't it curry?”
+{19}{6000}{6140}{6e}{1100=主人公}{3000}“Isn't it curry night?”
 “Must be hard, every single day.”
 “Myself, I'm partial to katsu curry.”
 {50ef}{6f}{18}

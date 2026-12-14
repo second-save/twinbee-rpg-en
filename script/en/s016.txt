@@ -51,7 +51,7 @@ won't get us anywhere.”{10}{6f}{18}
 ### s016 m011 @01384c0+0930
 {19}{6001}{6140}{6e}{1101=Pastel}{701318}“The barrier still covers the whole island,
 so if we want to go anywhere far,
-the Crab Train's our only option.”{10}{01}{6008}{6140}{6e}{1108=TwinBee}{7013a1}“Bee...”{10}{01}{6001}{6140}{6202}{6e}{1101=Pastel}{701359}“Oh, I'm not blaming you Bees for it,
+the Crab Train's our only option.”{10}{01}{6008}{6140}{6e}{1108=TwinBee}{7013a1}“Bee...”{10}{01}{6001}{6140}{6202}{6e}{1101=Pastel}{701359}“Oh, I'm not blaming you guys,
 TwinBee.
 Sorry.”{10}{01}{6008}{6140}{6201}{6e}{1108=TwinBee}{70138f}“I know, bee. Pastel...”{10}{01}{6f}{18}
 

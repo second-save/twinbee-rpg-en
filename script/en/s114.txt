@@ -339,7 +339,7 @@ Sorry... just for a bit... take...
 my place... for...”{10}{6f}{18}
 
 ### s114 m071 @0bdd3e0+3100
-{19}{6008}{6140}{6200}{6e}{1108=TwinBee}{701403}“Lapis was fighting all alone this whole time.”{10}{6f}{18}
+{19}{6008}{6140}{6200}{6e}{1108=TwinBee}{701403}“Lapis was fighting all alone all along, bee.”{10}{6f}{18}
 
 ### s114 m072 @0bdd3e0+3138
 {19}{6014}{6140}{6203}{6401}{6e}{1114=Lapis}{7013f8}“...Mmm...”{10}{6f}{18}
@@ -428,8 +428,8 @@ Has it gotten really bad over
 on Donburi Island?”{10}{6f}{18}
 
 ### s114 m092 @0bdd3e0+3868
-{19}{6008}{6140}{6200}{6e}{1108=TwinBee}{7013d5}“When you two met us before, Salute,
-didn't you see some of it from the sky, bee?”{10}{6f}{18}
+{19}{6008}{6140}{6200}{6e}{1108=TwinBee}{7013d5}“Salute, back when you two met us,
+couldn't you see a bit of it from the sky, bee?”{10}{6f}{18}
 
 ### s114 m093 @0bdd3e0+38c4
 {19}{6003}{6140}{6200}{6e}{1103=Shiizu}{7013e6}“A weird fog rolled in, and next thing

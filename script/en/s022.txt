@@ -144,10 +144,10 @@ Do drop by again, and often!”{10}{6f}{18}
 {5062}{6f}{18}
 
 ### s022 m033 @0182ee4+0d54
-{19}{12}Chirco Innkeeper{13}“Very good. No saving, then, sir.”{10}{6f}{18}
+{19}{12}Chirco Innkeeper{13}“Very good. No saving, then.”{10}{6f}{18}
 
 ### s022 m034 @0182ee4+0d90
-{19}{12}Chirco Innkeeper{13}“Most humbly thank you kindly!”{10}{6f}{18}
+{19}{12}Chirco Innkeeper{13}“Thank you most kindly and most humbly!”{10}{6f}{18}
 
 ### s022 m035 @0182ee4+0dc4
 {19}{12}Chirco Innkeeper{13}“Saving is totally free! Want to?”{10}{6f}{18}

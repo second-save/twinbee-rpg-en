@@ -1,5 +1,5 @@
 ### s127 m000 @0cde87c+0214
-{19}{6000}{6140}{6e}{1100=主人公}“......?”{10}{6f}{18}
+{19}{6000}{6140}{6e}{1100=主人公}“...?”{10}{6f}{18}
 
 ### s127 m001 @0cde87c+0228
 {19}{12}Old Guy{13}“Ah, you can't use that unless
@@ -26,7 +26,7 @@ you buy a CD here first.”{10}{6f}{18}
 
 ### s127 m006 @0cde87c+034c
 {19}{12}Old Guy{13}“Oh, so you found this place, huh?{10}{01}{12}Old Guy{13}Well, some folks say it's a bit
-too geeky, but......
+too geeky, but...
 take a look at whatever you like.”{10}{6f}{18}
 
 ### s127 m007 @0cde87c+03d0

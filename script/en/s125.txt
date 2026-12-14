@@ -9,7 +9,7 @@
 
 ### s125 m002 @0cdd758+0598
 {19}{12}Young Man{13}“Welcome~!
-...... Hmm. A real goody-goody, huh......
+... Hmm. A real goody-goody, huh...
 I'll put you up for 336 yen.”{10}{6f}{18}
 
 ### s125 m003 @0cdd758+0600
@@ -24,7 +24,7 @@ kindly see yourself out. Come again.”{10}{6f}{18}
 
 ### s125 m005 @0cdd758+0684
 {19}{12}Young Man{13}“Welcome~!
-...... Ooh, nice. Love that jaded look.
+... Ooh, nice. Love that jaded look.
 I'll make it 196 yen. Staying?”{10}{6f}{18}
 
 ### s125 m006 @0cdd758+06ec
@@ -39,7 +39,7 @@ kindly see yourself out. Come again.”{10}{6f}{18}
 
 ### s125 m008 @0cdd758+0770
 {19}{12}Young Man{13}“Welcome~!
-...... You look like the nitpicky type.
+... You look like the nitpicky type.
 I'll put you up for 336 yen.”{10}{6f}{18}
 
 ### s125 m009 @0cdd758+07e0
@@ -54,7 +54,7 @@ kindly see yourself out. Come again.”{10}{6f}{18}
 
 ### s125 m011 @0cdd758+0864
 {19}{12}Young Man{13}“Welcome~!
-Heh...... What a funny little kid.
+Heh... What a funny little kid.
 I'll put you up for 280 yen.”{10}{6f}{18}
 
 ### s125 m012 @0cdd758+08cc
@@ -69,7 +69,7 @@ kindly see yourself out. Come again.”{10}{6f}{18}
 
 ### s125 m014 @0cdd758+0950
 {19}{12}Young Man{13}“Welcome~!
-Heh...... What a cheeky brat.
+Heh... What a cheeky brat.
 I'll put you up for 392 yen.”{10}{6f}{18}
 
 ### s125 m015 @0cdd758+09b8
@@ -155,7 +155,7 @@ kindly see yourself out. Come again.”{10}{6f}{18}
 {19}{12}Young Man{13}“Thanks~.”{10}{6f}{18}
 
 ### s125 m037 @0cdd758+0cbc
-{19}{6003}{6140}{6e}{1103=Shiizu}{701619}“How long you gonna sleep? Let's go.”{10}{6f}{18}
+{19}{6003}{6140}{6e}{1103=Shiizu}{701619}“How long you gonna sleep? Let's move.”{10}{6f}{18}
 
 ### s125 m038 @0cdd758+0cec
 {19}{6001}{6140}{6e}{1101=Pastel}{70161d}“Come on, let's go!”{10}{6f}{18}

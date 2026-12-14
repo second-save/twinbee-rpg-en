@@ -115,7 +115,7 @@ Have you seen my big sister?”{10}{6f}{18}
 {506f}{6f}{18}
 
 ### s098 m029 @0a25ee0+12e0
-{19}{12}Boy{13}“R-...really?!”{10}{6f}{18}
+{19}{12}Boy{13}“R... really?!”{10}{6f}{18}
 
 ### s098 m030 @0a25ee0+1300
 {19}“Couldn't find them...”{10}{18}
@@ -137,7 +137,7 @@ Siiiis!! Waaaaaah!!”{10}{6f}{18}
 {506f}{6f}{18}
 
 ### s098 m035 @0a25ee0+13e8
-{19}{12}Boy{13}“R-...really?!”{10}{6f}{18}
+{19}{12}Boy{13}“R... really?!”{10}{6f}{18}
 
 ### s098 m036 @0a25ee0+1408
 {19}“Couldn't find them...”{10}{18}
@@ -175,7 +175,7 @@ Hey! Where are you?”{10}{6f}{18}
 
 ### s098 m045 @0a25ee0+15b8
 {19}{12}Man{13}“Hey, good work there.
-Thanks a lot for this time.”{10}{6f}{18}
+Thanks for everything.”{10}{6f}{18}
 
 ### s098 m046 @0a25ee0+15ec
 {19}
@@ -268,10 +268,10 @@ Oh well, never mind then.”{10}{6f}{18}
 ...Right, you've got a lot on your plate...{10}{01}{1107=Madoka}{6200}{701278}Sorry about today. But thank you!”{10}{6f}{18}
 
 ### s098 m068 @0a25ee0+1bf4
-{19}{6007}{6140}{6202}{6e}{1107=Madoka}{70126a}“...Ugh... I might not be OK...”{10}{01}{6f}{18}
+{19}{6007}{6140}{6202}{6e}{1107=Madoka}{70126a}“...Urgh... I think I'm gonna be sick...”{10}{01}{6f}{18}
 
 ### s098 m069 @0a25ee0+1c1c
-{19}{12}Boy{13}“R-...really?!”{10}{6f}{18}
+{19}{12}Boy{13}“R... really?!”{10}{6f}{18}
 
 ### s098 m070 @0a25ee0+1c3c
 {19}{12}Boy{13}“...Sniff...

@@ -6,7 +6,7 @@
 “{143c}”{10}{18}
 
 ### s133 m002 @0d34c68+056c
-{19}{12}Young Woman{13}“Welcome iiin, sugar~♥
+{19}{12}Young Woman{13}“Welcome, sugar~♥
 Ooh. First time here, hm?♥”{10}{6f}{18}
 
 ### s133 m003 @0d34c68+05a8
@@ -48,7 +48,7 @@ Thank you♥”{10}{6f}{18}
 
 ### s133 m011 @0d34c68+0760
 {19}
-“Got a raffle ticket.”{10}{18}
+“Got a Raffle Ticket.”{10}{18}
 
 ### s133 m012 @0d34c68+077c
 {19}{12}Young Woman{13}“Aren't you cute...”{10}{6f}{18}

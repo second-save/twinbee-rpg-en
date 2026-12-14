@@ -83,7 +83,7 @@ so maybe that's the entrance.
 Want to take a look, bee?”{10}{01}{6f}{18}
 
 ### s041 m020 @0302110+1160
-{19}{600a}{6140}{6204}{6e}{110a=GwinBee}{701371}“...Bee, I can't get in, bee.”{10}{6f}{18}
+{19}{600a}{6140}{6204}{6e}{110a=GwinBee}{701371}“...Bee... I can't get in.”{10}{6f}{18}
 
 ### s041 m021 @0302110+118c
 {19}
@@ -119,7 +119,7 @@ Be careful...”{10}{6f}{18}
 ### s041 m028 @0302110+1314
 {19}{6001}{6140}{6204}{6e}{1101=Pastel}{701329}“Oh, come on...
 Don't chicken out now, of all times!
-Come on! Pull yourself together!”{10}{6f}{18}
+Hey! Pull yourself together!”{10}{6f}{18}
 
 ### s041 m029 @0302110+1370
 {19}{6008}{6140}{6e}{1108=TwinBee}{701397}“Okay, {1400=主人公},
@@ -127,8 +127,8 @@ let's go in and have a look, bee.”{10}{6f}{18}
 
 ### s041 m030 @0302110+13a0
 {19}{6001}{6140}{6202}{6e}{1101=Pastel}{7015de}“You're leaving already, {1400=主人公}...
-Of course. I'm sure {1400=主人公} has
-people waiting back in their own world.{10}{01}{1101=Pastel}{8116086b6c2c9a}{82ff800cb40000}{6200}{7015d4}{6304}Really, thank you for everything.
+Of course. {1400=主人公}, I'm sure you have
+people waiting for you in your own world.{10}{01}{1101=Pastel}{8116086b6c2c9a}{82ff800cb40000}{6200}{7015d4}{6304}Really, thank you for everything.
 You helped me, Light and Mint so much,
 so we'll be fine now.{10}{01}{1101=Pastel}{6207}{7015f4}{6304}{84050105b2}But come and play anytime... on Donburi Island.”{10}{6f}{18}
 
