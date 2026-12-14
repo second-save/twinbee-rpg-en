@@ -6,7 +6,7 @@
 
 ### s103 m001 @0aa78a0+0470
 {19}
-“Press {0201} to shoot, and {0200} or {0203} to throw
+“Push {0201} to shoot and {0200} or {0203} to throw
 the bombs you keep hidden on you.{10}{01}
 Press {0202} for the menu; choose EXIT to quit.{10}{01}
 Tap Up, Left or Right twice quickly to dash.
@@ -121,8 +121,8 @@ might get something nice. Go for a high score!”{10}{18}
 {19}
 “Push the prizes up from below with the spinning
 pole and knock them off the front edge.{10}{01}
-Hold {0202} to move down; let go to stop.
-Hold {0203} to move right; let go and it stops
+Holding {0202} moves down; let go to stop.
+Holding {0203} moves right; let go and it stops
 and spins on the spot.”{10}{18}
 
 ### s103 m023 @0aa78a0+0ab4

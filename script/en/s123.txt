@@ -47,7 +47,7 @@ come on back here, all of you.”{10}{01}{6f}{18}
 ### s123 m010 @0cdcc50+077c
 {19}{12}Controls{13}“Hold the {0203} button to show the world map.
 Choose where to go with the D-pad.
-Then press {0200} to travel there.”{10}{6f}{18}
+Then just press {0200} to travel there.”{10}{6f}{18}
 
 ### s123 m011 @0cdcc50+080c
 {19}{12}Explain again?{13}{3000}“Yes”

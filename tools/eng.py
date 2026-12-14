@@ -54,11 +54,16 @@ def decode_pair(b0, b1):
     return ALPHA[code // 90] + ALPHA[code % 90]
 
 
+def glyph_x0(name, adv):
+    """Ink offset in the 8-px cell: centred, but '.' ',' hug the previous cell ("“ ..." / "word ." gaps)."""
+    return 1 if name in ('.', ',') else max(0, (8 - adv) // 2)
+
+
 def pack_font(dat):
     """Write the 90 glyphs into plane 3 of the right font strip (bytearray DATA.DAT, in place)."""
     for c, (name, adv, rows) in enumerate(GLYPHS):
         u0, v0 = (c & 15) * 8, V0 + (c >> 4) * 12          # u relative to the strip (U0)
-        x0 = max(0, (8 - adv) // 2)              # centre the advance in the 8-px cell
+        x0 = glyph_x0(name, adv)
         for r in range(12):
             pat = rows.get(r, '')
             for dx in range(8):

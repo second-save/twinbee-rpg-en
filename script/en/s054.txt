@@ -115,7 +115,7 @@ What do I do...?”{10}{6f}{18}
 {50ef}{6f}{18}
 
 ### s054 m028 @03df060+1114
-{19}{12}Young Man{13}“Huh? Hold the {0203} button down?
+{19}{12}Young Man{13}“What? Hold the {0203} button down?
 Ah, ah, ah...”{10}{6f}{18}
 
 ### s054 m029 @03df060+1158
@@ -123,7 +123,7 @@ Ah, ah, ah...”{10}{6f}{18}
 Thanks, TwinBee!”{10}{6f}{18}
 
 ### s054 m030 @03df060+118c
-{19}{12}Young Man{13}“If you hold the {0203} button down,
+{19}{12}Young Man{13}“So if you hold the {0203} button down,
 you can see the whole area. Let me
 jot that down. You saved me.”{10}{6f}{18}
 

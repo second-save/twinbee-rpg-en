@@ -61,7 +61,7 @@ class Cache:
             base, u0 = STRIP[u0 & 128 and 8], u0 & 127
             for half, ch in enumerate(pair):
                 _, adv, rows = eng.GLYPHS[eng.INDEX[ch]]
-                x0 = max(0, (8 - adv) // 2)
+                x0 = eng.glyph_x0(ch, adv)
                 for r in range(12):
                     pat = rows.get(r, '')
                     for dx in range(8):

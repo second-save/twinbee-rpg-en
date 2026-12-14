@@ -30,7 +30,7 @@ def load_blocks(lang):
     return out
 
 
-QUIET = ('{23', '{62', '{63', '{70', '{84')          # commands that draw nothing (colour, face, voice, wait)
+QUIET = ('{03}', '{23', '{62', '{63', '{70', '{84')  # commands that draw nothing (03 flag, colour, face, voice, wait)
 
 
 VAR = ('{c1}', '{1400}', '{1418}', '{143b}', '{143c}')    # inserts whose cell parity is only known at runtime
@@ -47,6 +47,9 @@ def en_bytes(text, quiet=QUIET, tail='line'):
         if not part: continue
         if part == '\n': out += b'\xa0'; half = var = False
         elif part.startswith('{'):
+            # icons take a whole cell: after an odd run ending in a space, the space + blank half = a 16-px gap;
+            # drop that space (the icon's own margin is the gap). Even runs before icons read best (lint).
+            if part.startswith('{02') and half and out[-2:] == eng.encode(' '): del out[-2:]
             out += bytes.fromhex(part[1:-1])
             if part in VAR: var = True
             elif not part.startswith(quiet): half = var = False

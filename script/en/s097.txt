@@ -26,7 +26,7 @@ shall I record your journey so far?”{10}{6f}{18}
 
 ### s097 m007 @09e3d70+08c0
 {19}{6f}{110b=Melora}{701386}“...{1400=主人公}...
-We meet again.{10}{01}{110b=Melora}{70130d}{6304}This disaster on Donburi Island
+We meet again.{10}{01}{110b=Melora}{70130d}{6304}This time, the disaster on Donburi Island
 was, in the end, unavoidable.{10}{01}{110b=Melora}{7012df}{6304}But thanks to you and TwinBee and the others,
 little by little, the island is regaining
 its will to live.{10}{01}{110b=Melora}{701376}{6304}I am truly grateful...”{10}{6f}{18}

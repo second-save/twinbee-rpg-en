@@ -24,7 +24,7 @@ Then I'll take your souls too...{10}{01}{12}Terobelt{13}{70103c}......Bon appét
 
 ### s061 m005 @06084e0+06a0
 {19}{12}Controls{13}“Press a button on the controller
-and you'll strike a matching pose.”{10}{01}{12}Basic Controls{13}“{0203} raises your right hand, {0200} your left.
+and you'll strike a matching pose.”{10}{01}{12}Basic Controls{13}“{0203} raises the right hand, {0200} the left.
 Up on the D-pad jumps, down crouches,
 and left or right turns that way.”{10}{01}
 “Strike each pose in time with the music,

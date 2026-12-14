@@ -98,7 +98,7 @@ page of text (12 per sheet: NAME.png, NAME_2.png..; frame list in NAME.txt). Re-
   (matched by the first event's cond+script bytes of the original DATA; twins print `s132/s135/s136`).
   Found: 1040 s097 (1050 has no events), 1280 s098, 1290 s099, 1300 s100, 1310 s101, 1320 s102, 1330 none
   (s103 elsewhere), 1090 s109, 1060 s122, 3560 s117 (3510/3520 none), 301 s123, 302 s128, 303 s131 + 3420
-  s132(/s135/s136 twin) + 3470 s133, 304 s134 + 3370/3450 (s135/s136 twins), 3390 none, 3410 s125/s129,
+  s132(/s135/s136 twin) + 3470 s133, 304 s134 + 3370/3450 (s135/s136 twins), 3633 s096 (s044 twin; 3630 s042), 3390 none, 3410 s125/s129,
   3430 s124/s130, 3460 s127.
 - Event text lives in few events: many scenes (s123-s136) are mostly NPC talk (objects.py + talk.lua TALKS);
   s098 ev0 (`F2f`) runs without text.
