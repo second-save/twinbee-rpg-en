@@ -33,22 +33,28 @@ def load_blocks(lang):
 QUIET = ('{23', '{62', '{63', '{70', '{84')          # commands that draw nothing (colour, face, voice, wait)
 
 
-def en_bytes(text, quiet=QUIET):
+VAR = ('{c1}', '{1400}', '{1418}', '{143b}', '{143c}')    # inserts whose cell parity is only known at runtime
+
+
+def en_bytes(text, quiet=QUIET, tail='line'):
     """Dialogue text -> bytes. An odd run leaves a blank half cell; when the next run on the same row follows
     only colour commands ({23xx}), it starts with a single-letter code that fills that half (the writer's S
-    path), or drops its leading space (the blank half is the space): no double gap around highlighted names."""
+    path), or drops its leading space (the blank half is the space): no double gap around highlighted names.
+    After a VAR insert (hero name, dot strings: their parity is runtime), letters are single codes, which adapt
+    to any parity: to the end of the row (tail='line'), or up to the first space (tail='word', shorter)."""
     out, half, var = bytearray(), False, False
     for part in re.split(r'(\{[0-9a-f]+\}|\n)', re.sub(r'\{([0-9a-f]+)=[^}]*\}', r'{\1}', text)):
         if not part: continue
         if part == '\n': out += b'\xa0'; half = var = False
         elif part.startswith('{'):
             out += bytes.fromhex(part[1:-1])
-            if part in ('{c1}', '{1400}'): var = True      # hero name: its length (cell parity) is only known at runtime
+            if part in VAR: var = True
             elif not part.startswith(quiet): half = var = False
-        elif var:   # after the hero name: single letters (adapt to any parity) up to the first space, which absorbs a gap
-            n = part.find(' ') + 1 or len(part)
-            out += b''.join(eng.encode(c) for c in part[:n]); half = var = False
-            if part[n:]: out += eng.encode(part[n:]); half = len(part[n:]) % 2 == 1
+        elif var:
+            n = len(part) if tail == 'line' else part.find(' ') + 1 or len(part)
+            out += b''.join(eng.encode(c) for c in part[:n]); half = False
+            if n < len(part):
+                var = False; out += eng.encode(part[n:]); half = len(part[n:]) % 2 == 1
         else:
             if half and part[0] == ' ': part = part[1:]
             elif half: out += eng.encode(part[0]); part = part[1:]          # 1 letter -> single code
@@ -58,9 +64,11 @@ def en_bytes(text, quiet=QUIET):
 
 
 def en_fit(text, cap):
-    """en_bytes, or the colour-only rule when the full one doesn't fit a fixed slot (it can cost a few bytes)."""
-    b = en_bytes(text)
-    return b if len(b) <= cap else en_bytes(text, ('{23',))
+    """en_bytes, else shorter variants for a fixed slot: single letters only to the first space, then colour-only."""
+    for kw in ({}, {'tail': 'word'}, {'tail': 'word', 'quiet': ('{23',)}):
+        b = en_bytes(text, **kw)
+        if len(b) <= cap: return b
+    return b
 
 
 assert en_bytes('ab{2301}cd') == script.from_text('ab{2301}cd', eng.encode)
@@ -96,7 +104,8 @@ def insert_names(exe, log=print):
     exe[pos - EXE_BASE:end - EXE_BASE] = b'\0' * (end - pos)
     for k, text in rows:
         # odd names: pad to a full pair; a trailing single-letter code is dropped on a fresh page ("TwinBe")
-        b = eng.encode(text + ' ' * (len(text) % 2)) + b'\0'
+        if set(text) == {'.'}: b = b''.join(eng.encode(c) for c in text) + b'\0'   # dots: single letters (fill a pending half after a quote)
+        else: b = eng.encode(text + ' ' * (len(text) % 2)) + b'\0'
         assert pos + len(b) <= end, f'insert strings overflow the area at {k}'
         exe[pos - EXE_BASE:pos - EXE_BASE + len(b)] = b
         struct.pack_into('<I', exe, NAME_TAB + int(k, 16) * 4 - EXE_BASE, pos)

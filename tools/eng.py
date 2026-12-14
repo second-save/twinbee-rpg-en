@@ -66,8 +66,8 @@ def pack_font(dat):
                 u, v = u0 + dx, v0 + r
                 o = STRIP_RIGHT + v * 64 + (u // 4) * 2
                 w = dat[o] | (dat[o + 1] << 8)
-                bit = 1 << ((u % 4) * 4 + PLANE)
-                w = (w | bit) if ink else (w & ~bit)
+                sh = (u % 4) * 4                 # whole nibble: other planes' kanji would show under colour CLUTs ({2301} red)
+                w = (w & ~(0xF << sh)) | ((1 << PLANE << sh) if ink else 0)
                 dat[o], dat[o + 1] = w & 0xFF, w >> 8
 
 
