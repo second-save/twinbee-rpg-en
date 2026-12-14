@@ -61,6 +61,9 @@
    exit from the dig site after the Black Fog cutscene (exits/triggers listed in its report, docs/bugs.md);
    no menu button early (start = options, triangle zoom, L1/R1/R2 camera, cross dash). Build a debug warp:
    AREA_ID enum = reversed name list in DATA sector 9374 (btest01..09 = 176..184); find the area variable.
+   Save game state = RAM 0x801BED50.. (card 0x2150 = RAM 0x801BED5C; name 0x801BEFF8; SJIS title at card
+   0x2004, place たまご); plan: find the area byte (diff two saves / trace the field loader), write 176 into a
+   copy of work/field.mcd (mind any checksum), load it -> battle test map. RAM dump: tools/lua/vdump.lua.
    play.py needs `export PCSX_REDUX=$PWD/tools/redux/pcsx-redux`.
 4. Still Japanese: memory card screen graphics (ロード tag, slot buttons = small font E), character profile
    attract mode (title idle). DONE 2026-12-14 (tools/title.py, cold-boot checked): title buttons, logo
