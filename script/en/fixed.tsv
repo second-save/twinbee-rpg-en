@@ -421,8 +421,8 @@ DATA.DAT	0x11b2929	n	23	ステューピドウィンド	Stupid Wind
 DATA.DAT	0x11b2940	z	44	風のやいばで\n切りさきまくれ！\n敵全体に有効	Blades of wind\nshred 'em all!\nAll enemies
 DATA.DAT	0x11b5e94	z	12	{fc73}ぜんぶ{fc73}	-ALL-
 DATA.DAT	0x11b60a8	v	48	{19}{3000}　かう\n　うる\n　フルーツ換金\n　やめる\n{50f3}{01}{3080}{18}	{19}{3000}  Buy\n  Sell\n  Cash in fruit\n  Quit\n{50f3}{01}{3080}{18}
-DATA.DAT	0x11b60d8	v	28	{19}{3000}\n　かう\n　やめる\n{5062}{01}{3080}{18}	{19}{3000}\n  Buy\n  Cancel\n{5062}{01}{3080}{18}
-DATA.DAT	0x11b60f4	v	36	{19}{3000}\n　フルーツ換金\n　やめる\n{5062}{01}{3080}{18}	{19}{3000}\n  Sell fruit\n  Cancel\n{5062}{01}{3080}{18}
+DATA.DAT	0x11b60d8	v	28	{19}{3000}\n　かう\n　やめる\n{5062}{01}{3080}{18}	{19}{3000}\n  Buy\n  Quit\n{5062}{01}{3080}{18}
+DATA.DAT	0x11b60f4	v	36	{19}{3000}\n　フルーツ換金\n　やめる\n{5062}{01}{3080}{18}	{19}{3000}\n  Cash in fruit\n  Quit\n{5062}{01}{3080}{18}
 DATA.DAT	0x11b6119	n	27	売るアイテムがありません	Nothing to sell.
 DATA.DAT	0x11b6135	n	23	フルーツがありません	You have no fruit.
 DATA.DAT	0x11b6164	z	8	おかね	Money
