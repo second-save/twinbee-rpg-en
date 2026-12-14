@@ -81,3 +81,21 @@ A scene's NPCs/objects are its header+4 table; objects.py prints each with the l
 +0x70 holds its talk list and the conditions of each talk event (`op:arg`, 1 = flag set, 2 = clear). talk.lua
 `TALK=<obj> TALKF=<frame>` makes the game talk to it once (slot 0x801ACE18, checked at 0x800e8d2c), wherever the
 hero stands. Object addresses repeat between runs of the same warp (first object of a room = 0x801a87f8).
+`TALKS="0x801a87f8,0x801a88d8"` talks to each object in turn, `TALKD` (900) frames apart.
+
+## Scene tour (`tools/debug/tour.sh [NAME..]`, rows in `tools/debug/tour.tsv`)
+One cold-boot warp run per row (`NAME <tab> FRAMES <tab> warp.sh args`), 5 at once (`JOBS=n`), into
+work/debug/tour/NAME/. `CIRCLE=90` (warp.lua) mashes circle after the route and shoots 25 and 55 frames after each
+press; `tools/debug/boxsheet.py DIR OUT.png` crops the magenta-bordered text box of each shot and keeps one crop per
+page of text (12 per sheet: NAME.png, NAME_2.png..; frame list in NAME.txt). Re-run the whole tour on a new build.
+- Flag-only events (no box/entry, e.g. s108 `Ff3`) run as soon as the room loads with those flags.
+- A location loads a scene group (several sNNN in RAM); the room's own scene is the one objects.py finds live
+  objects for. Rooms found 2026-12-15 (scan: warp DUMP + ramscenes/objects): M-1 sub-rooms 1290 s099, 1300 s100,
+  1310 s101, 1320 s102, 1330 s103, 1340 s104; 1260 (R-1 room 2) s118 s119; 310 s110-s112 group; 3490 s110,
+  3530 s115, 3540 s111, 3550 s112, 3560 s117; 3370 s135, 3380 s124, 3400 s125, 3410 s129, 3430 s130, 3440 s126,
+  3450 s136, 3460 s127; 302/304 (T18/T24 rooms) s123-s136 groups, 304 = s134's objects.
+  Interior spawns (exits.py on 340/301/302): 3490 1125,315; 3510 1035,315; 3540 1170,450; 3550 1170,360;
+  3560 484,1755; 3380 495,405; 3390 495,450; 3400 1856,450; 3370 506,315.
+- Not located yet: s094 (WinBee after the fog), s096 (Pastel's bath, flags 135-139 of s084/s042), s120 (Dragon
+  Heads), s132, s133; scanned without a hit: 30-410 step 10, 1000-1600 step 10, 3000-3720 step 10, 1161-1169,
+  1181-1189, 1351-1359, 3631-3639.

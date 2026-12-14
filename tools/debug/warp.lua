@@ -92,4 +92,13 @@ local route = { {900, "-"}, {1150, "-"}, {6, "down"}, {30, "-"}, {6, "circle"}, 
 for _ = 2, SLOT_ do route[#route + 1] = {6, "down"}; route[#route + 1] = {30, "-"} end
 for _, s in ipairs({ {6, "circle"}, {120, "-"}, {6, "circle"}, {WAIT or 1500, "-"} }) do route[#route + 1] = s end
 for f, k in tostring(AFTER or ""):gmatch("(%d+)%s+([%w+%-]+)") do route[#route + 1] = {tonumber(f), k} end
+-- CIRCLE=n: after the route, press circle every n frames until FRAMES (scene tours: mash through dialogue)
+-- and shoot f<frame>.png 25 and 55 frames after each press (voiced pages clear themselves before the next press).
+if CIRCLE then
+  local t0 = 0
+  for _, s in ipairs(route) do t0 = t0 + s[1] end
+  for _ = 1, math.floor((FRAMES or 6000) / CIRCLE) do route[#route + 1] = {6, "circle"}; route[#route + 1] = {CIRCLE - 6, "-"} end
+  L.on_frame(function(f) local k = (f - t0) % CIRCLE
+    if f > t0 and (k == 25 or k == 55) then L.shot(string.format("f%06d.png", f)) end end)
+end
 if not NOROUTE then for _, s in ipairs(route) do L.press(s[2], s[1]) end end
