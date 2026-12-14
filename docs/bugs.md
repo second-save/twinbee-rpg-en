@@ -73,3 +73,9 @@ Town shop/inn/guest book were not reachable; no card save made. Hero x/y/z logge
 
 - [x] (fixed 2026-12-14: insert_names zeroed the text-speed table 0x8017E278 past the name pool; pool now ends 0x8017E268; cold boot work/run/eb_fix types s138 m004 without input) step 0002-0004 - text - dialogue boxes (Wreath Castle Studio s090 first page; same at the station fork, work/playtest/p6/emptybox-junction.sheet1.png, and the unconscious man in the studio's ON AIR room) - the box opens with only the speaker tag and stays empty (0002-0003: 420 frames) until circle is pressed; then the whole page appears at once (p5b/0022 shows the same). Seen only from a savestate with the old engine in RAM: check from a cold boot before fixing - (empty box, "Morte")
 - [ ] step 0032 - text - battle result, level-up line (evidence work/playtest/p6/levelup-0032.sheet1.png; the session step itself was undone and replaced) - two spaces after "Level" and after the colon - "TwinBee :  Level  4 now!"
+
+## 2026-12-15 playtest p7 (from p6/0033.sstate + current build's insert pool poked into RAM; card = copy of p6's; hpin3.lua) - twinbee.bin sha1 4bec8c04574a
+Evidence/route: `work/playtest/p7/report.md`, states 0055 (hall west ramp), 0057 (pink corridor), 0063 (Radio
+Studio room), 0075 (marble dead end, tan floor plate). No new text issues; s092 trigger still not found, no save
+point reached, no card save. The p6 "Level  4" double spaces still show from this savestate only because the EXE
+string in RAM is the old build's (fixed.tsv already has "Level"); recheck from a cold boot.
