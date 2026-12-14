@@ -116,7 +116,7 @@ Who raised you?! No manners at all!”{10}{6f}{18}
 
 ### s134 m028 @0d5f890+1834
 {19}{12}Raffle Man{13}“Special prize!
-The prize is “{2302}Hammer Chip C{2300}”!”{10}{6f}{18}
+The prize is ‘{2302}Hammer Chip C{2300}’!”{10}{6f}{18}
 
 ### s134 m029 @0d5f890+1878
 {19}{6010}{6140}{6200}{6e}{1110=Apple}{701450}“You can have this, TwinBee♥
@@ -126,7 +126,7 @@ raffle tickets again. Bye now. Thanks♥”{10}{6f}{18}
 
 ### s134 m030 @0d5f890+1928
 {19}
-“Got “{2302}Hammer Chip C{2300}”.”{10}{18}
+“Got ‘{2302}Hammer Chip C{2300}’.”{10}{18}
 
 ### s134 m031 @0d5f890+195c
 {19}{6010}{6140}{6201}{6e}{1110=Apple}{701486}“Oh! Oh! My word!!”{10}{6f}{18}
@@ -142,7 +142,7 @@ keeping it for yourself, bee?”{10}{6f}{18}
 
 ### s134 m034 @0d5f890+1a24
 {19}{12}Raffle Man{13}“Special prize!
-The prize is “{2302}Hammer Chip C{2300}”!”{10}{6f}{18}
+The prize is ‘{2302}Hammer Chip C{2300}’!”{10}{6f}{18}
 
 ### s134 m035 @0d5f890+1a68
 {19}{6010}{6140}{6200}{6e}{1110=Apple}{701450}“You can have this, TwinBee♥
@@ -152,18 +152,18 @@ raffle tickets again. Bye now. Thanks♥”{10}{6f}{18}
 
 ### s134 m036 @0d5f890+1b18
 {19}
-“Got “{2302}Hammer Chip C{2300}”.”{10}{18}
+“Got ‘{2302}Hammer Chip C{2300}’.”{10}{18}
 
 ### s134 m037 @0d5f890+1b48
 {19}{6008}{6140}{6205}{6e}{1108=TwinBee}{70148b}“...Bee-bee...”{10}{6f}{18}
 
 ### s134 m038 @0d5f890+1b68
 {19}{12}Raffle Man{13}“Special prize!
-The prize is “{2302}Hammer Chip C{2300}”!”{10}{6f}{18}
+The prize is ‘{2302}Hammer Chip C{2300}’!”{10}{6f}{18}
 
 ### s134 m039 @0d5f890+1bac
 {19}
-“Got “{2302}Hammer Chip C{2300}”.”{10}{18}
+“Got ‘{2302}Hammer Chip C{2300}’.”{10}{18}
 
 ### s134 m040 @0d5f890+1bdc
 {19}{6010}{6140}{6202}{6401}{6e}{1110=Apple}{70147f}“......TwinBeeee...”{10}{6f}{18}
@@ -313,7 +313,7 @@ Second prize! That's pretty amazing.”{10}{6f}{18}
 
 ### s134 m076 @0d5f890+248c
 {19}{12}Raffle Man{13}“Here you go:
-third prize, “Fruit Set”, goes home.”{10}{6f}{18}
+third prize, ‘Fruit Set’, goes home.”{10}{6f}{18}
 
 ### s134 m077 @0d5f890+24d0
 {19}{12}Raffle Man{13}“OK, OK, OK, give it a spin...
@@ -324,7 +324,7 @@ third prize, “Fruit Set”, goes home.”{10}{6f}{18}
 
 ### s134 m079 @0d5f890+2544
 {19}{12}Raffle Man{13}“Here you go:
-fourth prize, “Refresh Drink”, goes home.”{10}{6f}{18}
+fourth prize, ‘Refresh Drink’, goes home.”{10}{6f}{18}
 
 ### s134 m080 @0d5f890+2590
 {19}{12}Raffle Man{13}“OK, OK, OK, give it a spin...
@@ -335,7 +335,7 @@ fourth prize, “Refresh Drink”, goes home.”{10}{6f}{18}
 
 ### s134 m082 @0d5f890+2604
 {19}{12}Raffle Man{13}“Here you go:
-fifth prize, “Orange Juice”, goes home.”{10}{6f}{18}
+fifth prize, ‘Orange Juice’, goes home.”{10}{6f}{18}
 
 ### s134 m083 @0d5f890+264c
 {19}{6004}{6140}{6200}{6e}{1104=Salute}{70149a}“...How about around here?”{10}{01}{6003}{6140}{6200}{6e}{1103=Shiizu}{701472}“I'm all set on my end, sis.

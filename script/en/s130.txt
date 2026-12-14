@@ -24,7 +24,7 @@ Me, I'm always sleeping... zzz...”{10}{6f}{18}
 
 ### s130 m005 @0d02588+032c
 {19}{12}Man{13}“My kid said just now that
-“the barrier in the sky is gone.”
+‘the barrier in the sky is gone.’
 There was a barrier up there?”{10}{6f}{18}
 
 ### s130 m006 @0d02588+0394

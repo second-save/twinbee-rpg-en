@@ -32,7 +32,7 @@ little by little, the island is regaining
 its will to live.{10}{01}{110b=Melora}{701376}{6304}I am truly grateful...”{10}{6f}{18}
 
 ### s097 m008 @09e3d70+09c0
-{19}{6008}{6140}{6203}{6e}{1108=TwinBee}{701305}“Bee... “this time,” you said...
+{19}{6008}{6140}{6203}{6e}{1108=TwinBee}{701305}“Bee... ‘this time,’ you said...
 Princess Melora, do you know a lot
 about all this, bee?{10}{01}{1108=TwinBee}{6202}{701302}{6304}And Princess Melora...
 have you always been here, bee?
@@ -56,7 +56,7 @@ I can tell you how things stand...”{10}{6f}{18}
 {19}{6f}{110b=Melora}{7012e5}“...That fog seems to have been made
 by someone, with malice, in order
 to steal people's souls.{10}{01}{110b=Melora}{7012eb}{6304}That malice reacts strongly to the
-“guilt” in the souls of those it engulfs.{10}{01}{110b=Melora}{701343}{6304}And in that moment, the soul falters.{10}{01}{110b=Melora}{7012f1}{6304}In that instant, the fog tears the soul
+‘guilt’ in the souls of those it engulfs.{10}{01}{110b=Melora}{701343}{6304}And in that moment, the soul falters.{10}{01}{110b=Melora}{7012f1}{6304}In that instant, the fog tears the soul
 from the body and carries it off
 to some unknown place.{10}{01}{110b=Melora}{7012de}{6304}But... who did this, and for what
 purpose, even I cannot yet
@@ -171,7 +171,7 @@ for you to return to your own world...”{10}{6f}{18}
 {19}{6f}{110b=Melora}{7012e5}“...That fog seems to have been made
 by someone, with malice, in order
 to steal people's souls.{10}{01}{110b=Melora}{7012eb}{6304}That malice reacts strongly to the
-“guilt” in the souls of those it engulfs.{10}{01}{110b=Melora}{701343}{6304}And in that moment, the soul falters.{10}{01}{110b=Melora}{7012f1}{6304}In that instant, the fog tears the soul
+‘guilt’ in the souls of those it engulfs.{10}{01}{110b=Melora}{701343}{6304}And in that moment, the soul falters.{10}{01}{110b=Melora}{7012f1}{6304}In that instant, the fog tears the soul
 from the body and carries it off
 to some unknown place.{10}{01}{110b=Melora}{7012de}{6304}But... who did this, and for what
 purpose, even I cannot yet
@@ -208,7 +208,7 @@ for you to return to your own world...”{10}{6f}{18}
 {19}{6f}{110b=Melora}{7012e5}“...That fog seems to have been made
 by someone, with malice, in order
 to steal people's souls.{10}{01}{110b=Melora}{7012eb}{6304}That malice reacts strongly to the
-“guilt” in the souls of those it engulfs.{10}{01}{110b=Melora}{701343}{6304}And in that moment, the soul falters.{10}{01}{110b=Melora}{7012f1}{6304}In that instant, the fog tears the soul
+‘guilt’ in the souls of those it engulfs.{10}{01}{110b=Melora}{701343}{6304}And in that moment, the soul falters.{10}{01}{110b=Melora}{7012f1}{6304}In that instant, the fog tears the soul
 from the body and carries it off
 to some unknown place.{10}{01}{110b=Melora}{7012de}{6304}But... who did this, and for what
 purpose, even I cannot yet
@@ -237,7 +237,7 @@ say for now...”{10}{6f}{18}
 {19}{6f}{110b=Melora}{7012e5}“...That fog seems to have been made
 by someone, with malice, in order
 to steal people's souls.{10}{01}{110b=Melora}{7012eb}{6304}That malice reacts strongly to the
-“guilt” in the souls of those it engulfs.{10}{01}{110b=Melora}{701343}{6304}And in that moment, the soul falters.{10}{01}{110b=Melora}{7012f1}{6304}In that instant, the fog tears the soul
+‘guilt’ in the souls of those it engulfs.{10}{01}{110b=Melora}{701343}{6304}And in that moment, the soul falters.{10}{01}{110b=Melora}{7012f1}{6304}In that instant, the fog tears the soul
 from the body and carries it off
 to some unknown place.{10}{01}{110b=Melora}{7012de}{6304}But... who did this, and for what
 purpose, even I cannot yet
@@ -299,11 +299,11 @@ say for now...”{10}{6f}{18}
 In truth, trusting in your power,
 I have a favor to ask of you.{10}{01}{110b=Melora}{701306}{6304}This fog is also affecting
 the islands around
-Donburi Island.{10}{01}{110b=Melora}{701323}{6304}Would you go to “{2302}Renge Island{2300}”
+Donburi Island.{10}{01}{110b=Melora}{701323}{6304}Would you go to ‘{2302}Renge Island{2300}’
 and help the people in trouble there?”{10}{6f}{18}
 
 ### s097 m047 @09e3d70+2888
-{19}{6008}{6140}{6e}{1108=TwinBee}{701370}““{2302}Renge Island{2300}”, bee?
+{19}{6008}{6140}{6e}{1108=TwinBee}{701370}“‘{2302}Renge Island{2300}’, bee?
 It's real close by, bee.{10}{01}{1108=TwinBee}{701331}{6304}But right now there's a barrier around
 the whole island, so we can't get there
 even if we try, bee...”{10}{6f}{18}

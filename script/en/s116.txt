@@ -60,7 +60,7 @@ Guess we're pretty famous, huh, bee?”{10}{6f}{18}
 ### s116 m010 @0c093a0+0a04
 {19}{12}Boy{13}{7013e8}“{2301}Shiizu{2300} told me about you.
 He said on Donburi Island there's a blue
-guy called “TwinBee”...{10}{01}{12}Boy{13}{7013f2}But they say {2301}Shiizu{2300} and his gang's
+guy called ‘TwinBee’...{10}{01}{12}Boy{13}{7013f2}But they say {2301}Shiizu{2300} and his gang's
 {2301}Black TwinBee{2300} is way stronger.”{10}{6f}{18}
 
 ### s116 m011 @0c093a0+0aa0

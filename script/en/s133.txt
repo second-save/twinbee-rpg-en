@@ -17,7 +17,7 @@ Ooh. First time here, hm?♥”{10}{6f}{18}
 
 ### s133 m004 @0d34c68+05e8
 {19}{12}Young Woman{13}“Make yourself at home, sugar♥
-Do catch the “Secrets of the World Show”♥
+Do catch the ‘Secrets of the World Show’♥
 Oh, and remember: no touching♥”{10}{6f}{18}
 
 ### s133 m005 @0d34c68+0660
@@ -61,7 +61,7 @@ Thank you♥”{10}{6f}{18}
 “{143c}”{10}{18}
 
 ### s133 m015 @0d34c68+07c4
-{19}{12}Man{13}“M-more “secrets”! Show us mooore!!
+{19}{12}Man{13}“M-more ‘secrets’! Show us mooore!!
 Hah. Hah. Hah.”{10}{6f}{18}
 
 ### s133 m016 @0d34c68+0808

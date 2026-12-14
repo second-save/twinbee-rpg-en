@@ -113,7 +113,7 @@ def edits(bufs, cache):
         b = bufs[name]
         orig = text_bytes(ja.replace('\\n', '\n'), ja_enc)
         assert b[off:off + len(orig)] == orig, (name, hex(off), ja)
-        if kind == 'v' or row[6:7] == ['d']: new = insert.en_bytes(en.replace('\\n', '\n'))
+        if kind == 'v' or row[6:7] == ['d']: new = insert.en_fit(en.replace('\\n', '\n'), cap)
         else: new = script.from_text(en.replace('\\n', '\n'), cache.encode)
         assert len(new) <= cap, f'{name} {off:#x}: "{en}" needs {len(new)} bytes, room {cap}'
         if kind == 'n':                                   # count byte = cells drawn
@@ -229,7 +229,7 @@ def check():
         if len(r) < 6 or not r[5].strip(): continue
         try:
             t = r[5].replace('\\n', '\n')
-            n = len(insert.en_bytes(t) if r[2] == 'v' or r[6:7] == ['d'] else script.from_text(t, cache.Cache().encode))
+            n = len(insert.en_fit(t, int(r[3])) if r[2] == 'v' or r[6:7] == ['d'] else script.from_text(t, cache.Cache().encode))
             if n > int(r[3]): bad += 1; print(f'{r[0]} {r[1]}: {n} bytes > {r[3]}: {r[5]}')
             if r[2] == 'v':
                 for e in vm_errors(r[4], r[5]): bad += 1; print(f'{r[0]} {r[1]}: {e}')

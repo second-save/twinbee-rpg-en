@@ -65,7 +65,7 @@ Are you okay now?”{10}{6f}{18}
 
 ### s028 m017 @0263e10+1338
 {19}{600c}{6140}{6204}{6e}{110c=Light}{70158f}“Yeah. I was stuck inside the body
-of that “Greed” thing the whole time.”{10}{6f}{18}
+of that ‘Greed’ thing the whole time.”{10}{6f}{18}
 
 ### s028 m018 @0263e10+1390
 {19}{600c}{6140}{6e}{110c=Light}{701584}“But thanks to that, I saw everything.
@@ -99,7 +99,7 @@ that easily!”{10}{6f}{18}
 
 ### s028 m025 @0263e10+15fc
 {19}{6001}{6140}{6204}{6e}{1101=Pastel}{70158c}“Geez!! Keep living for your desires,
-and another thing like “Greed”
+and another thing like ‘Greed’
 is gonna pop up again!!”{10}{6f}{18}
 
 ### s028 m026 @0263e10+1674
@@ -147,7 +147,7 @@ lend me that for a sec!{10}{01}{110c=Light}{7015b5}Take THIS!!”{10}{6f}{18}
 {19}{6001}{6140}{6211}{6e}{1101=Pastel}{7015a8}“...The Bell broke...”{10}{6f}{18}
 
 ### s028 m038 @0263e10+19b4
-{19}{6005}{6140}{6208}{6e}{1105=Morte}{70158b}“It's all right now... The “Shine Bell”
+{19}{6005}{6140}{6208}{6e}{1105=Morte}{70158b}“It's all right now... The ‘Shine Bell’
 has had its wish granted...
 Right, Fieren...?”{10}{6f}{18}
 
@@ -158,6 +158,6 @@ Right, Fieren...?”{10}{6f}{18}
 {19}{6001}{6140}{6211}{6e}{1101=Pastel}{7015a0}“...I see... You're right.”{10}{01}{6009}{6140}{6e}{1109=WinBee}{7015a7}“And they all lived happily ever after, bee.”{10}{01}{600a}{6140}{6203}{6e}{110a=GwinBee}{70159b}“Bee... so it would seem.”{10}{01}{600c}{6140}{6204}{6e}{110c=Light}{7015a3}“All right, everyone, let's go home!”{10}{01}{6f}{18}
 
 ### s028 m041 @0263e10+1ac8
-{19}{6005}{6140}{6202}{6e}{1105=Morte}{7014bd}“We took this “Dark Bell” to the
-“Mt. Niko Niko Ruins” to keep it
+{19}{6005}{6140}{6202}{6e}{1105=Morte}{7014bd}“We took this ‘Dark Bell’ to the
+‘Mt. Niko Niko Ruins’ to keep it
 as far from Greed's hands as we could.”{10}{6f}{18}

@@ -11,7 +11,7 @@
 {19}{12}Mayor{13}{70122f}“Light, you say his name is?
 This gentleman did a great deal
 for us, he did.{10}{01}{12}Mayor{13}{701207}Sadly, many people in my village
-collapsed in that “Black Fog”.
+collapsed in that ‘Black Fog’.
 But...{10}{01}{12}Mayor{13}{701212}Some of us, myself included, hid in
 the safe of the village Accessory shop,
 thanks to Light's quick thinking.{10}{01}{12}Mayor{13}{7011f9}That is why we are safe now.

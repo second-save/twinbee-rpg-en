@@ -6,7 +6,7 @@ Oh? Now, you must be...
 ### s040 m001 @02e6964+01cc
 {19}{6016}{6140}{6e}{1116=Fortune Teller}{701300}“...Heh heh heh...
 I've got a little bit of
-“power” myself, you see.{10}{01}{1116=Fortune Teller}{701326}Mind you, I'm nowhere near
+‘power’ myself, you see.{10}{01}{1116=Fortune Teller}{701326}Mind you, I'm nowhere near
 Morte or Fieren...”{10}{6f}{18}
 
 ### s040 m002 @02e6964+0248
@@ -21,7 +21,7 @@ Lately, they've been a little...{10}{01}{1116=Fortune Teller}{701396}Phew...”{
 {19}{6001}{6140}{6203}{6e}{1101=Pastel}{70136c}“...Lately they've been wh-what?”{10}{6f}{18}
 
 ### s040 m005 @02e6964+031c
-{19}{6016}{6140}{6e}{1116=Fortune Teller}{7012c7}“Hmm... Those kids always had “power”,
+{19}{6016}{6140}{6e}{1116=Fortune Teller}{7012c7}“Hmm... Those kids always had ‘power’,
 but just lately it's started
 growing again, by leaps and bounds.{10}{01}{1116=Fortune Teller}{7012c9}But you know...
 maybe something awful happened to them...

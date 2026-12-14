@@ -40,7 +40,7 @@ this evil thing's power in check.{10}{01}{110b=Melora}{7010ab}Who in the world a
 My voice reached you, didn't it?
 Your power saved me...{10}{01}{110b=Melora}{6200}{701084}My name is Melora. I have no body;
 I am a gathering of many minds...{10}{01}{110b=Melora}{701095}The truth is, disaster is about to strike
-the island known as “{2302}Donburi Island{2300}”.{10}{01}{110b=Melora}{70107c}I tried to warn Donburi Island's warriors,
+the island known as ‘{2302}Donburi Island{2300}’.{10}{01}{110b=Melora}{70107c}I tried to warn Donburi Island's warriors,
 {2301}TwinBee{2300}, {2301}WinBee{2300} and {2301}GwinBee{2300},
 but...{10}{01}{110b=Melora}{70108b}It seems even the thoughts I send
 are already blocked by an evil force.{10}{01}{110b=Melora}{6202}{70109f}By now, it seems the disaster

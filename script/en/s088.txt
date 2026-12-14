@@ -56,7 +56,7 @@ That girl is my little sister, {2301}Fieren{2300}.”{10}{01}{6006}{6140}{6e}{11
 {19}{6006}{6140}{6e}{1106=Fieren}{701189}“...Big sis.”{10}{01}{6005}{6140}{6206}{6e}{1105=Morte}{70117e}“So this is the one after all, Fieren.”{10}{01}{6f}{18}
 
 ### s088 m015 @0960db0+07d8
-{19}{6006}{6140}{6e}{1106=Fieren}{7011ab}“......”{10}{01}{6005}{6140}{6e}{1105=Morte}{701164}“...You don't have to say it. “Yes” is
+{19}{6006}{6140}{6e}{1106=Fieren}{7011ab}“......”{10}{01}{6005}{6140}{6e}{1105=Morte}{701164}“...You don't have to say it. ‘Yes’ is
 written all over your face.”{10}{01}{6f}{18}
 
 ### s088 m016 @0960db0+0838

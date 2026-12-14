@@ -154,25 +154,25 @@ All right, I'll teach you how to fish now.”{10}{6f}{18}
 
 ### s114 m033 @0bdd3e0+2068
 {19}{12}How to Play{13}“First, from the command menu, choose
-one item each from “{2302}Select Lure{2300}”
-and “{2302}Select Rod{2300}”.{10}{01}{12}How to Play{13}While the seabed map is shown,
-press the {0202} button to open the menu.{10}{01}{12}How to Play{13}After choosing, press “{2302}START{2300}” or the
+one item each from ‘{2302}Select Lure{2300}’
+and ‘{2302}Select Rod{2300}’.{10}{01}{12}How to Play{13}While the seabed map is shown,
+press the {0202} button to open the menu.{10}{01}{12}How to Play{13}After choosing, press ‘{2302}START{2300}’ or the
 {0201} button to return to the seabed map.{10}{01}{12}How to Play{13}With the seabed map shown, hold {0200} to
-cast the lure. Watch the “{2302}POWER{2300}” gauge
+cast the lure. Watch the ‘{2302}POWER{2300}’ gauge
 and release {0200} at the right moment.{10}{01}{12}How to Play{13}The more power you have,
 the farther the lure will fly.{10}{01}{12}How to Play{13}Once it lands, use {0200} to work the reel.
 Each lure moves and performs differently,
-so try out all kinds.{10}{01}{12}How to Play{13}When a fish bites, “{2302}HIT!{2300}” is shown.
-Once “{2302}HIT!{2300}” appears, reel in with {0200}
+so try out all kinds.{10}{01}{12}How to Play{13}When a fish bites, ‘{2302}HIT!{2300}’ is shown.
+Once ‘{2302}HIT!{2300}’ appears, reel in with {0200}
 and pull the lure all the way to shore.{10}{01}{12}How to Play{13}Reach the shore and the fish is caught!
-(“{2302}GET!{2300}” is shown, along with
+(‘{2302}GET!{2300}’ is shown, along with
 the fish you caught.){10}{01}{12}How to Play{13}After a HIT, mind the {2302}TENSION{2300} gauge.
 Too low, and your target gets away;
 too high, and it steals your lure.{10}{01}{12}How to Play{13}{2302}TENSION{2300} rises as you reel in with {0200}
 and drops when you press Left.{10}{01}{12}How to Play{13}The bigger the power gauge that rises
 as you reel, the more the target tires,
 and the faster your lure moves.{10}{01}{12}How to Play{13}Fishing ends when you run out of
-lures, or when you choose “{2302}EXIT{2300}”
+lures, or when you choose ‘{2302}EXIT{2300}’
 from the command menu.”{10}{6f}{18}
 
 ### s114 m034 @0bdd3e0+25b4

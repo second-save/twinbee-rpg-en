@@ -10,6 +10,6 @@ Could it be... psychic powers, bee?”{10}{6f}{18}
 
 ### s090 m003 @09955a0+02a0
 {19}{6005}{6140}{6202}{6e}{1105=Morte}{70111e}“Compared to other people... we do have
-a bit of a special “power”, but...{10}{01}{1105=Morte}{701107}That's all. Otherwise we're no different.
+a bit of a special ‘power’, but...{10}{01}{1105=Morte}{701107}That's all. Otherwise we're no different.
 Fieren and I are both
 just... ordinary girls.”{10}{6f}{18}

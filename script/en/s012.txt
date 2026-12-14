@@ -36,7 +36,7 @@ but the phone still won't connect.”{10}{6f}{18}
 ### s012 m008 @00d16b8+04c4
 {19}{12}Kid{13}“Guess what! The phone works again!
 Now I can enter the
-“RING RING Quiz”!{10}{01}{12}Kid{13}...Umm, so...
+‘RING RING Quiz’!{10}{01}{12}Kid{13}...Umm, so...
 Huh? What was the phone number
 for Wreath Castle Studio again...?”{10}{6f}{18}
 
@@ -55,7 +55,7 @@ I think it was OOX-O♥XO.{10}{01}{12}Kid{13}Huh?{10}{01}{12}Kid{13}Or was it OO
 I think it was OOX-O♥XO.{10}{01}{12}Kid{13}Huh?{10}{01}{12}Kid{13}Or was it OOX-X♥O♥...?”{10}{6f}{18}
 
 ### s012 m012 @00d16b8+06d0
-{19}{12}Kid{13}“The “RING RING Quiz” is
+{19}{12}Kid{13}“The ‘RING RING Quiz’ is
 all out of prizes!”{10}{6f}{18}
 
 ### s012 m013 @00d16b8+071c
@@ -67,12 +67,12 @@ all out of prizes!”{10}{6f}{18}
 ### s012 m015 @00d16b8+0758
 {19}{12}Radio{13}“Have YOU called in yet?
 It's the smash-hit phone-in quiz show,
-the “RING RING Quiz”!!{10}{01}{12}Radio{13}Answer every question right, and an
+the ‘RING RING Quiz’!!{10}{01}{12}Radio{13}Answer every question right, and an
 awesome prize is waiting for you!{10}{01}{12}Radio{13}Now, who's our next challenger?!”{10}{6f}{18}
 
 ### s012 m016 @00d16b8+083c
 {19}{12}Radio{13}“Have YOU called in yet?
 It's the smash-hit phone-in quiz show,
-the “RING RING Quiz”!!{10}{01}{12}Radio{13}Our champion {1400=主人公}
+the ‘RING RING Quiz’!!{10}{01}{12}Radio{13}Our champion {1400=主人公}
 has snagged the prize, so
 the quiz is taking a little break!{10}{01}{12}Radio{13}See you again someday!! Bye now!”{10}{6f}{18}

@@ -8,7 +8,7 @@ hasn't started broadcasting again...”{10}{6f}{18}
 
 ### s011 m002 @00d0da0+03e0
 {19}{12}Young Woman{13}“Hey, have you tried calling in to the
-“RING RING Quiz”? It's super popular now.”{10}{6f}{18}
+‘RING RING Quiz’? It's super popular now.”{10}{6f}{18}
 
 ### s011 m003 @00d0da0+0434
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Everybody's giving it a shot, huh.”
@@ -23,7 +23,7 @@ hasn't started broadcasting again...”{10}{6f}{18}
 {19}{12}Young Woman{13}“What a relief the phones are back.”{10}{6f}{18}
 
 ### s011 m006 @00d0da0+04f0
-{19}{12}Young Woman{13}“I heard the “RING RING Quiz”
+{19}{12}Young Woman{13}“I heard the ‘RING RING Quiz’
 is over now?”{10}{6f}{18}
 
 ### s011 m007 @00d0da0+0534
@@ -45,11 +45,11 @@ And now the phones are down too, huh.”{10}{6f}{18}
 {50ef}{6f}{18}
 
 ### s011 m011 @00d0da0+063c
-{19}{12}Young Man{13}“Sure, the “{2302}RING RING Quiz{2300}” goes on
+{19}{12}Young Man{13}“Sure, the ‘{2302}RING RING Quiz{2300}’ goes on
 the air as soon as the phones are back.”{10}{6f}{18}
 
 ### s011 m012 @00d0da0+069c
-{19}{12}Young Man{13}“The “RING RING Quiz” goes on the air
+{19}{12}Young Man{13}“The ‘RING RING Quiz’ goes on the air
 as soon as the phones are back.”{10}{6f}{18}
 
 ### s011 m013 @00d0da0+06f0
@@ -65,10 +65,10 @@ give us a call!”{10}{6f}{18}
 ### s011 m015 @00d0da0+078c
 {19}{12}Young Man{13}“You can win the prize here
 by answering every question right
-on the “RING RING Quiz”.”{10}{6f}{18}
+on the ‘RING RING Quiz’.”{10}{6f}{18}
 
 ### s011 m016 @00d0da0+07e8
-{19}{12}Young Man{13}“Give the “RING RING Quiz”
+{19}{12}Young Man{13}“Give the ‘RING RING Quiz’
 a try!”{10}{6f}{18}
 
 ### s011 m017 @00d0da0+082c

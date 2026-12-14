@@ -90,8 +90,8 @@ string in RAM is the old build's (fixed.tsv already has "Level"); recheck from a
 - checked, no bug: shop buy list names/prices/descriptions (shop1), sell (shop2D), "Thank you very much." / "...Just looking, huh..." (shop1/z2.png, shop2B/z1.png); Dandelion inn choices + card screens (work/debug/inn80s/z1.png, z2.png); s093 Man + choice (work/debug/s093b/z1.png, z2.png)
 
 ## 2026-12-15 scene tour (cold boot, build ce4ef461191b; tools/debug/tour.sh rows in tools/debug/tour.tsv; sheets work/debug/tour/NAME.png = text-box crops, frame numbers on the left)
-- [ ] s104 Madoka on the Ferris wheel (work/debug/tour/s104.png f003251) - text - gap after the opening quote: `“{6202}...Sorry` draws as "“ ...Sorry" (the {62xx} expression code after “ takes a cell); same order elsewhere? - "“ ...Sorry for dragging you along today."
-- [ ] s097 Melora (work/debug/tour/s097a.png f004511) - wording - nested quote uses double marks: "“Bee... “this time,” you said..." (use 'this time')
+- [x] (fixed: {62}/{63}/{70}/{84} commands no longer break the cell run (insert.QUIET)) s104 Madoka on the Ferris wheel (work/debug/tour/s104.png f003251) - text - gap after the opening quote: `“{6202}...Sorry` draws as "“ ...Sorry" (the {62xx} expression code after “ takes a cell); same order elsewhere? - "“ ...Sorry for dragging you along today."
+- [x] (fixed: inner quotes now ‘…’ in 22 scene files) s097 Melora (work/debug/tour/s097a.png f004511) - wording - nested quote uses double marks: "“Bee... “this time,” you said..." (use 'this time')
 - checked, no bug: s097a (Melora talk + question menu; circle loops on the first question), s108 (Warumon bomb), s114a sheets 1-2 (Lapis), s116 sheet 1 (TwinBee/Pastel, Renge Island), s121 sheet 1 (Warumon rowing)
 - shot, sheets not read yet: s097b s099b s100b s104_2 s110 s111 s112 s113 s114a_3/_4 s114b s114c s114d s115 s116_2 s117c s118_2 s119 s121_2 s122a-d s122f-j s122m s124 s125 s126 s127 s129 s130 s135
 - fired nothing (0 text pages; flags/room/spawn wrong): s098 s099a s100a s101 s102 s103 s106(b) s107(b) s109 s117a/b s123 s128 s131 s134a-d s136 s122e/k/l/n s097c

@@ -11,7 +11,7 @@ Is our radio broken or something?”{10}{6f}{18}
 
 ### s009 m002 @00a4544+0420
 {19}{12}Kid{13}“But... Mom's taking forever...
-She said she was going on a “quick” errand.
+She said she was going on a ‘quick’ errand.
 It's not quick at all!”{10}{6f}{18}
 
 ### s009 m003 @00a4544+0490
@@ -19,7 +19,7 @@ It's not quick at all!”{10}{6f}{18}
 
 ### s009 m004 @00a4544+04b0
 {19}{12}Kid{13}“Mom says this radio
-“isn't broken”, but
+‘isn't broken’, but
 I can't hear anything!”{10}{6f}{18}
 
 ### s009 m005 @00a4544+0508
@@ -29,11 +29,11 @@ I can't hear anything!”{10}{6f}{18}
 {50ef}{6f}{18}
 
 ### s009 m006 @00a4544+0588
-{19}{12}Kid{13}“I wanna hear the “RING RING Quiz”!
+{19}{12}Kid{13}“I wanna hear the ‘RING RING Quiz’!
 That show gives out awesome prizes!”{10}{6f}{18}
 
 ### s009 m007 @00a4544+05ec
-{19}{12}Kid{13}“I wanna hear the “RING RING Quiz”!
+{19}{12}Kid{13}“I wanna hear the ‘RING RING Quiz’!
 That show gives out awesome prizes!”{10}{6f}{18}
 
 ### s009 m008 @00a4544+0650
@@ -89,12 +89,12 @@ And you too, of course, {1400=主人公}.”{10}{6f}{18}
 ### s009 m021 @00a4544+0908
 {19}{12}Radio{13}“Have YOU called in yet?
 It's the smash-hit phone-in quiz show,
-the “RING RING Quiz”!!{10}{01}{12}Radio{13}Answer every question right, and an
+the ‘RING RING Quiz’!!{10}{01}{12}Radio{13}Answer every question right, and an
 awesome prize is waiting for you!{10}{01}{12}Radio{13}Now, who's our next challenger?!”{10}{6f}{18}
 
 ### s009 m022 @00a4544+09ec
 {19}{12}Radio{13}“Have YOU called in yet?
 It's the smash-hit phone-in quiz show,
-the “RING RING Quiz”!!{10}{01}{12}Radio{13}Our champion {1400=主人公}
+the ‘RING RING Quiz’!!{10}{01}{12}Radio{13}Our champion {1400=主人公}
 has snagged the prize, so
 the quiz is taking a little break!{10}{01}{12}Radio{13}See you again someday!! Bye now!”{10}{6f}{18}

@@ -54,7 +54,7 @@ Koff koff... I c-can't die yet...”{10}{6f}{18}
 
 ### s131 m011 @0d337a0+0b24
 {19}{12}Old Man{13}“Phew... I got to see the
-“Secrets of the World Show”... {1400=主人公},
+‘Secrets of the World Show’... {1400=主人公},
 thank you so very much...”{10}{6f}{18}
 
 ### s131 m012 @0d337a0+0b88

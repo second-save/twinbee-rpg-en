@@ -4,7 +4,7 @@
 
 ### s100 m001 @0a6fac0+062c
 {19}{12}Young Woman{13}“I came today to ride
-the “Big Bang Shaker”.”{10}{6f}{18}
+the ‘Big Bang Shaker’.”{10}{6f}{18}
 
 ### s100 m002 @0a6fac0+0678
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“Lucky you.”
@@ -13,11 +13,11 @@ the “Big Bang Shaker”.”{10}{6f}{18}
 {50ef}{6f}{18}
 
 ### s100 m003 @0a6fac0+06cc
-{19}{12}Young Woman{13}“...I wonder if the “Big Bang Shaker”
+{19}{12}Young Woman{13}“...I wonder if the ‘Big Bang Shaker’
 is over that way.”{10}{6f}{18}
 
 ### s100 m004 @0a6fac0+0710
-{19}{12}Young Woman{13}“I wonder if the “Big Bang Shaker”
+{19}{12}Young Woman{13}“I wonder if the ‘Big Bang Shaker’
 is over that way.”{10}{6f}{18}
 
 ### s100 m005 @0a6fac0+0750
@@ -38,10 +38,10 @@ Hang in there!”{10}{6f}{18}
 {50ef}{6f}{18}
 
 ### s100 m009 @0a6fac0+082c
-{19}{12}Boy{13}“I'm gonna ride the “Big Bang Shaker”!”{10}{6f}{18}
+{19}{12}Boy{13}“I'm gonna ride the ‘Big Bang Shaker’!”{10}{6f}{18}
 
 ### s100 m010 @0a6fac0+0864
-{19}{12}Boy{13}“I'm riding the “Big Bang Shaker”!”{10}{6f}{18}
+{19}{12}Boy{13}“I'm riding the ‘Big Bang Shaker’!”{10}{6f}{18}
 
 ### s100 m011 @0a6fac0+089c
 {19}{12}Boy{13}“Ah, ah, it's {1400=主人公}!

@@ -103,7 +103,7 @@ pretty much back to normal now.”{10}{6f}{18}
 
 ### s029 m024 @02ac380+0ba0
 {19}{12}Woman{13}“Once you have more allies, try
-“{2302}Reorder{2300}” in the menu.
+‘{2302}Reorder{2300}’ in the menu.
 You've got to use more than the hammer.”{10}{6f}{18}
 
 ### s029 m025 @02ac380+0c10
@@ -116,7 +116,7 @@ You've got to use more than the hammer.”{10}{6f}{18}
 {19}{12}Woman{13}“Hm? Did I just say something?”{10}{6f}{18}
 
 ### s029 m027 @02ac380+0c78
-{19}{12}Woman{13}“Try “{2302}Reorder{2300}” in the menu?
+{19}{12}Woman{13}“Try ‘{2302}Reorder{2300}’ in the menu?
 I said that? Me?
 Oh my... I don't remember a thing...”{10}{6f}{18}
 

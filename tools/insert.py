@@ -30,7 +30,10 @@ def load_blocks(lang):
     return out
 
 
-def en_bytes(text):
+QUIET = ('{23', '{62', '{63', '{70', '{84')          # commands that draw nothing (colour, face, voice, wait)
+
+
+def en_bytes(text, quiet=QUIET):
     """Dialogue text -> bytes. An odd run leaves a blank half cell; when the next run on the same row follows
     only colour commands ({23xx}), it starts with a single-letter code that fills that half (the writer's S
     path), or drops its leading space (the blank half is the space): no double gap around highlighted names."""
@@ -41,7 +44,7 @@ def en_bytes(text):
         elif part.startswith('{'):
             out += bytes.fromhex(part[1:-1])
             if part in ('{c1}', '{1400}'): var = True      # hero name: its length (cell parity) is only known at runtime
-            elif not part.startswith('{23'): half = var = False
+            elif not part.startswith(quiet): half = var = False
         elif var:   # after the hero name: single letters (adapt to any parity) up to the first space, which absorbs a gap
             n = part.find(' ') + 1 or len(part)
             out += b''.join(eng.encode(c) for c in part[:n]); half = var = False
@@ -52,6 +55,12 @@ def en_bytes(text):
             if part: out += eng.encode(part); half = len(part) % 2 == 1
             else: half = False
     return bytes(out) + b'\x00'
+
+
+def en_fit(text, cap):
+    """en_bytes, or the colour-only rule when the full one doesn't fit a fixed slot (it can cost a few bytes)."""
+    b = en_bytes(text)
+    return b if len(b) <= cap else en_bytes(text, ('{23',))
 
 
 assert en_bytes('ab{2301}cd') == script.from_text('ab{2301}cd', eng.encode)

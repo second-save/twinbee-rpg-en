@@ -23,7 +23,7 @@ to get the line to Donburi Island back.”{10}{6f}{18}
 ### s093 m005 @0995ef8+0338
 {19}{12}Young Man{13}“You can win the prize here
 if you answer every question right
-in the “RING RING Quiz”!”{10}{6f}{18}
+in the ‘RING RING Quiz’!”{10}{6f}{18}
 
 ### s093 m006 @0995ef8+0394
 {19}{6000}{6140}{6e}{1100=主人公}{3000}“I'll give it a shot.”
@@ -32,14 +32,14 @@ in the “RING RING Quiz”!”{10}{6f}{18}
 {50ef}{6f}{18}
 
 ### s093 m007 @0995ef8+03e8
-{19}{12}Young Man{13}“Go on, give the “RING RING Quiz”
+{19}{12}Young Man{13}“Go on, give the ‘RING RING Quiz’
 your best shot!”{10}{6f}{18}
 
 ### s093 m008 @0995ef8+042c
 {19}{12}Man{13}“Oh! It's {1400=主人公}, with a perfect score!
 Congratulations!!
 Here's your prize!!{10}{01}{12}Man{13}Congratulations, really!”{10}{01}
-“Received “DHA Gold”.”{10}{01}{6f}{18}
+“Received ‘DHA Gold’.”{10}{01}{6f}{18}
 
 ### s093 m009 @0995ef8+04b8
 {19}{12}Man{13}“Call again soon!”{10}{6f}{18}
@@ -55,7 +55,7 @@ Congratulations, really!”{10}{01}
 {19}{12}Man{13}“We're all out of prizes now!”{10}{6f}{18}
 
 ### s093 m012 @0995ef8+05a4
-{19}{12}Young Man{13}“Go on, give the “RING RING Quiz”
+{19}{12}Young Man{13}“Go on, give the ‘RING RING Quiz’
 your best shot!”{10}{6f}{18}
 
 ### s093 m013 @0995ef8+05e8

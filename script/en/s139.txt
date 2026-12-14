@@ -28,7 +28,7 @@ Right?”{10}{6f}{18}
 
 ### s139 m007 @0d92450+0484
 {19}{600f}{6140}{6206}{6e}{110f=Warumon}{7014ac}“Well, that mech I built the other day,
-you know, the “Iron King Mk-III”... I went
+you know, the ‘Iron King Mk-III’... I went
 a teensy bit into debt to build it.”{10}{6f}{18}
 
 ### s139 m008 @0d92450+0504
