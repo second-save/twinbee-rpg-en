@@ -66,9 +66,13 @@
    now, still fragments from a stale savestate: needs a cold-boot defeat).
 1. Decide renderer per non-v row: column 7 `d` = shown by the dialogue writer (pair codes) — battle
    messages (EXE 0x8017F5CC..) are suspects; check in-game.
-2. Small-font (`E` lead, 12×8, VRAM (0x1C0,0x180) 2bpp) strings are NOT extracted (textscan sees only `F`):
-   item list names (EXE item records: ptr0 = E name, ptr1 = F name, ptr2 = description), sprite renderers
-   FUN_80114FA0/801150E8. Needs an E code table (OCR the small font) and a small-font glyph cache (6×8 letters).
+2. DONE 2026-12-14: small-font (`E` lead) strings: `tools/small.py extract` → script/ja/small.tsv (246:
+   battle menus, items, skills, party/enemy names, field item menu, Mixer LEVEL, card slots, sound-test
+   titles) → script/en/small.tsv (capitals) → build (narrow 5×7 letters + two-letter cells in unused kana
+   cells, renderer advance cave). Cold-boot checked: battle menus/target/lists/status name, field item menu,
+   Mixer "LEVEL 0", card slots (work/small/b3, work/play/sm1, sm2). Left: field-menu tabs (ベルパワー..
+   ならびかえ, Mixer/Item side tags) are UV sprites into the kana cells, not strings (find their UV table);
+   "LOADING、、、" keeps its wide 、. Enemy names are my romanizations (Radi/Caro from the quiz script).
 3. Battles and field menu: unreached. Playtest p1 (work/play/p1, 170 steps from work/field.mcd) found no
    exit from the dig site after the Black Fog cutscene (exits/triggers listed in its report, docs/bugs.md);
    no menu button early (start = options, triangle zoom, L1/R1/R2 camera, cross dash). Build a debug warp:

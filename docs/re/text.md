@@ -97,7 +97,19 @@ Order is game-specific (common kanji, then digits/Latin, kana interleaved by row
 - FUN_80114B9C: StoreImage/LoadImage blit of font cells into a texture (`F` 16×12, `E` small 12×8 font at
   VRAM (0x1C0,0x180) 2bpp, `9x` digits). No EXE caller: overlays call it via the runtime jump table at
   0x800E0000 (built at boot, below the EXE; overlays use `lui at,0x800e; lw at,X(at); jr at` stubs).
-- FUN_80114FA0 / FUN_801150E8: `E` small-font sprites (12×8).
+- FUN_80114FA0 / FUN_801150E8: `E` small-font sprites (12×8; advance 10 / 12 px). Cell: u = (lead&1)*128 +
+  (lo&15)*12, v = 192 + (hi-8)*8 in tpage 0x17 (VRAM (448,448)); lead&2 picks the plane (bits 0-1 / 2-3) via
+  the CLUT. Font image on disc: DATA 0x11BE868 (E0/E2 half) and 0x11BF868 (E1/E3), 64 bytes/row, 64 rows.
+  Code table = `tools/small.py` PAGES (E0: 0-9, space, 「」『』(), A-Z, -!?♡★, hiragana; E1: rest of hiragana,
+  №; E2: small kana + katakana; E3: small katakana, ー, symbols, bold digits, FUL!!).
+  Strings: `[count][Ex yy]..00`, count byte at a word-aligned slot = width in 12-px units (menus centre with
+  x = (W - count*12)/2, FUN_8011da9c / 8011db64; FUN_8010f1f8 right-aligns with count*10). EXE: battle menus
+  0x9e289.., item records (ptr0 E name, ptr1 F name, ptr2 description) 0x9f0a5.., party names 0x9d9b9..
+  (table 0x8017e8ac); DATA overlays: enemy names, skills, field item menu, Mixer "レベル" (00-preceded).
+  **English** (`tools/small.py`, script/*/small.tsv, 246 rows): E0 90–C5 redrawn as a narrow 5×7 font (one
+  letter, 6 px), unused kana cells redrawn as two-letter cells; a cave (0x801940D0) makes both renderers advance
+  6 px after a narrow letter, 12 px after kana/two-letter cells, as before after digits/B spaces. The field-menu
+  tabs (ベルパワー..ならびかえ, Mixer tag) are sprites pointing straight at kana cells: those kana are never reused.
 - **English for these = glyph cache** (`tools/cache.py`): each two-letter pair used by a fixed string is drawn
   at build time into a font cell that only held Japanese (849 cells; left strip rows 0–47/128–143 are
   rewritten at runtime and avoided). Rows of `script/en/fixed.tsv` encode with the cache unless column 7 = `d`
