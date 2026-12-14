@@ -300,8 +300,8 @@ prize, 1,000,000 yen cash, goes home!!”{10}{6f}{18}
 {19}{12}Raffle Man{13}“And your ball comes out... black!”{10}{6f}{18}
 
 ### s134 m073 @0d5f890+23b0
-{19}{12}Raffle Man{13}“Here you go, sir:
-second prize, “Fero Medicine”, goes home.
+{19}{12}Raffle Man{13}“Here you go:
+second prize, ‘Love Potion’, goes home.
 Second prize! That's pretty amazing.”{10}{6f}{18}
 
 ### s134 m074 @0d5f890+2418
@@ -312,7 +312,7 @@ Second prize! That's pretty amazing.”{10}{6f}{18}
 {19}{12}Raffle Man{13}“And your ball comes out... red!”{10}{6f}{18}
 
 ### s134 m076 @0d5f890+248c
-{19}{12}Raffle Man{13}“Here you go, sir:
+{19}{12}Raffle Man{13}“Here you go:
 third prize, “Fruit Set”, goes home.”{10}{6f}{18}
 
 ### s134 m077 @0d5f890+24d0
@@ -323,7 +323,7 @@ third prize, “Fruit Set”, goes home.”{10}{6f}{18}
 {19}{12}Raffle Man{13}“And your ball comes out... blue!”{10}{6f}{18}
 
 ### s134 m079 @0d5f890+2544
-{19}{12}Raffle Man{13}“Here you go, sir:
+{19}{12}Raffle Man{13}“Here you go:
 fourth prize, “Refresh Drink”, goes home.”{10}{6f}{18}
 
 ### s134 m080 @0d5f890+2590
@@ -334,7 +334,7 @@ fourth prize, “Refresh Drink”, goes home.”{10}{6f}{18}
 {19}{12}Raffle Man{13}“And your ball comes out... yellow!”{10}{6f}{18}
 
 ### s134 m082 @0d5f890+2604
-{19}{12}Raffle Man{13}“Here you go, sir:
+{19}{12}Raffle Man{13}“Here you go:
 fifth prize, “Orange Juice”, goes home.”{10}{6f}{18}
 
 ### s134 m083 @0d5f890+264c

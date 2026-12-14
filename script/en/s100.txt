@@ -103,4 +103,4 @@ I won't let you meddle any further!”{10}{6f}{18}
 
 ### s100 m025 @0a6fac0+0bf0
 {19}{12}Gabriel{13}“{03}Ngh... must... report...
-...Lord... Ree......”{10}{6f}{18}
+...Lord... Gree......”{10}{6f}{18}

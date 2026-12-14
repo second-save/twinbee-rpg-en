@@ -416,7 +416,7 @@ dolphins have taken a liking to you.”{10}{6f}{18}
 
 ### s114 m089 @0bdd3e0+3760
 {19}
-“Got the ‘Fero Medicine’.”{10}{18}
+“Got the ‘Love Potion’.”{10}{18}
 
 ### s114 m090 @0bdd3e0+3788
 {19}{6004}{6140}{6200}{6e}{1104=Salute}{7013d2}“Well, shall we get going?

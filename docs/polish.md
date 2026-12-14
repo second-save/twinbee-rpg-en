@@ -51,3 +51,35 @@
 - [ ] s087 m000 - {143c} dropped, bare "?" left: restore {143c}
 - [ ] s074 m040 vs s076 m062 - "the Cinnamon Lab" vs "Cinnamon Lab": pick one
 - [ ] s081 m034 - Shiizu "In for a penny..." -> "Couldn't exactly bail halfway..."
+
+## ch05 (s089-s107)
+- [ ] s092 m000-m002 vs s094 m000-m002 - duplicate WinBee/Puppeton lines worded differently: unify (s092 set), "bee.." -> "bee..."
+- [ ] s096 m002 - "...S-s-s-someone's there!!..." -> "S-s-s-someone's there!!"
+- [ ] s097 m009 - "a gathering of minds" -> "a collective consciousness"
+- [ ] s098 m029/m035/m069 - "R-...really?!" -> "R... really?!"
+- [ ] s098 m045 - "Thanks a lot for this time." -> "Thanks for everything."
+- [ ] s098 m068 - Madoka queasy joke: "...Urgh... I think I'm gonna be sick..."
+- [ ] s099 m016 - "Riding?" -> "Want to ride?"
+- [ ] s105 m003 - hero name twice in one sentence
+- [ ] s107 m000 - "That's bad for my heart" -> "My heart can't take this..."
+
+## ch06 (s108-s122)
+- [ ] s114 m071 - TwinBee's line lacks ", bee."
+- [ ] s114 m092 - stiff Salute question (reviewer suggestion in report)
+- [ ] s110 m001 - "Fresh as ever!" -> "Fresh as a fish!" (ぴちぴち pun)
+- [ ] s117 m000/m002 - "guestbook" -> "guest book"
+- [ ] s122 m016/m017 - "one more time" not in JP
+- [ ] s122 m178/m180 - Shiizu sounds like Salute: "Heh, getting all worked up like that just makes it more suspicious."
+- [ ] s122 m188 - "built by Dr. Warumon for you" -> "As you'd expect from a machine Dr. Warumon built."
+- [ ] s122 m202 - "Could it be that 'Dark Bell' from before?!"
+- [ ] s121 m003 vs s122 m250 - "TwinBee and friends" / "TwinBee and company": pick one
+
+## ch07 (s123-s139)
+- [ ] Raffle Ticket capitalisation varies (s126, s128, s131-s136): "Got a Raffle Ticket." everywhere
+- [ ] s123 m006, s128 m014 - nested quotes around Black Fog
+- [ ] s133 m002 - "Welcome iiin, sugar~♥" -> "Welcome, sugar~♥"
+- [ ] s137 m000/m019 - two-dot ellipses -> "..."
+- [ ] s138 m003 - "Oiii!" -> "Hey! Wait! I said wait! Heeey!"
+- [ ] s131 m022 - "Let's tidy them up" loses the threat -> "Let's finish them off, then."
+- [ ] s123 m006, s128 m014 - Cinnamon: "TwinBee, my boy, can you hear me?"
+- [ ] {1418} rendered "......" in s123-s130, "..." from s131: normalise

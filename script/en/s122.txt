@@ -33,28 +33,28 @@ I'm a teeny bit lonely, bee...”{10}{6f}{18}
 {19}{6002}{6140}{6e}{1102=Mint}{7015e6}“Baabu baabu. Babuu baaabuu baabu.”{10}{6f}{18}
 
 ### s122 m009 @0cad410+3014
-{19}{600a}{6140}{6e}{110a=GwinBee}{7015f5}“{1400=主人公}, she says it was fun, like
+{19}{600a}{6140}{6e}{110a=GwinBee}{7015f5}“{1400=主人公}, he says it was fun, like
 having a big sibling, bee...”{10}{6f}{18}
 
 ### s122 m010 @0cad410+3058
 {19}{6002}{6140}{6e}{1102=Mint}{7015e6}“Baabu baabu. Babuu baaabuu baabu.”{10}{6f}{18}
 
 ### s122 m011 @0cad410+3090
-{19}{600a}{6140}{6e}{110a=GwinBee}{7015f5}“{1400=主人公}, she says it was fun, like
+{19}{600a}{6140}{6e}{110a=GwinBee}{7015f5}“{1400=主人公}, he says it was fun, like
 having a big sibling, bee...”{10}{6f}{18}
 
 ### s122 m012 @0cad410+30d4
 {19}{6002}{6140}{6e}{1102=Mint}{7015e6}“Baabu baabu. Babuu baaabuu baabu.”{10}{6f}{18}
 
 ### s122 m013 @0cad410+310c
-{19}{600a}{6140}{6e}{110a=GwinBee}{7015f5}“{1400=主人公}, she says it was fun, like
+{19}{600a}{6140}{6e}{110a=GwinBee}{7015f5}“{1400=主人公}, he says it was fun, like
 having a big sibling, bee...”{10}{6f}{18}
 
 ### s122 m014 @0cad410+3150
 {19}{6002}{6140}{6e}{1102=Mint}{7015e6}“Baabu baabu. Babuu baaabuu baabu.”{10}{6f}{18}
 
 ### s122 m015 @0cad410+3188
-{19}{600a}{6140}{6e}{110a=GwinBee}{7015f5}“{1400=主人公}, she says it was fun, like
+{19}{600a}{6140}{6e}{110a=GwinBee}{7015f5}“{1400=主人公}, he says it was fun, like
 having a big sibling, bee...”{10}{6f}{18}
 
 ### s122 m016 @0cad410+31cc
@@ -224,7 +224,7 @@ the place when he got here, too.”{10}{01}{6f}{18}
 
 ### s122 m054 @0cad410+3f54
 {19}{6001}{6140}{6202}{6e}{1101=Pastel}{701196}“I see...{10}{01}{1101=Pastel}{6200}{70110d}I don't think Mint went very far
-from where she and I split up,
+from where he and I split up,
 so I'll go look for Mint first.{10}{01}{1101=Pastel}{701144}Please, {1400=主人公}.
 Will you ride TwinBee...?
 I want you to come with me.”{10}{01}{6f}{18}
@@ -501,8 +501,8 @@ the beast standing here.”{10}{6f}{18}
 {19}{6002}{6140}{6e}{1102=Mint}{70137f}“Babaabuu. Baaabu. Babu.”{10}{6f}{18}
 
 ### s122 m119 @0cad410+5448
-{19}{600a}{6140}{6202}{6e}{110a=GwinBee}{70131d}“She says she already takes baths with
-Pastel, so she's seen plenty. No need
+{19}{600a}{6140}{6202}{6e}{110a=GwinBee}{70131d}“He says he already takes baths with
+Pastel, so he's seen plenty. No need
 to peek now, bee.”{10}{6f}{18}
 
 ### s122 m120 @0cad410+54b0
@@ -520,9 +520,9 @@ to decipher it, I'm afraid...”{10}{6f}{18}
 {19}{6002}{6140}{6e}{1102=Mint}{70135a}“Baabu. Babaabu baabuu. Baaabu.”{10}{6f}{18}
 
 ### s122 m124 @0cad410+55d4
-{19}{600a}{6140}{6202}{6e}{110a=GwinBee}{70130c}“She says she looked it all over...
+{19}{600a}{6140}{6202}{6e}{110a=GwinBee}{70130c}“He says he looked it all over...
 but without a proper machine,
-she can't read all of it, bee.”{10}{6f}{18}
+he can't read all of it, bee.”{10}{6f}{18}
 
 ### s122 m125 @0cad410+5634
 {19}{600d}{6140}{6e}{110d=Cinnamon}{701369}“Oh, Mint, so you can read
@@ -532,7 +532,7 @@ a little of it, then?”{10}{6f}{18}
 {19}{6002}{6140}{6202}{6e}{1102=Mint}{70133c}“Babuu. Buuu. Baabu.”{10}{6f}{18}
 
 ### s122 m127 @0cad410+56a0
-{19}{600a}{6140}{6e}{110a=GwinBee}{70132e}“She says this part seems to
+{19}{600a}{6140}{6e}{110a=GwinBee}{70132e}“He says this part seems to
 say ‘{2301}Melora{2300}’, bee...
 ...Bee-bee?”{10}{6f}{18}
 
@@ -545,7 +545,7 @@ Princess Melora, bee?”{10}{6f}{18}
 {19}{6002}{6140}{6202}{6e}{1102=Mint}{7013a7}“Babu.”{10}{6f}{18}
 
 ### s122 m130 @0cad410+5754
-{19}{600a}{6140}{6202}{6e}{110a=GwinBee}{701385}“...She says probably, bee.”{10}{6f}{18}
+{19}{600a}{6140}{6202}{6e}{110a=GwinBee}{701385}“...He says probably, bee.”{10}{6f}{18}
 
 ### s122 m131 @0cad410+577c
 {19}{6001}{6140}{620b}{6e}{1101=Pastel}{7012ea}“Oh! Now that I think of it, inside the ruins
@@ -619,7 +619,7 @@ Oh, now that you mention it.”{10}{6f}{18}
 
 ### s122 m146 @0cad410+5c54
 {19}{600d}{6140}{6202}{6e}{110d=Cinnamon}{7012f4}“Well, I can't say for sure, but you know,
-near Cape Eternity Station on the Crab Train,
+near Eternal Cape Station on the Crab Train,
 there are ruins being excavated right now.”{10}{6f}{18}
 
 ### s122 m147 @0cad410+5cd0
