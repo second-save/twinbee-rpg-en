@@ -57,12 +57,16 @@
 2. Small-font (`E` lead, 12×8, VRAM (0x1C0,0x180) 2bpp) strings are NOT extracted (textscan sees only `F`):
    item list names (EXE item records: ptr0 = E name, ptr1 = F name, ptr2 = description), sprite renderers
    FUN_80114FA0/801150E8. Needs an E code table (OCR the small font) and a small-font glyph cache (6×8 letters).
-3. Field main menu: not opened yet (start = options; triangle/square/select/L1/R1 did nothing at the start
-   of the game — maybe locked early). Debug leftovers: field debug menu overlay (sector 5011), AREA_ID list
-   (sector 9374) — look for how they are enabled (debug tool, phase 2).
-4. Still Japanese: title menu, memory card screens (some rows now in fixed.tsv), character profile attract
-   mode (title idle), name entry buttons (graphics), intro "たすけて・・・" (sector 9417), overlay-embedded
-   dialogue (DATA 3475–3525, VM scripts outside message tables).
+3. Battles and field menu: unreached. Playtest p1 (work/play/p1, 170 steps from work/field.mcd) found no
+   exit from the dig site after the Black Fog cutscene (exits/triggers listed in its report, docs/bugs.md);
+   no menu button early (start = options, triangle zoom, L1/R1/R2 camera, cross dash). Build a debug warp:
+   AREA_ID enum = reversed name list in DATA sector 9374 (btest01..09 = 176..184); find the area variable.
+   play.py needs `export PCSX_REDUX=$PWD/tools/redux/pcsx-redux`.
+4. Still Japanese: memory card screen graphics (ロード tag, slot buttons = small font E), character profile
+   attract mode (title idle). DONE 2026-12-14 (tools/title.py, cold-boot checked): title buttons, logo
+   subtitle, name-entry buttons (ABC/ABC/Del), name pop-up (fixed.tsv rows), intro line.
+   Intro route: cold boot, play.py circle steps; the Melora choices need down+circle three times
+   (s137: 何もしない first), then "All right" is the FIRST option (down there = refuse = loop).
 5. Reviewer pass of the scene script; `{12}` header colour (green in JP) lost — writer uses plane-3 CLUT.
 
 ## Open questions for the user
