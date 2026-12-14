@@ -87,3 +87,5 @@ s133b	6000	--var CHAPTER=6 --var MAP=3470 --var FLAGS=0x225 --var CIRCLE=90 --va
 s135b	6000	--var CHAPTER=6 --var MAP=3370 --var "FLAGS='0x224,0x225'" --var CIRCLE=90 --var WAIT=300
 s107b	6000	--var MAP=3354 --var X=1534 --var Z=591 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x148'" --var CIRCLE=90 --var WAIT=300 --var DOWN=1
 s107c	6000	--var MAP=3354 --var X=1534 --var Z=591 --var "FLAGS='0-0x18,0x1e,0x1f,0x2c,0x34,0x1e8,0x1e9,0x2de,0x148'" --var CIRCLE=90 --var WAIT=300 --var DOWN=2
+s096	7000	--var CHAPTER=4 --var MAP=3633 --var FLAGS=0x135 --var CIRCLE=90 --var WAIT=300
+s096b	7000	--var CHAPTER=4 --var MAP=3633 --var FLAGS=0x135 --var CIRCLE=90 --var WAIT=300 --var DOWN=1

@@ -32,9 +32,12 @@ def name(s):
         if k in SIG: return '/'.join(SIG[k])
     return hex(s)
 cur = u(u(0x801ACE04) + 0x17 * 4)
-a = cur
-while u(a + 0x48) and h(u(a + 0x48) + 0x6C) > 0: a = u(a + 0x48)  # back to the first room
-while 0x80000000 <= a < 0x80200000 and h(a + 0x6C) > 0:
+a, seen = cur, {cur}
+while u(a + 0x48) and h(u(a + 0x48) + 0x6C) > 0 and u(a + 0x48) not in seen:  # back to the first room
+    a = u(a + 0x48); seen.add(a)
+seen = set()
+while 0x80000000 <= a < 0x80200000 and h(a + 0x6C) > 0 and a not in seen:  # the chain can be circular
+    seen.add(a)
     s = u(a + 0x34)
     print(f'{h(a + 0x6C)}{" *" if a == cur else "  "} scene {name(s)}')
     a = u(a + 0x4C)

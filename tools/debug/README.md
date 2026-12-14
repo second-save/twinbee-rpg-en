@@ -109,6 +109,6 @@ page of text (12 per sheet: NAME.png, NAME_2.png..; frame list in NAME.txt). Re-
   3450 s136, 3460 s127; 302/304 (T18/T24 rooms) s123-s136 groups, 304 = s134's objects.
   Interior spawns (exits.py on 340/301/302): 3490 1125,315; 3510 1035,315; 3540 1170,450; 3550 1170,360;
   3560 484,1755; 3380 495,405; 3390 495,450; 3400 1856,450; 3370 506,315.
-- Not located yet: s094 (WinBee after the fog), s096 (Pastel's bath, flags 135-139 of s084/s042), s120 (Dragon
+- Not located yet: s094 (WinBee after the fog), s120 (Dragon
   Heads), s103 (not 1330; check rooms.py on more maps); scanned without a hit: 30-410 step 10, 1000-1600 step 10, 3000-3720 step 10, 1161-1169,
   1181-1189, 1351-1359, 3631-3639.
