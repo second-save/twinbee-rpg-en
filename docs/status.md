@@ -52,6 +52,8 @@
   item-use and minigame boxes need a route to a battle (walking near the start gave none, work/run/w1).
 
 ## Next
+0. Running 2026-12-14: playtest p2 (work/play/p2, from p1/0044, map display hint) and story pass ch01-04
+   (work/qa/story, tools/pairs.py; ch05-07 still to dispatch). Save verdicts per references/translation.md.
 1. Decide renderer per non-v row: column 7 `d` = shown by the dialogue writer (pair codes) — battle
    messages (EXE 0x8017F5CC..) are suspects; check in-game.
 2. Small-font (`E` lead, 12×8, VRAM (0x1C0,0x180) 2bpp) strings are NOT extracted (textscan sees only `F`):
@@ -65,8 +67,9 @@
    0x2004, place たまご); plan: find the area byte (diff two saves / trace the field loader), write 176 into a
    copy of work/field.mcd (mind any checksum), load it -> battle test map. RAM dump: tools/lua/vdump.lua.
    play.py needs `export PCSX_REDUX=$PWD/tools/redux/pcsx-redux`.
-4. Still Japanese: memory card screen graphics (ロード tag, slot buttons = small font E), character profile
-   attract mode (title idle). DONE 2026-12-14 (tools/title.py, cold-boot checked): title buttons, logo
+4. Still Japanese: the small scaled logo subtitle in the title-idle profile demo (6 px tall, left as is);
+   memory card screens now English (CARD SLOT n via tools/small.py: the small font has 0-9 A-Z; Load/Save/
+   Delete tags in title.py). Small-font item names: encode in capitals with small.SMALL_MAP once extracted. DONE 2026-12-14 (tools/title.py, cold-boot checked): title buttons, logo
    subtitle, name-entry buttons (ABC/ABC/Del), name pop-up (fixed.tsv rows), intro line.
    Intro route: cold boot, play.py circle steps; the Melora choices need down+circle three times
    (s137: 何もしない first), then "All right" is the FIRST option (down there = refuse = loop).
