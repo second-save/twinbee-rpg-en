@@ -35,7 +35,7 @@ def buttons(a):
     return out
 
 
-def text_mask(label, span=(1, 10)):
+def text_mask(label, span=(1, 10), bold=True):
     """bold label (np bool, 12 rows)."""
     g = {name: (adv, rows) for name, adv, rows in eng.GLYPHS}
     cols = []
@@ -47,7 +47,7 @@ def text_mask(label, span=(1, 10)):
     m = np.hstack(cols)
     m = m[span[0]:span[1]]                                        # default: caps rows 1-9, no descenders
     m = np.pad(m, ((0, 0), (0, 1)))
-    m[:, 1:] |= m[:, :-1]                                       # bold: smear one column right
+    if bold: m[:, 1:] |= m[:, :-1]                              # bold: smear one column right
     return m
 
 
@@ -100,7 +100,31 @@ def apply(dat):
             assert len(p) <= room[o], (hex(o), len(p), room[o])
             dat[o:o + room[o]] = p + b'\0' * (room[o] - len(p))
     name_buttons(dat)
+    tags(dat, room)
 
+
+# Memory card screen tags ロード/セーブ/デリート: LZ blob (128x128 4bpp at VRAM (512,0)); per tag (first text
+# row, fill, shadow); text index 1. Lettering area cols 84-122 (the pill continues in the next texture).
+TAG_BLOB, TAGS = 0x17D79B4, [(85, 6, 0xD, 'Load'), (101, 5, 0xE, 'Save'), (117, 7, 0xF, 'Delete')]
+
+
+def tags(dat, room):
+    o = TAG_BLOB
+    b = np.frombuffer(lz.decompress(bytes(dat[o:o + 16 + room[o]]))[0], np.uint8).reshape(128, 64)
+    p = np.zeros((128, 128), np.uint8); p[:, 0::2] = b & 15; p[:, 1::2] = b >> 4
+    for y0, fill, shadow, label in TAGS:
+        reg = p[y0 - 1:y0 + 9, 84:123]
+        reg[np.isin(reg, (1, shadow))] = fill
+        m = text_mask(label, bold=False)
+        h, w = m.shape
+        x = 103 - w // 2
+        assert x >= 84 and x + w + 1 <= 123, label
+        sh = p[y0:y0 + h, x + 1:x + w + 1]
+        sh[m & (sh == fill)] = shadow
+        p[y0 - 1:y0 - 1 + h, x:x + w][m] = 1
+    new = lz.compress((p[:, 0::2] | p[:, 1::2] << 4).tobytes())
+    assert len(new) <= room[o], (len(new), room[o])
+    dat[o:o + room[o]] = new + b'\0' * (room[o] - len(new))
 
 # Logo subtitle ロールプレイングゲーム: white (255) on the black band (184) of the logo, 8bpp, split over two
 # side-by-side blobs (VRAM (896,0) and (960,0)); rows 53-61, columns 34-164 of the joined 256-px image.
