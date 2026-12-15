@@ -105,6 +105,49 @@ def apply(dat):
             dat[o:o + room[o]] = p + b'\0' * (room[o] - len(p))
     name_buttons(dat)
     tags(dat, room)
+    signs(dat, room)
+
+
+# Outlined kana words in 8bpp title blobs: (blob, rows y0:y1 cleared, label, scale, fill, outline, halo or None).
+# おしまい / ロード中・・・ / スタートをおしてね; English centred on the old word's columns.
+SIGNS = [(0x129B000, 0, 24, 'The End', 2, 50, 57, 56),
+         (0x129F770, 0, 15, 'Loading . . .', 1, 255, 70, None),
+         (0x129F770, 72, 85, 'Press Start', 1, 74, 23, None)]
+
+
+def dilate(m):
+    p = np.pad(m, 1)
+    return np.logical_or.reduce([p[1 + dy:p.shape[0] - 1 + dy, 1 + dx:p.shape[1] - 1 + dx]
+                                 for dy in (-1, 0, 1) for dx in (-1, 0, 1)])
+
+
+def sign(a, y0, y1, label, scale, fill, outline, halo):
+    cols = np.nonzero(a[y0:y1].any(0))[0]
+    a[y0:y1] = 0
+    m = text_mask(label, (1, 12) if set(label) & set('gjpqy') else (1, 10), bold=scale == 1)  # 2x is thick already
+    m = m.repeat(scale, 0).repeat(scale, 1)
+    h, w = m.shape
+    rings = 2 if halo is not None else 1
+    H, W = h + 2 * rings, w + 2 * rings
+    x = (cols.min() + cols.max() + 1) // 2 - W // 2
+    y = y0 + (y1 - y0 - H) // 2
+    assert y >= y0 and x >= 0 and x + W <= 128 and H <= y1 - y0, (label, x, y, W, H)
+    big = np.zeros((H, W), bool); big[rings:rings + h, rings:rings + w] = m
+    out1 = dilate(big)
+    reg = a[y:y + H, x:x + W]
+    if halo is not None: reg[dilate(out1)] = halo
+    reg[out1] = outline
+    reg[big] = fill
+
+
+def signs(dat, room):
+    for o in dict.fromkeys(s[0] for s in SIGNS):
+        a = unpack(dat, o, room[o]).copy()
+        for s in SIGNS:
+            if s[0] == o: sign(a, *s[1:])
+        p = lz.compress(a.tobytes())
+        assert len(p) <= room[o], (hex(o), len(p), room[o])
+        dat[o:o + room[o]] = p + b'\0' * (room[o] - len(p))
 
 
 # Memory card screen tags ロード/セーブ/デリート: LZ blob (128x128 4bpp at VRAM (512,0)); per tag (first text

@@ -17,7 +17,7 @@ A fan translation of *TwinBee RPG* (ツインビーRPG, Konami / KCET 1998) for 
 |---|---|
 | Story dialogue (all 2,491 scene messages) | English |
 | Menus, items, skills, equipment, battle commands and results, shops, inns | English |
-| Title and options buttons, memory card screens, name entry (A–Z, a–z) | English |
+| Title and options buttons, memory card screens, name entry (A–Z, a–z), "Loading" / "Press Start" / "The End" graphics | English |
 | Character profiles (title demo), tutorials, fortune teller | English |
 | Ending staff roll (burned into the ending movie) | English |
 | Title logo, the small ロールプレイングゲーム subtitle under the logo in the profile demo | Japanese (graphics) |
@@ -32,7 +32,7 @@ You need your own copy of the game: Redump *TwinBee RPG (Japan, Asia)*, single t
 | | Size | CRC32 | MD5 | SHA-1 |
 |---|---|---|---|---|
 | Original `.bin` | 480,729,984 | `e9fe48bf` | `6c654c6beda4dd0d061b027936726245` | `e224137900fda49ada0fc811678482d644874552` |
-| Patched `.bin` | 480,729,984 | `7390e47b` | `25a6c48684316d8377f8e8d2e6f8dfed` | `991564807bc2cc7e869675597f7e4d2d608ac220` |
+| Patched `.bin` | 480,729,984 | `e09d7eac` | `62307024bf1ab94b947824863b8e1920` | `2102b39674689569e9cc970220900049ee795540` |
 
 Download `twinbee-rpg-en.xdelta` from the Releases page and apply it with [xdelta3](https://github.com/jmacd/xdelta)
 or [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher):

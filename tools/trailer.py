@@ -69,7 +69,7 @@ shots = [
     still("09_battle_menu", 2.2), still("16_shop", 2.2), still("02_memory_card", 2.2), still("15_controls", 2.2),
     hold(card(T("Meet the cast")), 1.8),
     clip("prof", 3600, 5100, 6, 20),  # 2x speed,
-    hold(card(T("TwinBee RPG – English patch v1.0", 40, YEL), T("github.com/second-save/twinbee-rpg-en", 32, 220),
+    hold(card(T("TwinBee RPG – English patch v1.1", 40, YEL), T("github.com/second-save/twinbee-rpg-en", 32, 220),
               T("", 16), T("Fan translation by second-save", 28, 170),
               T("Patch only: bring your own copy of the game", 24, 140)), 5),
 ]

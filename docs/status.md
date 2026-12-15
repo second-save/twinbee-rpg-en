@@ -60,8 +60,10 @@
   (tools/title.py). Build 991564807bc2, patch release/twinbee-rpg-en.xdelta (sha1 cf2462878705…), round-trip ok.
 - Published: github.com/second-save/twinbee-rpg-en, release v1.0 (xdelta + GIF). README media in docs/media.
 - Trailer: tools/trailer.py → dist/twinbee-rpg-en-trailer.mp4 (76 s, silent); YouTube text in dist/youtube.txt.
-- Still unseen in-game: the scenes listed under "0000." below. Seen but left Japanese: the title-blob graphics
-  おしまい / ロード中 / スタートをおしてね (not seen on screen so far), logo subtitle in the profile demo.
+- Still unseen in-game: the scenes listed under "0000." below. Left Japanese: logo subtitle in the profile demo.
+- v1.1 (same day): title-blob graphics おしまい (0x129B000), ロード中・・・ / スタートをおしてね (0x129F770) →
+  "The End" / "Loading . . ." / "Press Start" (title.py SIGNS). Not referenced directly by the EXE; likely the
+  post-ending title, so not seen on screen; boot/title smoke ok (work/media/t2). Build 2102b3967468.
 
 ## Next
 0000. 2026-12-15 end (build 9c76334ce550, smoke ok, lint/fixed check 0): shops fixed (EXE LZ overlay copies
