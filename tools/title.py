@@ -11,6 +11,7 @@ import lz, blobs, eng
 # blob offset -> labels of its buttons, top to bottom
 BLOBS = {0x11E0F44: ['Continue', 'New Game', 'Continue', 'New Game'],
          0x129E810: ['Continue', 'New Game', 'Continue', 'New Game'],
+         0x11E1EA4: ['Sound', 'Sound', 'Message Speed', 'Message Speed'],
          0x11E5838: ['Extras', 'Extras', 'Vibration', 'Vibration'],
          0x12A264C: ['Extras', 'Extras']}
 X0, X1 = 14, 106                       # interior columns that may hold the label (pill ends excluded)
@@ -68,9 +69,9 @@ def redraw(a, cl, labels):
         for r in range(y0 + 3, y1 - 3):                     # clear: tile the 2 clean pixels left of the text
             tile = a[r, bx0 - 2:bx0].copy()                  # (period 2 keeps the dither of the grey pills)
             for x in range(bx0, bx1): a[r, x] = tile[(x - bx0) % 2]
-        m = text_mask(label)
+        m = text_mask(label, (1, 12) if set(label) & set('gjpqy') else (1, 10))
         h, w = m.shape
-        ty = y0 + 3 + (t0 + t1) // 2 - h // 2                # centre on the old text
+        ty = y0 + 3 + (t0 + t1) // 2 - 9 // 2               # centre on the old text
         tx = (X0 + X1) // 2 - w // 2
         assert tx >= X0 and tx + w + 1 <= X1, label
         a[ty + 1:ty + h + 1, tx + 1:tx + w + 1][m] = edge     # drop shadow, as the original
@@ -80,7 +81,10 @@ def redraw(a, cl, labels):
 
 def unpack(d, o, room):
     us, cs = int.from_bytes(d[o + 8:o + 12], 'little'), int.from_bytes(d[o + 12:o + 16], 'little')
-    return np.frombuffer(lz.decompress(bytes(d[o:o + 16 + cs + 4]))[0], np.uint8).reshape(128, 128)
+    a = np.frombuffer(lz.decompress(bytes(d[o:o + 16 + cs + 4]))[0], np.uint8).reshape(128, 128)
+    if o == 0x11E1EA4:  # メッセージスピード fills its whole pill: start from the same-shaped サウンド pills instead
+        a = a.copy(); a[48:96] = a[0:48]
+    return a
 
 
 def apply(dat):
