@@ -55,6 +55,14 @@
   now skips unchanged Form 2 XA sectors). Songs (OP/ED themes) not subtitled; no spoken dialogue in any movie.
   Seen in engine via tools/lua/movie.lua (first 11 s only); the full roll still needs the real ending.
 
+## 2026-12-15 – v1.0 released
+- Title options: サウンド / メッセージスピード buttons were still Japanese (blob 0x11E1EA4) → Sound / Message Speed
+  (tools/title.py). Build 991564807bc2, patch release/twinbee-rpg-en.xdelta (sha1 cf2462878705…), round-trip ok.
+- Published: github.com/second-save/twinbee-rpg-en, release v1.0 (xdelta + GIF). README media in docs/media.
+- Trailer: tools/trailer.py → dist/twinbee-rpg-en-trailer.mp4 (76 s, silent); YouTube text in dist/youtube.txt.
+- Still unseen in-game: the scenes listed under "0000." below. Seen but left Japanese: the title-blob graphics
+  おしまい / ロード中 / スタートをおしてね (not seen on screen so far), logo subtitle in the profile demo.
+
 ## Next
 0000. 2026-12-15 end (build 9c76334ce550, smoke ok, lint/fixed check 0): shops fixed (EXE LZ overlay copies
    mirrored: fixed.mirror), END_WS.STR staff roll in English (tools/fmv.py, docs/fmv.md; 9 name readings marked ?),
