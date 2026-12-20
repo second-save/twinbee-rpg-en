@@ -32,7 +32,7 @@ You need your own copy of the game: Redump *TwinBee RPG (Japan, Asia)*, single t
 | | Size | CRC32 | MD5 | SHA-1 |
 |---|---|---|---|---|
 | Original `.bin` | 480,729,984 | `e9fe48bf` | `6c654c6beda4dd0d061b027936726245` | `e224137900fda49ada0fc811678482d644874552` |
-| Patched `.bin` | 480,729,984 | `e09d7eac` | `62307024bf1ab94b947824863b8e1920` | `2102b39674689569e9cc970220900049ee795540` |
+| Patched `.bin` | 480,729,984 | `e7317fe4` | `7cf7295432f937c99c2c537427071398` | `1782d8c1fd4b4355b8858237535dab843502c171` |
 
 Download `twinbee-rpg-en.xdelta` from the Releases page and apply it with [xdelta3](https://github.com/jmacd/xdelta)
 or [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher):

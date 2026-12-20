@@ -71,8 +71,10 @@ def pack_font(dat):
                 u, v = u0 + dx, v0 + r
                 o = STRIP_RIGHT + v * 64 + (u // 4) * 2
                 w = dat[o] | (dat[o + 1] << 8)
-                sh = (u % 4) * 4                 # whole nibble: other planes' kanji would show under colour CLUTs ({2301} red)
-                w = (w & ~(0xF << sh)) | ((1 << PLANE << sh) if ink else 0)
+                # planes 1-2 (kanji/kana) cleared: they showed under colour CLUTs ({2301} red). Plane 0 kept: it holds
+                # the menus' Latin, Lv/HP/BP and small digits (clearing it blanked every number in the field menu).
+                sh = (u % 4) * 4
+                w = (w & ~(0xE << sh)) | ((1 << PLANE << sh) if ink else 0)
                 dat[o], dat[o + 1] = w & 0xFF, w >> 8
 
 

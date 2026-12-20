@@ -192,7 +192,13 @@ L:    lhu   s1, 2(s5)
       sw    t0, 0x14(sp)
       jal   {h:#x}
       nop
-      lw    a3, 0x10(sp)
+      lhu   t3, 0xe(v0)                 ; shadow CLUT = face + 0x100 (next palette): past palette 15 that row is
+      nop                               ; no plane-3 CLUT and shows plane 0 (menu Latin/digits) as junk under
+      srl   t4, t3, 14                  ; {{2301}} red words; use palette 3 plane 3 (grey), red's shadow in the
+      beqz  t4, K                       ; game's own pair table 0x8017E268
+      ori   t3, zero, 0x3bfc
+      sh    t3, 0xe(v0)
+K:    lw    a3, 0x10(sp)
       lw    a0, 0(v0)
       lw    v1, 0(s3)
       and   a0, a0, a3

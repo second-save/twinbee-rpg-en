@@ -65,6 +65,13 @@
   "The End" / "Loading . . ." / "Press Start" (title.py SIGNS). Not referenced directly by the EXE; likely the
   post-ending title, so not seen on screen; boot/title smoke ok (work/media/t2). Build 2102b3967468.
 
+- v1.2 (2026-12-20, player report: field menu/Status numbers blank or garbled): eng.pack_font cleared all 4
+  planes of the dialogue-letter block (6dec2e0, red-word fix), wiping plane 0 there = menu Latin, Lv/HP/BP and
+  small digits. Now planes 1-2 cleared, plane 0 kept; the red-word junk was the shadow sprite (face CLUT + 0x100
+  past palette 15 = no plane-3 CLUT): engine.loop_src uses palette 3 plane 3 (0x3bfc) there. Checked: work/debug/st9
+  (menu + Status), tour s122c/s122g/s108/s097b. Menu warp: WAIT>=900 before select (field still loading at 300).
+  Build 1782d8c1fd4b.
+
 ## Next
 0000. 2026-12-15 end (build 9c76334ce550, smoke ok, lint/fixed check 0): shops fixed (EXE LZ overlay copies
    mirrored: fixed.mirror), END_WS.STR staff roll in English (tools/fmv.py, docs/fmv.md; 9 name readings marked ?),
